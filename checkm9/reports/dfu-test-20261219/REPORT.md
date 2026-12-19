@@ -414,3 +414,12 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
   overlay → iproxy 2222 44" 단계(palera1n 은 여기서 exit). palera1n T2 iBridge 지원 제한(#580,#514)과 일치.
 - 참고: 20:38 cold DFU 전의 71회 Checkmate-starting over loop 는 cold boot 으로 해소됨
   (cold DFU 에서는 1회만에 Entered download mode).
+
+## 실행 27 — cold DFU → checkra1n 0.12.4 CLI T2 (20:46)
+
+- `checkra1n --cli --verbose-boot --verbose-logging` (GUI checkra1n 종료 후)
+- Checkm8 Preparation/Setup/Trigger → Checkmate! → "Checkm8 Trying to run payload..."
+  → "If everything went correctly, you should now have code execution." → DFU device disconnected
+  → 장치 USB 에서 사라짐 (05ac device 없음) → 90s 후
+  `Timed out waiting for bootstrap upload (error code: -20)`.
+- checkra1n 프로세스는 계속 살아서 device 대기. T2 가이드의 "stall → USB unlug/replug → overlay" 단계로 보임.

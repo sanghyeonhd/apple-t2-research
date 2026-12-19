@@ -1,0 +1,36 @@
+#
+# Checkra1n beta 0.12.4
+#
+# Proudly written in nano
+# (c) 2019-2021 Kim Jong Cracks
+#
+#========  Made by  =======
+# argp, axi0mx, danyl931, jaywalker, kirb, littlelailo, nitoTV
+# never_released, nullpixel, pimskeks, qwertyoruiop, sbingner, siguza
+#======== Thanks to =======
+# haifisch, jndok, jonseals, xerub, lilstevie, psychotea, sferrini
+# Cellebrite (ih8sn0w, cjori, ronyrus et al.)
+#==========================
+
+ - [12/19/26 20:46:33] <Info>: Waiting for DFU devices
+ - [12/19/26 20:46:33] <Verbose>: DFU mode device found
+ - [12/19/26 20:46:33] <Info>: Exploiting
+ - [12/19/26 20:46:33] <Verbose>: Attempting to perform checkm8 on 8012 10...
+ - [12/19/26 20:46:33] <Info>: Checking if device is ready
+ - [12/19/26 20:46:33] <Verbose>: == Checkm8 Preparation stage ==
+ - [12/19/26 20:46:33] <Verbose>: Stalled input endpoint
+ - [12/19/26 20:46:33] <Verbose>: DFU mode device found
+ - [12/19/26 20:46:33] <Info>: Setting up the exploit (this is the heap spray)
+ - [12/19/26 20:46:33] <Verbose>: == Checkm8 Setup stage ==
+ - [12/19/26 20:46:33] <Info>: Right before trigger (this is the real bug setup)
+ - [12/19/26 20:46:33] <Verbose>: Entered initial checkm8 state after 3 steps, issuing DFU abort..
+ - [12/19/26 20:46:33] <Verbose>: DFU device disconnected
+ - [12/19/26 20:46:34] <Verbose>: DFU mode device found
+ - [12/19/26 20:46:34] <Verbose>: == Checkm8 Trigger stage ==
+ - [12/19/26 20:46:34] <Verbose>: Checkmate!
+ - [12/19/26 20:46:34] <Verbose>: DFU device disconnected
+ - [12/19/26 20:46:34] <Verbose>: DFU mode device found
+ - [12/19/26 20:46:35] <Verbose>: == Checkm8 Trying to run payload... ==
+ - [12/19/26 20:46:35] <Verbose>: If everything went correctly, you should now have code execution.
+ - [12/19/26 20:46:35] <Verbose>: DFU device disconnected
+ - [12/19/26 20:48:05] <Error>: Timed out waiting for bootstrap upload (error code: -20)
