@@ -400,3 +400,17 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
   20초 폴링하도록 수정 (commit cd637ad, 82 tests OK).
 - 로그: reports/dfu-test-20261219/session-logs/palera1n-202517.log
   state: PONGOOS_SUCCESS.json
+
+## 실행 26 — cold DFU → palera1n full flow → PongoOS → kernel 부팅 시도 (20:42)
+
+- cold DFU(정상부팅 후 껐다 다시 키조합) → checkm8 1회 성공 (Checkmate! 20:42:14 → Entered download mode 20:42:18)
+  → PongoOS → 20:42:20 Found PongoOS USB Device → 20:42:21 Booting Kernel... → palera1n RC0.
+- 이로써 palera1n 의 pongo_usb_callback 전체(fuse lock → sep auto → kpf modload → flags →
+  ramdisk → overlay → xargs → bootx)가 실행됨. 로그: session-logs/palera1n-full-2042.log
+- 부팅 후 USB: 05ac:8600 "Apple T2 Controller" serial 000000000000. usbmuxd 에는 등록됨(idevice_id -l).
+  - ideviceinfo -u 000000000000 → "Could not connect to lockdownd: Mux error (-8)"
+  - iproxy 2222 44 → usbmuxd "Connection refused" → SSH 없음
+- 결론: palera1n 으로는 여기까지. T2 checkra1n 가이드의 "T2 boot 후 stall → USB unplug/replug →
+  overlay → iproxy 2222 44" 단계(palera1n 은 여기서 exit). palera1n T2 iBridge 지원 제한(#580,#514)과 일치.
+- 참고: 20:38 cold DFU 전의 71회 Checkmate-starting over loop 는 cold boot 으로 해소됨
+  (cold DFU 에서는 1회만에 Entered download mode).

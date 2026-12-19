@@ -1,0 +1,49 @@
+#
+# palera1n: v2.4 
+#
+# ========  Made by  =======
+# Made by: Nick Chan, Ploosh, Khcrysalis, Mineek, staturnz, kok3shidoll, HAHALOSAH 
+# ======== Thanks to =======
+# Thanks to: llsc12, Nebula, Lrdsnow, nikias (libimobiledevice),
+# checkra1n team (Siguza, axi0mx, littlelailo et al.),
+# Procursus Team (Hayden Seay, Cameron Katri, Keto et.al)
+# ==========================
+
+ - [0m[[0;90m12/19/26 20:42:12[0m] [1;36m<Info>[0m: [0;36mWaiting for devices[0m
+ - [0m[[0;90m12/19/26 20:42:12[0m] [1;36m<Info>[0m: [0;36mAbout to execute checkra1n[0m
+#
+# Checkra1n 0.1337.3
+#
+# Proudly written in nano
+# (c) 2019-2023 Kim Jong Cracks
+#
+#========  Made by  =======
+# argp, axi0mx, danyl931, jaywalker, kirb, littlelailo, nitoTV
+# never_released, nullpixel, pimskeks, qwertyoruiop, sbingner, siguza
+#======== Thanks to =======
+# haifisch, jndok, jonseals, xerub, lilstevie, psychotea, sferrini
+# Cellebrite (ih8sn0w, cjori, ronyrus et al.)
+#==========================
+
+[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Starting thread for Apple TV 4K Advanced board[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Waiting for DFU mode devices[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device found[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Checking if device is ready[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Attempting to perform checkm8 on 8012 10[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Setting up the exploit[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m == checkm8 setup stage ==[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Entered initial checkm8 state after 1 steps[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Stalled input endpoint after 8 steps[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:13[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device disconnected[0m[60m[1m
+[0mcollection_remove: WARNING: element 0x600003d4c020 not present in collection 0x10e69b068 (cap 8)[0m -[0m[0m [[0m[90m12/19/26 20:42:14[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device found[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:14[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m == checkm8 trigger stage ==[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:14[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Checkmate![0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:14[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Device should now reconnect in download mode[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:14[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device disconnected[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:18[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Entered download mode[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:18[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Download mode device found[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 20:42:18[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Booting PongoOS...[0m[60m[1m
+[0m - [0m[[0;90m12/19/26 20:42:20[0m] [1;36m<Info>[0m: [0;36mFound PongoOS USB Device[0m
+ - [0m[[0;90m12/19/26 20:42:21[0m] [1;36m<Info>[0m: [0;36mBooting Kernel...[0m
+
+RC 0
