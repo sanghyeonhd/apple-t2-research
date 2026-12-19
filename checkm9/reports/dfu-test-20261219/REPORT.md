@@ -378,3 +378,9 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
 - tests/test_t2_protocol_compat.py (usbexec ↔ gaster payload).
 - palera1n dry-run OK ("Waiting for devices").
 - post-sigcheck serial timeout 10s. 80 tests OK.
+
+## 디컴파일 핵심 우회코드 재검토 (DECOMPILED_BYPASS_REVIEW.md)
+- `_init` → dlopen/dlsym → `_gaster_checkm8` → init_usb_handle(0x5ac, 0x4141) → wait_usb_handle(checkm8_check_usb_device).
+  → 앱은 checkm8 후 PongoOS(0x4141) 열거를 성공으로 본다.
+- T2 checkm8 상수(0x100008DB8 등)는 MAIN 바이너리에 0회 → 앱에 T2 payload 없음.
+- 채택: 오케스트레이터 `wait_after_success_hint(20s)` — success log 후 PONGO/PWND 지연 열거 폴링.

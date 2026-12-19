@@ -73,6 +73,24 @@ def usb_state():
     return {'kind': kind, 'items': items}
 
 
+
+def wait_after_success_hint(timeout=20.0):
+    """Poll for a late state change after a success-looking log line.
+
+    The decompiled app's _gaster_checkm8 does not check the PWND serial: it calls
+    init_usb_handle(0x5ac, 0x4141) then wait_usb_handle(checkm8_check_usb_device, &pwned),
+    i.e. it waits for PongoOS (05ac:4141) to enumerate after checkm8.  Adopt the same
+    idea: when a step reports Checkmate/Exploit succeeded but the current state is
+    still DFU, keep polling for a short grace period for PWND or PONGO.
+    """
+    deadline = time.time() + timeout
+    st = usb_state()
+    while st['kind'] == 'DFU' and time.time() < deadline:
+        time.sleep(1.0)
+        st = usb_state()
+    return st
+
+
 def _run_with_log(cmd, timeout, tag, env=None):
     """Run cmd through the PTY runner (same as our earlier gaster/achilles logs)."""
     LOG_DIR.mkdir(parents=True, exist_ok=True)
@@ -229,7 +247,12 @@ def main():
             st = usb_state()
             print('state after %s: %s' % (name, st['kind']))
             _txt = LAST_OUTPUT.get(name, '')
-            if st['kind'] == 'DFU' and ('Checkmate' in _txt or 'Exploit succeeded' in _txt):
+            _success_hint = ('Checkmate' in _txt or 'Exploit succeeded' in _txt)
+            if st['kind'] == 'DFU' and _success_hint:
+                # decompiled app: _gaster_checkm8 waits for 05ac:4141 (PongoOS).
+                st = wait_after_success_hint(20.0)
+                print('state after wait_after_success_hint: %s' % st['kind'])
+            if st['kind'] == 'DFU' and _success_hint:
                 print('  WARNING: %s reported success (Checkmate/Exploit succeeded) but the '
                       'USB serial has NO PWND -> treat as failed; continuing.' % name)
             if st['kind'] == 'PWND' and not a.no_post:
