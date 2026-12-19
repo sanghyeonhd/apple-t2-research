@@ -384,3 +384,19 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
   → 앱은 checkm8 후 PongoOS(0x4141) 열거를 성공으로 본다.
 - T2 checkm8 상수(0x100008DB8 등)는 MAIN 바이너리에 0회 → 앱에 T2 payload 없음.
 - 채택: 오케스트레이터 `wait_after_success_hint(20s)` — success log 후 PONGO/PWND 지연 열거 폴링.
+
+## 실행 25 — palera1n 로 PongoOS 도달 (성공!) 2026-12-19 20:25
+
+- DFU (CPID 8012, iBoot-3401.0.0.1.16) 확인 → t2_session_orchestrator 실행
+- palera1n 2.4 + HoolockLinux Pongo.bin:
+  - checkra1n 0.1337.3 (palera1n 내장) : `Attempting to perform checkm8 on 8012 10` →
+    `checkm8 setup stage` → `Stalled input endpoint after 8 steps` → `Checkmate!`
+    → `Entered download mode` (20:25:23) → `Booting PongoOS...`
+  - 그 후 USB: **05ac:4141** serial
+    `CPID:8012 BDID:3A ECID:0001293234028026 SRTG:[PongoOS-2.6.3-bb492b00]`
+  - `flow.wait_for_pongo` found True.
+- 오케스트레이터는 스텝 직후 일시적 ABSENT(재열거 중)를 최종으로 판단해 exit 2 했음.
+  → `wait_after_success_hint` 를 DFU 뿐아니라 ABSENT 등에서도 PONGO/PWND 가 나올 때까지
+  20초 폴링하도록 수정 (commit cd637ad, 82 tests OK).
+- 로그: reports/dfu-test-20261219/session-logs/palera1n-202517.log
+  state: PONGOOS_SUCCESS.json
