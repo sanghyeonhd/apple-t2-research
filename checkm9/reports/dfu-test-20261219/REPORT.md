@@ -423,3 +423,14 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
   → 장치 USB 에서 사라짐 (05ac device 없음) → 90s 후
   `Timed out waiting for bootstrap upload (error code: -20)`.
 - checkra1n 프로세스는 계속 살아서 device 대기. T2 가이드의 "stall → USB unlug/replug → overlay" 단계로 보임.
+
+## 실행 28 — cold DFU → checkra1n 0.12.4 → 타이밍맞춰 리플러그 (20:52)
+
+- DFU → checkra1n CLI: ... Checkmate! (20:52:39) → Trying to run payload → code execution
+  → DFU device disconnected (20:52:39).
+- 이번엔 90초 창 안(20:52:50 근처)에 USB 리플러그 → **그래도 외부 T2 재열거 없음**
+  (system_profiler 에 내장 카메라/T2 만) → 20:54:09 Timed out waiting for bootstrap upload (-20).
+- 추정: 리플러그가 코드실행 후 11초로 너무 빨라 T2 부팅 전에 끊었을 수 있음.
+  가이드 "wait for T2 to boot ... then unplug/replug" → 다음에는 30~45초 대기 후 시도 예정.
+- 참고(검색): checkra1n 0.12.4 는 최신 bridgeOS 미지원 사례(#2307, BridgeOS 9.3),
+  "bootstrap upload timeout 은 반복/재실행으로 성공한 사례 있음"이라는 글도 있음.
