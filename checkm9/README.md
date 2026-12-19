@@ -10,24 +10,24 @@ Finder에서 [Checkm9.app](dist/Checkm9.app)을 더블클릭합니다. [진단 �
 
 명령줄 도구는 Python 3.10 이상과 macOS가 필요합니다. 기본 진단은 외부 Python 패키지 없이 실행됩니다. [서명 검증](#서명-검증)에는 `cryptography`와 `PyNaCl`이 필요합니다.
 
-Finder에서 [Checkm9.command](/Users/deniallee/Desktop/reverse/checkm9/Checkm9.command)를 더블클릭하면 현재 USB 상태와 최근 24시간의 로그를 수집하고 HTML 보고서를 엽니다. 이 실행기는 로그 수집을 최대 120초 기다립니다. 각 실행은 별도 보고서 폴더를 만듭니다.
+Finder에서 [Checkm9.command](./Checkm9.command)를 더블클릭하면 현재 USB 상태와 최근 24시간의 로그를 수집하고 HTML 보고서를 엽니다. 이 실행기는 로그 수집을 최대 120초 기다립니다. 각 실행은 별도 보고서 폴더를 만듭니다.
 
-현재 Mac에서 생성한 [첫 전체 보고서](/Users/deniallee/Desktop/reverse/checkm9/reports/verified-live/report.html)와 [검증 기록](/Users/deniallee/Desktop/reverse/checkm9/VALIDATION.md)도 포함했습니다.
+현재 Mac에서 생성한 [첫 전체 보고서](./reports/verified-live/report.html)와 [검증 기록](./VALIDATION.md)도 포함했습니다.
 
-첫 보고서의 오류 18건을 Apple 업데이터 원본과 대조한 [A2141 복원 상세 분석](/Users/deniallee/Desktop/reverse/checkm9/reports/a2141-error-analysis/REPORT.md)도 확인할 수 있습니다. 준비 구간의 연결 단절과 복원 중 정상 단계 전환을 구분했으며, 해당 세션의 최종 복원 상태는 성공(`status: 0`)입니다.
+첫 보고서의 오류 18건을 Apple 업데이터 원본과 대조한 [A2141 복원 상세 분석](./reports/a2141-error-analysis/REPORT.md)도 확인할 수 있습니다. 준비 구간의 연결 단절과 복원 중 정상 단계 전환을 구분했으며, 해당 세션의 최종 복원 상태는 성공(`status: 0`)입니다.
 
-추가 USB 오류 6건은 [USB 요청·전원 상세 분석](/Users/deniallee/Desktop/reverse/checkm9/reports/a2141-usb-power-analysis/REPORT.md)에서 커널과 전원 로그로 대조했습니다. 상태값 조회 실패, 비치명적 인터페이스 설정 오류, 실제 연결 소실, 앱 사이의 USB 접근 충돌을 구분했습니다.
+추가 USB 오류 6건은 [USB 요청·전원 상세 분석](./reports/a2141-usb-power-analysis/REPORT.md)에서 커널과 전원 로그로 대조했습니다. 상태값 조회 실패, 비치명적 인터페이스 설정 오류, 실제 연결 소실, 앱 사이의 USB 접근 충돌을 구분했습니다.
 
-[USB 독점 접근 분석](/Users/deniallee/Desktop/reverse/checkm9/reports/a2141-usb-ownership-analysis/REPORT.md)은 충돌 9건의 요청자와 점유자를 대조하고, Apple USB 서비스의 재시도와 후속 복원 결과를 확인합니다. 조회 범위를 넓혀 발견한 DFU 이전 3건은 별도로 기록했습니다. 점유가 관찰된 시각과 연속 점유 시간은 구분합니다.
+[USB 독점 접근 분석](./reports/a2141-usb-ownership-analysis/REPORT.md)은 충돌 9건의 요청자와 점유자를 대조하고, Apple USB 서비스의 재시도와 후속 복원 결과를 확인합니다. 조회 범위를 넓혀 발견한 DFU 이전 3건은 별도로 기록했습니다. 점유가 관찰된 시각과 연속 점유 시간은 구분합니다.
 
-[00:14:42 충돌 상세 분석](/Users/deniallee/Desktop/reverse/checkm9/reports/a2141-early-usb-conflict-analysis/REPORT.md)은 앞선 3건을 15초 구간의 커널 전체 기록과 대조합니다. Chrome의 점유가 Apple USB 열기를 막은 영향과, 그 뒤 발생한 링크 소실의 미확인 원인을 구분했습니다.
+[00:14:42 충돌 상세 분석](./reports/a2141-early-usb-conflict-analysis/REPORT.md)은 앞선 3건을 15초 구간의 커널 전체 기록과 대조합니다. Chrome의 점유가 Apple USB 열기를 막은 영향과, 그 뒤 발생한 링크 소실의 미확인 원인을 구분했습니다.
 
-[USB 전송 오류·연결 정리 분석](/Users/deniallee/Desktop/reverse/checkm9/reports/a2141-usb-teardown-analysis/REPORT.md)은 연결 소실 후 오류 완료 2건, USB 네트워크 인터페이스 종료, remoted의 분리 상태 전환과 XPC 취소를 대조합니다. 단절 전 실제 송수신 통계와 요청 식별의 한계도 기록했습니다.
+[USB 전송 오류·연결 정리 분석](./reports/a2141-usb-teardown-analysis/REPORT.md)은 연결 소실 후 오류 완료 2건, USB 네트워크 인터페이스 종료, remoted의 분리 상태 전환과 XPC 취소를 대조합니다. 단절 전 실제 송수신 통계와 요청 식별의 한계도 기록했습니다.
 
 터미널에서는 다음과 같이 사용할 수 있습니다.
 
 ```sh
-cd /Users/deniallee/Desktop/reverse/checkm9
+cd checkm9
 
 # 현재 USB 상태만 확인
 python3 -m checkm9 scan
@@ -103,7 +103,9 @@ python3 -m checkm9 logs --file examples/synthetic-recovery.ndjson --json
 
 ## T2(T8012) checkm8 경로 — `checkm9 t2` (checkm8-real 이식)
 
-checkm8-real/t8012-DTS 의 T2 우회 코드를 `checkm9/t2/` 로 이식했다. 1차 범위는 DFU → checkm8 pwn → image4 서명 검사 우회 패치까지다. 자세한 출처·차이·남은 부분은 [checkm9/t2/README.md](checkm9/t2/README.md)에 있다.
+checkm8-real/t8012-DTS 의 T2 우회 코드를 `checkm9/t2/` 로 이식했다. 범위는 DFU → checkm8 pwn → image4 서명 검사 우회 패치까지다.
+
+**현재 상태 (2026-12-19): 실제 T2 기기에서 여러 차례 시도했지만 아직 `PWND:[checkm8]` 을 성공하지 못했다.** 시도·분석 기록은 `reports/dfu-test-20261219/REPORT.md` 참고. 상태 기반 우선순위 실행기는 `t2_session_orchestrator.py` (checkm9 루트) 이다. 자세한 출처·차이·남은 부분은 [checkm9/t2/README.md](checkm9/t2/README.md).
 
 ```sh
 .venv/bin/python -m pip install 'pyusb>=1.2'

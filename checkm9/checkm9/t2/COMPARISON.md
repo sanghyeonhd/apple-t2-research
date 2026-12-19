@@ -69,4 +69,4 @@ overwrite_offset 0x540 / hole 6 / leak 1 은 이 포트에 그대로 있다
   못했다. `wait_for_pongo` 는 "나타날 때까지 기다리는" 관찰만 한다.
 - t8012-DTS 의 `img4.py`/`odts.py` 잔여 단계(IPSW, tsschecker, img4tool 서명,
   iBoot64Patcher, ramdisk 전송)는 아직 별도.
-- 실제 T2 장치에서의 실행 검증은 없다. 테스트는 모두 단위/모의 테스트다.
+- 실제 T2 장치에서 시도는 했다(2026-12-19, 여러 구현). 아직 PWND 성공은 없다 — `reports/dfu-test-20261219/REPORT.md`.

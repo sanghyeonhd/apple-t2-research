@@ -39,7 +39,7 @@
 ## 사용
 
 ```sh
-cd /Users/deniallee/Desktop/reverse/checkm9
+cd checkm9
 .venv/bin/python -m checkm9 t2 status     # 읽기 전용 상태 확인 (실행 없음)
 .venv/bin/python -m checkm9 t2 pwn        # checkm8 T8012 exploit
 .venv/bin/python -m checkm9 t2 sigcheck   # image4 서명 검사 패치
@@ -57,23 +57,44 @@ cd /Users/deniallee/Desktop/reverse/checkm9
 `t2` 명령은 `pyusb` 가 필요하다: `pip install pyusb` (pyproject 의 `[bypass]` extras).
 기본 `scan`/`logs`/`report`/`sources` 진단은 이 모듈을 import 하지 않는다.
 
-## 검증
+## 검증 (2026-12-19 갱신 — 현재 상태 반영)
 
-- `tests/test_t2_bypass.py` 10개: payload 0x8012 빌드(2336바이트), 패치 주소/바이트,
-  serial 파싱, pwn 상태 전이/중복 skip, sigcheck 쓰기·읽기검증·pwned 검사.
-- `tests/test_t2_bypass.py` 20개(전체 69개) 통과.
-- 로컬 T2 실험: `reports/local-t2-connectivity/REPORT.md` — MacBookPro15,1 의 Apple T2 보안 칩 확인(펌웨어 23P3120), 내부 T2 Controller 05ac:8233 on T2Bus, DFU 0x1227/PongoOS 0x4141 없음(정상 부팅).
-- 강제 경로 `flow.run(attempts=3)` / `flow.ensure_sigcheck()`: 재시도·검증·실패 시 예외.
-- 실제 T2 장치에 대한 실행 검증은 아직 하지 않았다.
-- compare: `checkm8.payload(0x8012)` 로 원본과 같은 상수로 T8012 2336바이트 payload생성.
+- 테스트 **80개** 통과: `test_t2_bypass.py` 23 / `test_t2_virtual_dfu.py` 5 /
+  `test_t2_protocol_compat.py` 3 / 기존 진단·서명 49.
+- payload 0x8012 빌드(2336 bytes), 패치 주소/바이트, serial 파싱, pwn 상태전이, sigcheck read-back.
+- `t2_session_orchestrator.py` end-to-end 가상 DFU 하네스 (`tests/test_t2_virtual_dfu.py`, 5 케이스).
+- usbexec ↔ gaster `handle_checkm8_request` 프로토콜 정적 비교 (`tests/test_t2_protocol_compat.py`).
+- 로컬 T2: `reports/local-t2-connectivity/REPORT.md` — firmware 23P3120(=bridgeOS 10.3), DFU 없음
+  (정상 macOS 부팅, target iBoot-3401.0.0.1.16 과 다른 firmware라 config 불일치).
+- **실제 T2 장치 시도 기록: `reports/dfu-test-20261219/REPORT.md` — 아직 PWND 성공 없음.**
 
-## 아직 안 한 부분 (같은 원본에서 이어붙일 것)
+## 실제 T2 시도 결과 요약
 
-- `t8012-DTS/resources/img4.py` (약 47KB) 와 `odts.py` 의 나머지 단계:
-  IPSW unzip, BuildManifest, tsschecker(shsh), img4tool 로 서명/컨테이너 생성,
-  iBSS/iBEC iBoot64Patcher 패치, devicetree, kernel, ramdisk 전송(`sendImages`).
-- 그 단계가 쓰는 바이너리/자료: `resources/bin/`(img4tool, tsschecker, iBoot64Patcher,
-  kairos, ibootim …), `018-75901-013.dmg`, `kernel2.im4p`, `shsh.shsh`, `IM4M`,
-  `StagedFiles/`, `iBridge2,5.json`, `device_map.txt`. 아직 checkm9에 복사하지 않았다.
-- `t8012_heap_fix.fix_heap()` 은 이식만 했고 flow에 연결하지 않았다.
-- `ipwndfu8012/ipwndfu` (CLI) 대신 `checkm8.exploit()` 만 사용한다.
+- gaster main / t2fix / good commit: PATCH 단계까지 `ret: true` / success log,
+  그러나 재열거된 `05ac:1227` serial 에 `PWND` 없음. (gaster issue #53: T2 PATCH 후 hang;
+  t2fix 로 hang 은 회피하지만 loop 만 반복)
+- ipwndfu8012 포트: async 0x800 단계에서 `libusb_cancel_transfer rc=-4 (NO_DEVICE)`.
+- checkra1n 0.12.4: `Checkmate!` 후 bootstrap 대기 loop → error -31. 0.11.0: SIGSEGV.
+- Achilles: `Exploit succeeded.` 15회 → 전부 DFU 1227, PWND 없음.
+- 아직 실기 미시도: palera1n 2.4 T2 PongoOS, svc64 원조 T2 payload variant.
+
+## 오케스트레이터
+
+`checkm9/t2_session_orchestrator.py` (checkm9 루트) — 상태 분류 + 우선순위 ladder.
+`python3 t2_session_orchestrator.py --probe` (read-only), 뒤에 그냥 실행.
+- 상태: PWND → heap-fix + sigcheck / PONGO → 성공 / DFU → 다음 방법 /
+  IBRIDGE(05ac:8600)·ABSENT → 수동 재진입.
+- ladder: palera1n → achilles → svc64_original → gaster_good → t2fix → checkra1n → gaster_main.
+
+## 확인된 변경
+
+- `t8012_heap_fix.fix_heap()` 을 `flow.run` 에 연결 (pwn 후, sigcheck 전).
+- T2 payload variant: `CHECKM9_T2_PAYLOAD_VARIANT=original` (svc64 원조: disable_wxn + `+0x2000000`).
+- 후처리 timeout / SystemExit/AssertionError catch 등: `reports/dfu-test-20261219/CODE_REVIEW.md`.
+
+## 아직 남은 것
+
+- `t8012-DTS/resources/img4.py` 와 `odts.py` 나머지 단계 (IPSW unzip, tsschecker, img4tool,
+  iBoot64Patcher, devicetree, kernel, ramdisk 전송) 미이식.
+- `ipwndfu8012/ipwndfu` CLI 대신 `checkm8.exploit()` 만 사용한다.
+- 근본 blocker: checkm8 payload 실행 후 PWND serial 미확인 (`reports/dfu-test-20261219/BLOCKER_RESEARCH.md`).
