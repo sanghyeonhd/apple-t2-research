@@ -445,3 +445,15 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
 - 즉 checkra1n 0.12.4 의 T2 수순은 code-execution 후 bootstrap device 가 아니라 DFU 로 돌아옴.
   checkra1n BugTracker #2307 (T2, 최신 bridgeOS 미지원)과 같은 증상.
 - 리플러그 타이밍(11s/26s)과 무관하게 같은 결과 → checkra1n 0.12.4 T2 경로는 bridgeOS 10.x 미지원으로 판단.
+
+## 실행 30 — palera1n rootful (-f) 로 재시도 (21:06)
+
+- 발견: palera1n 매뉴얼 "On tvOS and bridgeOS, only rootful is supported." — 지금까지 -l (rootless, iOS only) 사용이 오류.
+- `palera1n -f -v -k Pongo.bin` (cold DFU) → Checkmate → download mode → PongoOS →
+  fuse lock / sep auto / kpf 30850B modload 127808 / palera1n_flags 0x1 / ramdisk 54688B /
+  ramdisk 2097152 / overlay 3331805B / xargs / bootx → Booting Kernel... → RC0.
+- boot 후 05ac:8600 Apple T2 Controller, usbmux 000000000000, iproxy 2222 44 여전히
+  usbmuxd "Connection refused" (SSH 없음), ideviceinfo lockdownd Mux error -8.
+- 다음 가설: `-k Pongo.bin` (HoolockLinux PongoOS 2.6.3 override) 대신 palera1n 내장 default Pongo 로.
+- 참고: iBridge2,14 (BDID 0x3A = MacBookPro16,1) ipsw.me signé: 8.3(2024-01)~11.0 만 signed.
+  bridgeOS 5.x 등 checkra1n 지원 세대는 unsigned → APTicket 없이 downgrade 불가.
