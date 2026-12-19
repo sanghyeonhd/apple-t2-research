@@ -1,0 +1,8 @@
+[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m
+[1;36m<Info>[0m: [0;36mStage 1: heap spray[0m
+[1;36m<Info>[0m: [0;36mStage 2: trigger use-after-free[0m
+[1;36m<Info>[0m: [0;36mStage 3: payload execution[0m
+[1;32m<Success>[0m: [0;32mCheckmate![0m
+[1;32m<Success>[0m: [0;32mExploit succeeded.[0m
+
+RC 0

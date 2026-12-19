@@ -1,0 +1,1876 @@
+{
+  "collected_at": "2026-12-19T10:23:29.386906+09:00",
+  "command": [
+    "/usr/bin/log",
+    "show",
+    "--start",
+    "2026-12-19 00:14:35",
+    "--end",
+    "2026-12-19 00:14:50",
+    "--style",
+    "ndjson",
+    "--info",
+    "--debug",
+    "--predicate",
+    "process == \"usbmuxd\" OR process == \"AMPDevicesAgent\" OR process == \"AMPDeviceDiscoveryAgent\" OR process == \"MobileDeviceUpdater\" OR process == \"MDRemoteServiceSupport\""
+  ],
+  "status": "ok",
+  "returncode": 0,
+  "stderr": "",
+  "captured_bytes": 200922,
+  "raw_output_saved": false,
+  "parse_errors": 0,
+  "event_count": 185,
+  "events": [
+    {
+      "source_line": 1,
+      "timestamp": "2026-12-19 00:14:41.901291+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fda6b813d00] activating connection: mach=false listener=false peer=true name=com.apple.iokit.matching.peer[581].0x7fda6b813d00"
+    },
+    {
+      "source_line": 2,
+      "timestamp": "2026-12-19 00:14:41.901973+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Received XPC event - Mux device was attached: Apple T2 Controller [0x100001865]"
+    },
+    {
+      "source_line": 3,
+      "timestamp": "2026-12-19 00:14:42.101508+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Received XPC event - NCM device was attached: Apple T2 Controller [0x100001869]"
+    },
+    {
+      "source_line": 4,
+      "timestamp": "2026-12-19 00:14:42.123100+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fda69f0d710] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 5,
+      "timestamp": "2026-12-19 00:14:42.147152+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "daemon",
+      "message_type": "Error",
+      "message": "USBDeviceOpen @0x14300000 failed: kIOReturnExclusiveAccess: exclusive access and device already open"
+    },
+    {
+      "source_line": 6,
+      "timestamp": "2026-12-19 00:14:42.151840+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "daemon",
+      "message_type": "Info",
+      "message": "device connected: 1-000000000000@0x14300000"
+    },
+    {
+      "source_line": 7,
+      "timestamp": "2026-12-19 00:14:42.162489+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "",
+      "category": "",
+      "message_type": "",
+      "message": "Loading Preferences From System CFPrefsD"
+    },
+    {
+      "source_line": 8,
+      "timestamp": "2026-12-19 00:14:42.164502+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:585 Connecting to port 32498 (f2, 7e)"
+    },
+    {
+      "source_line": 9,
+      "timestamp": "2026-12-19 00:14:42.166738+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "daemon",
+      "message_type": "Info",
+      "message": "Log from 1-000000000000@0x14300000: handleConnectResult new session to port 62078 failed: 61"
+    },
+    {
+      "source_line": 10,
+      "timestamp": "2026-12-19 00:14:42.166939+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:660 response indicated error: 61 -"
+    },
+    {
+      "source_line": 11,
+      "timestamp": "2026-12-19 00:14:42.166944+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:672 failed: 61"
+    },
+    {
+      "source_line": 12,
+      "timestamp": "2026-12-19 00:14:42.166972+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.mobiledevice",
+      "category": "All",
+      "message_type": "Error",
+      "message": "USBMuxConnectByPort failed to connect to the device <private> on port 62078: Connection refused"
+    },
+    {
+      "source_line": 13,
+      "timestamp": "2026-12-19 00:14:42.168672+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxListenerCreateFiltered:899 Created 0x7fbc1ba056b0"
+    },
+    {
+      "source_line": 14,
+      "timestamp": "2026-12-19 00:14:42.168769+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.mobiledevice",
+      "category": "All",
+      "message_type": "Error",
+      "message": "Could not connect to lockdown port (62078) on device 1 - <private>: 0xe8000084 (kAMDDeviceDisconnectedError)"
+    },
+    {
+      "source_line": 15,
+      "timestamp": "2026-12-19 00:14:42.169296+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.mobiledevice",
+      "category": "All",
+      "message_type": "Error",
+      "message": "Failed to connect to lockdownd (device 1): 0xe8000084 (kAMDDeviceDisconnectedError)."
+    },
+    {
+      "source_line": 16,
+      "timestamp": "2026-12-19 00:14:42.169579+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxHandleDictionary:1438 Adding event 0x7fbc1bd06410 to changelist."
+    },
+    {
+      "source_line": 17,
+      "timestamp": "2026-12-19 00:14:42.170051+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxHandleDictionary:1438 Adding event 0x7fd80b506980 to changelist."
+    },
+    {
+      "source_line": 18,
+      "timestamp": "2026-12-19 00:14:42.170052+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxHandleDictionary:1438 Adding event 0x7fd80c80bf70 to changelist."
+    },
+    {
+      "source_line": 19,
+      "timestamp": "2026-12-19 00:14:42.170070+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxHandleDictionary:1438 Adding event 0x7fda69f0d0c0 to changelist."
+    },
+    {
+      "source_line": 20,
+      "timestamp": "2026-12-19 00:14:42.176188+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:585 Connecting to port 32498 (f2, 7e)"
+    },
+    {
+      "source_line": 21,
+      "timestamp": "2026-12-19 00:14:42.176189+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:585 Connecting to port 32498 (f2, 7e)"
+    },
+    {
+      "source_line": 22,
+      "timestamp": "2026-12-19 00:14:42.176993+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "daemon",
+      "message_type": "Info",
+      "message": "Log from 1-000000000000@0x14300000: handleConnectResult new session to port 62078 failed: 61"
+    },
+    {
+      "source_line": 23,
+      "timestamp": "2026-12-19 00:14:42.177116+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "daemon",
+      "message_type": "Info",
+      "message": "Log from 1-000000000000@0x14300000: handleConnectResult new session to port 62078 failed: 61"
+    },
+    {
+      "source_line": 24,
+      "timestamp": "2026-12-19 00:14:42.177182+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:660 response indicated error: 61 -"
+    },
+    {
+      "source_line": 25,
+      "timestamp": "2026-12-19 00:14:42.177188+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:672 failed: 61"
+    },
+    {
+      "source_line": 26,
+      "timestamp": "2026-12-19 00:14:42.177294+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "sock  -1: connecting to [usbmux_1]:62078 failed: Connection refused (61)"
+    },
+    {
+      "source_line": 27,
+      "timestamp": "2026-12-19 00:14:42.177306+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:660 response indicated error: 61 -"
+    },
+    {
+      "source_line": 28,
+      "timestamp": "2026-12-19 00:14:42.177312+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxConnectByPort:672 failed: 61"
+    },
+    {
+      "source_line": 29,
+      "timestamp": "2026-12-19 00:14:42.177362+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "sock  -1: connecting to [usbmux_1]:62078 failed: Connection refused (61)"
+    },
+    {
+      "source_line": 30,
+      "timestamp": "2026-12-19 00:14:42.250059+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "",
+      "category": "",
+      "message_type": "",
+      "message": "Retrieve User by ID"
+    },
+    {
+      "source_line": 31,
+      "timestamp": "2026-12-19 00:14:42.252821+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a04330] activating connection: mach=false listener=true peer=false name=com.apple.MDRemoteServiceSupport"
+    },
+    {
+      "source_line": 32,
+      "timestamp": "2026-12-19 00:14:42.264858+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1804080] activating connection: mach=false listener=false peer=true name=com.apple.MDRemoteServiceSupport.peer[645].0x7fced1804080"
+    },
+    {
+      "source_line": 33,
+      "timestamp": "2026-12-19 00:14:42.267765+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180a1e0] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 34,
+      "timestamp": "2026-12-19 00:14:42.268041+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 35,
+      "timestamp": "2026-12-19 00:14:42.268422+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c1b0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 36,
+      "timestamp": "2026-12-19 00:14:42.268652+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180a1e0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 37,
+      "timestamp": "2026-12-19 00:14:42.268661+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180a1e0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 38,
+      "timestamp": "2026-12-19 00:14:42.268902+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c1b0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 39,
+      "timestamp": "2026-12-19 00:14:42.269376+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c04bf0] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 40,
+      "timestamp": "2026-12-19 00:14:42.269502+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 41,
+      "timestamp": "2026-12-19 00:14:42.269789+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced0f07e90] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 42,
+      "timestamp": "2026-12-19 00:14:42.269889+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c04bf0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 43,
+      "timestamp": "2026-12-19 00:14:42.269893+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c04bf0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 44,
+      "timestamp": "2026-12-19 00:14:42.270395+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced0f07e90] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 45,
+      "timestamp": "2026-12-19 00:14:42.274222+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c660] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 46,
+      "timestamp": "2026-12-19 00:14:42.274372+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 47,
+      "timestamp": "2026-12-19 00:14:42.274617+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 48,
+      "timestamp": "2026-12-19 00:14:42.274738+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c660] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 49,
+      "timestamp": "2026-12-19 00:14:42.274741+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c660] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 50,
+      "timestamp": "2026-12-19 00:14:42.274819+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 51,
+      "timestamp": "2026-12-19 00:14:42.275176+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 52,
+      "timestamp": "2026-12-19 00:14:42.275299+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 53,
+      "timestamp": "2026-12-19 00:14:42.275531+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05e10] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 54,
+      "timestamp": "2026-12-19 00:14:42.275639+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 55,
+      "timestamp": "2026-12-19 00:14:42.275642+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 56,
+      "timestamp": "2026-12-19 00:14:42.275730+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05e10] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 57,
+      "timestamp": "2026-12-19 00:14:42.276183+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a06660] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 58,
+      "timestamp": "2026-12-19 00:14:42.276292+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 59,
+      "timestamp": "2026-12-19 00:14:42.276525+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c061c0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 60,
+      "timestamp": "2026-12-19 00:14:42.276611+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a06660] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 61,
+      "timestamp": "2026-12-19 00:14:42.276614+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a06660] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 62,
+      "timestamp": "2026-12-19 00:14:42.276697+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c061c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 63,
+      "timestamp": "2026-12-19 00:14:42.277108+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05490] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 64,
+      "timestamp": "2026-12-19 00:14:42.277214+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 65,
+      "timestamp": "2026-12-19 00:14:42.277450+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c05c10] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 66,
+      "timestamp": "2026-12-19 00:14:42.277518+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05490] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 67,
+      "timestamp": "2026-12-19 00:14:42.277520+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05490] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 68,
+      "timestamp": "2026-12-19 00:14:42.277606+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c05c10] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 69,
+      "timestamp": "2026-12-19 00:14:42.278452+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 70,
+      "timestamp": "2026-12-19 00:14:42.278579+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 71,
+      "timestamp": "2026-12-19 00:14:42.278814+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 72,
+      "timestamp": "2026-12-19 00:14:42.278926+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 73,
+      "timestamp": "2026-12-19 00:14:42.278930+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 74,
+      "timestamp": "2026-12-19 00:14:42.279034+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 75,
+      "timestamp": "2026-12-19 00:14:42.279369+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a04e90] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 76,
+      "timestamp": "2026-12-19 00:14:42.279507+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 77,
+      "timestamp": "2026-12-19 00:14:42.279723+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a07000] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 78,
+      "timestamp": "2026-12-19 00:14:42.279833+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a04e90] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 79,
+      "timestamp": "2026-12-19 00:14:42.279836+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a04e90] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 80,
+      "timestamp": "2026-12-19 00:14:42.279975+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a07000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 81,
+      "timestamp": "2026-12-19 00:14:42.280276+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a04f10] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 82,
+      "timestamp": "2026-12-19 00:14:42.280388+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 83,
+      "timestamp": "2026-12-19 00:14:42.280630+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180ac70] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 84,
+      "timestamp": "2026-12-19 00:14:42.280705+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a04f10] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 85,
+      "timestamp": "2026-12-19 00:14:42.280708+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a04f10] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 86,
+      "timestamp": "2026-12-19 00:14:42.280819+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180ac70] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 87,
+      "timestamp": "2026-12-19 00:14:42.281846+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 88,
+      "timestamp": "2026-12-19 00:14:42.282313+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 89,
+      "timestamp": "2026-12-19 00:14:42.282986+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 90,
+      "timestamp": "2026-12-19 00:14:42.283125+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 91,
+      "timestamp": "2026-12-19 00:14:42.283158+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 92,
+      "timestamp": "2026-12-19 00:14:42.283540+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 93,
+      "timestamp": "2026-12-19 00:14:42.284003+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 94,
+      "timestamp": "2026-12-19 00:14:42.284325+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 95,
+      "timestamp": "2026-12-19 00:14:42.284819+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1b09570] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 96,
+      "timestamp": "2026-12-19 00:14:42.284900+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 97,
+      "timestamp": "2026-12-19 00:14:42.284902+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 98,
+      "timestamp": "2026-12-19 00:14:42.285020+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1b09570] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 99,
+      "timestamp": "2026-12-19 00:14:42.285444+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 100,
+      "timestamp": "2026-12-19 00:14:42.285639+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 101,
+      "timestamp": "2026-12-19 00:14:42.285889+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180b9a0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 102,
+      "timestamp": "2026-12-19 00:14:42.285971+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 103,
+      "timestamp": "2026-12-19 00:14:42.285973+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180c5b0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 104,
+      "timestamp": "2026-12-19 00:14:42.286088+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180b9a0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 105,
+      "timestamp": "2026-12-19 00:14:42.287612+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Discovered a device. Asking if the device is restorable."
+    },
+    {
+      "source_line": 106,
+      "timestamp": "2026-12-19 00:14:42.287750+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1e049e0] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 107,
+      "timestamp": "2026-12-19 00:14:42.287876+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 108,
+      "timestamp": "2026-12-19 00:14:42.288122+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 109,
+      "timestamp": "2026-12-19 00:14:42.288220+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1e049e0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 110,
+      "timestamp": "2026-12-19 00:14:42.288223+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1e049e0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 111,
+      "timestamp": "2026-12-19 00:14:42.288317+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 112,
+      "timestamp": "2026-12-19 00:14:42.288636+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05320] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 113,
+      "timestamp": "2026-12-19 00:14:42.288752+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 114,
+      "timestamp": "2026-12-19 00:14:42.288984+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c06210] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 115,
+      "timestamp": "2026-12-19 00:14:42.289076+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05320] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 116,
+      "timestamp": "2026-12-19 00:14:42.289079+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05320] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 117,
+      "timestamp": "2026-12-19 00:14:42.289290+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c06210] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 118,
+      "timestamp": "2026-12-19 00:14:42.289842+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1d04340] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 119,
+      "timestamp": "2026-12-19 00:14:42.290351+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180b3d0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 120,
+      "timestamp": "2026-12-19 00:14:42.290549+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "remote_device_copy_service: service not found"
+    },
+    {
+      "source_line": 121,
+      "timestamp": "2026-12-19 00:14:42.290574+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "[RestoreService] Failed to get remote device service 'com.apple.RestoreRemoteServices.restoreserviced' for device with uuid '[uuid]'"
+    },
+    {
+      "source_line": 122,
+      "timestamp": "2026-12-19 00:14:42.290580+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180b3d0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 123,
+      "timestamp": "2026-12-19 00:14:42.291465+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 124,
+      "timestamp": "2026-12-19 00:14:42.291594+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 125,
+      "timestamp": "2026-12-19 00:14:42.291862+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c05bc0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 126,
+      "timestamp": "2026-12-19 00:14:42.291945+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 127,
+      "timestamp": "2026-12-19 00:14:42.291948+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1908510] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 128,
+      "timestamp": "2026-12-19 00:14:42.292110+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c05bc0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 129,
+      "timestamp": "2026-12-19 00:14:42.292608+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05490] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 130,
+      "timestamp": "2026-12-19 00:14:42.292727+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 131,
+      "timestamp": "2026-12-19 00:14:42.292921+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180aed0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 132,
+      "timestamp": "2026-12-19 00:14:42.293006+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05490] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 133,
+      "timestamp": "2026-12-19 00:14:42.293009+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a05490] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 134,
+      "timestamp": "2026-12-19 00:14:42.293092+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced180aed0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 135,
+      "timestamp": "2026-12-19 00:14:42.293227+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Unexpected backing device for booted OS proxy"
+    },
+    {
+      "source_line": 136,
+      "timestamp": "2026-12-19 00:14:42.293572+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c052a0] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 137,
+      "timestamp": "2026-12-19 00:14:42.293673+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 138,
+      "timestamp": "2026-12-19 00:14:42.293890+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 139,
+      "timestamp": "2026-12-19 00:14:42.293957+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c052a0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 140,
+      "timestamp": "2026-12-19 00:14:42.293959+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c052a0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 141,
+      "timestamp": "2026-12-19 00:14:42.294045+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1a063c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 142,
+      "timestamp": "2026-12-19 00:14:42.294294+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1804c70] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 143,
+      "timestamp": "2026-12-19 00:14:42.294390+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 144,
+      "timestamp": "2026-12-19 00:14:42.294572+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c061c0] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 145,
+      "timestamp": "2026-12-19 00:14:42.294639+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1804c70] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 146,
+      "timestamp": "2026-12-19 00:14:42.294640+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1804c70] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 147,
+      "timestamp": "2026-12-19 00:14:42.294717+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c061c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 148,
+      "timestamp": "2026-12-19 00:14:42.294942+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1804c70] activating connection: mach=true listener=false peer=false name=com.apple.remoted"
+    },
+    {
+      "source_line": 149,
+      "timestamp": "2026-12-19 00:14:42.295032+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "Starting browsing: <private>"
+    },
+    {
+      "source_line": 150,
+      "timestamp": "2026-12-19 00:14:42.295203+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c05b50] activating connection: mach=false listener=false peer=false name=(anonymous)"
+    },
+    {
+      "source_line": 151,
+      "timestamp": "2026-12-19 00:14:42.295260+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1804c70] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 152,
+      "timestamp": "2026-12-19 00:14:42.295262+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1804c70] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 153,
+      "timestamp": "2026-12-19 00:14:42.295335+0900",
+      "process": "MDRemoteServiceSupport",
+      "process_id": 18671,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fced1c05b50] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 154,
+      "timestamp": "2026-12-19 00:14:42.295426+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Unexpected backing device for booted OS proxy"
+    },
+    {
+      "source_line": 155,
+      "timestamp": "2026-12-19 00:14:42.296188+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "",
+      "message": "Retrieve Group by ID"
+    },
+    {
+      "source_line": 156,
+      "timestamp": "2026-12-19 00:14:42.309455+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.su",
+      "category": "SU",
+      "message_type": "Default",
+      "message": "[PERSISTED_STATE] loading persisted state with summary: persistencePath:/var/db/softwareupdate/SoftwareUpdateDDMStatePersistence.plist, versionPolicyLayer:1.0, versionSUCore:2.1.0"
+    },
+    {
+      "source_line": 157,
+      "timestamp": "2026-12-19 00:14:42.309905+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.su",
+      "category": "SU",
+      "message_type": "Default",
+      "message": "[PERSISTED_STATE] no persisted state file found at persistence path"
+    },
+    {
+      "source_line": 158,
+      "timestamp": "2026-12-19 00:14:42.310021+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.su",
+      "category": "SU",
+      "message_type": "Default",
+      "message": "[PERSISTED_STATE] created a new, empty persisted state dictionary: {\n    SUCorePersistedStateContentsType = SoftwareUpdateCorePersistedStateFile;\n    SUCorePersistedStateCoreFields =     {\n    };\n    SUCorePersistedStateCoreSecureCodedObjectsFields =     {\n    };\n    SUCorePersistedStateCoreVersion = \"2.1.0\";\n    SUCorePersistedStatePolicyFields =     {\n    };\n    SUCorePersistedStatePolicySecureCodedObjectsFields =     {\n    };\n    SUCorePersistedStatePolicyVersion = \"1.0\";\n}"
+    },
+    {
+      "source_line": 159,
+      "timestamp": "2026-12-19 00:14:42.311153+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.su",
+      "category": "DDM",
+      "message_type": "Default",
+      "message": "-[SUCorePolicyDDMConfiguration initWithStatePersistencePath:]_block_invoke: Loaded persisted state"
+    },
+    {
+      "source_line": 160,
+      "timestamp": "2026-12-19 00:14:42.312053+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.su",
+      "category": "SU",
+      "message_type": "Default",
+      "message": "[EVENT_REPORTER] DISPATCH | created dispatch queue domain(com.apple.su.core.splunk.state)"
+    },
+    {
+      "source_line": 161,
+      "timestamp": "2026-12-19 00:14:42.312128+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.su",
+      "category": "SU",
+      "message_type": "Default",
+      "message": "[EVENT_REPORTER] INIT(v1.0) | storing to path: /var/tmp/SoftwareUpdateCore/RecorderSplunkRecords, access control: |NVRAM Allowed:Y|"
+    },
+    {
+      "source_line": 162,
+      "timestamp": "2026-12-19 00:14:42.312184+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "",
+      "message": "Loading Preferences From System CFPrefsD"
+    },
+    {
+      "source_line": 163,
+      "timestamp": "2026-12-19 00:14:42.315598+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Unexpected backing device for booted OS proxy"
+    },
+    {
+      "source_line": 164,
+      "timestamp": "2026-12-19 00:14:42.315737+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Known, supported, and restorable device. Continuing..."
+    },
+    {
+      "source_line": 165,
+      "timestamp": "2026-12-19 00:14:42.432895+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "daemon",
+      "message_type": "Info",
+      "message": "MuxReceivedUSBData device disconnected: 1-000000000000@0x14300000"
+    },
+    {
+      "source_line": 166,
+      "timestamp": "2026-12-19 00:14:42.433078+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxHandleDictionary:1438 Adding event 0x7fbc1f405950 to changelist."
+    },
+    {
+      "source_line": 167,
+      "timestamp": "2026-12-19 00:14:42.433176+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxHandleDictionary:1438 Adding event 0x7fd80b306570 to changelist."
+    },
+    {
+      "source_line": 168,
+      "timestamp": "2026-12-19 00:14:42.433189+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxHandleDictionary:1438 Adding event 0x7fda69e0ff60 to changelist."
+    },
+    {
+      "source_line": 169,
+      "timestamp": "2026-12-19 00:14:42.433276+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "com.apple.usbmux",
+      "category": "library",
+      "message_type": "Default",
+      "message": "USBMuxHandleDictionary:1438 Adding event 0x7fd809f05360 to changelist."
+    },
+    {
+      "source_line": 170,
+      "timestamp": "2026-12-19 00:14:42.433324+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Entered:_AMMuxedDeviceDisconnected, mux-device:1"
+    },
+    {
+      "source_line": 171,
+      "timestamp": "2026-12-19 00:14:42.433387+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Entered:_AMMuxedDeviceDisconnected, mux-device:1"
+    },
+    {
+      "source_line": 172,
+      "timestamp": "2026-12-19 00:14:42.433480+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Entered:__thr_AMMuxedDeviceDisconnected, mux-device:1"
+    },
+    {
+      "source_line": 173,
+      "timestamp": "2026-12-19 00:14:42.433499+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Entered:__thr_AMMuxedDeviceDisconnected, mux-device:1"
+    },
+    {
+      "source_line": 174,
+      "timestamp": "2026-12-19 00:14:42.433631+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Mux ID not found in mapping dictionary"
+    },
+    {
+      "source_line": 175,
+      "timestamp": "2026-12-19 00:14:42.433676+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Can't handle disconnect with invalid ecid"
+    },
+    {
+      "source_line": 176,
+      "timestamp": "2026-12-19 00:14:42.433712+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Mux ID not found in mapping dictionary"
+    },
+    {
+      "source_line": 177,
+      "timestamp": "2026-12-19 00:14:42.433756+0900",
+      "process": "AMPDeviceDiscoveryAgent",
+      "process_id": 679,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Can't handle disconnect with invalid ecid"
+    },
+    {
+      "source_line": 178,
+      "timestamp": "2026-12-19 00:14:42.435612+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fda69f0d710] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED"
+    },
+    {
+      "source_line": 179,
+      "timestamp": "2026-12-19 00:14:42.435887+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "bridge-01> Error on device connection: <private>"
+    },
+    {
+      "source_line": 180,
+      "timestamp": "2026-12-19 00:14:42.435897+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.xpc",
+      "category": "connection",
+      "message_type": "Default",
+      "message": "[0x7fda69f0d710] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()"
+    },
+    {
+      "source_line": 181,
+      "timestamp": "2026-12-19 00:14:42.436118+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "com.apple.RemoteServiceDiscovery",
+      "category": "RemoteServiceDiscovery",
+      "message_type": "Default",
+      "message": "bridge-01> Error on device connection: <private>"
+    },
+    {
+      "source_line": 182,
+      "timestamp": "2026-12-19 00:14:42.436669+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "BootedOS mode device disconnected"
+    },
+    {
+      "source_line": 183,
+      "timestamp": "2026-12-19 00:14:45.293277+0900",
+      "process": "MobileDeviceUpdater",
+      "process_id": 645,
+      "subsystem": "",
+      "category": "",
+      "message_type": "Default",
+      "message": "Received XPC event - Mux device was attached: Apple T2 Controller [0x100001887]"
+    },
+    {
+      "source_line": 184,
+      "timestamp": "2026-12-19 00:14:45.539163+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "daemon",
+      "message_type": "Error",
+      "message": "Ignored device, IOCreatePlugInInterfaceForService failed: kIOReturnNoResources: resource shortage"
+    },
+    {
+      "source_line": 185,
+      "timestamp": "2026-12-19 00:14:45.539569+0900",
+      "process": "usbmuxd",
+      "process_id": 172,
+      "subsystem": "com.apple.usbmux",
+      "category": "daemon",
+      "message_type": "Error",
+      "message": "Ignored interface, IOCreatePlugInInterfaceForService failed: kIOReturnNoResources: resource shortage"
+    }
+  ]
+}

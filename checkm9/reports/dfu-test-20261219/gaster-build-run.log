@@ -1,0 +1,3 @@
+./gaster pwn  (macOS IOKit build from checkm8-oss/01-checkm8-implementations/0x7ff__gaster)
+started with subprocess(timeout=180), stdout captured (buffered) -> TIMEOUT, no output captured
+after timeout: no Apple USB (05ac) device enumerated; system_profiler shows only host T2Bus devices

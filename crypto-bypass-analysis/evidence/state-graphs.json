@@ -1,0 +1,3007 @@
+[
+  {
+    "name": "_gaster_checkm8",
+    "entry": "0x100370730",
+    "span_end": "0x1003709b0",
+    "instructionCount": 144,
+    "stateCount": 12,
+    "startState": "0xe16d4625",
+    "states": [
+      {
+        "state": "0x97c4c44a",
+        "block": "0x10037094c",
+        "calls": [],
+        "next": [
+          "0x40fef1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa044db24",
+        "block": "0x100370888",
+        "calls": [],
+        "next": [
+          "0x40fef1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbbd259aa",
+        "block": "0x10037091b",
+        "calls": [],
+        "next": [],
+        "returns": true
+      },
+      {
+        "state": "0xe16d4625",
+        "block": "0x10037083c",
+        "calls": [],
+        "next": [
+          "0x48e15049"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xef9873d3",
+        "block": "0x100370878",
+        "calls": [],
+        "next": [
+          "0xa044db24"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf289d946",
+        "block": "0x100370967",
+        "calls": [
+          "_init_usb_handle",
+          "_HikariFunctionWrapper.468"
+        ],
+        "next": [
+          "0x4fdc69b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x40fef1",
+        "block": "0x100370898",
+        "calls": [],
+        "next": [
+          "0x673d21b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4fdc69b",
+        "block": "0x1003708d3",
+        "calls": [
+          "_init_usb_handle",
+          "_wait_usb_handle"
+        ],
+        "next": [
+          "0xbbd259aa"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x673d21b",
+        "block": "0x1003708b3",
+        "calls": [],
+        "next": [
+          "0x86e697a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x86e697a",
+        "block": "0x1003708c3",
+        "calls": [],
+        "next": [
+          "0x4fdc69b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xaeba563",
+        "block": "0x100370928",
+        "calls": [],
+        "next": [
+          "0x48e15049"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x48e15049",
+        "block": "0x10037084c",
+        "calls": [],
+        "next": [
+          "0xef9873d3"
+        ],
+        "returns": false
+      }
+    ]
+  },
+  {
+    "name": "_init_usb_handle",
+    "entry": "0x1003709b0",
+    "span_end": "0x100370c80",
+    "instructionCount": 165,
+    "stateCount": 12,
+    "startState": "0x6d03c05b",
+    "states": [
+      {
+        "state": "0x91217645",
+        "block": "0x100370c1c",
+        "calls": [],
+        "next": [
+          "0xf7f41216"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf45359a9",
+        "block": "0x100370b39",
+        "calls": [],
+        "next": [
+          "0x37a41d4a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf7f41216",
+        "block": "0x100370b59",
+        "calls": [],
+        "next": [
+          "0xfa87248c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf874636e",
+        "block": "0x100370bb8",
+        "calls": [],
+        "next": [
+          "0x3372627e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xfa87248c",
+        "block": "0x100370b98",
+        "calls": [],
+        "next": [
+          "0x577d1eb"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xffbf39ff",
+        "block": "0x100370ada",
+        "calls": [],
+        "next": [
+          "0xf45359a9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x577d1eb",
+        "block": "0x100370ba8",
+        "calls": [],
+        "next": [
+          "0xf874636e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x21b16c7e",
+        "block": "0x100370bcd",
+        "calls": [],
+        "next": [
+          "0xffbf39ff"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x26f75a93",
+        "block": "0x100370c5b",
+        "calls": [],
+        "next": [
+          "0xf874636e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3372627e",
+        "block": "0x100370bc8",
+        "calls": [],
+        "next": [],
+        "returns": true
+      },
+      {
+        "state": "0x37a41d4a",
+        "block": "0x100370b49",
+        "calls": [],
+        "next": [
+          "0xf7f41216"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6d03c05b",
+        "block": "0x100370aca",
+        "calls": [],
+        "next": [
+          "0xffbf39ff"
+        ],
+        "returns": false
+      }
+    ]
+  },
+  {
+    "name": "_wait_usb_handle",
+    "entry": "0x100370c80",
+    "span_end": "0x100376e80",
+    "instructionCount": 5462,
+    "stateCount": 231,
+    "startState": "0x9dc0c153",
+    "states": [
+      {
+        "state": "0x83102419",
+        "block": "0x100374e41",
+        "calls": [],
+        "next": [
+          "0xb80723e8"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x836241f2",
+        "block": "0x1003764fe",
+        "calls": [
+          "_dlopen",
+          "_dlsym",
+          "_dlopen",
+          "_dlsym",
+          "_HikariFunctionWrapper.494"
+        ],
+        "next": [
+          "0x25312940"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x844efbb6",
+        "block": "0x100374576",
+        "calls": [],
+        "next": [
+          "0x48ebe226"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x84dbdfc4",
+        "block": "0x100374103",
+        "calls": [],
+        "next": [
+          "0x66055c67"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8a5d1dbc",
+        "block": "0x100376cc3",
+        "calls": [],
+        "next": [
+          "0xdac0a4b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8b23ed21",
+        "block": "0x100373be1",
+        "calls": [],
+        "next": [
+          "0x5068c58a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8b3150f9",
+        "block": "0x1003720be",
+        "calls": [],
+        "next": [
+          "0xf86831bc"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8b7a26d8",
+        "block": "0x100374d67",
+        "calls": [],
+        "next": [
+          "0xeb71a19"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8b8d8500",
+        "block": "0x100373812",
+        "calls": [],
+        "next": [
+          "0xea881f75"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8c130b75",
+        "block": "0x100372d90",
+        "calls": [],
+        "next": [
+          "0x3e644ab"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8ca8da18",
+        "block": "0x100374c0c",
+        "calls": [],
+        "next": [
+          "0x984872b3"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8cb95839",
+        "block": "0x1003738b5",
+        "calls": [],
+        "next": [
+          "0x9a65a5c3"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8d2a7941",
+        "block": "0x100374e61",
+        "calls": [],
+        "next": [],
+        "returns": true
+      },
+      {
+        "state": "0x8d4bc498",
+        "block": "0x1003741a0",
+        "calls": [
+          "_IOIteratorNext"
+        ],
+        "next": [
+          "0x4a96ce6"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8ecb9600",
+        "block": "0x10037468b",
+        "calls": [],
+        "next": [
+          "0x53349b0d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8f3a5c9c",
+        "block": "0x10037405a",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0x8faca327",
+        "block": "0x100372115",
+        "calls": [],
+        "next": [
+          "0x35570b8"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8fcd1cc8",
+        "block": "0x1003748af",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x39736b7d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8fdfaa67",
+        "block": "0x100376d1f",
+        "calls": [],
+        "next": [
+          "0xdac0454c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x91028a5f",
+        "block": "0x100376c07",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x71c9df7b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x92cbef2c",
+        "block": "0x100374835",
+        "calls": [],
+        "next": [
+          "0x62d1078a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x9388d404",
+        "block": "0x1003720f7",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0x94955a01",
+        "block": "0x100376e07",
+        "calls": [],
+        "next": [
+          "0x9bd42cbd"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x963baa6c",
+        "block": "0x100373e1e",
+        "calls": [],
+        "next": [
+          "0xbea5965c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x96864165",
+        "block": "0x100374e31",
+        "calls": [],
+        "next": [
+          "0x83102419"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x984872b3",
+        "block": "0x100374c1c",
+        "calls": [],
+        "next": [
+          "0x9c82366b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x987d1243",
+        "block": "0x100374d37",
+        "calls": [],
+        "next": [
+          "0x1d51aa7"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x98ec1570",
+        "block": "0x1003747e4",
+        "calls": [],
+        "next": [
+          "0x1b67ee2"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x9a65a5c3",
+        "block": "0x1003738c5",
+        "calls": [],
+        "next": [
+          "0xc2de92ea"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x9bd42cbd",
+        "block": "0x100374d17",
+        "calls": [],
+        "next": [
+          "0x1ff9145c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x9c82366b",
+        "block": "0x100374c52",
+        "calls": [],
+        "next": [
+          "0xf56c132e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x9dc0c153",
+        "block": "0x1003720a5",
+        "calls": [],
+        "next": [
+          "0x8b3150f9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x9f585620",
+        "block": "0x100373f76",
+        "calls": [],
+        "next": [
+          "0x35018932"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x9fe5dba2",
+        "block": "0x100376c45",
+        "calls": [],
+        "next": [
+          "0x3d5d33f"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa06e3a86",
+        "block": "0x100376d0f",
+        "calls": [],
+        "next": [
+          "0xb964426"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa093851d",
+        "block": "0x100374161",
+        "calls": [],
+        "next": [
+          "0x7e9b0fd1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa12348ac",
+        "block": "0x100374804",
+        "calls": [],
+        "next": [
+          "0xcbd6d89c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa13c7a4c",
+        "block": "0x1003746bd",
+        "calls": [],
+        "next": [
+          "0x7cd0cf12"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa2380a0f",
+        "block": "0x100376ded",
+        "calls": [],
+        "next": [
+          "0x63ff5f25"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa33a27a5",
+        "block": "0x1003749f2",
+        "calls": [],
+        "next": [
+          "0xffc7e741"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa3505931",
+        "block": "0x100374141",
+        "calls": [],
+        "next": [
+          "0xff596b32"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa4bec7b7",
+        "block": "0x100376cf3",
+        "calls": [
+          "_close_usb_device"
+        ],
+        "next": [
+          "0x3579c440"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa52bc61e",
+        "block": "0x100374bc2",
+        "calls": [],
+        "next": [
+          "0xdf9f1a8a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa7a59c8d",
+        "block": "0x100373d9c",
+        "calls": [],
+        "next": [
+          "0xb2d6edab"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa7c57ecb",
+        "block": "0x100374aae",
+        "calls": [
+          "_HikariFunctionWrapper.492",
+          "_dlsym"
+        ],
+        "next": [
+          "0x2db3ef1c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xaad3f53f",
+        "block": "0x100374ea6",
+        "calls": [],
+        "next": [
+          "0x35570b8"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xab0b4bf9",
+        "block": "0x100372d80",
+        "calls": [],
+        "next": [
+          "0x8c130b75"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xac6fa751",
+        "block": "0x100374d07",
+        "calls": [],
+        "next": [
+          "0x9bd42cbd"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xad9eb092",
+        "block": "0x100374da7",
+        "calls": [],
+        "next": [
+          "0xcb70afcd"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb2d6edab",
+        "block": "0x100373dac",
+        "calls": [],
+        "next": [
+          "0xda19a12"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb3df5235",
+        "block": "0x100373f55",
+        "calls": [
+          "_HikariFunctionWrapper.486"
+        ],
+        "next": [
+          "0x9f585620"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb50af667",
+        "block": "0x100376c35",
+        "calls": [],
+        "next": [
+          "0xe4674b82"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb7d5056a",
+        "block": "0x100373ef6",
+        "calls": [],
+        "next": [
+          "0x67e86fff"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb80723e8",
+        "block": "0x100374e51",
+        "calls": [],
+        "next": [
+          "0x8d2a7941"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbada84f2",
+        "block": "0x100374954",
+        "calls": [],
+        "next": [
+          "0x4d1abbe3"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbd2a65f2",
+        "block": "0x10037489f",
+        "calls": [],
+        "next": [
+          "0x8fcd1cc8"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbd51ac1a",
+        "block": "0x100373d4e",
+        "calls": [
+          "_HikariFunctionWrapper.482",
+          "_dlsym",
+          "indirect"
+        ],
+        "next": [
+          "0xa7a59c8d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbdbe6ffd",
+        "block": "0x100373e87",
+        "calls": [],
+        "next": [
+          "0xd81faf8a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbea5965c",
+        "block": "0x100373e2e",
+        "calls": [
+          "_cf_dictionary_set_int16"
+        ],
+        "next": [
+          "0x7369ae9f"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbf33c963",
+        "block": "0x1003762f4",
+        "calls": [],
+        "next": [
+          "0x5221e7db"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbfa643f9",
+        "block": "0x100374477",
+        "calls": [],
+        "next": [
+          "0x2ed191d9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc017e480",
+        "block": "0x100374964",
+        "calls": [],
+        "next": [
+          "0xdac0a4b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc246423a",
+        "block": "0x100374704",
+        "calls": [],
+        "next": [
+          "0x71c9df7b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc2de92ea",
+        "block": "0x1003738d5",
+        "calls": [
+          "_dlsym",
+          "_dlopen",
+          "_dlsym",
+          "_dlopen",
+          "_HikariFunctionWrapper.470",
+          "_HikariFunctionWrapper.472",
+          "_HikariFunctionWrapper.474",
+          "_dlopen",
+          "_HikariFunctionWrapper.476",
+          "_dlopen",
+          "_dlsym",
+          "_HikariFunctionWrapper.478",
+          "_HikariFunctionWrapper.480",
+          "indirect",
+          "indirect",
+          "indirect",
+          "_objc_retainAutoreleasedReturnValue"
+        ],
+        "next": [
+          "0x8b23ed21"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc3239aa5",
+        "block": "0x100376c65",
+        "calls": [],
+        "next": [
+          "0x62d1078a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc416315c",
+        "block": "0x100374754",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0xc4683611",
+        "block": "0x100374984",
+        "calls": [],
+        "next": [
+          "0x2ce94b94"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc504276d",
+        "block": "0x100373f26",
+        "calls": [],
+        "next": [
+          "0xde275bb9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc5a3de04",
+        "block": "0x100374265",
+        "calls": [],
+        "next": [
+          "0xd2aee3af"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc5c5be8a",
+        "block": "0x1003741f0",
+        "calls": [],
+        "next": [
+          "0x5fb66381"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc73eb7de",
+        "block": "0x100374123",
+        "calls": [],
+        "next": [
+          "0xa3505931"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc7b6acbf",
+        "block": "0x100374cac",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0xc7ed8e3f",
+        "block": "0x1003769a2",
+        "calls": [
+          "_open_usb_device"
+        ],
+        "next": [
+          "0xcf462f19"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc9a81db2",
+        "block": "0x100374af2",
+        "calls": [],
+        "next": [
+          "0x1dc53141"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xca64d5f6",
+        "block": "0x100374ccd",
+        "calls": [],
+        "next": [
+          "0x63ff5f25"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xca804db9",
+        "block": "0x100374605",
+        "calls": [],
+        "next": [
+          "0x6e496a23"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xcad12c1e",
+        "block": "0x10037407b",
+        "calls": [],
+        "next": [
+          "0xaaa7e35"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xcb70afcd",
+        "block": "0x100374dc6",
+        "calls": [],
+        "next": [
+          "0xd159dd85"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xcbd6d89c",
+        "block": "0x100374814",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0xcf462f19",
+        "block": "0x100374022",
+        "calls": [
+          "_open_usb_device"
+        ],
+        "next": [
+          "0x18bb05c4"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd159dd85",
+        "block": "0x100374dd6",
+        "calls": [],
+        "next": [
+          "0x45acacb1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd235ebc2",
+        "block": "0x1003748fd",
+        "calls": [],
+        "next": [
+          "0x4cdd913b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd2aee3af",
+        "block": "0x100374275",
+        "calls": [],
+        "next": [
+          "0xff8a2308"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd55a3cd2",
+        "block": "0x100374a8e",
+        "calls": [],
+        "next": [
+          "0xc504276d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd605d966",
+        "block": "0x100376bf7",
+        "calls": [],
+        "next": [
+          "0x53349b0d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd6180e6a",
+        "block": "0x100373fc4",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0xd81faf8a",
+        "block": "0x100373ea9",
+        "calls": [
+          "_cf_dictionary_set_int16",
+          "_HikariFunctionWrapper.484"
+        ],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0xd9354bb0",
+        "block": "0x100374a2e",
+        "calls": [],
+        "next": [
+          "0xf9e002e7"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xdac0454c",
+        "block": "0x100374a7e",
+        "calls": [],
+        "next": [
+          "0xd55a3cd2"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xde275bb9",
+        "block": "0x100373f45",
+        "calls": [],
+        "next": [
+          "0xb3df5235"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xde386285",
+        "block": "0x100376a4c",
+        "calls": [
+          "_IOIteratorNext"
+        ],
+        "next": [
+          "0x8d4bc498"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xde55cad5",
+        "block": "0x100373ddd",
+        "calls": [],
+        "next": [
+          "0x5889e881"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xdf9f1a8a",
+        "block": "0x100374bd2",
+        "calls": [
+          "_sleep_ms"
+        ],
+        "next": [
+          "0x16b4bc6"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe0a75917",
+        "block": "0x1003749d4",
+        "calls": [],
+        "next": [
+          "0xa33a27a5"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe1bab95e",
+        "block": "0x100373c01",
+        "calls": [
+          "indirect",
+          "indirect",
+          "indirect",
+          "_objc_retainAutoreleasedReturnValue",
+          "indirect",
+          "indirect",
+          "indirect",
+          "indirect",
+          "indirect"
+        ],
+        "next": [
+          "0xede428f3"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe338d525",
+        "block": "0x100374e15",
+        "calls": [],
+        "next": [
+          "0x96864165"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe35a4187",
+        "block": "0x1003747b3",
+        "calls": [],
+        "next": [
+          "0x3d5d33f"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe36bfc84",
+        "block": "0x100374a5e",
+        "calls": [],
+        "next": [
+          "0x6ffce750"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe4674b82",
+        "block": "0x100374785",
+        "calls": [],
+        "next": [
+          "0x6b54edd8"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe4f020a6",
+        "block": "0x1003749a4",
+        "calls": [],
+        "next": [
+          "0x31eb3f89"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe4f7dad1",
+        "block": "0x100374d97",
+        "calls": [],
+        "next": [
+          "0xad9eb092"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe7c9902f",
+        "block": "0x100374d87",
+        "calls": [],
+        "next": [
+          "0xbd51ac1a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe7fd3cd1",
+        "block": "0x100374625",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x4a36980e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe85d6bce",
+        "block": "0x100375acb",
+        "calls": [],
+        "next": [
+          "0x8c130b75"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe889804e",
+        "block": "0x100374944",
+        "calls": [],
+        "next": [
+          "0xbada84f2"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xea881f75",
+        "block": "0x100373822",
+        "calls": [],
+        "next": [
+          "0x25312940"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xede428f3",
+        "block": "0x100373d3e",
+        "calls": [],
+        "next": [
+          "0xbd51ac1a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf4aa25e2",
+        "block": "0x100374447",
+        "calls": [],
+        "next": [
+          "0x7ea6f103"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf56c132e",
+        "block": "0x100374c62",
+        "calls": [],
+        "next": [
+          "0xcf1cf87"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf5efe078",
+        "block": "0x100373dfd",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0xf776888e",
+        "block": "0x100374bb2",
+        "calls": [],
+        "next": [
+          "0xe4f7dad1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf86831bc",
+        "block": "0x1003720d7",
+        "calls": [],
+        "next": [
+          "0x1f2e7872"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xf9e002e7",
+        "block": "0x100374a3e",
+        "calls": [],
+        "next": [
+          "0xb964426"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xfad9ee2c",
+        "block": "0x100376a72",
+        "calls": [],
+        "next": [
+          "0xc5c5be8a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xfc2993c8",
+        "block": "0x10037691b",
+        "calls": [],
+        "next": [
+          "0x5889e881"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xfc7b012d",
+        "block": "0x100376ddd",
+        "calls": [],
+        "next": [
+          "0xcf1cf87"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xff596b32",
+        "block": "0x100374151",
+        "calls": [],
+        "next": [
+          "0xa093851d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xff8a2308",
+        "block": "0x100374285",
+        "calls": [
+          "_dlsym"
+        ],
+        "next": [
+          "0x5ec43bf1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xffc7e741",
+        "block": "0x100374a02",
+        "calls": [],
+        "next": [
+          "0x3579c440"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x11f69ef",
+        "block": "0x100376e57",
+        "calls": [],
+        "next": [
+          "0xb80723e8"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x16b4bc6",
+        "block": "0x100374bfc",
+        "calls": [],
+        "next": [
+          "0x8ca8da18"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1b67ee2",
+        "block": "0x1003747f4",
+        "calls": [],
+        "next": [
+          "0xa12348ac"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1d51aa7",
+        "block": "0x100374d47",
+        "calls": [],
+        "next": [
+          "0x2185ed8c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x35570b8",
+        "block": "0x100372125",
+        "calls": [],
+        "next": [
+          "0x7b2ecb24"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3d5d33f",
+        "block": "0x1003747c3",
+        "calls": [],
+        "next": [
+          "0x98ec1570"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3e644ab",
+        "block": "0x1003735c4",
+        "calls": [],
+        "next": [
+          "0x2835d050"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4a96ce6",
+        "block": "0x1003741d0",
+        "calls": [],
+        "next": [
+          "0x3d447bdf"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4b2e3fc",
+        "block": "0x100374230",
+        "calls": [],
+        "next": [
+          "0x6cda0d52"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x86a132c",
+        "block": "0x100376ce3",
+        "calls": [],
+        "next": [
+          "0xe0a75917"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xaaa7e35",
+        "block": "0x100374099",
+        "calls": [],
+        "next": [
+          "0x5a0ac223"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb964426",
+        "block": "0x100374a4e",
+        "calls": [],
+        "next": [
+          "0xe36bfc84"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xcf1cf87",
+        "block": "0x100374c72",
+        "calls": [],
+        "next": [
+          "0xc7b6acbf"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xda19a12",
+        "block": "0x100373dcd",
+        "calls": [],
+        "next": [
+          "0xde55cad5"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xdac0a4b",
+        "block": "0x100374974",
+        "calls": [],
+        "next": [
+          "0xc4683611"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xeb71a19",
+        "block": "0x100374d77",
+        "calls": [],
+        "next": [
+          "0xe7c9902f"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x100b5bcc",
+        "block": "0x100376d8b",
+        "calls": [],
+        "next": [
+          "0x12f4344d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x120e34a4",
+        "block": "0x1003749c4",
+        "calls": [],
+        "next": [
+          "0xe0a75917"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x12f4344d",
+        "block": "0x100374ba2",
+        "calls": [],
+        "next": [
+          "0xf776888e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x13deb73f",
+        "block": "0x100376aa0",
+        "calls": [
+          "_dlsym"
+        ],
+        "next": [
+          "0xff8a2308"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x14284ae7",
+        "block": "0x100374b21",
+        "calls": [],
+        "next": [
+          "0x54a595d5"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x15bc0bc9",
+        "block": "0x100373fe5",
+        "calls": [],
+        "next": [
+          "0x34b61648"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x18850e81",
+        "block": "0x10037467b",
+        "calls": [],
+        "next": [
+          "0xff596b32"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x18bb05c4",
+        "block": "0x10037404a",
+        "calls": [],
+        "next": [
+          "0x8f3a5c9c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1989c343",
+        "block": "0x100376ad3",
+        "calls": [
+          "_CFUUIDGetConstantUUIDWithBytes",
+          "_CFUUIDGetUUIDBytes"
+        ],
+        "next": [
+          "0x2ed191d9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1bcabb82",
+        "block": "0x100376a82",
+        "calls": [
+          "_dlopen"
+        ],
+        "next": [
+          "0x6cda0d52"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1bd930cc",
+        "block": "0x100374775",
+        "calls": [],
+        "next": [
+          "0xe4674b82"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1bf9f810",
+        "block": "0x10037690b",
+        "calls": [],
+        "next": [
+          "0xb2d6edab"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1d90b92e",
+        "block": "0x100376a3c",
+        "calls": [],
+        "next": [
+          "0xa093851d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1dc53141",
+        "block": "0x100374b02",
+        "calls": [],
+        "next": [
+          "0x14284ae7"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1f2e7872",
+        "block": "0x1003720e7",
+        "calls": [],
+        "next": [
+          "0x9388d404"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1f3d0332",
+        "block": "0x100376e17",
+        "calls": [],
+        "next": [
+          "0x1d51aa7"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x1ff9145c",
+        "block": "0x100374d27",
+        "calls": [],
+        "next": [
+          "0xe4f7dad1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2185ed8c",
+        "block": "0x100374d57",
+        "calls": [],
+        "next": [
+          "0x8b7a26d8"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x25312940",
+        "block": "0x100373832",
+        "calls": [
+          "_dlopen",
+          "_dlsym",
+          "_dlopen",
+          "_dlsym",
+          "_dlopen"
+        ],
+        "next": [
+          "0x8cb95839"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2835d050",
+        "block": "0x1003735d4",
+        "calls": [],
+        "next": [
+          "0x5221e7db"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2cb5a13b",
+        "block": "0x100376958",
+        "calls": [],
+        "next": [
+          "0x67e86fff"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2ce94b94",
+        "block": "0x100374994",
+        "calls": [],
+        "next": [
+          "0xe4f020a6"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2db3ef1c",
+        "block": "0x100374ae2",
+        "calls": [],
+        "next": [
+          "0xc9a81db2"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2dcef36a",
+        "block": "0x100374566",
+        "calls": [],
+        "next": [
+          "0x844efbb6"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2ed191d9",
+        "block": "0x100374487",
+        "calls": [
+          "_CFUUIDGetConstantUUIDWithBytes",
+          "_CFUUIDGetUUIDBytes"
+        ],
+        "next": [
+          "0x2dcef36a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2f78f3bb",
+        "block": "0x1003769c4",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x5a0ac223"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x31eb3f89",
+        "block": "0x1003749b4",
+        "calls": [],
+        "next": [
+          "0xff596b32"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3204157e",
+        "block": "0x100374e96",
+        "calls": [],
+        "next": [
+          "0x1f2e7872"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x34b61648",
+        "block": "0x100374012",
+        "calls": [],
+        "next": [
+          "0xcf462f19"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x34e1f027",
+        "block": "0x1003767ce",
+        "calls": [
+          "indirect",
+          "indirect",
+          "indirect",
+          "_objc_retainAutoreleasedReturnValue",
+          "indirect",
+          "indirect",
+          "indirect",
+          "indirect",
+          "indirect"
+        ],
+        "next": [
+          "0xe1bab95e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x35018932",
+        "block": "0x100373f86",
+        "calls": [],
+        "next": [
+          "0x58e6483b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x354aeadc",
+        "block": "0x100374873",
+        "calls": [],
+        "next": [
+          "0xbd2a65f2"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3579c440",
+        "block": "0x100374a12",
+        "calls": [
+          "_HikariFunctionWrapper.490"
+        ],
+        "next": [
+          "0xd9354bb0"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x38d6f4c4",
+        "block": "0x100376d9b",
+        "calls": [
+          "_sleep_ms"
+        ],
+        "next": [
+          "0xdf9f1a8a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x39736b7d",
+        "block": "0x1003748dc",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0x3bae7362",
+        "block": "0x100376d6c",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x3f66c603"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3c94d942",
+        "block": "0x100376ac3",
+        "calls": [],
+        "next": [
+          "0x7ea6f103"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3cf18d17",
+        "block": "0x100376e37",
+        "calls": [],
+        "next": [
+          "0xad9eb092"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3d447bdf",
+        "block": "0x1003741e0",
+        "calls": [],
+        "next": [
+          "0xc5c5be8a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3ee2b7cf",
+        "block": "0x100374190",
+        "calls": [],
+        "next": [
+          "0x8d4bc498"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3f66c603",
+        "block": "0x100374b41",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x4e35b661"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x41457630",
+        "block": "0x100376575",
+        "calls": [
+          "_HikariFunctionWrapper.496",
+          "_dlopen",
+          "_dlsym",
+          "_dlopen",
+          "_dlsym",
+          "_dlopen",
+          "_dlsym",
+          "_dlopen",
+          "_HikariFunctionWrapper.498",
+          "_dlopen",
+          "_HikariFunctionWrapper.500",
+          "_HikariFunctionWrapper.502",
+          "_dlsym",
+          "indirect",
+          "indirect",
+          "indirect",
+          "_objc_retainAutoreleasedReturnValue"
+        ],
+        "next": [
+          "0xc2de92ea"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x45acacb1",
+        "block": "0x100374df5",
+        "calls": [],
+        "next": [
+          "0x4d1abbe3"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x48264489",
+        "block": "0x1003742bf",
+        "calls": [
+          "_CFUUIDGetConstantUUIDWithBytes",
+          "_HikariFunctionWrapper.488",
+          "_IOCreatePlugInInterfaceForService",
+          "indirect"
+        ],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0x48a6d1fb",
+        "block": "0x100376cd3",
+        "calls": [],
+        "next": [
+          "0xe4f020a6"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x48ebe226",
+        "block": "0x100374586",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0xca804db9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x49871c97",
+        "block": "0x100376c75",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x8fcd1cc8"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4a36980e",
+        "block": "0x10037465a",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0x4bb7f370",
+        "block": "0x100374934",
+        "calls": [],
+        "next": [
+          "0xe889804e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4cdd913b",
+        "block": "0x10037490d",
+        "calls": [],
+        "next": [
+          "0x541dccb9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4d1abbe3",
+        "block": "0x100374e05",
+        "calls": [],
+        "next": [
+          "0xe338d525"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4e35b661",
+        "block": "0x100374b71",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0x4eb3c893",
+        "block": "0x100376a1e",
+        "calls": [],
+        "next": [
+          "0xc73eb7de"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5068c58a",
+        "block": "0x100373bf1",
+        "calls": [],
+        "next": [
+          "0xe1bab95e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5221e7db",
+        "block": "0x1003735e4",
+        "calls": [],
+        "next": [
+          "0x8b8d8500"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x53349b0d",
+        "block": "0x10037469b",
+        "calls": [],
+        "next": [
+          "0xa13c7a4c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x537054a3",
+        "block": "0x100376db6",
+        "calls": [],
+        "next": [
+          "0x984872b3"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x53cea1b5",
+        "block": "0x100374b92",
+        "calls": [],
+        "next": [
+          "0x12f4344d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x541dccb9",
+        "block": "0x100374924",
+        "calls": [],
+        "next": [
+          "0x4bb7f370"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x54a595d5",
+        "block": "0x100374b31",
+        "calls": [],
+        "next": [
+          "0x3f66c603"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x55e7a606",
+        "block": "0x100376bd4",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0xe7fd3cd1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5755d2dc",
+        "block": "0x100376d2f",
+        "calls": [
+          "_HikariFunctionWrapper.506",
+          "_HikariFunctionWrapper.508"
+        ],
+        "next": [
+          "0xa7c57ecb"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x587b84a2",
+        "block": "0x100376983",
+        "calls": [],
+        "next": [
+          "0x58e6483b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5889e881",
+        "block": "0x100373ded",
+        "calls": [],
+        "next": [
+          "0xf5efe078"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x58da112a",
+        "block": "0x100376cb3",
+        "calls": [],
+        "next": [
+          "0xe889804e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x58e6483b",
+        "block": "0x100373f96",
+        "calls": [],
+        "next": [
+          "0xd6180e6a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5a0ac223",
+        "block": "0x1003740a9",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x84dbdfc4"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5c6933fe",
+        "block": "0x100374467",
+        "calls": [],
+        "next": [
+          "0xff596b32"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5c6d4b3d",
+        "block": "0x100376d5c",
+        "calls": [],
+        "next": [
+          "0x1dc53141"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5ec43bf1",
+        "block": "0x1003742af",
+        "calls": [],
+        "next": [
+          "0x48264489"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x5fb66381",
+        "block": "0x10037420f",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0x62d1078a",
+        "block": "0x100374845",
+        "calls": [],
+        "next": [
+          "0x7db37fb0"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x63ff5f25",
+        "block": "0x100374cdd",
+        "calls": [],
+        "next": [
+          "0x6a515514"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6486810d",
+        "block": "0x100376c9c",
+        "calls": [],
+        "next": [
+          "0x4cdd913b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x64f2db85",
+        "block": "0x100373f16",
+        "calls": [],
+        "next": [
+          "0xc504276d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x66055c67",
+        "block": "0x100374113",
+        "calls": [],
+        "next": [
+          "0xc73eb7de"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6615aca8",
+        "block": "0x100376e47",
+        "calls": [],
+        "next": [
+          "0xe338d525"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x67e86fff",
+        "block": "0x100373f06",
+        "calls": [],
+        "next": [
+          "0x64f2db85"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6a515514",
+        "block": "0x100374cf7",
+        "calls": [],
+        "next": [
+          "0xac6fa751"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6b54edd8",
+        "block": "0x1003747a3",
+        "calls": [],
+        "next": [
+          "0xe35a4187"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6cda0d52",
+        "block": "0x100374240",
+        "calls": [
+          "_dlopen"
+        ],
+        "next": [
+          "0xc5a3de04"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6e496a23",
+        "block": "0x100374615",
+        "calls": [],
+        "next": [
+          "0xe7fd3cd1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6e6c32eb",
+        "block": "0x100374a9e",
+        "calls": [],
+        "next": [
+          "0xa7c57ecb"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6ffce750",
+        "block": "0x100374a6e",
+        "calls": [],
+        "next": [
+          "0xdac0454c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x71c9df7b",
+        "block": "0x100374714",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0xc416315c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x72dbbfe4",
+        "block": "0x10037692b",
+        "calls": [
+          "_HikariFunctionWrapper.504"
+        ],
+        "next": [
+          "0xbea5965c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7369ae9f",
+        "block": "0x100373e77",
+        "calls": [],
+        "next": [
+          "0xbdbe6ffd"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x745f8e9a",
+        "block": "0x100376c55",
+        "calls": [],
+        "next": [
+          "0xa12348ac"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x79c9d403",
+        "block": "0x100376968",
+        "calls": [
+          "_IOIteratorNext"
+        ],
+        "next": [
+          "0xb3df5235"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7b2ecb24",
+        "block": "0x100372d70",
+        "calls": [],
+        "next": [
+          "0xab0b4bf9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7cd0cf12",
+        "block": "0x1003746cd",
+        "calls": [],
+        "next": [
+          "0xc246423a"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7db37fb0",
+        "block": "0x100374863",
+        "calls": [],
+        "next": [
+          "0x354aeadc"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7e9b0fd1",
+        "block": "0x100374180",
+        "calls": [],
+        "next": [
+          "0x3ee2b7cf"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7ea6f103",
+        "block": "0x100374457",
+        "calls": [],
+        "next": [
+          "0x5c6933fe"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7ed01f6c",
+        "block": "0x100376b6d",
+        "calls": [
+          "indirect"
+        ],
+        "next": [
+          "0x48ebe226"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7fed7d09",
+        "block": "0x100376e27",
+        "calls": [],
+        "next": [
+          "0xeb71a19"
+        ],
+        "returns": false
+      }
+    ]
+  },
+  {
+    "name": "_checkm8_check_usb_device",
+    "entry": "0x100376e80",
+    "span_end": "0x100378a40",
+    "instructionCount": 1536,
+    "stateCount": 56,
+    "startState": "0x58424ae4",
+    "states": [
+      {
+        "state": "0x8a372f0b",
+        "block": "0x1003780d6",
+        "calls": [],
+        "next": [
+          "0x250501c2"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8c614364",
+        "block": "0x100378613",
+        "calls": [],
+        "next": [
+          "0x447d71ea"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8cc1ff00",
+        "block": "0x100377392",
+        "calls": [],
+        "next": [
+          "0x9fb890aa"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x8e625ff7",
+        "block": "0x1003787e5",
+        "calls": [
+          "_HikariFunctionWrapper.538",
+          "_USBBulkUpload",
+          "_USBControlTransfer",
+          "_sleep_ms",
+          "_USBControlTransfer",
+          "_USBBulkUpload"
+        ],
+        "next": [
+          "0x7b5bf497"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x90596d3e",
+        "block": "0x100378919",
+        "calls": [
+          "_HikariFunctionWrapper.540",
+          "_HikariFunctionWrapper.542",
+          "_USBControlTransfer",
+          "_HikariFunctionWrapper.544"
+        ],
+        "next": [
+          "0xc1d19deb"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x97142cc6",
+        "block": "0x1003780bd",
+        "calls": [],
+        "next": [
+          "0x8a372f0b"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x9fb890aa",
+        "block": "0x1003773ab",
+        "calls": [],
+        "next": [
+          "0x328c5d87"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa19c3c00",
+        "block": "0x100377c4c",
+        "calls": [],
+        "next": [
+          "0xd1c8b464"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa1e9d772",
+        "block": "0x100377881",
+        "calls": [],
+        "next": [
+          "0xb68b0bf"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa229f66e",
+        "block": "0x100377b0d",
+        "calls": [],
+        "next": [
+          "0x32afa9b1"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa664b83f",
+        "block": "0x100377e22",
+        "calls": [],
+        "next": [
+          "0xdff1d002"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xa81bac35",
+        "block": "0x10037764d",
+        "calls": [],
+        "next": [
+          "0xb0fd4628"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb047c959",
+        "block": "0x100377a58",
+        "calls": [],
+        "next": [
+          "0x60d679ed"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb0fd4628",
+        "block": "0x10037765d",
+        "calls": [],
+        "next": [
+          "0xa1e9d772"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb33db069",
+        "block": "0x10037835b",
+        "calls": [],
+        "next": [
+          "0xb68b0bf"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb543ebee",
+        "block": "0x100377f91",
+        "calls": [],
+        "next": [
+          "0xc1d19deb"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xba34d1f0",
+        "block": "0x100378129",
+        "calls": [],
+        "next": [
+          "0x696ed80"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc1338fec",
+        "block": "0x100377bc3",
+        "calls": [],
+        "next": [
+          "0x6d48e689"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xc1d19deb",
+        "block": "0x100377fa1",
+        "calls": [
+          "_HikariFunctionWrapper.522",
+          "_sleep_ms",
+          "_USBControlTransfer",
+          "_HikariFunctionWrapper.524"
+        ],
+        "next": [
+          "0x211a2009"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xccc7beb9",
+        "block": "0x100377c15",
+        "calls": [],
+        "next": [
+          "0x447d71ea"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd1c8b464",
+        "block": "0x100377c5c",
+        "calls": [
+          "_HikariFunctionWrapper.510",
+          "_USBControlTransfer",
+          "_HikariFunctionWrapper.512",
+          "_USBBulkUpload",
+          "_HikariFunctionWrapper.514",
+          "_HikariFunctionWrapper.516",
+          "_HikariFunctionWrapper.518",
+          "_sleep_ms"
+        ],
+        "next": [
+          "0xa664b83f"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd37c7d7f",
+        "block": "0x1003773e4",
+        "calls": [],
+        "next": [
+          "0xd4a94638"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xd4a94638",
+        "block": "0x1003773f4",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0xd80d65da",
+        "block": "0x10037853d",
+        "calls": [],
+        "next": [
+          "0xbfd40fd"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xdbd9e77d",
+        "block": "0x1003785fc",
+        "calls": [],
+        "next": [
+          "0xeaf0d596"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xdff1d002",
+        "block": "0x100377e32",
+        "calls": [],
+        "next": [
+          "0x7b5bf497"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xe783bd60",
+        "block": "0x10037862a",
+        "calls": [
+          "_HikariFunctionWrapper.526",
+          "_HikariFunctionWrapper.528",
+          "_USBControlTransfer",
+          "_HikariFunctionWrapper.530",
+          "_HikariFunctionWrapper.532",
+          "_HikariFunctionWrapper.534",
+          "_HikariFunctionWrapper.536",
+          "_sleep_ms"
+        ],
+        "next": [
+          "0xd1c8b464"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xeaf0d596",
+        "block": "0x100377bee",
+        "calls": [],
+        "next": [
+          "0x3ed51c8d"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xed8f0010",
+        "block": "0x100377b2d",
+        "calls": [
+          "_get_usb_serial_number"
+        ],
+        "next": [
+          "0x4fdfcd42"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xfeb3e09f",
+        "block": "0x1003785b6",
+        "calls": [
+          "_get_usb_serial_number"
+        ],
+        "next": [
+          "0xed8f0010"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x696ed80",
+        "block": "0x100377422",
+        "calls": [],
+        "next": [
+          "0xa81bac35"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xb68b0bf",
+        "block": "0x100377891",
+        "calls": [],
+        "next": [
+          "0xb047c959"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0xbfd40fd",
+        "block": "0x100377a78",
+        "calls": [],
+        "next": [
+          "0xa229f66e"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x17870289",
+        "block": "0x100377ba5",
+        "calls": [],
+        "next": [],
+        "returns": false
+      },
+      {
+        "state": "0x1ccbc8e9",
+        "block": "0x1003773d4",
+        "calls": [],
+        "next": [
+          "0xd37c7d7f"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x211a2009",
+        "block": "0x1003780ad",
+        "calls": [],
+        "next": [
+          "0x97142cc6"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x250501c2",
+        "block": "0x1003780e6",
+        "calls": [],
+        "next": [
+          "0x3e6837ca"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x26775f0f",
+        "block": "0x1003785dc",
+        "calls": [
+          "_strstr"
+        ],
+        "next": [
+          "0x38285268"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x2dd79e47",
+        "block": "0x100378103",
+        "calls": [],
+        "next": [
+          "0x8cc1ff00"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x328c5d87",
+        "block": "0x1003773bb",
+        "calls": [],
+        "next": [
+          "0x1ccbc8e9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x32afa9b1",
+        "block": "0x100377b1d",
+        "calls": [],
+        "next": [
+          "0xed8f0010"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x38285268",
+        "block": "0x100377b7e",
+        "calls": [
+          "_strstr"
+        ],
+        "next": [
+          "0x17870289"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x39f0945c",
+        "block": "0x100377b6e",
+        "calls": [],
+        "next": [
+          "0x38285268"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x3e6837ca",
+        "block": "0x1003780f6",
+        "calls": [],
+        "next": [],
+        "returns": true
+      },
+      {
+        "state": "0x3ed51c8d",
+        "block": "0x100377c05",
+        "calls": [],
+        "next": [
+          "0xccc7beb9"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x447d71ea",
+        "block": "0x100377c25",
+        "calls": [],
+        "next": [
+          "0x4bf166fb"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4be4ee74",
+        "block": "0x100377f81",
+        "calls": [],
+        "next": [
+          "0xb543ebee"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4bf166fb",
+        "block": "0x100377c3c",
+        "calls": [],
+        "next": [
+          "0x97142cc6"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x4fdfcd42",
+        "block": "0x100377b5e",
+        "calls": [],
+        "next": [
+          "0x39f0945c"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x58424ae4",
+        "block": "0x100377382",
+        "calls": [],
+        "next": [
+          "0x8cc1ff00"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x60d679ed",
+        "block": "0x100377a68",
+        "calls": [],
+        "next": [
+          "0xbfd40fd"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x68335085",
+        "block": "0x100378a25",
+        "calls": [],
+        "next": [
+          "0x250501c2"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6922d3d7",
+        "block": "0x100378119",
+        "calls": [],
+        "next": [
+          "0xd37c7d7f"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x6d48e689",
+        "block": "0x100377bde",
+        "calls": [],
+        "next": [
+          "0xeaf0d596"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x78b912db",
+        "block": "0x100377412",
+        "calls": [],
+        "next": [
+          "0x696ed80"
+        ],
+        "returns": false
+      },
+      {
+        "state": "0x7b5bf497",
+        "block": "0x100377e42",
+        "calls": [
+          "_HikariFunctionWrapper.520",
+          "_USBBulkUpload",
+          "_USBControlTransfer",
+          "_sleep_ms",
+          "_USBControlTransfer",
+          "_USBBulkUpload"
+        ],
+        "next": [
+          "0x4be4ee74"
+        ],
+        "returns": false
+      }
+    ]
+  }
+]

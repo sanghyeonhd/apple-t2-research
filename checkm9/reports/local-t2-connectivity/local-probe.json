@@ -1,0 +1,38 @@
+{
+  "machine": "Denialui-MacBookPro-2.local",
+  "platform": "macOS-15.7.4-x86_64-i386-64bit-Mach-O",
+  "macos": "15.7.4",
+  "probed_at": "2026-12-19 11:11:13",
+  "t2": {
+    "present": true,
+    "model_name": "Apple T2 보안 칩",
+    "firmware": "23P3120",
+    "boot_uuid": "8B764729-2648-497B-A205-2B212534E9A3"
+  },
+  "usb": {
+    "collection": "complete",
+    "total_devices": 7,
+    "host_internal_devices": 7,
+    "t2_controller": [
+      {
+        "name": "Apple T2 Controller",
+        "vendor_id": "0x05ac",
+        "product_id": "0x8233",
+        "bus": "T2Bus",
+        "location_id": "0x80100000"
+      }
+    ],
+    "dfu_candidates": 0,
+    "pongoos_candidates": 0
+  },
+  "pyusb": {
+    "available": true,
+    "counts": {
+      "0x1227": 0,
+      "0x4141": 0,
+      "0x8233": 0
+    }
+  },
+  "verdict": "T2 present; internal T2 controller enumerated",
+  "note": "Read-only probe. DFU 0x1227 / PongoOS 0x4141 are external exploit-state IDs; in normal macOS boot they are expected to be absent."
+}

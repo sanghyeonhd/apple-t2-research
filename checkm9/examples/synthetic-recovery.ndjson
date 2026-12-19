@@ -1,0 +1,5 @@
+{"timestamp":"2026-01-01 10:00:00.000+0900","processImagePath":"/System/Library/AMPDevicesAgent","messageType":"Info","eventMessage":"[SYNTHETIC] DFU device connected serial=SAMPLE123456 ECID=1234567890123456"}
+{"timestamp":"2026-01-01 10:01:00.000+0900","processImagePath":"/System/Library/AMPDevicesAgent","messageType":"Info","eventMessage":"[SYNTHETIC] firmware download started https://example.invalid/file?token=sample-secret"}
+{"timestamp":"2026-01-01 10:02:00.000+0900","processImagePath":"/System/Library/AMPDevicesAgent","messageType":"Error","eventMessage":"[SYNTHETIC] Restore failed: Error Domain=AMRestoreErrorDomain Code=4013 account=sample@example.invalid"}
+{"timestamp":"2026-01-01 10:03:00.000+0900","processImagePath":"/System/Library/AMPDevicesAgent","messageType":"Info","eventMessage":"[SYNTHETIC] Recovery device disconnected"}
+{"timestamp":"2026-01-01 10:04:00.000+0900","processImagePath":"/System/Library/AMPDevicesAgent","messageType":"Info","eventMessage":"[SYNTHETIC] Restore completed successfully, error=0"}

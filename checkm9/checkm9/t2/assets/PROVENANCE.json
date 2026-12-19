@@ -1,0 +1,67 @@
+{
+  "source_root": "checkm8-real/t8012-DTS/resources/ipwndfu8012",
+  "files": [
+    {
+      "name": "checkm8.py",
+      "source_sha256": "8f32bdcaecf9adcaea06d350d572ae68df7b5a90880165c8d90016435f9b47be"
+    },
+    {
+      "name": "usbexec.py",
+      "source_sha256": "000a11e45688716aa1a723e204f56e2189f01f2e7948f7b1c435d026f042b26d"
+    },
+    {
+      "name": "dfu.py",
+      "source_sha256": "0fa179b857a7a76fba983e1c4c300f0d31d3b08b2b2da385d61fe6e3f448b6a1"
+    },
+    {
+      "name": "device_platform.py",
+      "source_sha256": "6f165eb58d7ce5e43b63fd006da199fdd845c142f48c012856235881d57990d2"
+    },
+    {
+      "name": "t8012_heap_fix.py",
+      "source_sha256": "2480f1d0f0afebee498dd48f665385065541f1a55237acf8422c1c86f90b8a90"
+    },
+    {
+      "name": "nop_image4.py",
+      "source_sha256": "cb9ef16e100354c86b3f1994948696ff01c680c3304215881b2e4b9a7beb945f"
+    }
+  ],
+  "assets": [
+    {
+      "name": "checkm8_arm64.bin",
+      "sha256": "b66494e55808a147f56b8057357691d76f20f69a23978feb22613bef2e578256",
+      "matches_source": true,
+      "bytes": 328
+    },
+    {
+      "name": "checkm8_armv7.bin",
+      "sha256": "7125e6d329d218e27c61a200caeaed206c49e1a1ea18e1bdd223973eb14042f6",
+      "matches_source": true,
+      "bytes": 372
+    },
+    {
+      "name": "t8010_t8011_disable_wxn_arm64.bin",
+      "sha256": "ab6781ee1ace80778417df2f08068d8f44c4994dc352667c8a2fd7b6ca942d09",
+      "matches_source": true,
+      "bytes": 40
+    },
+    {
+      "name": "t8015_shellcode_arm64.bin",
+      "sha256": "60020bd660806aa6e90ca0bcfd18c1308addd870e073e0f4ca89a8b98f5ec94e",
+      "matches_source": true,
+      "bytes": 48
+    },
+    {
+      "name": "usb_0xA1_2_arm64.bin",
+      "sha256": "ac3641f36e4f96f745b0da750012bca798d6a4dc8c79aa1b037de75274a1a85f",
+      "matches_source": true,
+      "bytes": 528
+    },
+    {
+      "name": "usb_0xA1_2_armv7.bin",
+      "sha256": "6862fbf61115956b1d383adf295d756ec924b24abeb5cf236b85393180dee5c7",
+      "matches_source": true,
+      "bytes": 292
+    }
+  ]
+}

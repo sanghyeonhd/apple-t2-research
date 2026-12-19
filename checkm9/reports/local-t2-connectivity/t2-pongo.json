@@ -1,0 +1,7 @@
+waiting for PongoOS USB device (05ac:4141) ...
+{
+  "found": false,
+  "vid": 1452,
+  "pid": 16705,
+  "timeout": 2.0
+}

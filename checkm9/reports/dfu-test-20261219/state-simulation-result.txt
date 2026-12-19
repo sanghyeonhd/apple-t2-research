@@ -1,0 +1,20 @@
+  PWND     -> post_pwn(): checkm9 t2 run (heap-fix + image4 sigcheck patch)
+  PONGO    -> success (PongoOS 05ac:4141)
+  DFU      -> next method in ladder
+  IBRIDGE  -> stop; ask user to re-enter DFU (05ac:8600)
+  ABSENT   -> stop; ask user to re-enter DFU
+  OTHER    -> stop; unknown USB state
+
+== Monte-Carlo 200000 sessions ==
+P(success in one DFU session)          : 76.3%
+final state distribution (simulated):
+  success  : 76.3%
+  DFU lost : 20.9%
+  exhausted: 2.8%
+  step palera1n         reach=100.0% contrib= 40.0% cum= 40.0%
+  step achilles         reach= 48.0% contrib= 20.2% cum= 60.2%
+  step svc64_original   reach= 27.0% contrib=  7.4% cum= 67.5%
+  step gaster_good      reach= 17.7% contrib=  3.9% cum= 71.5%
+  step t2fix            reach= 12.4% contrib=  2.7% cum= 74.2%
+  step checkra1n        reach=  8.7% contrib=  1.6% cum= 75.8%
+  step gaster_main      reach=  3.5% contrib=  0.4% cum= 76.2%

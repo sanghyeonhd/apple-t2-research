@@ -1,0 +1,67 @@
+# reverse — Apple T2 (T8012) checkm8 research workspace
+
+2026-12-19 기준, Apple T2 (T8012, CPID `0x8012`) checkm8 연구/복구 도구 모음입니다.
+테스트 기기: 2019 MacBook Pro (BDID `0x3a`), DFU `SRTG:[iBoot-3401.0.0.1.16]` (외부 USB 연결).
+진행은 기기 소유자의 명시적 요청 아래 수행한 연구·복구 작업입니다.
+
+## 현재 상태 — 아직 성공 못 했습니다
+
+checkm8 단계에서 **PWND DFU serial (`PWND:[checkm8]`) 을 한 번도 못 봤습니다.**
+
+- `gaster` / `Achilles`: `Checkmate!` / `Exploit succeeded.` 로그는 나지만, 재열거된 05ac:1227
+  serial 에 `PWND` 가 없음 (upstream gaster issue #53: T2 PATCH 후 hang / no PWND).
+- ipwndfu8012 (t8012-DTS 포트): `libusb_cancel_transfer rc=-4 (NO_DEVICE)` 에서 멈춤.
+- checkra1n 0.12.4: "checks... bootstrap resetting" loop → error -31; 0.11.0 은 SIGSEGV.
+- 아직 시도하지 않은 것: palera1n T2 PongoOS, svc64 원조 T2 payload variant.
+- 자세한 로그/분석: `checkm9/reports/dfu-test-20261219/` 참고.
+
+## 구조
+
+```
+checkm9/                          메인 Python 패키지 (T2 checkm8 포트 + 오케스트레이터)
+  checkm9/t2/                     checkm8.py, dfu.py, usbexec.py, sigcheck.py,
+                                  t8012_heap_fix.py, flow.py, local.py, cli.py
+  t2_session_orchestrator.py      상태 기반 우선순위 래더 (DFU -> methods -> post-pwn)
+  tests/                          unit tests (80) + virtual DFU harness
+  reports/                        모든 시도 로그, 분석 문서, 시뮬레이션 결과
+gaster-build/                     패치된 gaster (t2fix: #53 workaround) + T2 payload 변형 +
+                                  run_gaster.py PTY 러너
+gaster-good/                      7ffffff236 (regression 이전) gaster 빌드
+achilles-build/                   Achilles 소스/빌드 + retry_until_pwned.py
+macvdmtool-src/                   USB-PD VDM 원격 DFU 시도 (Intel host 에서는 unlock 실패)
+crypto-bypass-analysis/           Checkm8.info 앱 Hikari 난독화 분석
+docs/                             T8012/checkm8 분석 노트 (CHECKM8_*.md, T8012_*.md 등)
+bin/                              palera1n-macos-x86_64, HoolockLinux Pongo.bin
+```
+
+## 빠른 실행
+
+```sh
+cd checkm9
+# 의존성: pyusb (bypass extra). 로컬 .venv 사용을 권장
+.venv/bin/python -m unittest discover -s tests          # 80 tests
+.venv/bin/python t2_session_orchestrator.py --probe     # read-only HIL preflight
+.venv/bin/python t2_session_orchestrator.py            # DFU 일 때 래더 실행
+```
+
+`t2_session_orchestrator.py` 래더 순서:
+`palera1n → achilles → svc64_original → gaster_good → t2fix → checkra1n → gaster_main`
+상태 분기: `PWND` → heap-fix + sigcheck patch / `PONGO` → 성공 / `DFU` → 다음 방법 /
+`IBRIDGE(05ac:8600)`·`ABSENT` → 수동 재진입 필요.
+
+주요 시뮬레이션·설계 문서:
+- `checkm9/reports/dfu-test-20261219/PRIORITY_DECISION.md` (우선순위)
+- `checkm9/reports/dfu-test-20261219/STATE_PREP.md` (상태 대비)
+- `checkm9/reports/dfu-test-20261219/CODE_REVIEW.md` (리뷰/보강)
+- `checkm9/reports/dfu-test-20261219/BLOCKER_RESEARCH.md` (blocker 조사)
+- `checkm9/reports/dfu-test-20261219/REPORT.md` (전체 시도 로그)
+
+## 주의 / provenance
+
+- 이 저장소는 third-party 전체 코퍼스(`checkm8-oss`, `checkm8-real`)와 Apple 앱 디컴파일
+  (`full-decomp`)은 포함하지 않습니다 — 용량과 라이선스 문제.
+- 포함된 제3자 소스: gaster (0x7ff, Apache-2.0; MCMrARM T2 변형 포함), Achilles
+  (alfiecg24, LICENSE.md 포함), macvdmtool (AsahiLinux, Apache-2.0), palera1n binary,
+  HoolockLinux docs 의 Pongo.bin. 각 라이선스 파일을 참고하세요.
+- `reports/` 의 로그에는 테스트 기기의 ECID/serial 이 들어 있습니다. 사적인 데이터입니다.
+- 시뮬레이션 확률은 Bayesian prior 기반 추정치이며 측정된 성공률이 아닙니다.

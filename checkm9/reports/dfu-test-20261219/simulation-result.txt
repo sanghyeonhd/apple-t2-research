@@ -1,0 +1,21 @@
+rank method                             n/session P(1 session)     5%    95%
+   1 Achilles -s 반복                            30        42.0%   0.4%  97.7%   0 PWND / 15 Exploit succeeded (33 attempts, 21min); 30 attempts/session
+   2 palera1n 2.4 -l -p -k Pongo.bin            1        40.0%   9.8%  75.1%   untried; HoolockLinux T2 guide: palera1n -lp -k Pongo.bin boots PongoOS
+   3 svc64 원조 T2 payload                        1        27.3%   4.0%  60.5%   untried; original e482231 T2 config (disable_wxn, +0x2000000 callbacks)
+   4 gaster good commit (7ffffff236)           10        22.3%   0.1%  71.5%   0 PWND / 13 attempts (10 IOKit + 3 libusb)
+   5 gaster t2fix (PATCH loop)                117        22.2%   0.1%  71.3%   0 PWND / 179 PATCH (117 in 240s + 62 in 120s)
+   6 checkra1n 0.12.4                          50        18.3%   0.1%  61.5%   0 PWND / 100 Checkmate (71 in 180s + 29 in 600s)
+   7 gaster main (unfixed)                      1        12.5%   0.1%  44.2%   0 PWND / 3 sessions, hangs after PATCH (#53)
+
+Excluded from ranking:
+ ipwndfu8012 async: 0/5 on the cancel gate -> never reached payload; cannot be scored as a PWND method.
+ checkra1n 0.11.0: SIGSEGV 2/2 at 'Stalled input endpoint' -> deterministic crash.
+
+One-attempt probability (before multiplying by attempts):
+ Achilles -s 반복                     mean p=  3.1%
+ palera1n 2.4 -l -p -k Pongo.bin    mean p= 40.0%
+ svc64 원조 T2 payload                mean p= 27.3%
+ gaster good commit (7ffffff236)    mean p=  3.1%
+ gaster t2fix (PATCH loop)          mean p=  0.3%
+ checkra1n 0.12.4                   mean p=  0.5%
+ gaster main (unfixed)              mean p= 12.5%

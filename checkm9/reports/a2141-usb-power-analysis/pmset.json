@@ -1,0 +1,832 @@
+{
+  "collected_at": "2026-12-19T10:04:40.363004+09:00",
+  "command": [
+    "/usr/bin/pmset",
+    "-g",
+    "log"
+  ],
+  "status": "ok",
+  "returncode": 0,
+  "stderr": "",
+  "captured_bytes": 2747557,
+  "raw_output_saved": false,
+  "parsed_messages": 0,
+  "parse_errors": 0,
+  "event_count": 203,
+  "earliest": null,
+  "latest": null,
+  "events": [
+    {
+      "source_line": 11483,
+      "message": "2026-12-19 00:17:33 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 63)          "
+    },
+    {
+      "source_line": 11484,
+      "message": "2026-12-19 00:17:33 +0900 Assertions          \tPID 0(kernel_task) Released Kernel Assertion \"MAGICWAKE\"  id:0x0x0 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11485,
+      "message": "2026-12-19 00:17:33 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a1d [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11486,
+      "message": "2026-12-19 00:17:34 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a1d [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11487,
+      "message": "2026-12-19 00:17:45 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a20 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11488,
+      "message": "2026-12-19 00:17:45 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a21 [System: PrevIdle PrevDisp PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11489,
+      "message": "2026-12-19 00:17:45 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a21 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11490,
+      "message": "2026-12-19 00:17:45 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a20 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11491,
+      "message": "2026-12-19 00:17:51 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a22 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11492,
+      "message": "2026-12-19 00:17:51 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a23 [System: PrevIdle PrevDisp PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11493,
+      "message": "2026-12-19 00:17:52 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a23 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11494,
+      "message": "2026-12-19 00:17:52 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a22 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11495,
+      "message": "2026-12-19 00:17:52 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a25 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11496,
+      "message": "2026-12-19 00:17:52 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a26 [System: PrevIdle PrevDisp PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11497,
+      "message": "2026-12-19 00:17:53 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:01  id:0x0x500008a26 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11498,
+      "message": "2026-12-19 00:17:53 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:01  id:0x0x900008a25 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11499,
+      "message": "2026-12-19 00:17:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a27 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11500,
+      "message": "2026-12-19 00:17:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a28 [System: PrevIdle PrevDisp PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11501,
+      "message": "2026-12-19 00:17:56 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a28 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11502,
+      "message": "2026-12-19 00:17:56 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a27 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11503,
+      "message": "2026-12-19 00:18:14 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 66)          "
+    },
+    {
+      "source_line": 11504,
+      "message": "2026-12-19 00:18:15 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 66)          "
+    },
+    {
+      "source_line": 11505,
+      "message": "2026-12-19 00:18:15 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a2c [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11506,
+      "message": "2026-12-19 00:18:16 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a2c [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11507,
+      "message": "2026-12-19 00:18:35 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a2f [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11508,
+      "message": "2026-12-19 00:18:35 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a30 [System: PrevIdle PrevDisp PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11509,
+      "message": "2026-12-19 00:18:35 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a30 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11510,
+      "message": "2026-12-19 00:18:35 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a2f [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11511,
+      "message": "2026-12-19 00:19:04 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 61)          "
+    },
+    {
+      "source_line": 11512,
+      "message": "2026-12-19 00:19:04 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 61)          "
+    },
+    {
+      "source_line": 11513,
+      "message": "2026-12-19 00:19:04 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a33 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11514,
+      "message": "2026-12-19 00:19:06 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a33 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11515,
+      "message": "2026-12-19 00:19:08 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 61)          "
+    },
+    {
+      "source_line": 11516,
+      "message": "2026-12-19 00:19:08 +0900 Assertions          \tPID 0(kernel_task) Released Kernel Assertion \"USB\"  id:0x0x0 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11517,
+      "message": "2026-12-19 00:19:08 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 61)          "
+    },
+    {
+      "source_line": 11518,
+      "message": "2026-12-19 00:19:09 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a39 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11519,
+      "message": "2026-12-19 00:19:09 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a3a [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11520,
+      "message": "2026-12-19 00:19:09 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a3b [System: PrevIdle PrevDisp PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11521,
+      "message": "2026-12-19 00:19:10 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a39 [System: PrevIdle PrevDisp PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11522,
+      "message": "2026-12-19 00:19:10 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a3b [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11523,
+      "message": "2026-12-19 00:19:10 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a3a [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11524,
+      "message": "2026-12-19 00:19:13 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 61)          "
+    },
+    {
+      "source_line": 11525,
+      "message": "2026-12-19 00:19:14 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a3e [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11526,
+      "message": "2026-12-19 00:19:14 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a3f [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11527,
+      "message": "2026-12-19 00:19:15 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a3f [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11528,
+      "message": "2026-12-19 00:19:15 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a3e [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11529,
+      "message": "2026-12-19 00:19:15 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a40 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11530,
+      "message": "2026-12-19 00:19:15 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a41 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11531,
+      "message": "2026-12-19 00:19:15 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a41 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11532,
+      "message": "2026-12-19 00:19:15 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a40 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11533,
+      "message": "2026-12-19 00:19:15 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 61)          "
+    },
+    {
+      "source_line": 11534,
+      "message": "2026-12-19 00:19:15 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a43 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11535,
+      "message": "2026-12-19 00:19:16 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser DispWake IntPrevDisp kDisp] Using Batt(Charge: 61)          "
+    },
+    {
+      "source_line": 11536,
+      "message": "2026-12-19 00:19:16 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp] Using AC(Charge: 61)          "
+    },
+    {
+      "source_line": 11537,
+      "message": "2026-12-19 00:19:17 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a43 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11538,
+      "message": "2026-12-19 00:19:17 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 61)          "
+    },
+    {
+      "source_line": 11539,
+      "message": "2026-12-19 00:19:19 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 61)          "
+    },
+    {
+      "source_line": 11540,
+      "message": "2026-12-19 00:19:19 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a48 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11541,
+      "message": "2026-12-19 00:19:21 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a48 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11542,
+      "message": "2026-12-19 00:19:22 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 61)          "
+    },
+    {
+      "source_line": 11543,
+      "message": "2026-12-19 00:19:23 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 61)          "
+    },
+    {
+      "source_line": 11544,
+      "message": "2026-12-19 00:19:23 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a4f [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11545,
+      "message": "2026-12-19 00:19:25 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a4f [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11546,
+      "message": "2026-12-19 00:19:26 +0900 Assertions          \tPID 18843(AMPDevicesAgent) Released PreventUserIdleSystemSleep \"com.apple.AMPDevicesAgent.download\" 00:01:34  id:0x0x100008a24 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11547,
+      "message": "2026-12-19 00:19:26 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 61)          "
+    },
+    {
+      "source_line": 11548,
+      "message": "2026-12-19 00:19:28 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 61)          "
+    },
+    {
+      "source_line": 11549,
+      "message": "2026-12-19 00:19:28 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a53 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11550,
+      "message": "2026-12-19 00:19:29 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser DispWake IntPrevDisp kDisp] Using Batt(Charge: 61)          "
+    },
+    {
+      "source_line": 11551,
+      "message": "2026-12-19 00:19:30 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a53 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11552,
+      "message": "2026-12-19 00:19:52 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a56 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11553,
+      "message": "2026-12-19 00:19:52 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a57 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11554,
+      "message": "2026-12-19 00:19:53 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a57 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11555,
+      "message": "2026-12-19 00:19:53 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a56 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11556,
+      "message": "2026-12-19 00:19:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a58 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11557,
+      "message": "2026-12-19 00:19:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a59 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11558,
+      "message": "2026-12-19 00:19:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a59 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11559,
+      "message": "2026-12-19 00:19:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a58 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11560,
+      "message": "2026-12-19 00:19:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a5a [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11561,
+      "message": "2026-12-19 00:19:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a5b [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11562,
+      "message": "2026-12-19 00:19:56 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a5b [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11563,
+      "message": "2026-12-19 00:19:56 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a5a [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11564,
+      "message": "2026-12-19 00:21:44 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a60 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11565,
+      "message": "2026-12-19 00:21:44 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a61 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11566,
+      "message": "2026-12-19 00:21:44 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a61 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11567,
+      "message": "2026-12-19 00:21:44 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a60 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11568,
+      "message": "2026-12-19 00:21:46 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a62 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11569,
+      "message": "2026-12-19 00:21:46 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a63 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11570,
+      "message": "2026-12-19 00:21:47 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a63 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11571,
+      "message": "2026-12-19 00:21:47 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a62 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11572,
+      "message": "2026-12-19 00:21:47 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a64 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11573,
+      "message": "2026-12-19 00:21:47 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a65 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11574,
+      "message": "2026-12-19 00:21:47 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a65 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11575,
+      "message": "2026-12-19 00:21:47 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a64 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11576,
+      "message": "2026-12-19 00:21:50 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a67 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11577,
+      "message": "2026-12-19 00:21:50 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a68 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11578,
+      "message": "2026-12-19 00:21:50 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a68 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11579,
+      "message": "2026-12-19 00:21:50 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a67 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11580,
+      "message": "2026-12-19 00:22:00 +0900 Assertions          \tPID 0(kernel_task) Released Kernel Assertion \"MAGICWAKE\"  id:0x0x0 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11581,
+      "message": "2026-12-19 00:22:18 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 58)          "
+    },
+    {
+      "source_line": 11582,
+      "message": "2026-12-19 00:22:18 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a6a [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11583,
+      "message": "2026-12-19 00:22:20 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a6a [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11584,
+      "message": "2026-12-19 00:22:21 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 57)          "
+    },
+    {
+      "source_line": 11585,
+      "message": "2026-12-19 00:22:21 +0900 Assertions          \tPID 0(kernel_task) Released Kernel Assertion \"USB\"  id:0x0x0 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11586,
+      "message": "2026-12-19 00:22:22 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 57)          "
+    },
+    {
+      "source_line": 11587,
+      "message": "2026-12-19 00:22:22 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a70 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11588,
+      "message": "2026-12-19 00:22:22 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser DispWake IntPrevDisp kDisp] Using Batt(Charge: 57)          "
+    },
+    {
+      "source_line": 11589,
+      "message": "2026-12-19 00:22:23 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp] Using AC(Charge: 57)          "
+    },
+    {
+      "source_line": 11590,
+      "message": "2026-12-19 00:22:23 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a70 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11591,
+      "message": "2026-12-19 00:22:24 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 57)          "
+    },
+    {
+      "source_line": 11592,
+      "message": "2026-12-19 00:22:26 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a76 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11593,
+      "message": "2026-12-19 00:22:26 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a77 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11594,
+      "message": "2026-12-19 00:22:26 +0900 Assertions          \tSummary- [System: PrevIdle PrevDisp PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 57)          "
+    },
+    {
+      "source_line": 11595,
+      "message": "2026-12-19 00:22:26 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a78 [System: PrevIdle PrevDisp PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11596,
+      "message": "2026-12-19 00:22:27 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a77 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11597,
+      "message": "2026-12-19 00:22:27 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a76 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11598,
+      "message": "2026-12-19 00:22:27 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser DispWake IntPrevDisp kDisp] Using Batt(Charge: 57)          "
+    },
+    {
+      "source_line": 11599,
+      "message": "2026-12-19 00:22:27 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp] Using AC(Charge: 57)          "
+    },
+    {
+      "source_line": 11600,
+      "message": "2026-12-19 00:22:28 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a78 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11601,
+      "message": "2026-12-19 00:22:28 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 57)          "
+    },
+    {
+      "source_line": 11602,
+      "message": "2026-12-19 00:22:29 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a7d [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11603,
+      "message": "2026-12-19 00:22:29 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a7e [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11604,
+      "message": "2026-12-19 00:22:30 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a7e [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11605,
+      "message": "2026-12-19 00:22:30 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a7d [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11606,
+      "message": "2026-12-19 00:22:30 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a80 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11607,
+      "message": "2026-12-19 00:22:30 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a81 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11608,
+      "message": "2026-12-19 00:22:30 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a81 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11609,
+      "message": "2026-12-19 00:22:30 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a80 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11610,
+      "message": "2026-12-19 00:22:30 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 57)          "
+    },
+    {
+      "source_line": 11611,
+      "message": "2026-12-19 00:22:30 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a83 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11612,
+      "message": "2026-12-19 00:22:31 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser DispWake IntPrevDisp kDisp] Using Batt(Charge: 57)          "
+    },
+    {
+      "source_line": 11613,
+      "message": "2026-12-19 00:22:32 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a83 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11614,
+      "message": "2026-12-19 00:22:33 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a86 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11615,
+      "message": "2026-12-19 00:22:33 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a87 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11616,
+      "message": "2026-12-19 00:22:33 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a87 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11617,
+      "message": "2026-12-19 00:22:33 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a86 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11618,
+      "message": "2026-12-19 00:22:33 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a88 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11619,
+      "message": "2026-12-19 00:22:33 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a89 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11620,
+      "message": "2026-12-19 00:22:34 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a89 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11621,
+      "message": "2026-12-19 00:22:34 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a88 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11622,
+      "message": "2026-12-19 00:22:34 +0900 Assertions          \tSummary- [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 57)          "
+    },
+    {
+      "source_line": 11623,
+      "message": "2026-12-19 00:22:34 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a8a [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11624,
+      "message": "2026-12-19 00:22:35 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser DispWake IntPrevDisp kDisp] Using Batt(Charge: 57)          "
+    },
+    {
+      "source_line": 11625,
+      "message": "2026-12-19 00:22:36 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a8a [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11626,
+      "message": "2026-12-19 00:22:36 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a8f [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11627,
+      "message": "2026-12-19 00:22:36 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a90 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11628,
+      "message": "2026-12-19 00:22:36 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a90 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11629,
+      "message": "2026-12-19 00:22:36 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a8f [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11630,
+      "message": "2026-12-19 00:22:36 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a91 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11631,
+      "message": "2026-12-19 00:22:36 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a92 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11632,
+      "message": "2026-12-19 00:22:37 +0900 Assertions          \tSummary- [System: PrevIdle PrevDisp PrevSleep DeclUser IntPrevDisp kCPU kDisp] Using AC(Charge: 57)          "
+    },
+    {
+      "source_line": 11633,
+      "message": "2026-12-19 00:22:37 +0900 Assertions          \tPID 10050(PowerChime) Created DisplayWake \"com.apple.chimeOnAttach\" 00:00:00  id:0x0xe00008a94 [System: PrevIdle PrevDisp PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11634,
+      "message": "2026-12-19 00:22:38 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:01  id:0x0x500008a92 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11635,
+      "message": "2026-12-19 00:22:38 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:01  id:0x0x900008a91 [System: PrevIdle PrevSleep DeclUser DispWake IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11636,
+      "message": "2026-12-19 00:22:38 +0900 Assertions          \tPID 10050(PowerChime) Released DisplayWake \"com.apple.chimeOnAttach\" 00:00:01  id:0x0xe00008a94 [System: PrevIdle PrevSleep DeclUser IntPrevDisp kCPU kDisp]          "
+    },
+    {
+      "source_line": 11637,
+      "message": "2026-12-19 00:22:39 +0900 Assertions          \tSummary- [System: PrevIdle DeclUser IntPrevDisp kDisp] Using Batt(Charge: 57)          "
+    },
+    {
+      "source_line": 11638,
+      "message": "2026-12-19 00:22:40 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a98 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11639,
+      "message": "2026-12-19 00:22:40 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a99 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11640,
+      "message": "2026-12-19 00:22:40 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a99 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11641,
+      "message": "2026-12-19 00:22:40 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a98 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11642,
+      "message": "2026-12-19 00:22:49 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a9a [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11643,
+      "message": "2026-12-19 00:22:49 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a9b [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11644,
+      "message": "2026-12-19 00:22:49 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a9b [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11645,
+      "message": "2026-12-19 00:22:49 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a9a [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11646,
+      "message": "2026-12-19 00:22:49 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008a9e [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11647,
+      "message": "2026-12-19 00:22:49 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008a9f [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11648,
+      "message": "2026-12-19 00:22:51 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:01  id:0x0x500008a9f [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11649,
+      "message": "2026-12-19 00:22:51 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:01  id:0x0x900008a9e [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11650,
+      "message": "2026-12-19 00:22:53 +0900 Assertions          \tPID 18843(AMPDevicesAgent) Created NetworkClientActive \"Restoring\" 00:00:00  id:0x0x1100008aa0 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11651,
+      "message": "2026-12-19 00:22:54 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aa1 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11652,
+      "message": "2026-12-19 00:22:54 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aa2 [System: PrevIdle PrevDisp DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11653,
+      "message": "2026-12-19 00:22:54 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aa2 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11654,
+      "message": "2026-12-19 00:22:54 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aa1 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11655,
+      "message": "2026-12-19 00:23:09 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aa3 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11656,
+      "message": "2026-12-19 00:23:09 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aa4 [System: PrevIdle PrevDisp DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11657,
+      "message": "2026-12-19 00:23:10 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aa4 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11658,
+      "message": "2026-12-19 00:23:10 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aa3 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11659,
+      "message": "2026-12-19 00:23:31 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aa6 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11660,
+      "message": "2026-12-19 00:23:31 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aa7 [System: PrevIdle PrevDisp DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11661,
+      "message": "2026-12-19 00:23:31 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aa7 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11662,
+      "message": "2026-12-19 00:23:31 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aa6 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11663,
+      "message": "2026-12-19 00:23:51 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aa8 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11664,
+      "message": "2026-12-19 00:23:51 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aa9 [System: PrevIdle PrevDisp DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11665,
+      "message": "2026-12-19 00:23:51 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aa9 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11666,
+      "message": "2026-12-19 00:23:51 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aa8 [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11667,
+      "message": "2026-12-19 00:24:12 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aab [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11668,
+      "message": "2026-12-19 00:24:12 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aac [System: PrevIdle PrevDisp DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11669,
+      "message": "2026-12-19 00:24:13 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aac [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11670,
+      "message": "2026-12-19 00:24:13 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aab [System: PrevIdle DeclUser IntPrevDisp NetAcc kDisp]          "
+    },
+    {
+      "source_line": 11671,
+      "message": "2026-12-19 00:24:45 +0900 Assertions          \tPID 18843(AMPDevicesAgent) Released NetworkClientActive \"Restoring\" 00:01:52  id:0x0x1100008aa0 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11672,
+      "message": "2026-12-19 00:24:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aae [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11673,
+      "message": "2026-12-19 00:24:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aaf [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11674,
+      "message": "2026-12-19 00:24:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008aaf [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11675,
+      "message": "2026-12-19 00:24:55 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008aae [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11676,
+      "message": "2026-12-19 00:24:57 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008ab0 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11677,
+      "message": "2026-12-19 00:24:57 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008ab1 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11678,
+      "message": "2026-12-19 00:24:57 +0900 Assertions          \tPID 18843(AMPDevicesAgent) Released PreventUserIdleSystemSleep \"com.apple.AMPDevicesAgent.common\" 00:02:07  id:0x0x100008a9d [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11679,
+      "message": "2026-12-19 00:24:57 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008ab1 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11680,
+      "message": "2026-12-19 00:24:57 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008ab0 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11681,
+      "message": "2026-12-19 00:24:57 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008ab2 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11682,
+      "message": "2026-12-19 00:24:57 +0900 Assertions          \tPID 1987(SkyComputerUseService) Created PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008ab3 [System: PrevIdle PrevDisp DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11683,
+      "message": "2026-12-19 00:24:58 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released PreventUserIdleDisplaySleep \"Codex Computer Use interaction\" 00:00:00  id:0x0x500008ab3 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11684,
+      "message": "2026-12-19 00:24:58 +0900 Assertions          \tPID 1987(SkyComputerUseService) Released UserIsActive \"Codex Computer Use interaction\" 00:00:00  id:0x0x900008ab2 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    },
+    {
+      "source_line": 11685,
+      "message": "2026-12-19 00:25:09 +0900 Assertions          \tPID 18948(caffeinate) ClientDied PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:08:28  id:0x0x100008a19 [System: PrevIdle DeclUser IntPrevDisp kDisp]          "
+    }
+  ]
+}

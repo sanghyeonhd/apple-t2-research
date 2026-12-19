@@ -1,0 +1,16 @@
+{
+  "validated_at": "2026-12-19T10:21:11.944359+09:00",
+  "original9_match_prior_and_new_capture": true,
+  "additional_earlier_events": 3,
+  "expanded_kernel_conflicts": 12,
+  "service_retry_and_subsequent_connection_verified": true,
+  "success_status_verified": 0,
+  "local_links_checked": 63,
+  "collections_complete": true,
+  "source_hashes_unchanged": true,
+  "artifact_permission_checks": "0700 directory / 0600 files",
+  "privacy_pattern_checks": "passed",
+  "runtime_code_modified": false,
+  "apps_closed": false,
+  "device_requests_sent": false
+}

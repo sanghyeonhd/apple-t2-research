@@ -1,0 +1,94 @@
+12:25:22 loop 1 start state=[('0x1227', False)]
+12:25:25   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:25:25 loop 1 end state=[]
+12:25:25 DFU 0x1227 not present after attempt; stopping
+12:25:32 loop 1 start state=[('0x1227', False)]
+12:25:37   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:25:38 loop 1 end state=[('0x1227', False)]
+12:25:38 loop 2 start state=[('0x1227', False)]
+12:26:48   achilles rc=0 out=evice in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m [1;36m<Info>[0m: [0;36mStage 2: trigger use-after-free[0m  TIMEOUT after 70.0 s 
+12:26:48 loop 2 end state=[('0x1227', False)]
+12:26:48 loop 3 start state=[('0x1227', False)]
+12:26:54   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:26:55 loop 3 end state=[('0x1227', False)]
+12:26:55 loop 4 start state=[('0x1227', False)]
+12:26:57   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:26:57 loop 4 end state=[('0x1227', False)]
+12:26:57 loop 5 start state=[('0x1227', False)]
+12:28:07   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m  TIMEOUT after 70.0 s 
+12:28:07 loop 5 end state=[('0x1227', False)]
+12:28:07 loop 6 start state=[('0x1227', False)]
+12:29:17   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m  TIMEOUT after 70.0 s 
+12:29:17 loop 6 end state=[('0x1227', False)]
+12:29:17 loop 7 start state=[('0x1227', False)]
+12:30:28   achilles rc=0 out=evice in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m [1;36m<Info>[0m: [0;36mStage 2: trigger use-after-free[0m  TIMEOUT after 70.0 s 
+12:30:28 loop 7 end state=[('0x1227', False)]
+12:30:28 loop 8 start state=[('0x1227', False)]
+12:31:38   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m [1;31m<Error>[0m: [0;31mReset failed.[0m  TIMEOUT after 70.0 s 
+12:31:38 loop 8 end state=[('0x1227', False)]
+12:31:38 loop 9 start state=[('0x1227', False)]
+12:31:40   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:31:41 loop 9 end state=[('0x1227', False)]
+12:31:41 loop 10 start state=[('0x1227', False)]
+12:31:47   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:31:47 loop 10 end state=[('0x1227', False)]
+12:31:47 loop 11 start state=[('0x1227', False)]
+12:32:58   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m  TIMEOUT after 70.0 s 
+12:32:58 loop 11 end state=[('0x1227', False)]
+12:32:58 loop 12 start state=[('0x1227', False)]
+12:33:02   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:33:02 loop 12 end state=[('0x1227', False)]
+12:33:02 loop 13 start state=[('0x1227', False)]
+12:33:05   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:33:05 loop 13 end state=[('0x1227', False)]
+12:33:05 loop 14 start state=[('0x1227', False)]
+12:34:15   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m  TIMEOUT after 70.0 s 
+12:34:15 loop 14 end state=[('0x1227', False)]
+12:34:15 loop 15 start state=[('0x1227', False)]
+12:34:22   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:34:22 loop 15 end state=[('0x1227', False)]
+12:34:22 loop 16 start state=[('0x1227', False)]
+12:34:27   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:34:28 loop 16 end state=[('0x1227', False)]
+12:34:28 loop 17 start state=[('0x1227', False)]
+12:35:38   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m  TIMEOUT after 70.0 s 
+12:35:38 loop 17 end state=[('0x1227', False)]
+12:35:38 loop 18 start state=[('0x1227', False)]
+12:36:48   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m  TIMEOUT after 70.0 s 
+12:36:48 loop 18 end state=[('0x1227', False)]
+12:36:48 loop 19 start state=[('0x1227', False)]
+12:37:58   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m  TIMEOUT after 70.0 s 
+12:37:58 loop 19 end state=[('0x1227', False)]
+12:37:58 loop 20 start state=[('0x1227', False)]
+12:38:03   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:38:03 loop 20 end state=[('0x1227', False)]
+12:38:03 loop 21 start state=[('0x1227', False)]
+12:38:09   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:38:09 loop 21 end state=[('0x1227', False)]
+12:38:09 loop 22 start state=[('0x1227', False)]
+12:38:15   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:38:16 loop 22 end state=[('0x1227', False)]
+12:38:16 loop 23 start state=[('0x1227', False)]
+12:39:26   achilles rc=0 out=evice in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m [1;36m<Info>[0m: [0;36mStage 2: trigger use-after-free[0m  TIMEOUT after 70.0 s 
+12:39:26 loop 23 end state=[('0x1227', False)]
+12:39:26 loop 24 start state=[('0x1227', False)]
+12:40:36   achilles rc=0 out=0;31mReset failed.[0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m [1;36m<Info>[0m: [0;36mStage 2: trigger use-after-free[0m  TIMEOUT after 70.0 s 
+12:40:36 loop 24 end state=[('0x1227', False)]
+12:40:36 loop 25 start state=[('0x1227', False)]
+12:41:46   achilles rc=0 out=m: [0;36mFound device in DFU mode![0m [1;31m<Error>[0m: [0;31mReset failed.[0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m  TIMEOUT after 70.0 s 
+12:41:46 loop 25 end state=[('0x1227', False)]
+12:41:46 loop 26 start state=[('0x1227', False)]
+12:42:56   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m  TIMEOUT after 70.0 s 
+12:42:56 loop 26 end state=[('0x1227', False)]
+12:42:56 loop 27 start state=[('0x1227', False)]
+12:44:07   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m  TIMEOUT after 70.0 s 
+12:44:07 loop 27 end state=[('0x1227', False)]
+12:44:07 loop 28 start state=[('0x1227', False)]
+12:45:17   achilles rc=0 out=evice in DFU mode![0m [1;36m<Info>[0m: [0;36mStage 1: heap spray[0m [1;36m<Info>[0m: [0;36mStage 2: trigger use-after-free[0m  TIMEOUT after 70.0 s 
+12:45:17 loop 28 end state=[('0x1227', False)]
+12:45:17 loop 29 start state=[('0x1227', False)]
+12:45:27   achilles rc=0 out=1;36m<Info>[0m: [0;36mStage 3: payload execution[0m [1;32m<Success>[0m: [0;32mCheckmate![0m [1;32m<Success>[0m: [0;32mExploit succeeded.[0m  RC 0 
+12:45:27 loop 29 end state=[('0x1227', False)]
+12:45:27 loop 30 start state=[('0x1227', False)]
+12:46:37   achilles rc=0 out=[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m  TIMEOUT after 70.0 s 
+12:46:37 loop 30 end state=[('0x1227', False)]

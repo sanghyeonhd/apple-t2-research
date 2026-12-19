@@ -1,0 +1,10 @@
+[1;36m<Info>[0m: [0;36mFound device in DFU mode![0m
+[1;36m<Info>[0m: [0;36mStage 1: heap spray[0m
+[1;36m<Info>[0m: [0;36mStage 2: trigger use-after-free[0m
+[1;36m<Info>[0m: [0;36mStage 3: payload execution[0m
+[1;31m<Error>[0m: [0;31mFailed to prepare payload for device with CPID 0x8012.[0m
+[1;31m<Error>[0m: [0;31mFailed to generate payload![0m
+[1;31m<Error>[0m: [0;31mPatching failed.[0m
+[1;31m<Error>[0m: [0;31mExploit failed at stage 3![0m
+
+RC 0

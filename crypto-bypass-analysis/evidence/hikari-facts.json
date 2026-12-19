@@ -1,0 +1,114 @@
+{
+  "program": "MAIN",
+  "obfuscation": "Hikari LLVM obfuscator (control-flow flattening, function wrappers, global string encryption)",
+  "mod_init_func": {
+    "address": "0x10057c8c8",
+    "entries": [
+      "0x100319700",
+      "0x10035f250",
+      "0x1003dd580"
+    ],
+    "note": "first two are _HikariGlobalStringDecryption"
+  },
+  "string_decrypt_functions": [
+    {
+      "entry": "0x100319700",
+      "stateCount": 12,
+      "instructions": 168,
+      "decodedBug": "two short strings at 0x1005d8aa4, 0x1005d8aad"
+    },
+    {
+      "entry": "0x10035f250",
+      "stateCount": 12,
+      "instructions": 311,
+      "decodedBug": "Macbook_Macbook at 0x1005f3c8b and a partial string at 0x1005f3c9d"
+    }
+  ],
+  "decoded_strings": [
+    {
+      "address": "0x1005d8aa4",
+      "text": "v16@?0q8"
+    },
+    {
+      "address": "0x1005d8aad",
+      "text": ">]l#D#v8@?0"
+    },
+    {
+      "address": "0x1005f3c8b",
+      "text": "Macbook_Macbook"
+    },
+    {
+      "address": "0x1005f3c9d",
+      "text": "V&zMv8@?0"
+    }
+  ],
+  "jumptable_warning_functions": {
+    "MAIN": 705,
+    "F01": 357,
+    "F02": 335,
+    "F03": 65,
+    "U01": 31,
+    "U02": 38,
+    "U03": 274,
+    "U04": 181,
+    "U05": 65,
+    "U06": 32,
+    "U07": 31,
+    "U08": 470,
+    "U09": 82,
+    "U10": 76
+  },
+  "hikari_wrapper_counts": {
+    "MAIN": 7202,
+    "F01": 3706
+  },
+  "checkm8_helpers": [
+    {
+      "name": "_gaster_checkm8",
+      "entry": "0x100370730",
+      "ghidra_body_bytes": 28,
+      "flattened_span_end": "0x1003709b0",
+      "instructions": 144,
+      "stateCount": 12,
+      "startState": "0xe16d4625"
+    },
+    {
+      "name": "_init_usb_handle",
+      "entry": "0x1003709b0",
+      "ghidra_body_bytes": 42,
+      "flattened_span_end": "0x100370c80",
+      "instructions": 165,
+      "stateCount": 12,
+      "startState": "0x6d03c05b"
+    },
+    {
+      "name": "_wait_usb_handle",
+      "entry": "0x100370c80",
+      "ghidra_body_bytes": 63,
+      "flattened_span_end": "0x100376e80",
+      "instructions": 5462,
+      "stateCount": 231,
+      "startState": "0x9dc0c153"
+    },
+    {
+      "name": "_checkm8_check_usb_device",
+      "entry": "0x100376e80",
+      "ghidra_body_bytes": 38,
+      "flattened_span_end": "0x100378a40",
+      "instructions": 1536,
+      "stateCount": 56,
+      "startState": "0x58424ae4"
+    }
+  ],
+  "init_blob": {
+    "name": "_init",
+    "entry": "0x100360e30",
+    "span_end": "0x100370730",
+    "span_bytes": "0xf900",
+    "ghidra_body_bytes": 55,
+    "gaster_checkm8_callsite": "0x100369442"
+  },
+  "calls_into_gaster_checkm8_from_init": [
+    "0x100369442"
+  ]
+}

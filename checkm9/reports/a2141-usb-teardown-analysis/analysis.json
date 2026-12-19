@@ -1,0 +1,258 @@
+{
+  "scope": "00:14:42 연결 소실 직후 USB 완료 오류와 XPC 취소의 원인 계층 분석",
+  "completions": [
+    {
+      "index": 27,
+      "timestamp": "2026-12-19 00:14:42.432825+0900",
+      "endpoint": "0x81",
+      "endpoint_number": 1,
+      "direction": "IN (device to host)",
+      "status": "0xe00002ed",
+      "sdk_symbol": "kIOReturnNotResponding",
+      "bytes_reported_for_completion": 0,
+      "milliseconds_after_port_loss": 2.113,
+      "threadID": 179880,
+      "activityIdentifier": 0,
+      "parentActivityIdentifier": 0,
+      "traceID": 2039800262037508,
+      "submitting_process": "unknown",
+      "interface_mapping": "unknown",
+      "request_identity": "not established"
+    },
+    {
+      "index": 28,
+      "timestamp": "2026-12-19 00:14:42.433154+0900",
+      "endpoint": "0x83",
+      "endpoint_number": 3,
+      "direction": "IN (device to host)",
+      "status": "0xe00002ed",
+      "sdk_symbol": "kIOReturnNotResponding",
+      "bytes_reported_for_completion": 0,
+      "milliseconds_after_port_loss": 2.442,
+      "threadID": 179880,
+      "activityIdentifier": 0,
+      "parentActivityIdentifier": 0,
+      "traceID": 2039800262037508,
+      "submitting_process": "unknown",
+      "interface_mapping": "unknown",
+      "request_identity": "not established"
+    }
+  ],
+  "chain": [
+    {
+      "id": "D0026",
+      "timestamp": "2026-12-19 00:14:42.430712+0900",
+      "milliseconds_after_port_loss": 0.0,
+      "observation": "port_link_loss"
+    },
+    {
+      "id": "D0027",
+      "timestamp": "2026-12-19 00:14:42.432825+0900",
+      "milliseconds_after_port_loss": 2.113,
+      "observation": "endpoint_81_completion"
+    },
+    {
+      "id": "D0028",
+      "timestamp": "2026-12-19 00:14:42.433154+0900",
+      "milliseconds_after_port_loss": 2.442,
+      "observation": "endpoint_83_completion"
+    },
+    {
+      "id": "D0029",
+      "timestamp": "2026-12-19 00:14:42.433166+0900",
+      "milliseconds_after_port_loss": 2.454,
+      "observation": "abort_three_requests"
+    },
+    {
+      "id": "D0034",
+      "timestamp": "2026-12-19 00:14:42.434933+0900",
+      "milliseconds_after_port_loss": 4.221,
+      "observation": "ncm_link_down"
+    },
+    {
+      "id": "R0163",
+      "timestamp": "2026-12-19 00:14:42.435106+0900",
+      "milliseconds_after_port_loss": 4.394,
+      "observation": "remote_link_inactive"
+    },
+    {
+      "id": "R0165",
+      "timestamp": "2026-12-19 00:14:42.435119+0900",
+      "milliseconds_after_port_loss": 4.407,
+      "observation": "remote_link_terminated"
+    },
+    {
+      "id": "R0166",
+      "timestamp": "2026-12-19 00:14:42.435120+0900",
+      "milliseconds_after_port_loss": 4.408,
+      "observation": "remote_state_detached"
+    },
+    {
+      "id": "R0168",
+      "timestamp": "2026-12-19 00:14:42.435165+0900",
+      "milliseconds_after_port_loss": 4.453,
+      "observation": "remote_connection_canceled"
+    },
+    {
+      "id": "R0172",
+      "timestamp": "2026-12-19 00:14:42.435291+0900",
+      "milliseconds_after_port_loss": 4.579,
+      "observation": "remote_xpc_cancel"
+    },
+    {
+      "id": "S0177",
+      "timestamp": "2026-12-19 00:14:42.435612+0900",
+      "milliseconds_after_port_loss": 4.9,
+      "observation": "updater_xpc_interrupted"
+    },
+    {
+      "id": "S0179",
+      "timestamp": "2026-12-19 00:14:42.435897+0900",
+      "milliseconds_after_port_loss": 5.185,
+      "observation": "updater_xpc_cancel"
+    },
+    {
+      "id": "S0181",
+      "timestamp": "2026-12-19 00:14:42.436669+0900",
+      "milliseconds_after_port_loss": 5.957,
+      "observation": "bootedos_disconnected"
+    }
+  ],
+  "queue_abort": {
+    "index": 29,
+    "endpoint": "0x83",
+    "pending_request_count": 3,
+    "same_request_overlap_with_two_completions": "unknown; do not add as five independent failures"
+  },
+  "network_interface": {
+    "name": "en16",
+    "path_source_index": 1,
+    "parent_usb_path": "HS03@14300000/Apple T2 Controller@14300000/NCM Data@2",
+    "endpoint_to_interface_mapping": "not established"
+  },
+  "remote_transport_statistics": {
+    "source_index": 178,
+    "bytes_in": 2173,
+    "bytes_out": 2049,
+    "packets_in": 7,
+    "packets_out": 4,
+    "retransmitted_bytes": 0,
+    "out_of_order_bytes": 0,
+    "duration_seconds_reported": 0.307,
+    "duplicate_statistics_source_index": 185,
+    "aggregation": "C3 and C4 identical statistics are not summed",
+    "payload_contents_examined": false
+  },
+  "pre_loss_observations": {
+    "link_useable_index": 4,
+    "handshake_complete_index": 57,
+    "no_listener_count": 11,
+    "no_listener_indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "private_service_names": "unavailable"
+  },
+  "updater_xpc": {
+    "process": "MobileDeviceUpdater",
+    "pid": 645,
+    "same_object_label": "updater-xpc-1",
+    "activation_source_index": 3,
+    "interrupted_source_index": 177,
+    "cancel_source_index": 179,
+    "cancel_after_port_loss_ms": 5.185,
+    "remote_peer_correlation": "device context and timing support relation; no shared request-level ID"
+  },
+  "local_crash_observation": {
+    "remoted_pid": 146,
+    "remoted_events": 195,
+    "ReportCrash_events": 0,
+    "scope": "3-second retained-log query only"
+  },
+  "conclusion": {
+    "supported": "USB 장치 소실 뒤 NCM 인터페이스 종료, remoted의 link-terminated 처리 및 XPC 정리가 이어진다는 근거가 강화됨",
+    "not_justified": "두 USB 완료 오류나 MobileDeviceUpdater XPC 취소가 최초 단절을 일으켰다는 판단",
+    "remaining_unknown": [
+      "케이블 또는 포트 접촉",
+      "대상 전원 또는 재시작",
+      "호스트 컨트롤러 또는 드라이버의 미기록 리셋",
+      "기록되지 않은 앱의 장치 제어 요청"
+    ]
+  },
+  "sdk_evidence": [
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 100,
+      "text": "#define kIOReturnNoDevice        iokit_common_err(0x2c0) // no such device"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 124,
+      "text": "#define kIOReturnTimeout         iokit_common_err(0x2d6) // I/O Timeout"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 139,
+      "text": "#define kIOReturnNoPower         iokit_common_err(0x2e3) // no power to device"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 147,
+      "text": "#define kIOReturnAborted         iokit_common_err(0x2eb) // operation aborted"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 149,
+      "text": "#define kIOReturnNotResponding   iokit_common_err(0x2ed) // device not responding"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USBSpec.h",
+      "line": 500,
+      "text": "    kUSBbEndpointAddressMask   = 0x0f,"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USBSpec.h",
+      "line": 501,
+      "text": "    kUSBbEndpointDirectionBit  = kIOUSBEndpointDescriptorDirectionPhase,"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USBSpec.h",
+      "line": 502,
+      "text": "    kUSBbEndpointDirectionMask = kIOUSBEndpointDescriptorDirection,"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USBSpec.h",
+      "line": 503,
+      "text": "    kUSBEndpointDirectionOut   = kIOUSBEndpointDescriptorDirectionOut,"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USBSpec.h",
+      "line": 504,
+      "text": "    kUSBEndpointDirectionIn    = kIOUSBEndpointDescriptorDirectionIn,"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/AppleUSBDefinitions.h",
+      "line": 319,
+      "text": "    kIOUSBEndpointDescriptorDirection               = IOUSBBit(7),"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/AppleUSBDefinitions.h",
+      "line": 320,
+      "text": "    kIOUSBEndpointDescriptorDirectionPhase          = IOUSBBitRangePhase(7, 7),"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/AppleUSBDefinitions.h",
+      "line": 322,
+      "text": "    kIOUSBEndpointDescriptorDirectionIn             = IOUSBBit(7),"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkm9</title><style>{{style.css}}</style>
+</head><body>
+<aside>
+  <div class="brand">{{mark.svg}}<span>checkm<b>9</b></span></div>
+  <nav aria-label="도구">
+    <button data-go="home" class="active"><i data-icon="grid"></i>진단 개요</button>
+    <button data-go="usb"><i data-icon="usb"></i>USB 장치</button>
+    <button data-go="logs"><i data-icon="list"></i>복구 로그</button>
+    <button data-go="files"><i data-icon="shield"></i>파일 검증</button>
+    <button data-go="reports"><i data-icon="doc"></i>보고서</button>
+  </nav>
+  <div class="host"><div><i data-icon="mac"></i>이 Mac</div><small id="host"></small></div>
+  <div class="foot"><i data-icon="lock"></i>읽기 전용<span id="version"></span></div>
+</aside>
+<main>
+  <header><h1 id="title">진단 개요</h1>
+    <div id="progress" role="status" hidden><span class="spin"></span><span id="busy"></span></div>
+    <button id="stop" hidden>중단</button>
+    <button id="save" data-do="export" disabled><i data-icon="save"></i>보고서 저장</button>
+  </header>
+  <div id="message" role="alert" hidden><span id="notice"></span><button id="dismiss" aria-label="닫기">×</button></div>
+  <div id="home" class="page">
+    <div class="hero">
+      <svg class="drawing" viewBox="0 0 390 210" fill="none" aria-hidden="true">
+        <defs>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".85" fill="#89e3ce" opacity=".4"/></pattern>
+          <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#184554"/><stop offset="1" stop-color="#112838"/></linearGradient>
+        </defs>
+        <path fill="url(#dots)" d="M18 0H390V210H18z"/>
+        <g stroke="#87ded0" stroke-width="1.5" stroke-linejoin="round">
+          <path d="M123 109L63 134Q50 139 63 146L111 171Q123 177 108 185L53 209" stroke="#55d7bc" stroke-width="3"/>
+          <path fill="#193f4d" d="M67 125l134-54 111 52v7q0 4-5 6l-124 54q-7 3-14 0L71 139q-5-3-4-7z"/>
+          <path fill="#1c4855" d="M67 125l134-54 111 52-135 60z"/>
+          <path fill="#163747" d="M135 130l49 25 32-14-50-24z"/>
+          <path fill="#102c3d" d="M177 183l17-111q1-6 7-9L330 14q6-2 5 6l-17 107q-1 5-7 8l-128 55q-8 3-6-7z"/>
+          <path fill="url(#screen)" d="M176 182L193 73q1-7 8-10l127-50q7-2 6 6l-18 108z"/>
+          <path d="M83 133l14 7m9 5 8 4M151 174l5 2" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+        <path d="M213 111l19-8 16-38 6 60 17-38 21-9" stroke="#62ebca" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="293" cy="78" r="5" fill="#fff"/>
+        <g fill="#68f5cb"><circle cx="51" cy="208" r="4"/><circle cx="136" cy="38" r="3"/><circle cx="344" cy="161" r="3"/></g>
+      </svg>
+      <div class="label"><span class="light"></span>USB 현황</div>
+      <h2 id="headline">장치 확인 중…</h2><div id="summary">이 Mac에 연결된 USB 장치를 확인합니다.</div>
+      <div class="actions"><button class="start" data-do="full"><i data-icon="pulse"></i>전체 진단 시작</button><select class="period" aria-label="전체 진단 로그 범위"></select></div>
+    </div>
+    <div class="cols">
+      <section><div class="sectionhead"><h3>연결 장치</h3><button class="link" data-go="usb">전체 보기 <i data-icon="right"></i></button></div>
+        <div id="devicesMini"></div>
+      </section>
+      <section><div class="sectionhead"><h3>복구 로그</h3><button class="link" data-go="logs">전체 보기 <i data-icon="right"></i></button></div>
+        <div id="recent"></div>
+      </section>
+    </div>
+    <p class="help">전체 진단은 현재 USB 장치와 선택한 기간의 macOS 복구 로그를 수집합니다.</p>
+  </div>
+  <div id="usb" class="page" hidden>
+    <div class="bar"><span id="scanTime"></span><button class="primary" data-do="usb"><i data-icon="refresh"></i>다시 스캔</button></div>
+    <section><div class="sectionhead"><h3 id="deviceCount">장치 목록</h3>
+      <select id="deviceFilter" aria-label="USB 연결 구분"><option value="all">모든 연결</option><option value="external_or_unknown">외부 또는 미확인</option><option value="host_internal">Mac 내부</option></select>
+    </div><div id="devices"></div></section>
+    <div class="details" id="usbSources"></div>
+    <p class="help">DFU 표시는 기기 모델이나 복구 성공을 확정하지 않습니다.</p>
+  </div>
+  <div id="logs" class="page" hidden>
+    <div class="bar wrap"><div class="actions"><select class="period" aria-label="로그 범위"></select><button class="primary" data-do="logs"><i data-icon="refresh"></i>로그 수집</button></div>
+      <div class="actions"><button data-do="import">파일 가져오기</button><button data-do="archive">아카이브 열기</button><button data-do="sample">예시 로그</button></div>
+    </div>
+    <div id="logInfo"></div>
+    <section><div class="sectionhead filters"><input id="query" type="search" aria-label="기록 검색" placeholder="메시지, 프로세스, 오류 코드 검색"><select id="severity" aria-label="기록 유형"><option value="all">전체 유형</option><option value="error">오류</option><option value="warning">주의</option><option value="info">정보</option></select></div>
+      <div id="timeline"></div>
+    </section>
+    <div class="details" id="logSources"></div>
+    <p class="help">시간 범위는 통합 로그와 .logarchive에 적용됩니다. UTF-8 텍스트, JSON, NDJSON 파일은 각 8 MiB까지 가져올 수 있습니다.</p>
+  </div>
+  <div id="files" class="page" hidden>
+    <p class="intro">파일의 SHA-256을 계산합니다. 비교할 해시나 Ed25519 서명이 있으면 함께 확인하세요.</p>
+    <section class="form">
+      <div id="picker"></div>
+      <label for="expected">비교할 SHA-256 <small>선택</small></label>
+      <input id="expected" type="text" spellcheck="false" autocomplete="off" placeholder="신뢰할 수 있는 출처에서 받은 64자리 해시">
+      <div class="bar"><small>서명 검증은 64 MiB 이하 파일에 지원됩니다.</small><button class="primary" data-do="check" id="runCheck" disabled><i data-icon="shield"></i>파일 검사</button></div>
+    </section>
+    <section id="result" hidden></section>
+    <p class="help">공개키는 검사할 파일과 별도의 신뢰할 수 있는 경로에서 받아야 합니다.</p>
+  </div>
+  <div id="reports" class="page" hidden>
+    <p class="intro">현재 결과를 새 폴더에 HTML, JSON, Markdown 파일로 저장합니다.</p>
+    <section><div class="sectionhead"><h3>저장할 내용</h3></div><div id="included"></div></section>
+    <p class="help">계정, 일련번호 등은 자동으로 가립니다. 파일 검사 결과에는 해시가 포함되며 원본 파일이나 공개키를 복사하지 않습니다. 공유하기 전에 로그 내용을 확인하세요.</p>
+    <section id="lastExport" hidden><div class="sectionhead"><div><h3>최근 저장 위치</h3><small id="savedName"></small></div><button data-do="reveal"><i data-icon="folder"></i>Finder에서 보기</button></div></section>
+  </div>
+</main><script>{{app.js}}</script>
+</body></html>

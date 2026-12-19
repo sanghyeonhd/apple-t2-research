@@ -1,0 +1,9 @@
+{
+  "present": true,
+  "serial": "CPID:8012 CPRV:10 CPFM:03 SCEP:01 BDID:3A ECID:0001293234028026 IBFL:3C SRTG:[iBoot-3401.0.0.1.16]",
+  "cpid": 32786,
+  "is_t2": true,
+  "pwned": false,
+  "srtg": "[iBoot-3401.0.0.1.16]",
+  "ecid": "0001293234028026"
+}

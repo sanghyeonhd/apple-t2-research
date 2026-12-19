@@ -1,0 +1,357 @@
+{
+  "source": "/Users/[user]/Library/Logs/iBridge Updater Logs/iBridgeUpdater.log",
+  "source_sha256": "1e8b23ce129f1a7225854232fe6eebc71c93682303936adfc457f4bb1696d58c",
+  "line_count": 2965,
+  "requests": [
+    {
+      "id": "USB01",
+      "line": 2018,
+      "time": "00:23:01.0064",
+      "code": -536854449,
+      "hex_code": "0xe000404f",
+      "symbol": "kIOUSBPipeStalled",
+      "operation": "environment_value_read",
+      "field": "anid",
+      "context_lines": [
+        2021,
+        2022
+      ],
+      "explicit_nonfatal": false,
+      "error_message": "[00:23:01.0064] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {",
+      "timeout_options_ms": {
+        "noDataTO": 60000,
+        "completionTO": 60000
+      }
+    },
+    {
+      "id": "USB02",
+      "line": 2108,
+      "time": "00:23:01.0223",
+      "code": -536854449,
+      "hex_code": "0xe000404f",
+      "symbol": "kIOUSBPipeStalled",
+      "operation": "environment_value_read",
+      "field": "ota-uuid",
+      "context_lines": [
+        2111,
+        2112
+      ],
+      "explicit_nonfatal": false,
+      "error_message": "[00:23:01.0223] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {",
+      "timeout_options_ms": {
+        "noDataTO": 60000,
+        "completionTO": 60000
+      }
+    },
+    {
+      "id": "USB03",
+      "line": 2113,
+      "time": "00:23:01.0225",
+      "code": -536870195,
+      "hex_code": "0xe00002cd",
+      "symbol": "kIOReturnNotOpen",
+      "operation": "interface_alternate_setting",
+      "field": "interface alternate setting",
+      "context_lines": [
+        2116,
+        2117,
+        2118
+      ],
+      "explicit_nonfatal": true,
+      "error_message": "[00:23:01.0225] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536870195): {",
+      "timeout_options_ms": {
+        "noDataTO": 5000,
+        "completionTO": 0
+      }
+    },
+    {
+      "id": "USB04",
+      "line": 2128,
+      "time": "00:23:01.0321",
+      "code": -536854449,
+      "hex_code": "0xe000404f",
+      "symbol": "kIOUSBPipeStalled",
+      "operation": "environment_value_read",
+      "field": "radio-error",
+      "context_lines": [
+        2131,
+        2132
+      ],
+      "explicit_nonfatal": false,
+      "error_message": "[00:23:01.0321] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {",
+      "timeout_options_ms": {
+        "noDataTO": 60000,
+        "completionTO": 60000
+      }
+    },
+    {
+      "id": "USB05",
+      "line": 2146,
+      "time": "00:23:01.0430",
+      "code": -536854449,
+      "hex_code": "0xe000404f",
+      "symbol": "kIOUSBPipeStalled",
+      "operation": "environment_value_read",
+      "field": "boot-stage",
+      "context_lines": [
+        2149,
+        2152,
+        2153
+      ],
+      "explicit_nonfatal": false,
+      "error_message": "[00:23:01.0430] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {",
+      "timeout_options_ms": {
+        "noDataTO": 60000,
+        "completionTO": 60000
+      }
+    },
+    {
+      "id": "USB06",
+      "line": 2171,
+      "time": "00:23:04.4879",
+      "code": -536854449,
+      "hex_code": "0xe000404f",
+      "symbol": "kIOUSBPipeStalled",
+      "operation": "environment_value_read",
+      "field": "ramdisk-delay",
+      "context_lines": [
+        2174,
+        2175
+      ],
+      "explicit_nonfatal": false,
+      "error_message": "[00:23:04.4879] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {",
+      "timeout_options_ms": {
+        "noDataTO": 60000,
+        "completionTO": 60000
+      }
+    }
+  ],
+  "excerpts": [
+    {
+      "line": 2003,
+      "message": "[00:22:57.4527] Finished DFU Restore Phase: Successful"
+    },
+    {
+      "line": 2004,
+      "message": "[00:22:57.4530] Changing state from 'Restoring' to 'Transitioning'"
+    },
+    {
+      "line": 2007,
+      "message": "[00:22:57.4533] DFU mode device disconnected"
+    },
+    {
+      "line": 2008,
+      "message": "[00:22:57.4533] Device disconnected during transition"
+    },
+    {
+      "line": 2009,
+      "message": "[00:23:00.9714] Recovery mode device connected"
+    },
+    {
+      "line": 2013,
+      "message": "[00:23:00.9714] Changing state from 'Transitioning' to 'Restoring'"
+    },
+    {
+      "line": 2018,
+      "message": "[00:23:01.0064] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {"
+    },
+    {
+      "line": 2021,
+      "message": "[00:23:01.0065] environment value query for 'anid' failed: 2008"
+    },
+    {
+      "line": 2022,
+      "message": "[00:23:01.0065] No anid set, will not set anid in IM4R"
+    },
+    {
+      "line": 2108,
+      "message": "[00:23:01.0223] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {"
+    },
+    {
+      "line": 2111,
+      "message": "[00:23:01.0223] environment value query for 'ota-uuid' failed: 2008"
+    },
+    {
+      "line": 2112,
+      "message": "[00:23:01.0223] Failed to copy env variable, error:21"
+    },
+    {
+      "line": 2113,
+      "message": "[00:23:01.0225] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536870195): {"
+    },
+    {
+      "line": 2116,
+      "message": "[00:23:01.0225] error setting interface's alternate setting: 2001 (expected, not fatal)."
+    },
+    {
+      "line": 2117,
+      "message": "[00:23:01.0248] iBoot build-version = iBoot-13822.120.5"
+    },
+    {
+      "line": 2118,
+      "message": "[00:23:01.0254] iBoot build-style = RELEASE"
+    },
+    {
+      "line": 2121,
+      "message": "[00:23:01.0264] found device map entry for 0x00008012 0x0000003a 0x00000001. boardConfig=j152fap platform=t8012"
+    },
+    {
+      "line": 2128,
+      "message": "[00:23:01.0321] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {"
+    },
+    {
+      "line": 2131,
+      "message": "[00:23:01.0323] environment value query for 'radio-error' failed: 2008"
+    },
+    {
+      "line": 2132,
+      "message": "[00:23:01.0323] radio-error not set"
+    },
+    {
+      "line": 2146,
+      "message": "[00:23:01.0430] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {"
+    },
+    {
+      "line": 2149,
+      "message": "[00:23:01.0431] environment value query for 'boot-stage' failed: 2008"
+    },
+    {
+      "line": 2152,
+      "message": "[00:23:01.0494] Failed to get URL for key: RestoreLogo"
+    },
+    {
+      "line": 2153,
+      "message": "[00:23:01.0494] Failed to locate boot graphic"
+    },
+    {
+      "line": 2166,
+      "message": "[00:23:01.0689] <Recovery Mode Device 0x7ff59ce9d670>: operation 5 progress -1"
+    },
+    {
+      "line": 2171,
+      "message": "[00:23:04.4879] _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {"
+    },
+    {
+      "line": 2174,
+      "message": "[00:23:04.4879] environment value query for 'ramdisk-delay' failed: 2008"
+    },
+    {
+      "line": 2175,
+      "message": "[00:23:06.1476] <Recovery Mode Device 0x7ff59ce9d670>: operation 6 progress -1"
+    },
+    {
+      "line": 2178,
+      "message": "[00:23:07.1588] <Recovery Mode Device 0x7ff59ce9d670>: operation 6 progress -1"
+    },
+    {
+      "line": 2185,
+      "message": "[00:23:07.7186] <Recovery Mode Device 0x7ff59ce9d670>: Recovery mode succeeded"
+    },
+    {
+      "line": 2186,
+      "message": "[00:23:07.7186] Finished Recovery Restore Phase: Successful"
+    },
+    {
+      "line": 2187,
+      "message": "[00:23:07.7188] Changing state from 'Restoring' to 'Transitioning'"
+    },
+    {
+      "line": 2190,
+      "message": "[00:23:08.0905] Recovery mode device disconnected"
+    },
+    {
+      "line": 2191,
+      "message": "[00:23:08.0905] Device disconnected during transition"
+    },
+    {
+      "line": 2192,
+      "message": "[00:23:10.1791] RestoreOS mode device connected"
+    },
+    {
+      "line": 2194,
+      "message": "[00:23:10.1791] Transitioning device returned, continuing restore."
+    },
+    {
+      "line": 2300,
+      "message": "[00:23:12.2220] device did not return saved USB log"
+    },
+    {
+      "line": 2301,
+      "message": "[00:23:12.2221] device did not return saved panic log"
+    },
+    {
+      "line": 2937,
+      "message": "[00:24:45.5611] device returned success"
+    },
+    {
+      "line": 2955,
+      "message": "[00:24:45.5680] Finished RestoreOS Restore Phase: Successful"
+    },
+    {
+      "line": 2958,
+      "message": "[00:24:45.5682] Restore was successful"
+    },
+    {
+      "line": 2959,
+      "message": "[00:24:45.5698] Restore completed, status: 0"
+    },
+    {
+      "line": 2960,
+      "message": "[00:24:45.5698] Elapsed time (in seconds): 112"
+    }
+  ],
+  "sdk_evidence": [
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USB.h",
+      "line": 390,
+      "message": "#define kIOUSBPipeStalled                                   iokit_usb_err(0x4f)     // 0xe000404f  Pipe has stalled, error needs to be cleared"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USB.h",
+      "line": 408,
+      "message": "#define kIOUSBTransactionTimeout                            iokit_usb_err(0x51)     // 0xe0004051  Transaction timed out"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USB.h",
+      "line": 411,
+      "message": "#define kIOUSBTransactionTimeout                            kIOReturnTimeout"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USB.h",
+      "line": 424,
+      "message": "   4                       kIOUSBPipeStalled           Endpoint returned a STALL PID"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/usb/USB.h",
+      "line": 439,
+      "message": "#define kIOUSBCRCErr            iokit_usb_err(0x01)             // 0xe0004001 Pipe stall, bad CRC"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 100,
+      "message": "#define kIOReturnNoDevice        iokit_common_err(0x2c0) // no such device"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 115,
+      "message": "#define kIOReturnNotOpen         iokit_common_err(0x2cd) // device not open"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 124,
+      "message": "#define kIOReturnTimeout         iokit_common_err(0x2d6) // I/O Timeout"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 139,
+      "message": "#define kIOReturnNoPower         iokit_common_err(0x2e3) // no power to device"
+    },
+    {
+      "path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Versions/A/Headers/IOReturn.h",
+      "line": 149,
+      "message": "#define kIOReturnNotResponding   iokit_common_err(0x2ed) // device not responding"
+    }
+  ],
+  "excerpt_transform": "getenv command text paraphrased as environment value query; USB packet parameters excluded; identifiers redacted",
+  "source_unchanged": true
+}

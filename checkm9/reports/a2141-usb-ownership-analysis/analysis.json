@@ -1,0 +1,258 @@
+{
+  "scope": "USB 독점 접근 충돌 9건과 복원·연결 영향; 조회 확장으로 발견한 앞선 3건은 별도 구분",
+  "original_conflict_count": 9,
+  "new_earlier_conflict_count": 3,
+  "expanded_total": 12,
+  "original_conflicts": [
+    {
+      "id": "C01",
+      "timestamp": "2026-12-19 00:22:00.647033+0900",
+      "new_kernel_index": 171,
+      "previous_kernel_index": 42,
+      "requester": "ChatGPT",
+      "observed_exclusive_owner": "Google Chrome",
+      "owner_pid": 15648,
+      "device_display_name": "Apple Mobile Device (DFU Mode)",
+      "mode": "DFU",
+      "usb_location": "14300000",
+      "message": "ChatGPT@(null): AppleUSBHostUserClient::openGated: failed to open Apple Mobile Device (DFU Mode)@14300000: provider is already opened for exclusive access by pid 15648, Google Chrome",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "C02",
+      "timestamp": "2026-12-19 00:23:00.980437+0900",
+      "new_kernel_index": 199,
+      "previous_kernel_index": 70,
+      "requester": "ChatGPT",
+      "observed_exclusive_owner": "Google Chrome",
+      "owner_pid": 15648,
+      "device_display_name": "Apple Mobile Device (Recovery Mode)",
+      "mode": "Recovery",
+      "usb_location": "14300000",
+      "message": "ChatGPT@(null): AppleUSBHostUserClient::openGated: failed to open Apple Mobile Device (Recovery Mode)@14300000: provider is already opened for exclusive access by pid 15648, Google Chrome",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "C03",
+      "timestamp": "2026-12-19 00:23:00.980800+0900",
+      "new_kernel_index": 200,
+      "previous_kernel_index": 71,
+      "requester": "ChatGPT",
+      "observed_exclusive_owner": "Google Chrome",
+      "owner_pid": 15648,
+      "device_display_name": "Apple Mobile Device (Recovery Mode)",
+      "mode": "Recovery",
+      "usb_location": "14300000",
+      "message": "ChatGPT@(null): AppleUSBHostUserClient::openGated: failed to open Apple Mobile Device (Recovery Mode)@14300000: provider is already opened for exclusive access by pid 15648, Google Chrome",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "C04",
+      "timestamp": "2026-12-19 00:23:09.661101+0900",
+      "new_kernel_index": 217,
+      "previous_kernel_index": 88,
+      "requester": "ChatGPT",
+      "observed_exclusive_owner": "Google Chrome",
+      "owner_pid": 15648,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "ChatGPT@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 15648, Google Chrome",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "C05",
+      "timestamp": "2026-12-19 00:23:09.661539+0900",
+      "new_kernel_index": 218,
+      "previous_kernel_index": 89,
+      "requester": "Google Chrome",
+      "observed_exclusive_owner": "ChatGPT",
+      "owner_pid": 1839,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "Google Chrome@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 1839, ChatGPT",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "C06",
+      "timestamp": "2026-12-19 00:23:09.661674+0900",
+      "new_kernel_index": 219,
+      "previous_kernel_index": 90,
+      "requester": "usbmuxd",
+      "observed_exclusive_owner": "ChatGPT",
+      "owner_pid": 1839,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "usbmuxd@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 1839, ChatGPT",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "C07",
+      "timestamp": "2026-12-19 00:24:53.949897+0900",
+      "new_kernel_index": 286,
+      "previous_kernel_index": 157,
+      "requester": "Google Chrome",
+      "observed_exclusive_owner": "ChatGPT",
+      "owner_pid": 1839,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "Google Chrome@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 1839, ChatGPT",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "C08",
+      "timestamp": "2026-12-19 00:24:54.018468+0900",
+      "new_kernel_index": 289,
+      "previous_kernel_index": 160,
+      "requester": "Google Chrome",
+      "observed_exclusive_owner": "usbmuxd",
+      "owner_pid": 172,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "Google Chrome@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 172, usbmuxd",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "C09",
+      "timestamp": "2026-12-19 00:24:54.018515+0900",
+      "new_kernel_index": 290,
+      "previous_kernel_index": 161,
+      "requester": "ChatGPT",
+      "observed_exclusive_owner": "usbmuxd",
+      "owner_pid": 172,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "ChatGPT@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 172, usbmuxd",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    }
+  ],
+  "additional_earlier_conflicts": [
+    {
+      "id": "X01",
+      "timestamp": "2026-12-19 00:14:42.141773+0900",
+      "new_kernel_index": 32,
+      "previous_kernel_index": null,
+      "requester": "Google Chrome",
+      "observed_exclusive_owner": "ChatGPT",
+      "owner_pid": 1839,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "Google Chrome@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 1839, ChatGPT",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "X02",
+      "timestamp": "2026-12-19 00:14:42.143488+0900",
+      "new_kernel_index": 33,
+      "previous_kernel_index": null,
+      "requester": "ChatGPT",
+      "observed_exclusive_owner": "Google Chrome",
+      "owner_pid": 15648,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "ChatGPT@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 15648, Google Chrome",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    },
+    {
+      "id": "X03",
+      "timestamp": "2026-12-19 00:14:42.146889+0900",
+      "new_kernel_index": 34,
+      "previous_kernel_index": null,
+      "requester": "usbmuxd",
+      "observed_exclusive_owner": "Google Chrome",
+      "owner_pid": 15648,
+      "device_display_name": "Apple T2 Controller",
+      "mode": "T2",
+      "usb_location": "14300000",
+      "message": "usbmuxd@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 15648, Google Chrome",
+      "ownership_start": "not logged",
+      "ownership_end": "not logged"
+    }
+  ],
+  "counts": {
+    "original9_owner": {
+      "Google Chrome": 4,
+      "ChatGPT": 3,
+      "usbmuxd": 2
+    },
+    "original9_requester": {
+      "ChatGPT": 5,
+      "Google Chrome": 3,
+      "usbmuxd": 1
+    },
+    "expanded12_owner": {
+      "Google Chrome": 6,
+      "ChatGPT": 4,
+      "usbmuxd": 2
+    }
+  },
+  "intervals_between_observations_ms": {
+    "chrome_to_chatgpt_owner_observation_gap_ms": 0.438,
+    "blocked_usbmuxd_to_configuration_ms": 224.583,
+    "blocked_usbmuxd_to_device_connected_ms": 509.286,
+    "blocked_usbmuxd_to_restoreos_ms": 517.387,
+    "post_restore_chatgpt_to_usbmuxd_owner_observation_gap_ms": 68.571,
+    "early_usbmuxd_denial_to_link_loss_ms": 283.56
+  },
+  "interval_note": "로그 시각의 차이이며 연속 점유 시간·충돌만으로 발생한 지연 시간·재시도 횟수로 해석하지 않음",
+  "successful_service_activity": [
+    {
+      "kernel_index": 220,
+      "process": "usbmuxd",
+      "timestamp": "2026-12-19 00:23:09.886296+0900",
+      "operation": "selected configuration 1"
+    },
+    {
+      "kernel_index": 287,
+      "process": "usbmuxd",
+      "timestamp": "2026-12-19 00:24:54.013443+0900",
+      "operation": "selected configuration 0"
+    },
+    {
+      "kernel_index": 291,
+      "process": "usbmuxd",
+      "timestamp": "2026-12-19 00:24:54.018570+0900",
+      "operation": "selected configuration 1"
+    }
+  ],
+  "ownership_log_limit": "성공 open/close 전체 기록 없음. 표의 시각은 해당 순간 점유가 확인된 시각이며 점유 시작·끝이나 연속 점유 구간이 아님",
+  "direct_service_impact": [
+    {
+      "time": "2026-12-19 00:14:42.147152+0900",
+      "owner": "Google Chrome",
+      "effect": "usbmuxd USBDeviceOpen 실패",
+      "same_device_identity": "DFU 이전 T2; 이후 A2141과 고유 식별자 대조 불가"
+    },
+    {
+      "time": "2026-12-19 00:23:09.661713+0900",
+      "owner": "ChatGPT",
+      "effect": "usbmuxd USBDeviceOpen 실패와 자동 재시도 기록",
+      "subsequent_connection": "2026-12-19 00:23:10.170999+0900"
+    }
+  ],
+  "final_restore_status": 0,
+  "causal_findings": {
+    "open_failures": "로그에 명시된 점유 때문에 해당 open 호출들이 실패한 것은 확인",
+    "six_request_errors": "동일한 호출로 묶을 상관 ID가 없고 오류 종류가 다름. 직접 인과관계 미확인",
+    "dfu_link_loss": "소프트웨어 점유가 링크 소실을 유발했다는 기록 미확인",
+    "restore_outcome": "usbmuxd 재시도 뒤 RestoreOS 연결 및 최종 status 0; 복원 중단 증거 없음"
+  }
+}

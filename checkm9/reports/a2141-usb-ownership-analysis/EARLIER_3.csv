@@ -1,0 +1,4 @@
+﻿id,timestamp,requester,observed_exclusive_owner,owner_pid,mode,usb_location,new_kernel_index,previous_kernel_index,ownership_start,ownership_end,message
+X01,2026-12-19 00:14:42.141773+0900,Google Chrome,ChatGPT,1839,T2,14300000,32,,not logged,not logged,"Google Chrome@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 1839, ChatGPT"
+X02,2026-12-19 00:14:42.143488+0900,ChatGPT,Google Chrome,15648,T2,14300000,33,,not logged,not logged,"ChatGPT@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 15648, Google Chrome"
+X03,2026-12-19 00:14:42.146889+0900,usbmuxd,Google Chrome,15648,T2,14300000,34,,not logged,not logged,"usbmuxd@(null): AppleUSBHostUserClient::openGated: failed to open Apple T2 Controller@14300000: provider is already opened for exclusive access by pid 15648, Google Chrome"

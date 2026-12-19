@@ -1,0 +1,6 @@
+running checkm8 (T8012) ...
+*** checkm8 exploit by axi0mX ***
+Found: CPID:8012 CPRV:10 CPFM:03 SCEP:01 BDID:3A ECID:0001293234028026 IBFL:3C SRTG:[iBoot-3401.0.0.1.16]
+libusb_cancel_transfer rc=-4 status=0 actual_length=0 length=2056
+T2 bypass attempt 1/1 failed: async ctrl transfer cancel returned -4
+checkm9 t2: T2 bypass failed after 1 attempt(s): async ctrl transfer cancel returned -4

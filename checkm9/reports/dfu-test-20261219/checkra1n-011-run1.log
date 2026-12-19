@@ -1,0 +1,23 @@
+#
+# Checkra1n beta 0.11.0
+#
+# Proudly written in nano
+# (c) 2019-2020 Kim Jong Cracks
+#
+#========  Made by  =======
+# argp, axi0mx, danyl931, jaywalker, kirb, littlelailo, nitoTV
+# never_released, nullpixel, pimskeks, qwertyoruiop, sbingner, siguza
+#======== Thanks to =======
+# haifisch, jndok, jonseals, xerub, lilstevie, psychotea, sferrini
+# Cellebrite (ih8sn0w, cjori, ronyrus et al.)
+#==========================
+
+[0m -[0m[0m [[0m[90m12/19/26 12:52:52[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Waiting for DFU devices[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 12:52:52[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device found[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 12:52:52[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Exploiting[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 12:52:52[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Attempting to perform checkm8 on 8012 10...[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 12:52:52[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Checking if device is ready[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 12:52:52[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m == Checkm8 Preparation stage ==[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/19/26 12:52:52[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Stalled input endpoint[0m[60m[1m
+[0m
+RC -11

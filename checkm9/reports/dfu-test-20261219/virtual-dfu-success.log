@@ -1,0 +1,15 @@
+start state: {"kind": "DFU"}
+
+== state before palera1n: DFU
+-> palera1n ...
+state after palera1n: DFU
+
+== state before achilles: DFU
+-> achilles ...
+state after achilles: DFU
+
+== state before svc64_original: DFU
+-> svc64_original ...
+state after svc64_original: PWND
+*** POST_PWN: heap-fix + sigcheck -> SUCCESS ***
+VIRTUAL DFU: SUCCESS calls= ['palera1n', 'achilles', 'svc64_original', 'post_pwn']

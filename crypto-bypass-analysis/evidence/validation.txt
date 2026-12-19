@@ -1,0 +1,3 @@
+gaster_checkm8 path states=9: 0xe16d4625 -> 0x48e15049 -> 0xef9873d3 -> 0xa044db24 -> 0x40fef1 -> 0x673d21b -> 0x86e697a -> 0x4fdc69b -> 0xbbd259aa
+terminal state 0xbbd259aa returns=True
+calls at 0x4fdc69b: ['_init_usb_handle', '_wait_usb_handle']

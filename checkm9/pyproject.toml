@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "checkm9"
+version = "0.1.0"
+description = "Read-only macOS USB and Apple recovery log diagnostics"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+signatures = ["cryptography>=46.0.5", "PyNaCl>=1.6.2"]
+bypass = ["pyusb>=1.2"]
+desktop = ["pyobjc-framework-WebKit>=13.1,<14; sys_platform == 'darwin'", "pyinstaller>=6.13,<7"]
+
+[project.scripts]
+checkm9 = "checkm9.cli:main"
+
+[tool.setuptools]
+packages = ["checkm9", "checkm9.t2"]
+
+[tool.setuptools.package-data]
+"checkm9.t2" = ["assets/bin/*.bin", "README.md"]
