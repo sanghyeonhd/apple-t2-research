@@ -1,5 +1,10 @@
 # checkm9 0.1.0 검증 기록
 
+> 이 문서는 0.1.0 초기 진단·서명 모듈 검증 시점(T2 checkm8 작업 이전)의 기록입니다.
+> T2 통합 후 테스트는 80개로 늘었고, 현재 진행 상태는 루트 `README.md` 와
+> `reports/dfu-test-20261219/` 가 기준입니다.
+
+
 ## macOS 진단 앱
 
 [진단 앱의 검증 결과](macos/README.md#검증-결과)에 해당하는 테스트 49개가 모두 통과했다. 기본 Python으로 별도 지정한 진단 테스트 27개도 통과했다. 패키지에 포함된 프로젝트 모듈은 devices, logs, runner, privacy, report, integrity, signatures와 패키지 초기화 코드다.
