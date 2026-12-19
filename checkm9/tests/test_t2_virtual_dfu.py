@@ -49,6 +49,13 @@ class VirtualDFU(unittest.TestCase):
             rc = orch.main()
         return rc, calls
 
+    def test_wait_after_success_hint_bridges_absent_to_pongo(self):
+        seq = iter([{'kind': 'ABSENT'}, {'kind': 'DFU'}, {'kind': 'PONGO'}])
+        with patch.object(orch, 'usb_state', lambda: next(seq)), \
+             patch.object(orch.time, 'sleep'):
+            st = orch.wait_after_success_hint(5.0)
+        self.assertEqual(st['kind'], 'PONGO')
+
     def test_success_on_third_method_reaches_post_pwn(self):
         rc, calls = self.run_orch('DFU', {'palera1n': 'DFU',
                                            'achilles': 'DFU',

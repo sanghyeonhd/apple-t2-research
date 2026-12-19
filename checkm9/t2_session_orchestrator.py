@@ -85,7 +85,7 @@ def wait_after_success_hint(timeout=20.0):
     """
     deadline = time.time() + timeout
     st = usb_state()
-    while st['kind'] == 'DFU' and time.time() < deadline:
+    while st['kind'] not in ('PWND', 'PONGO') and time.time() < deadline:
         time.sleep(1.0)
         st = usb_state()
     return st
@@ -248,8 +248,9 @@ def main():
             print('state after %s: %s' % (name, st['kind']))
             _txt = LAST_OUTPUT.get(name, '')
             _success_hint = ('Checkmate' in _txt or 'Exploit succeeded' in _txt)
-            if st['kind'] == 'DFU' and _success_hint:
+            if _success_hint and st['kind'] not in ('PWND', 'PONGO'):
                 # decompiled app: _gaster_checkm8 waits for 05ac:4141 (PongoOS).
+                # palera1n showed ABSENT for ~4 s before PongoOS enumerated.
                 st = wait_after_success_hint(20.0)
                 print('state after wait_after_success_hint: %s' % st['kind'])
             if st['kind'] == 'DFU' and _success_hint:
