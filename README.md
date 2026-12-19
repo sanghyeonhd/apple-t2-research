@@ -30,7 +30,6 @@ gaster-good/                      7ffffff236 (regression 이전) gaster 빌드
 achilles-build/                   Achilles 소스/빌드 + retry_until_pwned.py
 macvdmtool-src/                   USB-PD VDM 원격 DFU 시도 (Intel host 에서는 unlock 실패)
 crypto-bypass-analysis/           Checkm8.info 앱 Hikari 난독화 분석
-docs/                             T8012/checkm8 분석 노트 (초기 조사 기록; docs/README.md 참고)
 reference/                        실제로 사용한 최소 upstream 소스 발췌
                                   (t8012-DTS ipwndfu8012, 0x7ff gaster, svc64/hack-different checkm8, HoolockLinux 문서)
 bin/                              palera1n-macos-x86_64, HoolockLinux Pongo.bin
