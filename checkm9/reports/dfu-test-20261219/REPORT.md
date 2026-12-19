@@ -472,3 +472,21 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
   → bridgeOS 는 rootful(-f)만, 그리고 default PongoOS 를 사용해야 했다.
 - SSH 확보 후 확인: /private/var/mobile/Library/mad/activation_records (비어 있음),
   mobileactivationd = not running, /usr/libexec/mobileactivationd (773536B) 존재.
+
+## 실행 32 — HA CTIVATION 성공: mobileactivationd `should_hactivate` 패치 (21:14)
+
+- SSH root (alpine), bridgeOS 11.0, iBridge2,14.
+- /usr/libexec/mobileactivationd (arm64, 773536B) → host 으로 복사 (/tmp/mobileactivationd_110).
+- symbol `-[DeviceType should_hactivate]` @0x10000f688:
+      ldrb w0, [x0, #0x14]   (00 50 40 39)  ;  ret
+  → patch `mov w0, #1` (20 00 80 52) at file offset 0xf688.
+- `mount -uw /` (sealed read-only → rw ok). backup `/usr/libexec/mobileactivationd.orig`.
+  `ldid -e` → /tmp/mad.ent (2980B); scp patched `/usr/libexec/mobileactivationd.new`;
+  `ldid -S/tmp/mad.ent ...new` (759552B), swap → /usr/libexec/mobileactivationd;
+  `launchctl kickstart -k system/com.apple.mobileactivationd` → state running.
+- mobileactivationd.log:
+  - 이전: `dealwith_activation: Activation State: Unactivated`
+  - 12:14:57: `Hactivation is enabled, short circuiting activation state to Activated.`
+  - 12:14:57: `Activation State: Activated`
+- `launchctl reboot userspace` 후 SSH 재확인: 패치 파일 유지(759552B), kickstart 시 running,
+  로그에 Activation State Activated.
