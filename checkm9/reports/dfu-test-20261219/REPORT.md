@@ -457,3 +457,18 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
 - 다음 가설: `-k Pongo.bin` (HoolockLinux PongoOS 2.6.3 override) 대신 palera1n 내장 default Pongo 로.
 - 참고: iBridge2,14 (BDID 0x3A = MacBookPro16,1) ipsw.me signé: 8.3(2024-01)~11.0 만 signed.
   bridgeOS 5.x 등 checkra1n 지원 세대는 unsigned → APTicket 없이 downgrade 불가.
+
+## 실행 31 — 성공!! rootful -f + palera1n 내장 default PongoOS → SSH root (21:09)
+
+- `palera1n -f -v` (-k override 없이 기본 PongoOS) + cold DFU:
+  Checkmate → download mode → PongoOS → fuse lock / sep auto / kpf modload (30850B) →
+  palera1n_flags 0x1 → ramdisk 54688B → ramdisk 2097152 → overlay 3331805B → xargs → bootx
+  → Booting Kernel... → RC0.
+- boot 후 05ac:8600, usbmux `000000000000`; iproxy 2222 44 → **SSH-2.0-dropbear_2022.83 배너**.
+- `ssh root@127.0.0.1 -p 2222` (password alpine) → **uid=0(root)**.
+  uname: Darwin localhost 25.6.0 ... RELEASE_ARM64_T8010 iBridge2,14.
+  SystemVersion: bridgeOS **11.0**.
+- 즉 SSH 가 안 떴던 원인은 rootless(-l) 와 `-k Pongo.bin`(HoolockLinux PongoOS override).
+  → bridgeOS 는 rootful(-f)만, 그리고 default PongoOS 를 사용해야 했다.
+- SSH 확보 후 확인: /private/var/mobile/Library/mad/activation_records (비어 있음),
+  mobileactivationd = not running, /usr/libexec/mobileactivationd (773536B) 존재.
