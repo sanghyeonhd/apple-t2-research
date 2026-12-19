@@ -181,6 +181,8 @@ def main():
     ap.add_argument('--from', dest='start', default='palera1n')
     ap.add_argument('--only', help='run just this method and stop')
     ap.add_argument('--no-post', action='store_true')
+    ap.add_argument('--cycles', type=int, default=1,
+                    help='repeat the ladder while DFU remains (0 = until DFU lost)')
     ap.add_argument('--probe', action='store_true',
                     help='read-only hardware-in-the-loop preflight: classify USB state, print the ladder, do nothing')
     a = ap.parse_args()
@@ -207,35 +209,43 @@ def main():
     if a.only:
         ladder = [a.only]
 
-    for name in ladder:
-        st = usb_state()
-        print('\n== state before %s: %s' % (name, st['kind']))
-        if st['kind'] == 'PWND':
-            return post_pwn() if not a.no_post else 0
-        if st['kind'] == 'PONGO':
-            print('PongoOS reached'); return 0
-        if st['kind'] != 'DFU':
-            print('DFU lost (%s) -> re-enter DFU and rerun' % st['kind']); return 2
-        print('-> %s ...' % name)
-        try:
-            STEPS[name]()
-        except Exception as exc:
-            print('  step error:', exc)
-        st = usb_state()
-        print('state after %s: %s' % (name, st['kind']))
-        _txt = LAST_OUTPUT.get(name, '')
-        if st['kind'] == 'DFU' and ('Checkmate' in _txt or 'Exploit succeeded' in _txt):
-            print('  WARNING: %s reported success (Checkmate/Exploit succeeded) but the '
-                  'USB serial has NO PWND -> treat as failed; continuing.' % name)
-        if st['kind'] == 'PWND' and not a.no_post:
-            return post_pwn()
-        if st['kind'] == 'PONGO':
-            print('PongoOS reached'); return 0
-        if st['kind'] not in ('DFU', 'PWND', 'PONGO'):
-            print('DFU lost (%s) -> re-enter DFU and rerun' % st['kind']); return 2
-    print('ladder exhausted; state:', usb_state()['kind'])
-    return 1
+    cycle = 0
+    while True:
+        cycle += 1
+        for name in ladder:
+            st = usb_state()
+            print('\n== state before %s: %s' % (name, st['kind']))
+            if st['kind'] == 'PWND':
+                return post_pwn() if not a.no_post else 0
+            if st['kind'] == 'PONGO':
+                print('PongoOS reached'); return 0
+            if st['kind'] != 'DFU':
+                print('DFU lost (%s) -> re-enter DFU and rerun' % st['kind']); return 2
+            print('-> %s ...' % name)
+            try:
+                STEPS[name]()
+            except Exception as exc:
+                print('  step error:', exc)
+            st = usb_state()
+            print('state after %s: %s' % (name, st['kind']))
+            _txt = LAST_OUTPUT.get(name, '')
+            if st['kind'] == 'DFU' and ('Checkmate' in _txt or 'Exploit succeeded' in _txt):
+                print('  WARNING: %s reported success (Checkmate/Exploit succeeded) but the '
+                      'USB serial has NO PWND -> treat as failed; continuing.' % name)
+            if st['kind'] == 'PWND' and not a.no_post:
+                return post_pwn()
+            if st['kind'] == 'PONGO':
+                print('PongoOS reached'); return 0
+            if st['kind'] not in ('DFU', 'PWND', 'PONGO'):
+                print('DFU lost (%s) -> re-enter DFU and rerun' % st['kind']); return 2
 
+
+        print('ladder cycle %d exhausted; state: %s' % (cycle, usb_state()['kind']))
+        if a.cycles and cycle >= a.cycles:
+            break
+        if usb_state()['kind'] != 'DFU':
+            break
+    return 1
 
 if __name__ == '__main__':
     sys.exit(main())

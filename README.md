@@ -22,7 +22,7 @@ checkm9/                          메인 Python 패키지 (T2 checkm8 포트 + �
   checkm9/t2/                     checkm8.py, dfu.py, usbexec.py, sigcheck.py,
                                   t8012_heap_fix.py, flow.py, local.py, cli.py
   t2_session_orchestrator.py      상태 기반 우선순위 래더 (DFU -> methods -> post-pwn)
-  tests/                          unit tests (80) + virtual DFU harness
+  tests/                          unit tests (81) + virtual DFU harness
   reports/                        모든 시도 로그, 분석 문서, 시뮬레이션 결과
 gaster-build/                     패치된 gaster (t2fix: #53 workaround) + T2 payload 변형 +
                                   run_gaster.py PTY 러너
@@ -40,7 +40,7 @@ bin/                              palera1n-macos-x86_64, HoolockLinux Pongo.bin
 ```sh
 cd checkm9
 # 의존성: pyusb (bypass extra). 로컬 .venv 사용을 권장
-.venv/bin/python -m unittest discover -s tests          # 80 tests
+.venv/bin/python -m unittest discover -s tests          # 81 tests
 .venv/bin/python t2_session_orchestrator.py --probe     # read-only HIL preflight
 .venv/bin/python t2_session_orchestrator.py            # DFU 일 때 래더 실행
 ```

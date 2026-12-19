@@ -59,7 +59,7 @@ cd checkm9
 
 ## 검증 (2026-12-19 갱신 — 현재 상태 반영)
 
-- 테스트 **80개** 통과: `test_t2_bypass.py` 23 / `test_t2_virtual_dfu.py` 5 /
+- 테스트 **81개** 통과: `test_t2_bypass.py` 24 / `test_t2_virtual_dfu.py` 5 /
   `test_t2_protocol_compat.py` 3 / 기존 진단·서명 49.
 - payload 0x8012 빌드(2336 bytes), 패치 주소/바이트, serial 파싱, pwn 상태전이, sigcheck read-back.
 - `t2_session_orchestrator.py` end-to-end 가상 DFU 하네스 (`tests/test_t2_virtual_dfu.py`, 5 케이스).

@@ -18,8 +18,11 @@ except ModuleNotFoundError:  # optional pyusb
 
 REVERSE = Path(__file__).resolve().parents[2]
 GASTER_C = REVERSE / 'gaster-build' / 'gaster.c'
-PAYLOAD_S = (REVERSE / 'checkm8-oss/01-checkm8-implementations/0x7ff__gaster'
-             / 'payload_handle_checkm8_request.S')
+PAYLOAD_CANDIDATES = [
+    REVERSE / 'reference/0x7ff-gaster/payload_handle_checkm8_request.S',
+    REVERSE / 'checkm8-oss/01-checkm8-implementations/0x7ff__gaster/payload_handle_checkm8_request.S',
+]
+PAYLOAD_S = next((p for p in PAYLOAD_CANDIDATES if p.exists()), PAYLOAD_CANDIDATES[0])
 
 
 @unittest.skipUnless(HAVE, 'usbexec import requires pyusb')

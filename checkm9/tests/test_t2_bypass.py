@@ -1,3 +1,4 @@
+import os
 import unittest
 from unittest.mock import patch
 
@@ -168,6 +169,20 @@ class ForceRunTest(unittest.TestCase):
             result = flow.run(progress=lambda *a: None, attempts=2)
         self.assertEqual(result['attempt'], 2)
         self.assertEqual(pwn.call_count, 2)
+
+    def test_run_sweeps_async_timeout(self):
+        seen = []
+
+        def fake_pwn(**kw):
+            seen.append(os.environ.get('CHECKM9_T2_ASYNC_TIMEOUT_MS'))
+            raise flow.T2Error('x')
+
+        with patch.object(flow, 'pwn', side_effect=fake_pwn), \
+             patch.object(flow.time, 'sleep'):
+            with self.assertRaises(flow.T2Error):
+                flow.run(progress=lambda *a: None, attempts=3)
+        self.assertEqual(seen, list(flow.ASYNC_TIMEOUT_SWEEP[:3]))
+        self.assertNotIn('CHECKM9_T2_ASYNC_TIMEOUT_MS', os.environ)
 
     def test_run_retries_after_systemexit_from_exploit(self):
         with patch.object(flow, 'pwn', side_effect=[SystemExit(1), {'already_pwned': True}]) as pwn, \
