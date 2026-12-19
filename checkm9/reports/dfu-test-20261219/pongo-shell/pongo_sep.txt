@@ -1,0 +1,20 @@
+sep usage: sep [subcommand] <subcommand options>
+subcommands:
+            help | show usage
+            auto | automatically decide what to do
+            ping | ping seprom
+             tz0 | tell seprom to boot_tz0
+            tz0a | tell seprom to boot_tz0 without waiting
+          fwload | tell seprom to load sepos image
+         artload | tell seprom to load anti-replay token
+          resume | tell seprom to resume
+           panic | tell seprom to panic
+            rand | ask seprom for randomness
+             pwn | get sep code execution (must run while in seprom before tz0 lockdown / initialization)
+            peek | read a 32 bit value
+            poke | write a 32 bit value
+            jump | jump to address
+            boot | boot pwned tz0 image
+         encrypt | encrypt a kbag (requires pwned SEPROM)
+         decrypt | decrypt a kbag (requires pwned SEPROM)
+pongoOS> 

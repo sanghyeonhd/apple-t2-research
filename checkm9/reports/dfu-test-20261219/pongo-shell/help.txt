@@ -1,0 +1,39 @@
+PongoOS serial: CPID:8012 BDID:3A ECID:0001293234028026 SRTG:[PongoOS-2.6.3-bb492b00]
+             aes | performs AES operations
+        bootargs | prints xnu bootargs struct
+           bootm | boots m1n1
+           bootr | boot raw image
+          bootux | boots unpatched xnu
+           bootx | boots xnu (patched, if such a module is loaded)
+           crash | branches to an invalid address
+              dt | parses loaded devicetree
+         fbclear | clears the framebuffer output (minus banner)
+        fbinvert | inverts framebuffer contents
+            fuse | fuse array access
+            help | shows this help message
+           lsdev | prints hal devices tree
+             md8 | memory dump
+            mipi | mipi tools
+         modload | loads module
+          paging | tests paging
+           panic | calls panic()
+            peek | 32bit mem read
+        physdump | dumps a page of phys
+            poke | 32bit mem write
+              ps | lists current tasks and irq handlers
+         ramdisk | loads a ramdisk for xnu
+           recfg | recfg sequences
+       recursion | tests stack guards
+           reset | resets the device
+             sep | sep tools
+           spawn | starts a usermode process
+            spin | spins 1 second
+        synopsys | prints a synopsysotg register dump
+              tz | trustzone info
+         tz0_set | change tz0 registers
+    tz_blackbird | trustzone blackbird attack
+     tz_lockdown | trustzone lockdown
+           xargs | prints or sets xnu boot-args
+             xfb | gives xnu access to the framebuffer (for -v or -s)
+
+pongoOS> 

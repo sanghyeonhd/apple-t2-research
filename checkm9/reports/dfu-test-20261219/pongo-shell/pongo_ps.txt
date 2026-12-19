@@ -1,0 +1,17 @@
+=+= System Information ===
+ | served irqs: 1697, caught fiqs: 222679, preempt: 1530, uptime: 222.7s
+ | free pages: 25137 (392 MB), inuse: 4992 (78 MB), paged: 3
+ | heap: 7 (0 MB), wired: 4855 (75 MB), total: 30129 (470 MB)
+=+=    Process List    ===
+ |   sched | task 0 | runcnt = f07 | flags = coop, run
+ | command | task 4 | runcnt = 6d4 | flags = preempt, run
+=+=    IRQ Handlers    ===
+ |     sep (116) | runcnt: 0 | irq: 0 | irqcnt: 0 | flags: preempt, wait
+ |     sep (117) | runcnt: 0 | irq: 1 | irqcnt: 0 | flags: preempt, wait
+ |     sep (118) | runcnt: 0 | irq: 2 | irqcnt: 0 | flags: preempt, wait
+ |     sep (119) | runcnt: 0 | irq: 3 | irqcnt: 0 | flags: preempt, wait
+ |    uart (271) | runcnt: 0 | irq: 4 | irqcnt: 0 | flags: preempt, wait
+ |     usb (304) | runcnt: 1697 | irq: 5 | irqcnt: 1697 | flags: preempt, wait
+=+=   Loaded modules   ===
+=+========================
+pongoOS> 
