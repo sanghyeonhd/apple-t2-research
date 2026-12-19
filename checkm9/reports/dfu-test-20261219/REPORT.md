@@ -434,3 +434,14 @@ takes over. t2 status 는 0x1227 DFU 만 본다.)
   가이드 "wait for T2 to boot ... then unplug/replug" → 다음에는 30~45초 대기 후 시도 예정.
 - 참고(검색): checkra1n 0.12.4 는 최신 bridgeOS 미지원 사례(#2307, BridgeOS 9.3),
   "bootstrap upload timeout 은 반복/재실행으로 성공한 사례 있음"이라는 글도 있음.
+
+## 실행 29 — 30초 대기 후 리플러그 timing (20:59)
+
+- checkra1n 0.12.4 CLI: Checkmate → code execution → DFU device disconnected (20:59:14).
+- 20:59:40 에 리플러그(마커 +26s), 그러나 즉시 재열거 없음.
+- 21:00:29 "DFU mode device found" → "Got a device in DFU that should have been
+  waiting for bootstrap, resetting..." → checkm8부터 다시 시작
+  (T2 가 DFU 로 돌아옴 → bootstrap upload 실패) → 21:00:31 다시 code execution → disconnect.
+- 즉 checkra1n 0.12.4 의 T2 수순은 code-execution 후 bootstrap device 가 아니라 DFU 로 돌아옴.
+  checkra1n BugTracker #2307 (T2, 최신 bridgeOS 미지원)과 같은 증상.
+- 리플러그 타이밍(11s/26s)과 무관하게 같은 결과 → checkra1n 0.12.4 T2 경로는 bridgeOS 10.x 미지원으로 판단.
