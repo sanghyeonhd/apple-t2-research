@@ -1,0 +1,13 @@
+{
+  "source_url": "https://downloads.sourceforge.net/project/libusb/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2",
+  "archive_sha256": "e920eedc2d06b09606611c99ec7304413c6784cba6e33928e78243d323195f9b",
+  "expected_sha256_source": "https://sourceforge.net/projects/libusb/files/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2/download",
+  "files_extracted": 77,
+  "nonregular_members_skipped": [],
+  "github_v1.0.9_ref_commit": "f98eaca0985364be00fcfde3fd3884075092a4e9",
+  "executed_source": false,
+  "matched_github_tag": "1.0.9",
+  "matched_github_commit": "ab9cd5a7be637f7b793987971a706b1d11c27ded",
+  "matched_core_git_blob_sha": "767dcbfabf160c48c0851d61cab7ca7d8483a92a",
+  "github_v1.0.9_is_different_source": true
+}

@@ -1,0 +1,163 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3180 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (6239 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/libusb-comparison/scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/libusb-comparison/projects/LibusbProvenance (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/libusb-comparison/projects/LibusbProvenance (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/reverse/libusb-comparison/projects/LibusbProvenance (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/D15?MD5=f021e8ea7931b674b1b72c20ef7bc810 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/D15?MD5=f021e8ea7931b674b1b72c20ef7bc810...
+------------------------------------------------
+
+Linking the External Programs of 'D15' to imported libraries...
+  [/usr/lib/libobjc.A.dylib] -> not found in project
+  [/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation] -> not found in project
+  [/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit] -> not found in project
+  [/usr/lib/libedit.3.dylib] -> not found in project
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibusbStructure.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbStructure.java (HeadlessAnalyzer)  
+INFO  LibusbStructure.java> IRECOVERY_STRUCTURE D15 functions=139 (GhidraScript)  
+INFO  REPORT: Execute script: LibusbCodeSignatures.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/signatures'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbCodeSignatures.java (HeadlessAnalyzer)  
+INFO  LibusbCodeSignatures.java> LIBRARY_SIGNATURES D15 functions=0 (GhidraScript)  
+INFO  /inputs/D15: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/D15 (LibusbProvenance:/inputs/D15) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/REF_O2?MD5=c69458115ba131daa6f94e80d799690b (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/REF_O2?MD5=c69458115ba131daa6f94e80d799690b...
+------------------------------------------------
+
+Linking the External Programs of 'REF_O2' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibusbStructure.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbStructure.java (HeadlessAnalyzer)  
+INFO  LibusbStructure.java> IRECOVERY_STRUCTURE REF_O2 functions=22 (GhidraScript)  
+INFO  REPORT: Execute script: LibusbCodeSignatures.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/signatures'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbCodeSignatures.java (HeadlessAnalyzer)  
+INFO  LibusbCodeSignatures.java> LIBRARY_SIGNATURES REF_O2 functions=22 (GhidraScript)  
+INFO  /inputs/REF_O2: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/REF_O2 (LibusbProvenance:/inputs/REF_O2) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/REF_Os?MD5=b77eae3a78db2c8eeb8fd4396fdd9bea (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/REF_Os?MD5=b77eae3a78db2c8eeb8fd4396fdd9bea...
+------------------------------------------------
+
+Linking the External Programs of 'REF_Os' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibusbStructure.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbStructure.java (HeadlessAnalyzer)  
+INFO  LibusbStructure.java> IRECOVERY_STRUCTURE REF_Os functions=24 (GhidraScript)  
+INFO  REPORT: Execute script: LibusbCodeSignatures.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/signatures'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbCodeSignatures.java (HeadlessAnalyzer)  
+INFO  LibusbCodeSignatures.java> LIBRARY_SIGNATURES REF_Os functions=24 (GhidraScript)  
+INFO  /inputs/REF_Os: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/REF_Os (LibusbProvenance:/inputs/REF_Os) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/REF_O1?MD5=f38f85141a1cb67d5b1fe2bcb99a8493 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/REF_O1?MD5=f38f85141a1cb67d5b1fe2bcb99a8493...
+------------------------------------------------
+
+Linking the External Programs of 'REF_O1' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibusbStructure.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbStructure.java (HeadlessAnalyzer)  
+INFO  LibusbStructure.java> IRECOVERY_STRUCTURE REF_O1 functions=22 (GhidraScript)  
+INFO  REPORT: Execute script: LibusbCodeSignatures.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/signatures'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbCodeSignatures.java (HeadlessAnalyzer)  
+INFO  LibusbCodeSignatures.java> LIBRARY_SIGNATURES REF_O1 functions=22 (GhidraScript)  
+INFO  /inputs/REF_O1: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/REF_O1 (LibusbProvenance:/inputs/REF_O1) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/REF_O0?MD5=f337cb5c3b10632995ac43862527bff2 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-comparison/inputs/REF_O0?MD5=f337cb5c3b10632995ac43862527bff2...
+------------------------------------------------
+
+Linking the External Programs of 'REF_O0' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibusbStructure.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbStructure.java (HeadlessAnalyzer)  
+INFO  LibusbStructure.java> IRECOVERY_STRUCTURE REF_O0 functions=27 (GhidraScript)  
+INFO  REPORT: Execute script: LibusbCodeSignatures.java '/Users/deniallee/Desktop/reverse/libusb-comparison/metadata.json' '/Users/deniallee/Desktop/reverse/libusb-comparison/signatures'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts/LibusbCodeSignatures.java (HeadlessAnalyzer)  
+INFO  LibusbCodeSignatures.java> LIBRARY_SIGNATURES REF_O0 functions=27 (GhidraScript)  
+INFO  /inputs/REF_O0: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/REF_O0 (LibusbProvenance:/inputs/REF_O0) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

@@ -1,0 +1,202 @@
+{
+  "regular_macho_files": [
+    {
+      "bundle_path": "Contents/MacOS/Checkm8.info [iCloud Bypass MacOS T2]",
+      "id": "MAIN",
+      "bytes": 8584144,
+      "sha256": "48c5c2eefd6277d44dd8af2c397b2fc98ffefacd46c15166c5b6a85b45177f86",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP",
+        "@executable_path/../Frameworks/NMSSH.framework/Versions/A/NMSSH",
+        "@executable_path/../Frameworks/libirecovery-1.0.3.dylib",
+        "@rpath/MobileDeviceFramework.framework/Versions/A/MobileDeviceFramework",
+        "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+        "/usr/lib/libobjc.A.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Frameworks/libirecovery-1.0.3.dylib",
+      "id": "F03",
+      "bytes": 72656,
+      "sha256": "20c16551ce126079fbb8f8a014817aa8447fa8dd5245968a1a6457394175943d",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Frameworks/MobileDeviceFramework.framework/Versions/A/MobileDeviceFramework",
+      "id": "F01",
+      "bytes": 18406544,
+      "sha256": "69c7ea8d74c422e2e51df584e56728e537db2b0df1551a132668b2cbc4eb88be",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+        "/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa",
+        "@executable_path/../Frameworks/libirecovery-1.0.3.dylib",
+        "/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice",
+        "/usr/lib/libobjc.A.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Frameworks/NMSSH.framework/Versions/A/NMSSH",
+      "id": "F02",
+      "bytes": 2338912,
+      "sha256": "8bacc26416dcd78b14d9f2256e2d8d5aa98630150dc89d1852c942ce024cbae6",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+        "/usr/lib/libobjc.A.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/libusbmuxd-2.0.6.dylib",
+      "id": "U09",
+      "bytes": 44984,
+      "sha256": "48fc001dd365ef4cca2829ab77ab064a744a08271bd262bc8e2e72f2339ebcc0",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/local/lib/libplist-2.0.3.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/libplist-2.0.3.dylib",
+      "id": "U06",
+      "bytes": 62452,
+      "sha256": "6664f177097f88cfb5a4953dcdf43d89156e0cc8c6594937de4a07ff3a4d1aa4",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/libusbmuxd.4.dylib",
+      "id": "U10",
+      "bytes": 40104,
+      "sha256": "3f0b6456117ffd78623990b214d872f639d7b956c9bae3657734980d7f8a974a",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/local/opt/libplist/lib/libplist.3.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/libssl.1.1.dylib",
+      "id": "U08",
+      "bytes": 490060,
+      "sha256": "7a24db70c42aa315449e7270d37b61a470dcdcfce2457d636d16dc30de09d227",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/local/Cellar/openssl@1.1/1.1.1d/lib/libcrypto.1.1.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/iproxy",
+      "id": "U02",
+      "bytes": 19356,
+      "sha256": "22b9aac4cf06fb4c1a2d21b376bb1da6bea34ffdaec968079c158ad2f40083a9",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/local/Cellar/usbmuxd/HEAD-c2db27c_1/lib/libusbmuxd.4.dylib",
+        "/usr/local/opt/libplist/lib/libplist.3.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/libirecovery-1.0.3.dylib",
+      "id": "U05",
+      "bytes": 74016,
+      "sha256": "ab779c3286001e284a32586b05ed549db620b5d34e6bac46553b5a5acdaa6b3c",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/idevicediagnostics",
+      "id": "U01",
+      "bytes": 18916,
+      "sha256": "86957b95542928371771fa8130884667f247deb08e6f7c6578bacb1c9085782f",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/local/lib/libimobiledevice-1.0.6.dylib",
+        "/usr/local/opt/openssl@1.1/lib/libssl.1.1.dylib",
+        "/usr/local/opt/openssl@1.1/lib/libcrypto.1.1.dylib",
+        "/usr/local/lib/libusbmuxd-2.0.6.dylib",
+        "/usr/local/lib/libplist-2.0.3.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/libplist.3.dylib",
+      "id": "U07",
+      "bytes": 55144,
+      "sha256": "a4a36fdfff23436024bdc8a4f5907ee78084c7a4538fa08e080b8a9cb3281ffc",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/libcrypto.1.1.dylib",
+      "id": "U03",
+      "bytes": 2416296,
+      "sha256": "5a620e15402337e92edd254ca13f584e280f0a6ed1b0c987fc29508d8cbf4d80",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    },
+    {
+      "bundle_path": "Contents/Resources/libs/libimobiledevice-1.0.6.dylib",
+      "id": "U04",
+      "bytes": 150292,
+      "sha256": "f2f44a670c6b0eb3bbcc4db8bf20cefccf6c29a9a9aec87913ec44090ca246aa",
+      "matches_prior_manifest": true,
+      "load_libraries": [
+        "/usr/local/opt/openssl@1.1/lib/libssl.1.1.dylib",
+        "/usr/local/opt/openssl@1.1/lib/libcrypto.1.1.dylib",
+        "/usr/local/lib/libusbmuxd-2.0.6.dylib",
+        "/usr/local/lib/libplist-2.0.3.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ],
+      "direct_libusb_dependency": false
+    }
+  ],
+  "unlisted_macho_files": [],
+  "archive_resources": [],
+  "all_prior_machos_present_and_unchanged": true
+}

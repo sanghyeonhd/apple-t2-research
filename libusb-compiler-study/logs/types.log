@@ -1,0 +1,1123 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2422 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (5346 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/projects/LibusbCompilerStudy (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/projects/LibusbCompilerStudy (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/projects/LibusbCompilerStudy (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47...
+------------------------------------------------
+
+Linking the External Programs of 'CLT_O2_NOINLINE' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  Packed database cache: /var/tmp/deniallee-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.693 secs
+    Apply Data Archives                        0.931 secs
+    Call Convention ID                         0.003 secs
+    Call-Fixup Installer                       0.009 secs
+    Create Address Tables                      0.026 secs
+    Create Address Tables - One Time           0.005 secs
+    Create Function                            0.037 secs
+    Data Reference                             0.031 secs
+    Decompiler Switch Analysis                 2.698 secs
+    Demangler GNU                              0.073 secs
+    Disassemble                                0.022 secs
+    Disassemble Entry Points                   0.692 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.008 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.162 secs
+    Function Start Pre Search                  0.012 secs
+    Function Start Search                      0.063 secs
+    Function Start Search After Code           0.007 secs
+    Function Start Search After Data           0.007 secs
+    Mach-O Function Starts                     0.012 secs
+    Non-Returning Functions - Discovered       0.025 secs
+    Non-Returning Functions - Known            0.006 secs
+    Reference                                  0.027 secs
+    Shared Return Calls                        0.032 secs
+    Source Language Support                    0.004 secs
+    Stack                                      0.301 secs
+    Subroutine References                      0.021 secs
+    Variadic Function Signature Override       0.705 secs
+    x86 Constant Reference Analyzer            0.329 secs
+-----------------------------------------------------
+     Total Time   6 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
+  f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
+                                                                                                                                                                                                ^
+    method ghidra.program.model.listing.Function.replaceParameters(java.util.List<? extends ghidra.program.model.listing.Variable>,ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType) is not applicable
+      (argument mismatch; ghidra.program.model.listing.Function.FunctionUpdateType cannot be converted to java.util.List<? extends ghidra.program.model.listing.Variable>)
+    method ghidra.program.model.listing.Function.replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,ghidra.program.model.listing.Variable...) is not applicable
+      (varargs mismatch; java.util.List<ghidra.program.model.listing.Parameter> cannot be converted to ghidra.program.model.listing.Variable)
+skipping /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: StudyTypes.java : The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFS(HeadlessAnalyzer.java:1743)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1699)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 12 more
+ 
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  /inputs/CLT_O2_NOINLINE: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/CLT_O2_NOINLINE (LibusbCompilerStudy:/inputs/CLT_O2_NOINLINE) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0...
+------------------------------------------------
+
+Linking the External Programs of 'CLT_O3' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.021 secs
+    Apply Data Archives                        0.633 secs
+    Call Convention ID                         0.002 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.013 secs
+    Create Address Tables - One Time           0.004 secs
+    Create Function                            0.024 secs
+    Data Reference                             0.023 secs
+    Decompiler Switch Analysis                 2.495 secs
+    Demangler GNU                              0.036 secs
+    Disassemble                                0.024 secs
+    Disassemble Entry Points                   0.283 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.003 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.003 secs
+    Function Start Search                      0.089 secs
+    Function Start Search After Code           0.007 secs
+    Function Start Search After Data           0.005 secs
+    Mach-O Function Starts                     0.005 secs
+    Non-Returning Functions - Discovered       0.010 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.015 secs
+    Shared Return Calls                        0.027 secs
+    Source Language Support                    0.000 secs
+    Stack                                      0.206 secs
+    Subroutine References                      0.010 secs
+    Variadic Function Signature Override       0.603 secs
+    x86 Constant Reference Analyzer            0.283 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
+  f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
+                                                                                                                                                                                                ^
+    method ghidra.program.model.listing.Function.replaceParameters(java.util.List<? extends ghidra.program.model.listing.Variable>,ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType) is not applicable
+      (argument mismatch; ghidra.program.model.listing.Function.FunctionUpdateType cannot be converted to java.util.List<? extends ghidra.program.model.listing.Variable>)
+    method ghidra.program.model.listing.Function.replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,ghidra.program.model.listing.Variable...) is not applicable
+      (varargs mismatch; java.util.List<ghidra.program.model.listing.Parameter> cannot be converted to ghidra.program.model.listing.Variable)
+
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: StudyTypes.java : The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFS(HeadlessAnalyzer.java:1743)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1699)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 12 more
+ 
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  /inputs/CLT_O3: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/CLT_O3 (LibusbCompilerStudy:/inputs/CLT_O3) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d...
+------------------------------------------------
+
+Linking the External Programs of 'XCODE_O2_NOINLINE' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.013 secs
+    Apply Data Archives                        0.502 secs
+    Call Convention ID                         0.002 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.012 secs
+    Create Address Tables - One Time           0.005 secs
+    Create Function                            0.021 secs
+    Data Reference                             0.015 secs
+    Decompiler Switch Analysis                 2.623 secs
+    Demangler GNU                              0.025 secs
+    Disassemble                                0.015 secs
+    Disassemble Entry Points                   0.252 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.004 secs
+    Function Start Search                      0.068 secs
+    Function Start Search After Code           0.004 secs
+    Function Start Search After Data           0.004 secs
+    Mach-O Function Starts                     0.008 secs
+    Non-Returning Functions - Discovered       0.012 secs
+    Non-Returning Functions - Known            0.003 secs
+    Reference                                  0.010 secs
+    Shared Return Calls                        0.014 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.214 secs
+    Subroutine References                      0.007 secs
+    Variadic Function Signature Override       0.596 secs
+    x86 Constant Reference Analyzer            0.118 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
+  f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
+                                                                                                                                                                                                ^
+    method ghidra.program.model.listing.Function.replaceParameters(java.util.List<? extends ghidra.program.model.listing.Variable>,ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType) is not applicable
+      (argument mismatch; ghidra.program.model.listing.Function.FunctionUpdateType cannot be converted to java.util.List<? extends ghidra.program.model.listing.Variable>)
+    method ghidra.program.model.listing.Function.replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,ghidra.program.model.listing.Variable...) is not applicable
+      (varargs mismatch; java.util.List<ghidra.program.model.listing.Parameter> cannot be converted to ghidra.program.model.listing.Variable)
+
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: StudyTypes.java : The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFS(HeadlessAnalyzer.java:1743)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1699)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 12 more
+ 
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  /inputs/XCODE_O2_NOINLINE: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/XCODE_O2_NOINLINE (LibusbCompilerStudy:/inputs/XCODE_O2_NOINLINE) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585...
+------------------------------------------------
+
+Linking the External Programs of 'XCODE_O0' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.016 secs
+    Apply Data Archives                        0.417 secs
+    Call Convention ID                         0.004 secs
+    Call-Fixup Installer                       0.001 secs
+    Create Address Tables                      0.008 secs
+    Create Address Tables - One Time           0.003 secs
+    Create Function                            0.018 secs
+    Data Reference                             0.020 secs
+    Decompiler Switch Analysis                 0.598 secs
+    Demangler GNU                              0.025 secs
+    Disassemble                                0.025 secs
+    Disassemble Entry Points                   0.462 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.004 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.098 secs
+    Function Start Search After Code           0.004 secs
+    Function Start Search After Data           0.006 secs
+    Mach-O Function Starts                     0.004 secs
+    Non-Returning Functions - Discovered       0.008 secs
+    Non-Returning Functions - Known            0.004 secs
+    Reference                                  0.019 secs
+    Shared Return Calls                        0.016 secs
+    Source Language Support                    0.003 secs
+    Stack                                      0.432 secs
+    Subroutine References                      0.008 secs
+    Variadic Function Signature Override       0.617 secs
+    x86 Constant Reference Analyzer            0.186 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
+  f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
+                                                                                                                                                                                                ^
+    method ghidra.program.model.listing.Function.replaceParameters(java.util.List<? extends ghidra.program.model.listing.Variable>,ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType) is not applicable
+      (argument mismatch; ghidra.program.model.listing.Function.FunctionUpdateType cannot be converted to java.util.List<? extends ghidra.program.model.listing.Variable>)
+    method ghidra.program.model.listing.Function.replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,ghidra.program.model.listing.Variable...) is not applicable
+      (varargs mismatch; java.util.List<ghidra.program.model.listing.Parameter> cannot be converted to ghidra.program.model.listing.Variable)
+
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: StudyTypes.java : The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFS(HeadlessAnalyzer.java:1743)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1699)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 12 more
+ 
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  /inputs/XCODE_O0: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/XCODE_O0 (LibusbCompilerStudy:/inputs/XCODE_O0) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98...
+------------------------------------------------
+
+Linking the External Programs of 'XCODE_O1' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.006 secs
+    Apply Data Archives                        0.392 secs
+    Call Convention ID                         0.002 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.011 secs
+    Create Address Tables - One Time           0.003 secs
+    Create Function                            0.014 secs
+    Data Reference                             0.012 secs
+    Decompiler Switch Analysis                 2.511 secs
+    Demangler GNU                              0.019 secs
+    Disassemble                                0.015 secs
+    Disassemble Entry Points                   0.205 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.003 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.067 secs
+    Function Start Search After Code           0.009 secs
+    Function Start Search After Data           0.003 secs
+    Mach-O Function Starts                     0.003 secs
+    Non-Returning Functions - Discovered       0.013 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.011 secs
+    Shared Return Calls                        0.011 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.115 secs
+    Subroutine References                      0.006 secs
+    Variadic Function Signature Override       0.629 secs
+    x86 Constant Reference Analyzer            0.133 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
+  f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
+                                                                                                                                                                                                ^
+    method ghidra.program.model.listing.Function.replaceParameters(java.util.List<? extends ghidra.program.model.listing.Variable>,ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType) is not applicable
+      (argument mismatch; ghidra.program.model.listing.Function.FunctionUpdateType cannot be converted to java.util.List<? extends ghidra.program.model.listing.Variable>)
+    method ghidra.program.model.listing.Function.replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,ghidra.program.model.listing.Variable...) is not applicable
+      (varargs mismatch; java.util.List<ghidra.program.model.listing.Parameter> cannot be converted to ghidra.program.model.listing.Variable)
+
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: StudyTypes.java : The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFS(HeadlessAnalyzer.java:1743)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1699)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 12 more
+ 
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  /inputs/XCODE_O1: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/XCODE_O1 (LibusbCompilerStudy:/inputs/XCODE_O1) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f...
+------------------------------------------------
+
+Linking the External Programs of 'XCODE_Oz' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.009 secs
+    Apply Data Archives                        0.434 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.011 secs
+    Create Address Tables - One Time           0.004 secs
+    Create Function                            0.018 secs
+    Data Reference                             0.024 secs
+    Decompiler Switch Analysis                 2.425 secs
+    Demangler GNU                              0.023 secs
+    Disassemble                                0.011 secs
+    Disassemble Entry Points                   0.213 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.003 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.002 secs
+    Function Start Search                      0.166 secs
+    Function Start Search After Code           0.002 secs
+    Function Start Search After Data           0.002 secs
+    Mach-O Function Starts                     0.004 secs
+    Non-Returning Functions - Discovered       0.008 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.006 secs
+    Shared Return Calls                        0.009 secs
+    Source Language Support                    0.000 secs
+    Stack                                      0.098 secs
+    Subroutine References                      0.009 secs
+    Variadic Function Signature Override       0.616 secs
+    x86 Constant Reference Analyzer            0.090 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
+  f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
+                                                                                                                                                                                                ^
+    method ghidra.program.model.listing.Function.replaceParameters(java.util.List<? extends ghidra.program.model.listing.Variable>,ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType) is not applicable
+      (argument mismatch; ghidra.program.model.listing.Function.FunctionUpdateType cannot be converted to java.util.List<? extends ghidra.program.model.listing.Variable>)
+    method ghidra.program.model.listing.Function.replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,ghidra.program.model.listing.Variable...) is not applicable
+      (varargs mismatch; java.util.List<ghidra.program.model.listing.Parameter> cannot be converted to ghidra.program.model.listing.Variable)
+
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: StudyTypes.java : The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFS(HeadlessAnalyzer.java:1743)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1699)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 12 more
+ 
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  /inputs/XCODE_Oz: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/XCODE_Oz (LibusbCompilerStudy:/inputs/XCODE_Oz) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f...
+------------------------------------------------
+
+Linking the External Programs of 'XCODE_Os' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.010 secs
+    Apply Data Archives                        0.652 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.008 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.010 secs
+    Data Reference                             0.014 secs
+    Decompiler Switch Analysis                 2.452 secs
+    Demangler GNU                              0.018 secs
+    Disassemble                                0.015 secs
+    Disassemble Entry Points                   0.137 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.002 secs
+    Function Start Search                      0.052 secs
+    Function Start Search After Code           0.003 secs
+    Function Start Search After Data           0.003 secs
+    Mach-O Function Starts                     0.004 secs
+    Non-Returning Functions - Discovered       0.008 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.008 secs
+    Shared Return Calls                        0.009 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.105 secs
+    Subroutine References                      0.005 secs
+    Variadic Function Signature Override       0.603 secs
+    x86 Constant Reference Analyzer            0.074 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
+  f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
+                                                                                                                                                                                                ^
+    method ghidra.program.model.listing.Function.replaceParameters(java.util.List<? extends ghidra.program.model.listing.Variable>,ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType) is not applicable
+      (argument mismatch; ghidra.program.model.listing.Function.FunctionUpdateType cannot be converted to java.util.List<? extends ghidra.program.model.listing.Variable>)
+    method ghidra.program.model.listing.Function.replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,ghidra.program.model.listing.Variable...) is not applicable
+      (varargs mismatch; java.util.List<ghidra.program.model.listing.Parameter> cannot be converted to ghidra.program.model.listing.Variable)
+
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: StudyTypes.java : The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFS(HeadlessAnalyzer.java:1743)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1699)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 12 more
+ 
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  /inputs/XCODE_Os: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/XCODE_Os (LibusbCompilerStudy:/inputs/XCODE_Os) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97...
+------------------------------------------------
+
+Linking the External Programs of 'CLT_O2' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.011 secs
+    Apply Data Archives                        0.586 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.001 secs
+    Create Address Tables                      0.026 secs
+    Create Address Tables - One Time           0.006 secs
+    Create Function                            0.010 secs
+    Data Reference                             0.013 secs
+    Decompiler Switch Analysis                 2.458 secs
+    Demangler GNU                              0.034 secs
+    Disassemble                                0.011 secs
+    Disassemble Entry Points                   0.165 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.006 secs
+    Function Start Search                      0.065 secs
+    Function Start Search After Code           0.004 secs
+    Function Start Search After Data           0.004 secs
+    Mach-O Function Starts                     0.005 secs
+    Non-Returning Functions - Discovered       0.012 secs
+    Non-Returning Functions - Known            0.006 secs
+    Reference                                  0.014 secs
+    Shared Return Calls                        0.008 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.172 secs
+    Subroutine References                      0.006 secs
+    Variadic Function Signature Override       0.635 secs
+    x86 Constant Reference Analyzer            0.118 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_O2 functions=8 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         1.688 secs
+    Variadic Function Signature Override       0.012 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  /inputs/CLT_O2: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/CLT_O2 (LibusbCompilerStudy:/inputs/CLT_O2) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3...
+------------------------------------------------
+
+Linking the External Programs of 'CLT_O0' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.009 secs
+    Apply Data Archives                        0.450 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.012 secs
+    Create Address Tables - One Time           0.003 secs
+    Create Function                            0.014 secs
+    Data Reference                             0.017 secs
+    Decompiler Switch Analysis                 0.583 secs
+    Demangler GNU                              0.027 secs
+    Disassemble                                0.019 secs
+    Disassemble Entry Points                   0.164 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.003 secs
+    Function Start Search                      0.062 secs
+    Function Start Search After Code           0.003 secs
+    Function Start Search After Data           0.003 secs
+    Mach-O Function Starts                     0.004 secs
+    Non-Returning Functions - Discovered       0.004 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.008 secs
+    Shared Return Calls                        0.009 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.256 secs
+    Subroutine References                      0.006 secs
+    Variadic Function Signature Override       0.616 secs
+    x86 Constant Reference Analyzer            0.123 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_O0 functions=8 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  /inputs/CLT_O0: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/CLT_O0 (LibusbCompilerStudy:/inputs/CLT_O0) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6...
+------------------------------------------------
+
+Linking the External Programs of 'XCODE_O3' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.007 secs
+    Apply Data Archives                        0.492 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.014 secs
+    Create Address Tables - One Time           0.004 secs
+    Create Function                            0.011 secs
+    Data Reference                             0.016 secs
+    Decompiler Switch Analysis                 2.470 secs
+    Demangler GNU                              0.022 secs
+    Disassemble                                0.015 secs
+    Disassemble Entry Points                   0.298 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.004 secs
+    Function Start Search                      0.062 secs
+    Function Start Search After Code           0.004 secs
+    Function Start Search After Data           0.002 secs
+    Mach-O Function Starts                     0.004 secs
+    Non-Returning Functions - Discovered       0.005 secs
+    Non-Returning Functions - Known            0.003 secs
+    Reference                                  0.009 secs
+    Shared Return Calls                        0.011 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.253 secs
+    Subroutine References                      0.007 secs
+    Variadic Function Signature Override       0.612 secs
+    x86 Constant Reference Analyzer            0.118 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  StudyTypes.java> SOURCE_STUDY_TYPES XCODE_O3 functions=8 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  /inputs/XCODE_O3: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/XCODE_O3 (LibusbCompilerStudy:/inputs/XCODE_O3) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c...
+------------------------------------------------
+
+Linking the External Programs of 'CLT_Os' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.008 secs
+    Apply Data Archives                        0.323 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.004 secs
+    Create Address Tables                      0.010 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.010 secs
+    Data Reference                             0.014 secs
+    Decompiler Switch Analysis                 2.497 secs
+    Demangler GNU                              0.018 secs
+    Disassemble                                0.008 secs
+    Disassemble Entry Points                   0.230 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.003 secs
+    Function Start Search                      0.066 secs
+    Function Start Search After Code           0.001 secs
+    Function Start Search After Data           0.001 secs
+    Mach-O Function Starts                     0.004 secs
+    Non-Returning Functions - Discovered       0.004 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.006 secs
+    Shared Return Calls                        0.007 secs
+    Source Language Support                    0.000 secs
+    Stack                                      0.068 secs
+    Subroutine References                      0.005 secs
+    Variadic Function Signature Override       0.606 secs
+    x86 Constant Reference Analyzer            0.090 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_Os functions=8 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  /inputs/CLT_Os: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/CLT_Os (LibusbCompilerStudy:/inputs/CLT_Os) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865...
+------------------------------------------------
+
+Linking the External Programs of 'XCODE_O2' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.010 secs
+    Apply Data Archives                        0.384 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.010 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.008 secs
+    Data Reference                             0.010 secs
+    Decompiler Switch Analysis                 2.474 secs
+    Demangler GNU                              0.019 secs
+    Disassemble                                0.007 secs
+    Disassemble Entry Points                   0.134 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.003 secs
+    Function Start Search                      0.064 secs
+    Function Start Search After Code           0.003 secs
+    Function Start Search After Data           0.003 secs
+    Mach-O Function Starts                     0.004 secs
+    Non-Returning Functions - Discovered       0.006 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.011 secs
+    Shared Return Calls                        0.011 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.103 secs
+    Subroutine References                      0.006 secs
+    Variadic Function Signature Override       0.620 secs
+    x86 Constant Reference Analyzer            0.094 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  StudyTypes.java> SOURCE_STUDY_TYPES XCODE_O2 functions=8 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  /inputs/XCODE_O2: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/XCODE_O2 (LibusbCompilerStudy:/inputs/XCODE_O2) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce...
+------------------------------------------------
+
+Linking the External Programs of 'CLT_O1' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.011 secs
+    Apply Data Archives                        0.344 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.013 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.016 secs
+    Data Reference                             0.022 secs
+    Decompiler Switch Analysis                 2.463 secs
+    Demangler GNU                              0.019 secs
+    Disassemble                                0.018 secs
+    Disassemble Entry Points                   0.277 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.004 secs
+    Function Start Pre Search                  0.004 secs
+    Function Start Search                      0.061 secs
+    Function Start Search After Code           0.003 secs
+    Function Start Search After Data           0.002 secs
+    Mach-O Function Starts                     0.003 secs
+    Non-Returning Functions - Discovered       0.006 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.006 secs
+    Shared Return Calls                        0.010 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.219 secs
+    Subroutine References                      0.005 secs
+    Variadic Function Signature Override       0.607 secs
+    x86 Constant Reference Analyzer            0.109 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_O1 functions=8 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  /inputs/CLT_O1: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/CLT_O1 (LibusbCompilerStudy:/inputs/CLT_O1) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4...
+------------------------------------------------
+
+Linking the External Programs of 'CLT_Oz' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.005 secs
+    Apply Data Archives                        0.506 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.010 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.010 secs
+    Data Reference                             0.011 secs
+    Decompiler Switch Analysis                 2.477 secs
+    Demangler GNU                              0.022 secs
+    Disassemble                                0.013 secs
+    Disassemble Entry Points                   0.220 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.003 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.061 secs
+    Function Start Search After Code           0.002 secs
+    Function Start Search After Data           0.003 secs
+    Mach-O Function Starts                     0.003 secs
+    Non-Returning Functions - Discovered       0.005 secs
+    Non-Returning Functions - Known            0.003 secs
+    Reference                                  0.007 secs
+    Shared Return Calls                        0.013 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.084 secs
+    Subroutine References                      0.003 secs
+    Variadic Function Signature Override       0.590 secs
+    x86 Constant Reference Analyzer            0.091 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_Oz functions=8 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  /inputs/CLT_Oz: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /inputs/CLT_Oz (LibusbCompilerStudy:/inputs/CLT_Oz) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

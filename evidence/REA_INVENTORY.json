@@ -1,0 +1,222 @@
+{
+  "snapshot": "rea",
+  "origin": "https://github.com/morluto/rea.git",
+  "branch": "main",
+  "head": "220374038be5c7fedb465d81ba21b2c8a2886651",
+  "tree": "f1164d0ac2b5a18f08b619673233940de7531446",
+  "commit_time": "2026-11-30T20:59:49+08:00",
+  "commit_subject": "fix(ghidra): explain Windows P0 database edit limits (#15225)",
+  "origin_main_cached": "220374038be5c7fedb465d81ba21b2c8a2886651",
+  "checked_at": "2026-12-18T22:55:19+09:00",
+  "git_status_porcelain_entries": 0,
+  "total_entries": 9974,
+  "files_identical_to_original_and_HEAD": 9969,
+  "ignored_outside_HEAD": [],
+  "git_eol_crlf_normalized": [
+    "tests/fixtures/captureGhidraLaunch.cmd",
+    "tests/fixtures/pcap/capinfos-stub.cmd",
+    "tests/fixtures/pcap/tshark-stub.cmd"
+  ],
+  "compared_original_git_metadata": [
+    "HEAD",
+    "config",
+    "index",
+    "packed-refs"
+  ],
+  "utf8_scanned_except_png_ico": 9964,
+  "nontext_or_other": 5,
+  "top_files": {
+    "(root)": 37,
+    ".agents": 18,
+    ".claude-plugin": 2,
+    ".codex-plugin": 2,
+    ".cursor-plugin": 10,
+    ".github": 55,
+    ".husky": 2,
+    "assets": 2,
+    "bridge": 50,
+    "docs": 208,
+    "examples": 1,
+    "licenses": 23,
+    "native": 9,
+    "patches": 1,
+    "scripts": 969,
+    "src": 5201,
+    "tests": 3261,
+    "third_party": 8,
+    "website": 110
+  },
+  "directories_containing_files": 641,
+  "executables_by_git_mode": [
+    ".husky/pre-commit",
+    "install.sh",
+    "scripts/fixtures/tokenizer-family-wrapper.py",
+    "scripts/print-mcp-config.mjs",
+    "scripts/rea.mjs",
+    "scripts/verify-real-ghidra-mips-relocatable.mjs",
+    "scripts/verify-real-ghidra-mips32-shared.mjs",
+    "tests/fixtures/captureGhidraLaunch.mjs",
+    "tests/fixtures/pcap/capinfos-stub.sh",
+    "tests/fixtures/pcap/tshark-stub.sh"
+  ],
+  "empty_submodules": {
+    "third_party/binwalk": "4fdab3d464d97b68e0af9088df3f9e2e1545b21c",
+    "third_party/ghidra-nativeaot": "effeb734fc570c32650f88b159608979dc7b423e",
+    "third_party/jadx-headless-mcp": "2b2a560e8035169f75e3c4f1695e773f9c0eebd0",
+    "third_party/unblob": "1fcc7a0a584a70a96c31f5a276c20944d199a089",
+    "third_party/wakaru": "8219bf5016a063d7fb215101a8c45d5959ec733f"
+  },
+  "file_extensions": {
+    ".ts": 7929,
+    ".mjs": 594,
+    ".json": 363,
+    ".md": 279,
+    ".txt": 167,
+    ".mts": 149,
+    ".py": 102,
+    ".java": 57,
+    ".yml": 51,
+    ".c": 41,
+    ".html": 24,
+    ".po": 23,
+    ".swift": 21,
+    ".js": 19,
+    ".svg": 17,
+    ".smali": 16,
+    ".s": 15,
+    "(none)": 14,
+    ".ld": 13,
+    ".xml": 12,
+    ".cc": 8,
+    ".png": 5,
+    ".sh": 5,
+    ".tmpl": 5,
+    ".wat": 4,
+    ".yaml": 3,
+    ".hpp": 3,
+    ".m": 3,
+    ".cmd": 3,
+    ".cjs": 2,
+    ".csproj": 2,
+    ".cs": 2,
+    ".cpp": 2,
+    ".cfg": 2,
+    ".abw": 2,
+    ".csv": 1,
+    ".patch": 1,
+    ".config": 1,
+    ".sol": 1,
+    ".go": 1,
+    ".xib": 1,
+    ".pas": 1,
+    ".storyboard": 1,
+    ".qlog": 1,
+    ".pot": 1,
+    ".css": 1,
+    ".toml": 1
+  },
+  "dependencies": {
+    "package.json dependencies": 44,
+    "package.json devDependencies": 29,
+    "package.json optionalDependencies": 1,
+    "scripts/verify-tools/skills/package.json dependencies": 1,
+    "scripts/verify/advertised-schemas/requirements.txt requirement": 8,
+    "website/requirements.txt requirement": 7
+  },
+  "lock_and_checksum_files": [
+    "package-lock.json",
+    "scripts/verify-tools/skills/package-lock.json"
+  ],
+  "terms": {
+    "checkm8": {
+      "regex": "check[ _-]?m8",
+      "text_files": 0,
+      "paths": 0
+    },
+    "checkra1n": {
+      "regex": "checkra1n",
+      "text_files": 0,
+      "paths": 0
+    },
+    "A2141": {
+      "regex": "a[ -]?2141",
+      "text_files": 0,
+      "paths": 0
+    },
+    "EMC 3347": {
+      "regex": "emc[ _-]?3347",
+      "text_files": 0,
+      "paths": 0
+    },
+    "MacBookPro16,1/4": {
+      "regex": "macbookpro16,[14]",
+      "text_files": 0,
+      "paths": 0
+    },
+    "Apple T2": {
+      "regex": "apple[ _-]*t2|t2[ _-]*security",
+      "text_files": 0,
+      "paths": 0
+    },
+    "T2": {
+      "regex": "\\bT2\\b",
+      "text_files": 4,
+      "paths": 0
+    },
+    "bridgeOS": {
+      "regex": "bridge[ _-]?os",
+      "text_files": 2,
+      "paths": 0
+    },
+    "iBridge": {
+      "regex": "\\bibridge\\b",
+      "text_files": 0,
+      "paths": 0
+    },
+    "IPSW": {
+      "regex": "\\bipsw\\b",
+      "text_files": 0,
+      "paths": 0
+    },
+    "DFU": {
+      "regex": "\\bdfu\\b",
+      "text_files": 22,
+      "paths": 0
+    },
+    "DfuSe": {
+      "regex": "dfuse",
+      "text_files": 48,
+      "paths": 6
+    },
+    "USB": {
+      "regex": "\\busb\\b",
+      "text_files": 22,
+      "paths": 0
+    },
+    "Apple Configurator": {
+      "regex": "apple[ _-]*configurator|\\bcfgutil\\b",
+      "text_files": 0,
+      "paths": 0
+    },
+    "Device Firmware Update": {
+      "regex": "device[ _-]*firmware[ _-]*update",
+      "text_files": 0,
+      "paths": 0
+    },
+    "USB libraries": {
+      "regex": "libusb|\\bIOUSB|libirecovery|libimobiledevice|AppleMobileDevice|MobileDevice\\.framework|IOKit\\.framework",
+      "text_files": 0,
+      "paths": 0
+    },
+    "Activation Lock": {
+      "regex": "activation[ _-]*lock",
+      "text_files": 0,
+      "paths": 0
+    },
+    "firmware": {
+      "regex": "firmware",
+      "text_files": 387,
+      "paths": 154
+    }
+  }
+}

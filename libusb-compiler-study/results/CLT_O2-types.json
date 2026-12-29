@@ -1,0 +1,431 @@
+{
+  "build": "CLT_O2",
+  "baseline": [
+    {
+      "function": "libusb_error_name",
+      "completed": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 16.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "undefined4",
+          "bytes": 4.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_free_config_descriptor",
+      "completed": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 11.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "void *",
+          "bytes": 8.0
+        },
+        {
+          "name": "pvVar1",
+          "type": "void *",
+          "bytes": 8.0
+        },
+        {
+          "name": "lVar2",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "uVar3",
+          "type": "ulong",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_bus_number",
+      "completed": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "long",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_device_speed",
+      "completed": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "long",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_max_packet_size",
+      "completed": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,char param_2)",
+      "warnings": [],
+      "decompiled_basic_blocks": 14.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "param_2",
+          "type": "char",
+          "bytes": 1.0
+        },
+        {
+          "name": "bVar1",
+          "type": "byte",
+          "bytes": 1.0
+        },
+        {
+          "name": "uVar2",
+          "type": "ushort",
+          "bytes": 2.0
+        },
+        {
+          "name": "lVar3",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "lVar4",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "iVar5",
+          "type": "int",
+          "bytes": 4.0
+        },
+        {
+          "name": "in_RAX",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "uVar6",
+          "type": "ulong",
+          "bytes": 8.0
+        },
+        {
+          "name": "lVar7",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "lVar8",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "local_28",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "uVar9",
+          "type": "ulong",
+          "bytes": 8.0
+        },
+        {
+          "name": "lVar10",
+          "type": "long",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_version",
+      "completed": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1.0,
+      "local_types": []
+    },
+    {
+      "function": "libusb_has_capability",
+      "completed": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "int",
+          "bytes": 4.0
+        }
+      ]
+    },
+    {
+      "function": "usbi_parse_descriptor",
+      "completed": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": [],
+      "decompiled_basic_blocks": 8.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "undefined2 *",
+          "bytes": 8.0
+        },
+        {
+          "name": "param_3",
+          "type": "undefined2 *",
+          "bytes": 8.0
+        },
+        {
+          "name": "param_2",
+          "type": "char *",
+          "bytes": 8.0
+        },
+        {
+          "name": "uVar2",
+          "type": "undefined1",
+          "bytes": 1.0
+        },
+        {
+          "name": "cVar1",
+          "type": "char",
+          "bytes": 1.0
+        },
+        {
+          "name": "iVar3",
+          "type": "int",
+          "bytes": 4.0
+        }
+      ]
+    }
+  ],
+  "expected_functions": 8,
+  "source_prototypes_supplied": [
+    {
+      "function": "libusb_error_name",
+      "completed": true,
+      "inferred_signature": "char * _libusb_error_name(int source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 16,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "int",
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "function": "libusb_free_config_descriptor",
+      "completed": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(libusb_config_descriptor *source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 11,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "libusb_config_descriptor *",
+          "bytes": 8
+        },
+        {
+          "name": "pvVar1",
+          "type": "void *",
+          "bytes": 8
+        },
+        {
+          "name": "lVar2",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "uVar3",
+          "type": "ulong",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_bus_number",
+      "completed": true,
+      "inferred_signature": "uchar _libusb_get_bus_number(libusb_device *source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "libusb_device *",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_device_speed",
+      "completed": true,
+      "inferred_signature": "int _libusb_get_device_speed(libusb_device *source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "libusb_device *",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_max_packet_size",
+      "completed": true,
+      "inferred_signature": "int _libusb_get_max_packet_size(libusb_device *source_arg_0,uchar source_arg_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 14,
+      "local_types": [
+        {
+          "name": "bVar1",
+          "type": "byte",
+          "bytes": 1
+        },
+        {
+          "name": "source_arg_0",
+          "type": "libusb_device *",
+          "bytes": 8
+        },
+        {
+          "name": "uVar2",
+          "type": "ushort",
+          "bytes": 2
+        },
+        {
+          "name": "lVar3",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "source_arg_1",
+          "type": "uchar",
+          "bytes": 1
+        },
+        {
+          "name": "lVar4",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "iVar5",
+          "type": "int",
+          "bytes": 4
+        },
+        {
+          "name": "in_RAX",
+          "type": "libusb_config_descriptor *",
+          "bytes": 8
+        },
+        {
+          "name": "uVar6",
+          "type": "ulong",
+          "bytes": 8
+        },
+        {
+          "name": "lVar7",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "lVar8",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "lVar9",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "local_28",
+          "type": "libusb_config_descriptor *",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_version",
+      "completed": true,
+      "inferred_signature": "libusb_version * _libusb_get_version(void)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1,
+      "local_types": []
+    },
+    {
+      "function": "libusb_has_capability",
+      "completed": true,
+      "inferred_signature": "int _libusb_has_capability(uint source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "uint",
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "function": "usbi_parse_descriptor",
+      "completed": true,
+      "inferred_signature": "int _usbi_parse_descriptor (uchar *source_arg_0,char *source_arg_1,void *source_arg_2,int source_arg_3)",
+      "warnings": [],
+      "decompiled_basic_blocks": 8,
+      "local_types": [
+        {
+          "name": "cVar1",
+          "type": "char",
+          "bytes": 1
+        },
+        {
+          "name": "iVar3",
+          "type": "int",
+          "bytes": 4
+        },
+        {
+          "name": "source_arg_0",
+          "type": "uchar *",
+          "bytes": 8
+        },
+        {
+          "name": "source_arg_1",
+          "type": "char *",
+          "bytes": 8
+        },
+        {
+          "name": "uVar2",
+          "type": "uchar",
+          "bytes": 1
+        },
+        {
+          "name": "source_arg_2",
+          "type": "void *",
+          "bytes": 8
+        },
+        {
+          "name": "source_arg_3",
+          "type": "int",
+          "bytes": 4
+        }
+      ]
+    }
+  ],
+  "type_control_note": "Function prototypes and the public libusb_version layout were supplied from official source. This is external type information, not inference recovery; opaque device/configuration layouts remain unspecified."
+}

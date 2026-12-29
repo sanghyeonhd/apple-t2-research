@@ -1,0 +1,69 @@
+{
+  "observed_at": "2026-12-19T00:47:05+09:00",
+  "basis": "regular working-tree files tracked by local HEAD",
+  "headers_checked": [
+    "32-bit/64-bit thin and fat Mach-O",
+    "ELF",
+    "MZ/PE candidate",
+    "ar archive"
+  ],
+  "scope_exclusions": [
+    "symbolic links",
+    "submodules",
+    "untracked files",
+    "archive contents",
+    "raw code without a recognized header",
+    "code embedded as source arrays"
+  ],
+  "repositories": [
+    {
+      "repository": "Fugu",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "PongoOS-palera1n",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "checkm8-a5",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "checkm8-arduino",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "eclipsa",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "gaster",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "ipwnder_lite",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "ipwndfu",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "palera1n",
+      "binary_header_counts": {}
+    },
+    {
+      "repository": "pongoOS",
+      "binary_header_counts": {}
+    }
+  ],
+  "binary_candidates": [],
+  "installed_baseline": {
+    "product": "Checkm8.info 6.0",
+    "existing_measurements": "evidence/CHECKM8_6_STATIC.json",
+    "current_hash_verification": "evidence/CHECKM8_OSS_METADATA.json"
+  },
+  "decompiler_installed": false,
+  "decompilation_performed": false,
+  "repositories_built": false
+}

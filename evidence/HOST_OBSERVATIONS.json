@@ -1,0 +1,95 @@
+{
+  "observed": "2026-12-18T23:07:36+09:00",
+  "productVersion": "15.7.4",
+  "buildVersion": "24G517",
+  "hw.model": "MacBookPro15,1",
+  "machdep.cpu.brand_string": "Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz",
+  "hw.physicalcpu": "8",
+  "hw.logicalcpu": "16",
+  "hw.memsize": "17179869184",
+  "hw": {
+    "boot_rom_version": "2094.80.5.0.0 (iBridge: 23.16.13120.0.0,0)",
+    "machine_model": "MacBookPro15,1",
+    "machine_name": "MacBook Pro",
+    "physical_memory": "16 GB"
+  },
+  "bridge": {
+    "ibridge_build": "23P3120",
+    "ibridge_model_name": "Apple T2 보안 칩"
+  },
+  "usb": [
+    {
+      "bus": "USB31Bus",
+      "controller": "AppleIntelCNLUSBXHCI",
+      "children": 0,
+      "has_internal_t2": false
+    },
+    {
+      "bus": "USB31Bus",
+      "controller": "AppleUSBXHCITR",
+      "children": 0,
+      "has_internal_t2": false
+    },
+    {
+      "bus": "USB31Bus",
+      "controller": "AppleUSBXHCITR",
+      "children": 0,
+      "has_internal_t2": false
+    },
+    {
+      "bus": "T2Bus",
+      "controller": "AppleUSBVHCIBCE",
+      "children": 7,
+      "has_internal_t2": true
+    }
+  ],
+  "thunderbolt": [
+    [
+      {
+        "current_speed_key": "Up to 40 Gb/s",
+        "receptacle_id_key": "4",
+        "receptacle_status_key": "receptacle_no_devices_connected"
+      },
+      {
+        "current_speed_key": "Up to 40 Gb/s",
+        "receptacle_id_key": "3",
+        "receptacle_status_key": "receptacle_no_devices_connected"
+      }
+    ],
+    [
+      {
+        "current_speed_key": "Up to 40 Gb/s",
+        "receptacle_id_key": "2",
+        "receptacle_status_key": "receptacle_no_devices_connected"
+      },
+      {
+        "current_speed_key": "Up to 40 Gb/s",
+        "receptacle_id_key": "1",
+        "receptacle_status_key": "receptacle_no_devices_connected"
+      }
+    ]
+  ],
+  "ioreg_name_counts": {
+    "Apple T2 Controller": 1,
+    "\\bDFU\\b": 0,
+    "Apple Mobile Device": 0,
+    "Recovery Mode": 0
+  },
+  "disk": {
+    "APFSContainerSize": 399000969216,
+    "APFSContainerFree": 15094804480
+  },
+  "/usr/local/bin/python3": "Python 3.13.7",
+  "/usr/bin/python3": "Python 3.9.6",
+  "/usr/bin/git": "git version 2.39.5 (Apple Git-154)",
+  "/usr/bin/xcode-select": "/Library/Developer/CommandLineTools",
+  "/Library/Developer/CommandLineTools/usr/bin/clang": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "brew": "Homebrew 7.0.13",
+  "CLTools": "16.4.0.0.1.1747106510",
+  "Xcode": "26.3",
+  "AppleConfigurator_hits": {
+    "mdfind": 0,
+    "normal_app_locations": 0,
+    "cfgutil_in_path": false
+  }
+}

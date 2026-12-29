@@ -1,0 +1,28 @@
+{
+  "source": "iBridge Updater Logs",
+  "source_last_modified": "2026-12-19T00:24:45+09:00",
+  "line_count": 2965,
+  "result_phrases": {
+    "2954": "Restore succeeded",
+    "2958": "Restore was successful",
+    "2959": "Restore completed, status: 0",
+    "2964": "Successfully restored"
+  },
+  "firmware_build_references": {
+    "24P6005": [
+      4
+    ]
+  },
+  "restore_status": 0,
+  "ipsw": {
+    "bytes": 742648126,
+    "crc_checked": true,
+    "ProductVersion": "11.0",
+    "ProductBuildVersion": "24P6005"
+  },
+  "finder_factory_restore_confirmed": true,
+  "internet_recovery": "globe and Wi-Fi progress confirmed by user",
+  "macOS_install_performed": false,
+  "activation_after_restore": "unverified",
+  "screen_sharing_configured": false
+}

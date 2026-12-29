@@ -1,0 +1,126 @@
+{
+  "summary": {
+    "reviewed_D15_routines": 18,
+    "contiguous_D15_signatures_scanned": 17,
+    "installed_function_entries_scanned": 30840,
+    "match_count": 13,
+    "non_short_matches": 0,
+    "match_counts_by_pattern": {
+      "libusb_get_device": 13
+    },
+    "version_return_candidates_checked": 0,
+    "matching_version_objects": 0
+  },
+  "matches": [
+    {
+      "id": "F02",
+      "function_index": 921,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "F02",
+      "function_index": 1630,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "MAIN",
+      "function_index": 9303,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "MAIN",
+      "function_index": 9581,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "MAIN",
+      "function_index": 12194,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "U03",
+      "function_index": 803,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "U03",
+      "function_index": 1854,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "U03",
+      "function_index": 1881,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "U03",
+      "function_index": 2574,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "U03",
+      "function_index": 4584,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "U03",
+      "function_index": 5430,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "U03",
+      "function_index": 5604,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    },
+    {
+      "id": "U08",
+      "function_index": 785,
+      "source_function": "libusb_get_device",
+      "matched_bytes": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true
+    }
+  ],
+  "version_object_checks": [],
+  "limits": [
+    "One noncontiguous routine excluded from byte-pattern scanning",
+    "No match is not proof of absence under different compilers, inlining, or transformations",
+    "Short shared instruction idioms do not establish libusb inclusion"
+  ]
+}

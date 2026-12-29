@@ -1,0 +1,88 @@
+{
+  "time_local": "2026-12-19T00:06:11+09:00",
+  "snapshot_match": "evidence/CHECKM8_6_STATIC.json",
+  "hashes_verified": 36,
+  "internal_symlinks": 6,
+  "privacy_manifest_extension": 0,
+  "InfoPlist.strings": 0,
+  "plist_files": [
+    {
+      "kind": "framework",
+      "sha256": "cf02065aa0d9cda245424493fea213c296220faae4395225bcbda0197b16100d",
+      "plutil_valid": true,
+      "bundle_info": true,
+      "usage_description_keys": 0,
+      "privacy_declaration_keys": 0,
+      "ats_keys": [],
+      "arbitrary_loads": null,
+      "ats_exception_domain_count": 0
+    },
+    {
+      "kind": "framework",
+      "sha256": "4cbb1bc7b9a011db03a34dbbe3f7d3684869e15d712f832f2120da181eea4ebb",
+      "plutil_valid": true,
+      "bundle_info": true,
+      "usage_description_keys": 0,
+      "privacy_declaration_keys": 0,
+      "ats_keys": [],
+      "arbitrary_loads": null,
+      "ats_exception_domain_count": 0
+    },
+    {
+      "kind": "app",
+      "sha256": "0c82e3e8f06ade94d46db322f073a52a48b42c5d41e6eb4ae1fce9ee0610c03c",
+      "plutil_valid": true,
+      "bundle_info": true,
+      "usage_description_keys": 0,
+      "privacy_declaration_keys": 0,
+      "ats_keys": [
+        "NSAllowsArbitraryLoads"
+      ],
+      "arbitrary_loads": true,
+      "ats_exception_domain_count": 0,
+      "ats_override_keys_present": [],
+      "ats_plutil_matches_plistlib": true
+    },
+    {
+      "kind": "resource",
+      "sha256": "1d92a64bb9119c8b252e8588ed4b4057b74256ec9adb7f4e9b9d5cdab12bd411",
+      "plutil_valid": true,
+      "bundle_info": false,
+      "usage_description_keys": 0,
+      "privacy_declaration_keys": 0,
+      "ats_keys": [],
+      "arbitrary_loads": null,
+      "ats_exception_domain_count": 0
+    }
+  ],
+  "nib_count": 10,
+  "nib_decoded": 5,
+  "nib_hits_by_file": {
+    "privacy policy": 0,
+    "privacy notice": 0,
+    "personal information": 0,
+    "data collection": 0,
+    "개인정보": 0,
+    "개인 정보": 0
+  },
+  "all_nib_literal_hits_by_file": {
+    "privacy policy": 0,
+    "privacy notice": 0,
+    "personal information": 0,
+    "data collection": 0,
+    "개인정보": 0,
+    "개인 정보": 0
+  },
+  "nib_sha256": [
+    "235a43c649f5efae4c65e7335324152cc3e6f4efff52376e38cec905d5d4057b",
+    "515eaf5f495328fb87b587b40a85127ee5232f70cf91e7a76f9f08e7274b9ea3",
+    "2be45ee06d1efaca79020bec2816cd2afdcc6dad68e95bfbed9cbf205e20040d",
+    "fe5d02a51ebc5cc92011f6687d8798d60e5050f8b6a443a080505c5f2a38beaf",
+    "6c32761250e87e5af1d22e128022d2790e53fe0b488f7844850ec5e1c3783ad1",
+    "5a8c024f7aa7940603ca0818cdd632f49e04ec4b37e284ed9a15dbdf59c2ee90",
+    "b8439b05b74c060b7282b0fad52fe91b94ab74f0d6274610ad353aecd2999c21",
+    "05c32d5a68191e41d222afddace24e48ab025b96c1b727686d816430bbb9b7e0",
+    "bf4dfc10fc48f5f95c8a9d412ccf746b72e96ee01bd102b94d1bdeb76c231a8f",
+    "25fa63a46680d20ec1b6e518e314f913667b1fefdc1aebc7c2689e5cc22483ce"
+  ]
+}

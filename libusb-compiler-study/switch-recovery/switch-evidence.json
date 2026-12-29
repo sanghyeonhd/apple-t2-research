@@ -1,0 +1,2087 @@
+{
+  "scope": "Two freshly compiled official libusb 1.0.9 O0 study inputs only",
+  "source_cases": {
+    "-99": "LIBUSB_ERROR_OTHER",
+    "-12": "LIBUSB_ERROR_NOT_SUPPORTED",
+    "-11": "LIBUSB_ERROR_NO_MEM",
+    "-10": "LIBUSB_ERROR_INTERRUPTED",
+    "-9": "LIBUSB_ERROR_PIPE",
+    "-8": "LIBUSB_ERROR_OVERFLOW",
+    "-7": "LIBUSB_ERROR_TIMEOUT",
+    "-6": "LIBUSB_ERROR_BUSY",
+    "-5": "LIBUSB_ERROR_NOT_FOUND",
+    "-4": "LIBUSB_ERROR_NO_DEVICE",
+    "-3": "LIBUSB_ERROR_ACCESS",
+    "-2": "LIBUSB_ERROR_INVALID_PARAM",
+    "-1": "LIBUSB_ERROR_IO",
+    "0": "LIBUSB_SUCCESS"
+  },
+  "guard": "uint32_t(error_code + 99) <= 99; exactly the signed interval [-99, 0]",
+  "outside_guard": "All other int32 inputs use the verified default return block",
+  "builds": [
+    {
+      "label": "CLT_O0",
+      "sha256": "67f5b2b58b9953eee0a26facdaf8c19a64967ce27ebad6cf65e282224158f313",
+      "entry": 8512,
+      "code_end": 8779,
+      "branch": 8564,
+      "table": 8780,
+      "table_entries": 100,
+      "table_bytes": 400,
+      "default_target": 8763,
+      "unique_targets": [
+        8566,
+        8582,
+        8598,
+        8614,
+        8630,
+        8646,
+        8659,
+        8672,
+        8685,
+        8698,
+        8711,
+        8724,
+        8737,
+        8750,
+        8763
+      ],
+      "entries": [
+        {
+          "slot": 0,
+          "input": -99,
+          "entry_address": 8780,
+          "relative_offset": -30,
+          "target": 8750,
+          "string_address": 15720,
+          "actual_string": "LIBUSB_ERROR_OTHER",
+          "source_string": "LIBUSB_ERROR_OTHER"
+        },
+        {
+          "slot": 1,
+          "input": -98,
+          "entry_address": 8784,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 2,
+          "input": -97,
+          "entry_address": 8788,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 3,
+          "input": -96,
+          "entry_address": 8792,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 4,
+          "input": -95,
+          "entry_address": 8796,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 5,
+          "input": -94,
+          "entry_address": 8800,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 6,
+          "input": -93,
+          "entry_address": 8804,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 7,
+          "input": -92,
+          "entry_address": 8808,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 8,
+          "input": -91,
+          "entry_address": 8812,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 9,
+          "input": -90,
+          "entry_address": 8816,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 10,
+          "input": -89,
+          "entry_address": 8820,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 11,
+          "input": -88,
+          "entry_address": 8824,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 12,
+          "input": -87,
+          "entry_address": 8828,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 13,
+          "input": -86,
+          "entry_address": 8832,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 14,
+          "input": -85,
+          "entry_address": 8836,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 15,
+          "input": -84,
+          "entry_address": 8840,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 16,
+          "input": -83,
+          "entry_address": 8844,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 17,
+          "input": -82,
+          "entry_address": 8848,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 18,
+          "input": -81,
+          "entry_address": 8852,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 19,
+          "input": -80,
+          "entry_address": 8856,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 20,
+          "input": -79,
+          "entry_address": 8860,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 21,
+          "input": -78,
+          "entry_address": 8864,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 22,
+          "input": -77,
+          "entry_address": 8868,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 23,
+          "input": -76,
+          "entry_address": 8872,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 24,
+          "input": -75,
+          "entry_address": 8876,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 25,
+          "input": -74,
+          "entry_address": 8880,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 26,
+          "input": -73,
+          "entry_address": 8884,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 27,
+          "input": -72,
+          "entry_address": 8888,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 28,
+          "input": -71,
+          "entry_address": 8892,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 29,
+          "input": -70,
+          "entry_address": 8896,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 30,
+          "input": -69,
+          "entry_address": 8900,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 31,
+          "input": -68,
+          "entry_address": 8904,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 32,
+          "input": -67,
+          "entry_address": 8908,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 33,
+          "input": -66,
+          "entry_address": 8912,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 34,
+          "input": -65,
+          "entry_address": 8916,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 35,
+          "input": -64,
+          "entry_address": 8920,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 36,
+          "input": -63,
+          "entry_address": 8924,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 37,
+          "input": -62,
+          "entry_address": 8928,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 38,
+          "input": -61,
+          "entry_address": 8932,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 39,
+          "input": -60,
+          "entry_address": 8936,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 40,
+          "input": -59,
+          "entry_address": 8940,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 41,
+          "input": -58,
+          "entry_address": 8944,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 42,
+          "input": -57,
+          "entry_address": 8948,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 43,
+          "input": -56,
+          "entry_address": 8952,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 44,
+          "input": -55,
+          "entry_address": 8956,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 45,
+          "input": -54,
+          "entry_address": 8960,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 46,
+          "input": -53,
+          "entry_address": 8964,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 47,
+          "input": -52,
+          "entry_address": 8968,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 48,
+          "input": -51,
+          "entry_address": 8972,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 49,
+          "input": -50,
+          "entry_address": 8976,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 50,
+          "input": -49,
+          "entry_address": 8980,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 51,
+          "input": -48,
+          "entry_address": 8984,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 52,
+          "input": -47,
+          "entry_address": 8988,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 53,
+          "input": -46,
+          "entry_address": 8992,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 54,
+          "input": -45,
+          "entry_address": 8996,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 55,
+          "input": -44,
+          "entry_address": 9000,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 56,
+          "input": -43,
+          "entry_address": 9004,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 57,
+          "input": -42,
+          "entry_address": 9008,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 58,
+          "input": -41,
+          "entry_address": 9012,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 59,
+          "input": -40,
+          "entry_address": 9016,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 60,
+          "input": -39,
+          "entry_address": 9020,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 61,
+          "input": -38,
+          "entry_address": 9024,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 62,
+          "input": -37,
+          "entry_address": 9028,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 63,
+          "input": -36,
+          "entry_address": 9032,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 64,
+          "input": -35,
+          "entry_address": 9036,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 65,
+          "input": -34,
+          "entry_address": 9040,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 66,
+          "input": -33,
+          "entry_address": 9044,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 67,
+          "input": -32,
+          "entry_address": 9048,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 68,
+          "input": -31,
+          "entry_address": 9052,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 69,
+          "input": -30,
+          "entry_address": 9056,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 70,
+          "input": -29,
+          "entry_address": 9060,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 71,
+          "input": -28,
+          "entry_address": 9064,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 72,
+          "input": -27,
+          "entry_address": 9068,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 73,
+          "input": -26,
+          "entry_address": 9072,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 74,
+          "input": -25,
+          "entry_address": 9076,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 75,
+          "input": -24,
+          "entry_address": 9080,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 76,
+          "input": -23,
+          "entry_address": 9084,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 77,
+          "input": -22,
+          "entry_address": 9088,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 78,
+          "input": -21,
+          "entry_address": 9092,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 79,
+          "input": -20,
+          "entry_address": 9096,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 80,
+          "input": -19,
+          "entry_address": 9100,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 81,
+          "input": -18,
+          "entry_address": 9104,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 82,
+          "input": -17,
+          "entry_address": 9108,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 83,
+          "input": -16,
+          "entry_address": 9112,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 84,
+          "input": -15,
+          "entry_address": 9116,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 85,
+          "input": -14,
+          "entry_address": 9120,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 86,
+          "input": -13,
+          "entry_address": 9124,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15739,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 87,
+          "input": -12,
+          "entry_address": 9128,
+          "relative_offset": -43,
+          "target": 8737,
+          "string_address": 15693,
+          "actual_string": "LIBUSB_ERROR_NOT_SUPPORTED",
+          "source_string": "LIBUSB_ERROR_NOT_SUPPORTED"
+        },
+        {
+          "slot": 88,
+          "input": -11,
+          "entry_address": 9132,
+          "relative_offset": -56,
+          "target": 8724,
+          "string_address": 15673,
+          "actual_string": "LIBUSB_ERROR_NO_MEM",
+          "source_string": "LIBUSB_ERROR_NO_MEM"
+        },
+        {
+          "slot": 89,
+          "input": -10,
+          "entry_address": 9136,
+          "relative_offset": -69,
+          "target": 8711,
+          "string_address": 15648,
+          "actual_string": "LIBUSB_ERROR_INTERRUPTED",
+          "source_string": "LIBUSB_ERROR_INTERRUPTED"
+        },
+        {
+          "slot": 90,
+          "input": -9,
+          "entry_address": 9140,
+          "relative_offset": -82,
+          "target": 8698,
+          "string_address": 15630,
+          "actual_string": "LIBUSB_ERROR_PIPE",
+          "source_string": "LIBUSB_ERROR_PIPE"
+        },
+        {
+          "slot": 91,
+          "input": -8,
+          "entry_address": 9144,
+          "relative_offset": -95,
+          "target": 8685,
+          "string_address": 15608,
+          "actual_string": "LIBUSB_ERROR_OVERFLOW",
+          "source_string": "LIBUSB_ERROR_OVERFLOW"
+        },
+        {
+          "slot": 92,
+          "input": -7,
+          "entry_address": 9148,
+          "relative_offset": -108,
+          "target": 8672,
+          "string_address": 15587,
+          "actual_string": "LIBUSB_ERROR_TIMEOUT",
+          "source_string": "LIBUSB_ERROR_TIMEOUT"
+        },
+        {
+          "slot": 93,
+          "input": -6,
+          "entry_address": 9152,
+          "relative_offset": -121,
+          "target": 8659,
+          "string_address": 15569,
+          "actual_string": "LIBUSB_ERROR_BUSY",
+          "source_string": "LIBUSB_ERROR_BUSY"
+        },
+        {
+          "slot": 94,
+          "input": -5,
+          "entry_address": 9156,
+          "relative_offset": -134,
+          "target": 8646,
+          "string_address": 15546,
+          "actual_string": "LIBUSB_ERROR_NOT_FOUND",
+          "source_string": "LIBUSB_ERROR_NOT_FOUND"
+        },
+        {
+          "slot": 95,
+          "input": -4,
+          "entry_address": 9160,
+          "relative_offset": -150,
+          "target": 8630,
+          "string_address": 15523,
+          "actual_string": "LIBUSB_ERROR_NO_DEVICE",
+          "source_string": "LIBUSB_ERROR_NO_DEVICE"
+        },
+        {
+          "slot": 96,
+          "input": -3,
+          "entry_address": 9164,
+          "relative_offset": -166,
+          "target": 8614,
+          "string_address": 15503,
+          "actual_string": "LIBUSB_ERROR_ACCESS",
+          "source_string": "LIBUSB_ERROR_ACCESS"
+        },
+        {
+          "slot": 97,
+          "input": -2,
+          "entry_address": 9168,
+          "relative_offset": -182,
+          "target": 8598,
+          "string_address": 15476,
+          "actual_string": "LIBUSB_ERROR_INVALID_PARAM",
+          "source_string": "LIBUSB_ERROR_INVALID_PARAM"
+        },
+        {
+          "slot": 98,
+          "input": -1,
+          "entry_address": 9172,
+          "relative_offset": -198,
+          "target": 8582,
+          "string_address": 15460,
+          "actual_string": "LIBUSB_ERROR_IO",
+          "source_string": "LIBUSB_ERROR_IO"
+        },
+        {
+          "slot": 99,
+          "input": 0,
+          "entry_address": 9176,
+          "relative_offset": -214,
+          "target": 8566,
+          "string_address": 15445,
+          "actual_string": "LIBUSB_SUCCESS",
+          "source_string": "LIBUSB_SUCCESS"
+        }
+      ],
+      "code_sha256": "4cecd91bd8abe33c52b1479d66bc84ebc5aa0be4cb290763e02c6db61e4305a3",
+      "table_sha256": "11d2445e192cee8a37ae62dd02996c687a4ee09bd7ea555416f03d75fc31bcf6"
+    },
+    {
+      "label": "XCODE_O0",
+      "sha256": "11c78d8587679de47cdc936eebd2ebca98da17314320cc4f70bc46c9d29e5c00",
+      "entry": 8512,
+      "code_end": 8779,
+      "branch": 8564,
+      "table": 8780,
+      "table_entries": 100,
+      "table_bytes": 400,
+      "default_target": 8763,
+      "unique_targets": [
+        8566,
+        8582,
+        8598,
+        8614,
+        8630,
+        8646,
+        8659,
+        8672,
+        8685,
+        8698,
+        8711,
+        8724,
+        8737,
+        8750,
+        8763
+      ],
+      "entries": [
+        {
+          "slot": 0,
+          "input": -99,
+          "entry_address": 8780,
+          "relative_offset": -30,
+          "target": 8750,
+          "string_address": 15768,
+          "actual_string": "LIBUSB_ERROR_OTHER",
+          "source_string": "LIBUSB_ERROR_OTHER"
+        },
+        {
+          "slot": 1,
+          "input": -98,
+          "entry_address": 8784,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 2,
+          "input": -97,
+          "entry_address": 8788,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 3,
+          "input": -96,
+          "entry_address": 8792,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 4,
+          "input": -95,
+          "entry_address": 8796,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 5,
+          "input": -94,
+          "entry_address": 8800,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 6,
+          "input": -93,
+          "entry_address": 8804,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 7,
+          "input": -92,
+          "entry_address": 8808,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 8,
+          "input": -91,
+          "entry_address": 8812,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 9,
+          "input": -90,
+          "entry_address": 8816,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 10,
+          "input": -89,
+          "entry_address": 8820,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 11,
+          "input": -88,
+          "entry_address": 8824,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 12,
+          "input": -87,
+          "entry_address": 8828,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 13,
+          "input": -86,
+          "entry_address": 8832,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 14,
+          "input": -85,
+          "entry_address": 8836,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 15,
+          "input": -84,
+          "entry_address": 8840,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 16,
+          "input": -83,
+          "entry_address": 8844,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 17,
+          "input": -82,
+          "entry_address": 8848,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 18,
+          "input": -81,
+          "entry_address": 8852,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 19,
+          "input": -80,
+          "entry_address": 8856,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 20,
+          "input": -79,
+          "entry_address": 8860,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 21,
+          "input": -78,
+          "entry_address": 8864,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 22,
+          "input": -77,
+          "entry_address": 8868,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 23,
+          "input": -76,
+          "entry_address": 8872,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 24,
+          "input": -75,
+          "entry_address": 8876,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 25,
+          "input": -74,
+          "entry_address": 8880,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 26,
+          "input": -73,
+          "entry_address": 8884,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 27,
+          "input": -72,
+          "entry_address": 8888,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 28,
+          "input": -71,
+          "entry_address": 8892,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 29,
+          "input": -70,
+          "entry_address": 8896,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 30,
+          "input": -69,
+          "entry_address": 8900,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 31,
+          "input": -68,
+          "entry_address": 8904,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 32,
+          "input": -67,
+          "entry_address": 8908,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 33,
+          "input": -66,
+          "entry_address": 8912,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 34,
+          "input": -65,
+          "entry_address": 8916,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 35,
+          "input": -64,
+          "entry_address": 8920,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 36,
+          "input": -63,
+          "entry_address": 8924,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 37,
+          "input": -62,
+          "entry_address": 8928,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 38,
+          "input": -61,
+          "entry_address": 8932,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 39,
+          "input": -60,
+          "entry_address": 8936,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 40,
+          "input": -59,
+          "entry_address": 8940,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 41,
+          "input": -58,
+          "entry_address": 8944,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 42,
+          "input": -57,
+          "entry_address": 8948,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 43,
+          "input": -56,
+          "entry_address": 8952,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 44,
+          "input": -55,
+          "entry_address": 8956,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 45,
+          "input": -54,
+          "entry_address": 8960,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 46,
+          "input": -53,
+          "entry_address": 8964,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 47,
+          "input": -52,
+          "entry_address": 8968,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 48,
+          "input": -51,
+          "entry_address": 8972,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 49,
+          "input": -50,
+          "entry_address": 8976,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 50,
+          "input": -49,
+          "entry_address": 8980,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 51,
+          "input": -48,
+          "entry_address": 8984,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 52,
+          "input": -47,
+          "entry_address": 8988,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 53,
+          "input": -46,
+          "entry_address": 8992,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 54,
+          "input": -45,
+          "entry_address": 8996,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 55,
+          "input": -44,
+          "entry_address": 9000,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 56,
+          "input": -43,
+          "entry_address": 9004,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 57,
+          "input": -42,
+          "entry_address": 9008,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 58,
+          "input": -41,
+          "entry_address": 9012,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 59,
+          "input": -40,
+          "entry_address": 9016,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 60,
+          "input": -39,
+          "entry_address": 9020,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 61,
+          "input": -38,
+          "entry_address": 9024,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 62,
+          "input": -37,
+          "entry_address": 9028,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 63,
+          "input": -36,
+          "entry_address": 9032,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 64,
+          "input": -35,
+          "entry_address": 9036,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 65,
+          "input": -34,
+          "entry_address": 9040,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 66,
+          "input": -33,
+          "entry_address": 9044,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 67,
+          "input": -32,
+          "entry_address": 9048,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 68,
+          "input": -31,
+          "entry_address": 9052,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 69,
+          "input": -30,
+          "entry_address": 9056,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 70,
+          "input": -29,
+          "entry_address": 9060,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 71,
+          "input": -28,
+          "entry_address": 9064,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 72,
+          "input": -27,
+          "entry_address": 9068,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 73,
+          "input": -26,
+          "entry_address": 9072,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 74,
+          "input": -25,
+          "entry_address": 9076,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 75,
+          "input": -24,
+          "entry_address": 9080,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 76,
+          "input": -23,
+          "entry_address": 9084,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 77,
+          "input": -22,
+          "entry_address": 9088,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 78,
+          "input": -21,
+          "entry_address": 9092,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 79,
+          "input": -20,
+          "entry_address": 9096,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 80,
+          "input": -19,
+          "entry_address": 9100,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 81,
+          "input": -18,
+          "entry_address": 9104,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 82,
+          "input": -17,
+          "entry_address": 9108,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 83,
+          "input": -16,
+          "entry_address": 9112,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 84,
+          "input": -15,
+          "entry_address": 9116,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 85,
+          "input": -14,
+          "entry_address": 9120,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 86,
+          "input": -13,
+          "entry_address": 9124,
+          "relative_offset": -17,
+          "target": 8763,
+          "string_address": 15787,
+          "actual_string": "**UNKNOWN**",
+          "source_string": "**UNKNOWN**"
+        },
+        {
+          "slot": 87,
+          "input": -12,
+          "entry_address": 9128,
+          "relative_offset": -43,
+          "target": 8737,
+          "string_address": 15741,
+          "actual_string": "LIBUSB_ERROR_NOT_SUPPORTED",
+          "source_string": "LIBUSB_ERROR_NOT_SUPPORTED"
+        },
+        {
+          "slot": 88,
+          "input": -11,
+          "entry_address": 9132,
+          "relative_offset": -56,
+          "target": 8724,
+          "string_address": 15721,
+          "actual_string": "LIBUSB_ERROR_NO_MEM",
+          "source_string": "LIBUSB_ERROR_NO_MEM"
+        },
+        {
+          "slot": 89,
+          "input": -10,
+          "entry_address": 9136,
+          "relative_offset": -69,
+          "target": 8711,
+          "string_address": 15696,
+          "actual_string": "LIBUSB_ERROR_INTERRUPTED",
+          "source_string": "LIBUSB_ERROR_INTERRUPTED"
+        },
+        {
+          "slot": 90,
+          "input": -9,
+          "entry_address": 9140,
+          "relative_offset": -82,
+          "target": 8698,
+          "string_address": 15678,
+          "actual_string": "LIBUSB_ERROR_PIPE",
+          "source_string": "LIBUSB_ERROR_PIPE"
+        },
+        {
+          "slot": 91,
+          "input": -8,
+          "entry_address": 9144,
+          "relative_offset": -95,
+          "target": 8685,
+          "string_address": 15656,
+          "actual_string": "LIBUSB_ERROR_OVERFLOW",
+          "source_string": "LIBUSB_ERROR_OVERFLOW"
+        },
+        {
+          "slot": 92,
+          "input": -7,
+          "entry_address": 9148,
+          "relative_offset": -108,
+          "target": 8672,
+          "string_address": 15635,
+          "actual_string": "LIBUSB_ERROR_TIMEOUT",
+          "source_string": "LIBUSB_ERROR_TIMEOUT"
+        },
+        {
+          "slot": 93,
+          "input": -6,
+          "entry_address": 9152,
+          "relative_offset": -121,
+          "target": 8659,
+          "string_address": 15617,
+          "actual_string": "LIBUSB_ERROR_BUSY",
+          "source_string": "LIBUSB_ERROR_BUSY"
+        },
+        {
+          "slot": 94,
+          "input": -5,
+          "entry_address": 9156,
+          "relative_offset": -134,
+          "target": 8646,
+          "string_address": 15594,
+          "actual_string": "LIBUSB_ERROR_NOT_FOUND",
+          "source_string": "LIBUSB_ERROR_NOT_FOUND"
+        },
+        {
+          "slot": 95,
+          "input": -4,
+          "entry_address": 9160,
+          "relative_offset": -150,
+          "target": 8630,
+          "string_address": 15571,
+          "actual_string": "LIBUSB_ERROR_NO_DEVICE",
+          "source_string": "LIBUSB_ERROR_NO_DEVICE"
+        },
+        {
+          "slot": 96,
+          "input": -3,
+          "entry_address": 9164,
+          "relative_offset": -166,
+          "target": 8614,
+          "string_address": 15551,
+          "actual_string": "LIBUSB_ERROR_ACCESS",
+          "source_string": "LIBUSB_ERROR_ACCESS"
+        },
+        {
+          "slot": 97,
+          "input": -2,
+          "entry_address": 9168,
+          "relative_offset": -182,
+          "target": 8598,
+          "string_address": 15524,
+          "actual_string": "LIBUSB_ERROR_INVALID_PARAM",
+          "source_string": "LIBUSB_ERROR_INVALID_PARAM"
+        },
+        {
+          "slot": 98,
+          "input": -1,
+          "entry_address": 9172,
+          "relative_offset": -198,
+          "target": 8582,
+          "string_address": 15508,
+          "actual_string": "LIBUSB_ERROR_IO",
+          "source_string": "LIBUSB_ERROR_IO"
+        },
+        {
+          "slot": 99,
+          "input": 0,
+          "entry_address": 9176,
+          "relative_offset": -214,
+          "target": 8566,
+          "string_address": 15493,
+          "actual_string": "LIBUSB_SUCCESS",
+          "source_string": "LIBUSB_SUCCESS"
+        }
+      ],
+      "code_sha256": "eb75c5d815c616f2cd360f0578a063dc854cffc24f2001ecc02bb257a778657d",
+      "table_sha256": "11d2445e192cee8a37ae62dd02996c687a4ee09bd7ea555416f03d75fc31bcf6"
+    }
+  ]
+}

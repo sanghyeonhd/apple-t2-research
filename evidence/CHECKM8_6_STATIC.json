@@ -1,0 +1,254 @@
+{
+  "scope": "Aggregate static software inventory, provenance, signing and local registration review. No target code executed by reviewer.",
+  "archive": {
+    "zip_sha256": "b94de392296b3b11f568371226d007b5d28e7e9d07f4a166a14b8ea8b45e699b",
+    "pkg_is_byte_identical_to_zip_member": true,
+    "pkg_bytes": 30164947
+  },
+  "rea": {
+    "reader": "REA 7.0.0, local metadata modules",
+    "source": "220374038be5c7fedb465d81ba21b2c8a2886651",
+    "pkgSha256": "55b5ab66998f3719d277ec97db97a084a1a81b4fcd4c545f002e666d42e62dc4",
+    "header": {
+      "magic": 2019652129,
+      "headerSize": 28,
+      "version": 1,
+      "tocCompressedLength": 1462,
+      "tocUncompressedLength": 7464,
+      "checksumAlgorithmId": 1,
+      "checksumAlgorithm": "sha1",
+      "heapOffset": 1490
+    },
+    "machO": {
+      "MacOS_x86_64": 1,
+      "Resources_x86_64": 10,
+      "Frameworks_x86_64": 3
+    },
+    "filePairs": 36,
+    "linkPairs": 6,
+    "dirPairs": 24,
+    "otherInstallEntries": 0,
+    "archives": {
+      "Scripts": {
+        "type": "gzip-cpio-odc",
+        "decodedBytes": 512,
+        "entries": 1,
+        "regularFiles": 0,
+        "installScripts": 0
+      },
+      "Payload": {
+        "type": "gzip-cpio-odc",
+        "decodedBytes": 48392704,
+        "entries": 68,
+        "regularFiles": 36,
+        "installScripts": 0
+      }
+    },
+    "outsideApp": 0,
+    "mode": "Isolated XAR header, CPIO and Mach-O header parser modules. XML offsets provided by the reviewer. No CLI or MCP server.",
+    "groups": {
+      "_CodeSignature": 1,
+      "MacOS": 1,
+      "Resources": 25,
+      "Frameworks": 7,
+      "Info.plist": 1,
+      "PkgInfo": 1
+    },
+    "payload_sha256_set_equal_to_installed": true,
+    "embedded_objects_count": 14
+  },
+  "signatures": [
+    {
+      "group": "Frameworks",
+      "type": "shared library",
+      "signature": "adhoc",
+      "count": 3
+    },
+    {
+      "group": "MacOS",
+      "type": "executable",
+      "signature": "adhoc",
+      "count": 1
+    },
+    {
+      "group": "Resources",
+      "type": "executable",
+      "signature": "unsigned",
+      "count": 2
+    },
+    {
+      "group": "Resources",
+      "type": "shared library",
+      "signature": "unsigned",
+      "count": 8
+    }
+  ],
+  "file_hashes": [
+    "05c32d5a68191e41d222afddace24e48ab025b96c1b727686d816430bbb9b7e0",
+    "0b459960bc75758098b740184d82c5a558016927ded2fc198a33daffb2344998",
+    "0c82e3e8f06ade94d46db322f073a52a48b42c5d41e6eb4ae1fce9ee0610c03c",
+    "1d92a64bb9119c8b252e8588ed4b4057b74256ec9adb7f4e9b9d5cdab12bd411",
+    "20c16551ce126079fbb8f8a014817aa8447fa8dd5245968a1a6457394175943d",
+    "22b9aac4cf06fb4c1a2d21b376bb1da6bea34ffdaec968079c158ad2f40083a9",
+    "235a43c649f5efae4c65e7335324152cc3e6f4efff52376e38cec905d5d4057b",
+    "25fa63a46680d20ec1b6e518e314f913667b1fefdc1aebc7c2689e5cc22483ce",
+    "2be45ee06d1efaca79020bec2816cd2afdcc6dad68e95bfbed9cbf205e20040d",
+    "3f0b6456117ffd78623990b214d872f639d7b956c9bae3657734980d7f8a974a",
+    "45348faea45304945876e4651da6b6dd0839a11ee61a96556bc34c054675f45a",
+    "48c5c2eefd6277d44dd8af2c397b2fc98ffefacd46c15166c5b6a85b45177f86",
+    "48fc001dd365ef4cca2829ab77ab064a744a08271bd262bc8e2e72f2339ebcc0",
+    "4cbb1bc7b9a011db03a34dbbe3f7d3684869e15d712f832f2120da181eea4ebb",
+    "515eaf5f495328fb87b587b40a85127ee5232f70cf91e7a76f9f08e7274b9ea3",
+    "5a620e15402337e92edd254ca13f584e280f0a6ed1b0c987fc29508d8cbf4d80",
+    "5a8c024f7aa7940603ca0818cdd632f49e04ec4b37e284ed9a15dbdf59c2ee90",
+    "6664f177097f88cfb5a4953dcdf43d89156e0cc8c6594937de4a07ff3a4d1aa4",
+    "69c7ea8d74c422e2e51df584e56728e537db2b0df1551a132668b2cbc4eb88be",
+    "6c32761250e87e5af1d22e128022d2790e53fe0b488f7844850ec5e1c3783ad1",
+    "7a24db70c42aa315449e7270d37b61a470dcdcfce2457d636d16dc30de09d227",
+    "81c296c405884f96c1c1661e8f91144cfbd6474973e4f1069ec62374e14faade",
+    "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+    "86957b95542928371771fa8130884667f247deb08e6f7c6578bacb1c9085782f",
+    "8bacc26416dcd78b14d9f2256e2d8d5aa98630150dc89d1852c942ce024cbae6",
+    "a4a36fdfff23436024bdc8a4f5907ee78084c7a4538fa08e080b8a9cb3281ffc",
+    "ab779c3286001e284a32586b05ed549db620b5d34e6bac46553b5a5acdaa6b3c",
+    "b8439b05b74c060b7282b0fad52fe91b94ab74f0d6274610ad353aecd2999c21",
+    "bbfd065f9e5ab0445f847e96f80ae7fbb90aac0f37adba8e36598114b2cb14c5",
+    "bf136f12a51214a2f16f68080b275637de658067e15df514addb6020a147f730",
+    "bf4dfc10fc48f5f95c8a9d412ccf746b72e96ee01bd102b94d1bdeb76c231a8f",
+    "cf02065aa0d9cda245424493fea213c296220faae4395225bcbda0197b16100d",
+    "e815fce80ad05f37d96a26bb731d3efb00305bbadd35da63746e5fe34830792d",
+    "f2f44a670c6b0eb3bbcc4db8bf20cefccf6c29a9a9aec87913ec44090ca246aa",
+    "fc230e08a16746457fe66458f8ddf8f3875603941637836adb5a33cf9f26d17e",
+    "fe5d02a51ebc5cc92011f6687d8798d60e5050f8b6a443a080505c5f2a38beaf"
+  ],
+  "macos": {
+    "measured_at": "2026-12-18T23:14:24+09:00",
+    "pkg_sha256": "55b5ab66998f3719d277ec97db97a084a1a81b4fcd4c545f002e666d42e62dc4",
+    "pkg_no_signature": true,
+    "pkg_claimed_auth": "root",
+    "distribution_script_elements": 0,
+    "receipt": {
+      "install_time": "2026-12-18T23:10:37+09:00",
+      "version": "6.0",
+      "id": "com.checkm8.checkm8t2Software",
+      "entries": 67,
+      "unexpected": 0,
+      "omitted": 0
+    },
+    "tree": {
+      "installed_vs_copy_equal": true,
+      "regular_bytes": 48379579,
+      "world_writable_nonlinks": 0,
+      "setuid_setgid_files": 0,
+      "external_links": 0,
+      "nonroot_owned_nonlinks": 0
+    },
+    "metadata": {
+      "CFBundleIdentifier": "com.checkm8.checkm8t2Software",
+      "CFBundleShortVersionString": "6.0",
+      "CFBundleVersion": "1",
+      "LSMinimumSystemVersion": "10.11",
+      "DTSDKName": "macosx13.3",
+      "NSAppTransportSecurity": {
+        "NSAllowsArbitraryLoads": true
+      },
+      "LSUIElement": null,
+      "LSBackgroundOnly": null
+    },
+    "bundle": {
+      "signature": "adhoc",
+      "team_unset": true,
+      "hardened_runtime": false,
+      "verify_strict_exit": 0,
+      "get_task_allow": true,
+      "sandbox": false,
+      "entitlement_count": 1,
+      "deep_strict_exit": 0
+    },
+    "embedded_signature_counts": {
+      "adhoc": 4,
+      "unsigned": 10
+    },
+    "literal_http_hosts_sum_per_file": {
+      "Frameworks http_other": 5,
+      "Frameworks https_other": 1,
+      "MacOS https_other": 1,
+      "MacOS http_other": 1,
+      "Resources https_other": 1,
+      "Resources http_other": 2
+    },
+    "category_hits_by_group": {
+      "MacOS": {
+        "system_profile": 1,
+        "child_process": 1,
+        "file_io": 1,
+        "ssh_library": 1,
+        "usb_device_access": 1
+      },
+      "Resources": {
+        "usb_device_access": 1
+      },
+      "Frameworks": {
+        "file_io": 2,
+        "ssh_library": 2,
+        "usb_device_access": 2
+      }
+    }
+  },
+  "main": {
+    "sha256": "48c5c2eefd6277d44dd8af2c397b2fc98ffefacd46c15166c5b6a85b45177f86",
+    "selected_linked_frameworks": [
+      "NMSSH",
+      "MobileDeviceFramework",
+      "AppKit",
+      "IOKit"
+    ],
+    "plain_http_plist_schema_string": true,
+    "unparsed_raw_resource_count": 2
+  },
+  "host_observations": {
+    "system/LaunchDaemons": {
+      "entries": 38,
+      "indicator_matches": 0,
+      "plist_unreadable": 2,
+      "ctime_within_3min_install": 0
+    },
+    "system/LaunchAgents": {
+      "entries": 20,
+      "indicator_matches": 0,
+      "plist_unreadable": 0,
+      "ctime_within_3min_install": 0
+    },
+    "user/LaunchAgents": {
+      "entries": 10,
+      "indicator_matches": 0,
+      "plist_unreadable": 0,
+      "ctime_within_3min_install": 0
+    },
+    "system/PrivilegedHelperTools": {
+      "entries": 8,
+      "indicator_matches": 0,
+      "plist_unreadable": 0,
+      "ctime_within_3min_install": 0
+    },
+    "background_items": {
+      "exit": 0,
+      "records_returned": true,
+      "related_indicator_lines": 0
+    },
+    "running": {
+      "time": "2026-12-18T23:14:33+09:00",
+      "name_matches": 0
+    },
+    "receipt_lines": {
+      "mentions": 14,
+      "path_in_applications": 2
+    }
+  },
+  "notes": [
+    "Hashes are evidence for this installation. No publisher hash verification was performed.",
+    "Literal strings can originate from dependencies and metadata. Category counts and host-literal sums do not measure actual activity.",
+    "Hostname counts reflect regex-recognized HTTP(S) URLs with fully qualified hostnames only. No hostnames or endpoints are recorded.",
+    "Launch entries were checked by file name and readable plist contents. PrivilegedHelperTools were checked by name."
+  ]
+}

@@ -1,0 +1,1486 @@
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 58, Column: 6 }
+Function:        usbi_parse_descriptor
+Args:
+  - Callee:          __memcpy_chk
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 447, Column: 2 }
+Function:        libusb_get_device_descriptor
+Args:
+  - Callee:          __memcpy_chk
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_device_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 437, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 449, Column: 18 }
+Function:        libusb_get_device_descriptor
+Args:
+  - String:          ''''
+  - Callee:          libusb_cpu_to_le16
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusb.h', 
+                       Line: 119, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_device_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 437, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-35'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_device_descriptor
+  - String:          ':'
+  - Line:            '14'
+  - String:          ':'
+  - Column:          '18'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 450, Column: 20 }
+Function:        libusb_get_device_descriptor
+Args:
+  - String:          ''''
+  - Callee:          libusb_cpu_to_le16
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusb.h', 
+                       Line: 119, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_device_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 437, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-35'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_device_descriptor
+  - String:          ':'
+  - Line:            '15'
+  - String:          ':'
+  - Column:          '20'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 451, Column: 21 }
+Function:        libusb_get_device_descriptor
+Args:
+  - String:          ''''
+  - Callee:          libusb_cpu_to_le16
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusb.h', 
+                       Line: 119, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_device_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 437, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-35'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_device_descriptor
+  - String:          ':'
+  - Line:            '16'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 452, Column: 21 }
+Function:        libusb_get_device_descriptor
+Args:
+  - String:          ''''
+  - Callee:          libusb_cpu_to_le16
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_device_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 437, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15035'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_device_descriptor
+  - String:          ':'
+  - Line:            '17'
+  - String:          ':'
+  - Column:          '21'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 93, Column: 3 }
+Function:        parse_endpoint
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 98, Column: 3 }
+Function:        parse_endpoint
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 119, Column: 4 }
+Function:        parse_endpoint
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 145, Column: 10 }
+Function:        parse_endpoint
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 152, Column: 2 }
+Function:        parse_endpoint
+Args:
+  - Callee:          __memcpy_chk
+  - String:          ' will not be inlined into '
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 88, Column: 2 }
+Function:        parse_endpoint
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '20'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_endpoint
+  - String:          ':'
+  - Line:            '10'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 104, Column: 3 }
+Function:        parse_endpoint
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '135'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_endpoint
+  - String:          ':'
+  - Line:            '26'
+  - String:          ':'
+  - Column:          '3'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 106, Column: 3 }
+Function:        parse_endpoint
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '135'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_endpoint
+  - String:          ':'
+  - Line:            '28'
+  - String:          ':'
+  - Column:          '3'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 116, Column: 3 }
+Function:        parse_endpoint
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 81, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '20'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_endpoint
+  - String:          ':'
+  - Line:            '38'
+  - String:          ':'
+  - Column:          '3'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 75, Column: 3 }
+Function:        clear_endpoint
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          clear_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 73, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 169, Column: 5 }
+Function:        clear_interface
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 174, Column: 5 }
+Function:        clear_interface
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 177, Column: 3 }
+Function:        clear_interface
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 172, Column: 6 }
+Function:        clear_interface
+Args:
+  - String:          ''''
+  - Callee:          clear_endpoint
+  - String:          ''' inlined into '''
+  - Caller:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14990'
+  - String:          ', threshold='
+  - Threshold:       '525'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          clear_interface
+  - String:          ':'
+  - Line:            '14'
+  - String:          ':'
+  - Column:          '6'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 201, Column: 16 }
+Function:        parse_interface
+Args:
+  - Callee:          realloc
+  - String:          ' will not be inlined into '
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 228, Column: 5 }
+Function:        parse_interface
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 250, Column: 17 }
+Function:        parse_interface
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 255, Column: 4 }
+Function:        parse_interface
+Args:
+  - Callee:          __memcpy_chk
+  - String:          ' will not be inlined into '
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 269, Column: 4 }
+Function:        parse_interface
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 277, Column: 15 }
+Function:        parse_interface
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 284, Column: 4 }
+Function:        parse_interface
+Args:
+  - Callee:          __memset_chk
+  - String:          ' will not be inlined into '
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 289, Column: 6 }
+Function:        parse_interface
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 212, Column: 3 }
+Function:        parse_interface
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '20'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_interface
+  - String:          ':'
+  - Line:            '29'
+  - String:          ':'
+  - Column:          '3'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 226, Column: 4 }
+Function:        parse_interface
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '20'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_interface
+  - String:          ':'
+  - Line:            '43'
+  - String:          ':'
+  - Column:          '4'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 261, Column: 4 }
+Function:        parse_interface
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '20'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_interface
+  - String:          ':'
+  - Line:            '78'
+  - String:          ':'
+  - Column:          '4'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 286, Column: 5 }
+Function:        parse_interface
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '20'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_interface
+  - String:          ':'
+  - Line:            '103'
+  - String:          ':'
+  - Column:          '5'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 294, Column: 9 }
+Function:        parse_interface
+Args:
+  - String:          ''''
+  - Callee:          parse_endpoint
+  - String:          ''' inlined into '''
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14125'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_interface
+  - String:          ':'
+  - Line:            '111'
+  - String:          ':'
+  - Column:          '9'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 315, Column: 2 }
+Function:        parse_interface
+Args:
+  - String:          ''''
+  - Callee:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          parse_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 186, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '275'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 326, Column: 3 }
+Function:        clear_configuration
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          clear_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 320, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 329, Column: 3 }
+Function:        clear_configuration
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          clear_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 320, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 324, Column: 4 }
+Function:        clear_configuration
+Args:
+  - String:          ''''
+  - Callee:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          clear_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 320, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '275'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 347, Column: 3 }
+Function:        parse_configuration
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 352, Column: 18 }
+Function:        parse_configuration
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 357, Column: 2 }
+Function:        parse_configuration
+Args:
+  - Callee:          __memset_chk
+  - String:          ' will not be inlined into '
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 376, Column: 5 }
+Function:        parse_configuration
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 400, Column: 21 }
+Function:        parse_configuration
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 406, Column: 5 }
+Function:        parse_configuration
+Args:
+  - Callee:          __memcpy_chk
+  - String:          ' will not be inlined into '
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 343, Column: 2 }
+Function:        parse_configuration
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '135'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_configuration
+  - String:          ':'
+  - Line:            '11'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 372, Column: 4 }
+Function:        parse_configuration
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '20'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_configuration
+  - String:          ':'
+  - Line:            '40'
+  - String:          ':'
+  - Column:          '4'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 411, Column: 7 }
+Function:        parse_configuration
+Args:
+  - String:          ''''
+  - Callee:          parse_interface
+  - String:          ''' inlined into '''
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-13095'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_configuration
+  - String:          ':'
+  - Line:            '79'
+  - String:          ':'
+  - Column:          '7'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 422, Column: 2 }
+Function:        parse_configuration
+Args:
+  - String:          ''''
+  - Callee:          clear_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 320, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '150'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          parse_configuration
+  - String:          ':'
+  - Line:            '90'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 315, Column: 2 }
+Function:        parse_configuration
+Args:
+  - String:          ''''
+  - Callee:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '275'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 324, Column: 4 }
+Function:        parse_configuration
+Args:
+  - String:          ''''
+  - Callee:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '275'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 474, Column: 45 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 490, Column: 8 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 503, Column: 3 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 506, Column: 3 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 509, Column: 2 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 514, Column: 2 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 516, Column: 3 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 489, Column: 2 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '135'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_active_config_descriptor
+  - String:          ':'
+  - Line:            '18'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 501, Column: 6 }
+Function:        libusb_get_active_config_descriptor
+Args:
+  - String:          ''''
+  - Callee:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_get_active_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 473, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '2860'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 549, Column: 12 }
+Function:        libusb_get_config_descriptor
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 559, Column: 8 }
+Function:        libusb_get_config_descriptor
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 573, Column: 3 }
+Function:        libusb_get_config_descriptor
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 576, Column: 3 }
+Function:        libusb_get_config_descriptor
+Args:
+  - Callee:          usbi_log
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 579, Column: 2 }
+Function:        libusb_get_config_descriptor
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 584, Column: 2 }
+Function:        libusb_get_config_descriptor
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 586, Column: 3 }
+Function:        libusb_get_config_descriptor
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 558, Column: 2 }
+Function:        libusb_get_config_descriptor
+Args:
+  - String:          ''''
+  - Callee:          usbi_parse_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 44, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '135'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_config_descriptor
+  - String:          ':'
+  - Line:            '22'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 571, Column: 6 }
+Function:        libusb_get_config_descriptor
+Args:
+  - String:          ''''
+  - Callee:          parse_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 335, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '2860'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 639, Column: 10 }
+Function:        libusb_get_config_descriptor_by_value
+Args:
+  - String:          ''''
+  - Callee:          usbi_get_config_index_by_value
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 597, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_config_descriptor_by_value
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 637, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '70'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_config_descriptor_by_value
+  - String:          ':'
+  - Line:            '4'
+  - String:          ':'
+  - Column:          '10'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 645, Column: 10 }
+Function:        libusb_get_config_descriptor_by_value
+Args:
+  - String:          ''''
+  - Callee:          libusb_get_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 538, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_get_config_descriptor_by_value
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 637, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '705'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 663, Column: 2 }
+Function:        libusb_free_config_descriptor
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_free_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 658, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 662, Column: 2 }
+Function:        libusb_free_config_descriptor
+Args:
+  - String:          ''''
+  - Callee:          clear_configuration
+  - String:          ''' inlined into '''
+  - Caller:          libusb_free_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 658, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14850'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_free_config_descriptor
+  - String:          ':'
+  - Line:            '6'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 324, Column: 4 }
+Function:        libusb_free_config_descriptor
+Args:
+  - String:          ''''
+  - Callee:          clear_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 159, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_free_config_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 658, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '275'
+  - String:          ', threshold='
+  - Threshold:       '250'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusb.h', 
+                   Line: 1364, Column: 9 }
+Function:        libusb_get_string_descriptor
+Args:
+  - Callee:          libusb_control_transfer
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_string_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusb.h', 
+                       Line: 1363, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 697, Column: 6 }
+Function:        libusb_get_string_descriptor_ascii
+Args:
+  - String:          ''''
+  - Callee:          libusb_get_string_descriptor
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusb.h', 
+                       Line: 1363, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_string_descriptor_ascii
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 680, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '15'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_string_descriptor_ascii
+  - String:          ':'
+  - Line:            '19'
+  - String:          ':'
+  - Column:          '6'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                   Line: 706, Column: 6 }
+Function:        libusb_get_string_descriptor_ascii
+Args:
+  - String:          ''''
+  - Callee:          libusb_get_string_descriptor
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_string_descriptor_ascii
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c', 
+                       Line: 680, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14975'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_string_descriptor_ascii
+  - String:          ':'
+  - Line:            '28'
+  - String:          ':'
+  - Column:          '6'
+  - String:          ';'
+...

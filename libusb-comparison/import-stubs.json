@@ -1,0 +1,1012 @@
+{
+  "D15": [
+    {
+      "symbol": "_objc_registerThreadWithCollector",
+      "address": 4295024482,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFDictionaryCreateMutable",
+      "address": 4295024488,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFDictionarySetValue",
+      "address": 4295024494,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFGetTypeID",
+      "address": 4295024500,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFNumberCreate",
+      "address": 4295024506,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFNumberGetTypeID",
+      "address": 4295024512,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFNumberGetValue",
+      "address": 4295024518,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFRelease",
+      "address": 4295024524,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFRetain",
+      "address": 4295024530,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFRunLoopAddSource",
+      "address": 4295024536,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFRunLoopGetCurrent",
+      "address": 4295024542,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFRunLoopRemoveSource",
+      "address": 4295024548,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFRunLoopRun",
+      "address": 4295024554,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFRunLoopStop",
+      "address": 4295024560,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFUUIDGetConstantUUIDWithBytes",
+      "address": 4295024566,
+      "bytes": 6
+    },
+    {
+      "symbol": "_CFUUIDGetUUIDBytes",
+      "address": 4295024572,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IOCreatePlugInInterfaceForService",
+      "address": 4295024578,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IODestroyPlugInInterface",
+      "address": 4295024584,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IOIteratorIsValid",
+      "address": 4295024590,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IOIteratorNext",
+      "address": 4295024596,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IONotificationPortCreate",
+      "address": 4295024602,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IONotificationPortDestroy",
+      "address": 4295024608,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IONotificationPortGetRunLoopSource",
+      "address": 4295024614,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IOObjectRelease",
+      "address": 4295024620,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IORegistryEntryCreateCFProperty",
+      "address": 4295024626,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IOServiceAddMatchingNotification",
+      "address": 4295024632,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IOServiceGetMatchingServices",
+      "address": 4295024638,
+      "bytes": 6
+    },
+    {
+      "symbol": "_IOServiceMatching",
+      "address": 4295024644,
+      "bytes": 6
+    },
+    {
+      "symbol": "_add_history",
+      "address": 4295024650,
+      "bytes": 6
+    },
+    {
+      "symbol": "_readline",
+      "address": 4295024656,
+      "bytes": 6
+    },
+    {
+      "symbol": "_OSAtomicAdd32Barrier",
+      "address": 4295024662,
+      "bytes": 6
+    },
+    {
+      "symbol": "___bzero",
+      "address": 4295024668,
+      "bytes": 6
+    },
+    {
+      "symbol": "___error",
+      "address": 4295024674,
+      "bytes": 6
+    },
+    {
+      "symbol": "___snprintf_chk",
+      "address": 4295024680,
+      "bytes": 6
+    },
+    {
+      "symbol": "___stack_chk_fail",
+      "address": 4295024686,
+      "bytes": 6
+    },
+    {
+      "symbol": "___strcat_chk",
+      "address": 4295024692,
+      "bytes": 6
+    },
+    {
+      "symbol": "_atoi",
+      "address": 4295024698,
+      "bytes": 6
+    },
+    {
+      "symbol": "_calloc",
+      "address": 4295024704,
+      "bytes": 6
+    },
+    {
+      "symbol": "_clock_get_time",
+      "address": 4295024710,
+      "bytes": 6
+    },
+    {
+      "symbol": "_close",
+      "address": 4295024716,
+      "bytes": 6
+    },
+    {
+      "symbol": "_exit",
+      "address": 4295024722,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fclose",
+      "address": 4295024728,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fcntl",
+      "address": 4295024734,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fgets",
+      "address": 4295024740,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fopen",
+      "address": 4295024746,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fprintf",
+      "address": 4295024752,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fputc",
+      "address": 4295024758,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fread",
+      "address": 4295024764,
+      "bytes": 6
+    },
+    {
+      "symbol": "_free",
+      "address": 4295024770,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fseek",
+      "address": 4295024776,
+      "bytes": 6
+    },
+    {
+      "symbol": "_ftell",
+      "address": 4295024782,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fwrite",
+      "address": 4295024788,
+      "bytes": 6
+    },
+    {
+      "symbol": "_getenv",
+      "address": 4295024794,
+      "bytes": 6
+    },
+    {
+      "symbol": "_gettimeofday",
+      "address": 4295024800,
+      "bytes": 6
+    },
+    {
+      "symbol": "_host_get_clock_service",
+      "address": 4295024806,
+      "bytes": 6
+    },
+    {
+      "symbol": "_mach_host_self",
+      "address": 4295024812,
+      "bytes": 6
+    },
+    {
+      "symbol": "_mach_port_deallocate",
+      "address": 4295024818,
+      "bytes": 6
+    },
+    {
+      "symbol": "_malloc",
+      "address": 4295024824,
+      "bytes": 6
+    },
+    {
+      "symbol": "_memcmp",
+      "address": 4295024830,
+      "bytes": 6
+    },
+    {
+      "symbol": "_memcpy",
+      "address": 4295024836,
+      "bytes": 6
+    },
+    {
+      "symbol": "_memmove",
+      "address": 4295024842,
+      "bytes": 6
+    },
+    {
+      "symbol": "_memset",
+      "address": 4295024848,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pipe",
+      "address": 4295024854,
+      "bytes": 6
+    },
+    {
+      "symbol": "_poll",
+      "address": 4295024860,
+      "bytes": 6
+    },
+    {
+      "symbol": "_printf",
+      "address": 4295024866,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_cond_broadcast",
+      "address": 4295024872,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_cond_destroy",
+      "address": 4295024878,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_cond_init",
+      "address": 4295024884,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_cond_signal",
+      "address": 4295024890,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_cond_timedwait",
+      "address": 4295024896,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_cond_wait",
+      "address": 4295024902,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_create",
+      "address": 4295024908,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_exit",
+      "address": 4295024914,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_join",
+      "address": 4295024920,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_destroy",
+      "address": 4295024926,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_init",
+      "address": 4295024932,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_lock",
+      "address": 4295024938,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_trylock",
+      "address": 4295024944,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_unlock",
+      "address": 4295024950,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_destroy",
+      "address": 4295024956,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_init",
+      "address": 4295024962,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_settype",
+      "address": 4295024968,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_setname_np",
+      "address": 4295024974,
+      "bytes": 6
+    },
+    {
+      "symbol": "_putchar",
+      "address": 4295024980,
+      "bytes": 6
+    },
+    {
+      "symbol": "_puts",
+      "address": 4295024986,
+      "bytes": 6
+    },
+    {
+      "symbol": "_read",
+      "address": 4295024992,
+      "bytes": 6
+    },
+    {
+      "symbol": "_realloc",
+      "address": 4295024998,
+      "bytes": 6
+    },
+    {
+      "symbol": "_signal",
+      "address": 4295025004,
+      "bytes": 6
+    },
+    {
+      "symbol": "_sleep",
+      "address": 4295025010,
+      "bytes": 6
+    },
+    {
+      "symbol": "_sscanf",
+      "address": 4295025016,
+      "bytes": 6
+    },
+    {
+      "symbol": "_strcmp",
+      "address": 4295025022,
+      "bytes": 6
+    },
+    {
+      "symbol": "_strdup",
+      "address": 4295025028,
+      "bytes": 6
+    },
+    {
+      "symbol": "_strlen",
+      "address": 4295025034,
+      "bytes": 6
+    },
+    {
+      "symbol": "_strtok",
+      "address": 4295025040,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usleep",
+      "address": 4295025046,
+      "bytes": 6
+    },
+    {
+      "symbol": "_vfprintf",
+      "address": 4295025052,
+      "bytes": 6
+    },
+    {
+      "symbol": "_write",
+      "address": 4295025058,
+      "bytes": 6
+    }
+  ],
+  "REF_O2": [
+    {
+      "symbol": "___bzero",
+      "address": 12125,
+      "bytes": 6
+    },
+    {
+      "symbol": "_atoi",
+      "address": 12131,
+      "bytes": 6
+    },
+    {
+      "symbol": "_calloc",
+      "address": 12137,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fprintf",
+      "address": 12143,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fputc",
+      "address": 12149,
+      "bytes": 6
+    },
+    {
+      "symbol": "_free",
+      "address": 12155,
+      "bytes": 6
+    },
+    {
+      "symbol": "_getenv",
+      "address": 12161,
+      "bytes": 6
+    },
+    {
+      "symbol": "_gettimeofday",
+      "address": 12167,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_control_transfer",
+      "address": 12173,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_lock_events",
+      "address": 12179,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_unlock_events",
+      "address": 12185,
+      "bytes": 6
+    },
+    {
+      "symbol": "_malloc",
+      "address": 12191,
+      "bytes": 6
+    },
+    {
+      "symbol": "_memcpy",
+      "address": 12197,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_destroy",
+      "address": 12203,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_init",
+      "address": 12209,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_lock",
+      "address": 12215,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_unlock",
+      "address": 12221,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_destroy",
+      "address": 12227,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_init",
+      "address": 12233,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_settype",
+      "address": 12239,
+      "bytes": 6
+    },
+    {
+      "symbol": "_read",
+      "address": 12245,
+      "bytes": 6
+    },
+    {
+      "symbol": "_realloc",
+      "address": 12251,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usbi_io_exit",
+      "address": 12257,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usbi_io_init",
+      "address": 12263,
+      "bytes": 6
+    },
+    {
+      "symbol": "_vfprintf",
+      "address": 12269,
+      "bytes": 6
+    },
+    {
+      "symbol": "_write",
+      "address": 12275,
+      "bytes": 6
+    }
+  ],
+  "REF_Os": [
+    {
+      "symbol": "___bzero",
+      "address": 10154,
+      "bytes": 6
+    },
+    {
+      "symbol": "_atoi",
+      "address": 10160,
+      "bytes": 6
+    },
+    {
+      "symbol": "_calloc",
+      "address": 10166,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fprintf",
+      "address": 10172,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fputc",
+      "address": 10178,
+      "bytes": 6
+    },
+    {
+      "symbol": "_free",
+      "address": 10184,
+      "bytes": 6
+    },
+    {
+      "symbol": "_getenv",
+      "address": 10190,
+      "bytes": 6
+    },
+    {
+      "symbol": "_gettimeofday",
+      "address": 10196,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_control_transfer",
+      "address": 10202,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_lock_events",
+      "address": 10208,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_unlock_events",
+      "address": 10214,
+      "bytes": 6
+    },
+    {
+      "symbol": "_malloc",
+      "address": 10220,
+      "bytes": 6
+    },
+    {
+      "symbol": "_memcpy",
+      "address": 10226,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_destroy",
+      "address": 10232,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_init",
+      "address": 10238,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_lock",
+      "address": 10244,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_unlock",
+      "address": 10250,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_destroy",
+      "address": 10256,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_init",
+      "address": 10262,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_settype",
+      "address": 10268,
+      "bytes": 6
+    },
+    {
+      "symbol": "_read",
+      "address": 10274,
+      "bytes": 6
+    },
+    {
+      "symbol": "_realloc",
+      "address": 10280,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usbi_io_exit",
+      "address": 10286,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usbi_io_init",
+      "address": 10292,
+      "bytes": 6
+    },
+    {
+      "symbol": "_vfprintf",
+      "address": 10298,
+      "bytes": 6
+    },
+    {
+      "symbol": "_write",
+      "address": 10304,
+      "bytes": 6
+    }
+  ],
+  "REF_O1": [
+    {
+      "symbol": "___bzero",
+      "address": 12765,
+      "bytes": 6
+    },
+    {
+      "symbol": "_atoi",
+      "address": 12771,
+      "bytes": 6
+    },
+    {
+      "symbol": "_calloc",
+      "address": 12777,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fprintf",
+      "address": 12783,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fputc",
+      "address": 12789,
+      "bytes": 6
+    },
+    {
+      "symbol": "_free",
+      "address": 12795,
+      "bytes": 6
+    },
+    {
+      "symbol": "_getenv",
+      "address": 12801,
+      "bytes": 6
+    },
+    {
+      "symbol": "_gettimeofday",
+      "address": 12807,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_control_transfer",
+      "address": 12813,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_lock_events",
+      "address": 12819,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_unlock_events",
+      "address": 12825,
+      "bytes": 6
+    },
+    {
+      "symbol": "_malloc",
+      "address": 12831,
+      "bytes": 6
+    },
+    {
+      "symbol": "_memcpy",
+      "address": 12837,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_destroy",
+      "address": 12843,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_init",
+      "address": 12849,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_lock",
+      "address": 12855,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_unlock",
+      "address": 12861,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_destroy",
+      "address": 12867,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_init",
+      "address": 12873,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_settype",
+      "address": 12879,
+      "bytes": 6
+    },
+    {
+      "symbol": "_read",
+      "address": 12885,
+      "bytes": 6
+    },
+    {
+      "symbol": "_realloc",
+      "address": 12891,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usbi_io_exit",
+      "address": 12897,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usbi_io_init",
+      "address": 12903,
+      "bytes": 6
+    },
+    {
+      "symbol": "_vfprintf",
+      "address": 12909,
+      "bytes": 6
+    },
+    {
+      "symbol": "_write",
+      "address": 12915,
+      "bytes": 6
+    }
+  ],
+  "REF_O0": [
+    {
+      "symbol": "___memcpy_chk",
+      "address": 14502,
+      "bytes": 6
+    },
+    {
+      "symbol": "___memset_chk",
+      "address": 14508,
+      "bytes": 6
+    },
+    {
+      "symbol": "_atoi",
+      "address": 14514,
+      "bytes": 6
+    },
+    {
+      "symbol": "_calloc",
+      "address": 14520,
+      "bytes": 6
+    },
+    {
+      "symbol": "_fprintf",
+      "address": 14526,
+      "bytes": 6
+    },
+    {
+      "symbol": "_free",
+      "address": 14532,
+      "bytes": 6
+    },
+    {
+      "symbol": "_getenv",
+      "address": 14538,
+      "bytes": 6
+    },
+    {
+      "symbol": "_gettimeofday",
+      "address": 14544,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_control_transfer",
+      "address": 14550,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_lock_events",
+      "address": 14556,
+      "bytes": 6
+    },
+    {
+      "symbol": "_libusb_unlock_events",
+      "address": 14562,
+      "bytes": 6
+    },
+    {
+      "symbol": "_malloc",
+      "address": 14568,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_destroy",
+      "address": 14574,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_init",
+      "address": 14580,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_lock",
+      "address": 14586,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutex_unlock",
+      "address": 14592,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_destroy",
+      "address": 14598,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_init",
+      "address": 14604,
+      "bytes": 6
+    },
+    {
+      "symbol": "_pthread_mutexattr_settype",
+      "address": 14610,
+      "bytes": 6
+    },
+    {
+      "symbol": "_read",
+      "address": 14616,
+      "bytes": 6
+    },
+    {
+      "symbol": "_realloc",
+      "address": 14622,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usbi_io_exit",
+      "address": 14628,
+      "bytes": 6
+    },
+    {
+      "symbol": "_usbi_io_init",
+      "address": 14634,
+      "bytes": 6
+    },
+    {
+      "symbol": "_vfprintf",
+      "address": 14640,
+      "bytes": 6
+    },
+    {
+      "symbol": "_write",
+      "address": 14646,
+      "bytes": 6
+    }
+  ]
+}

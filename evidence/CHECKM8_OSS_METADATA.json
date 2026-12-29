@@ -1,0 +1,241 @@
+{
+  "observed_at": "2026-12-19T00:43:58+09:00",
+  "scope": "Git metadata, license copies and whole-file hash comparison; no code interpretation or execution",
+  "installed_app_files_verified": 36,
+  "hash_basis": "SHA-256 of whole regular files tracked in local HEAD; excludes symlinks, submodules, untracked files and archive extraction",
+  "total_repository_files": 671,
+  "distinct_repository_hashes": 600,
+  "matches": {},
+  "repositories": [
+    {
+      "repository": "Fugu",
+      "head": "e68513dcde3bb28602e4c517894abce00ca9529f",
+      "commit_time": "2020-06-01T20:31:24+02:00",
+      "branch": "master",
+      "regular_files_hashed": 79,
+      "regular_bytes": 542481,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 0,
+      "license_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "text_family": "GPL v3 text",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/Fugu/LICENSE",
+          "notes": []
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "b655ccbd87c1b121f26f8ebeea80f852943ce27955154969c76f53d8b9f69375",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "PongoOS-palera1n",
+      "head": "e98323f8a09abd80fc4cbcd74dee023b91a1ec22",
+      "commit_time": "2026-07-19T21:32:42+08:00",
+      "branch": "iOS15",
+      "regular_files_hashed": 194,
+      "regular_bytes": 2245321,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 1,
+      "license_files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "650751e8a75da68a4ecfbcdb4c788285f6bce000ed28be1687098a012df92115",
+          "text_family": "MIT overall with separately licensed third-party components",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/PongoOS-palera1n/LICENSE.md",
+          "notes": [
+            "Top-level document states overall MIT and excludes included third-party components.",
+            "Includes Apache-2.0 and Apple Public Source License 2.0 text."
+          ]
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "c642bf19ad4f200e4f1ac17a41936f289fb29b29e75f51e75842cebf0f1a998c",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "checkm8-a5",
+      "head": "114daf6e9d08b61e871cb45b28e20dbfa3fca209",
+      "commit_time": "2021-07-21T13:20:19+01:00",
+      "branch": "master",
+      "regular_files_hashed": 6,
+      "regular_bytes": 32206,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 0,
+      "license_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0485c5307532e5ffdd8257dd04dac862bdf12a703f5db9c606ea99d25a113780",
+          "text_family": "MIT text",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/checkm8-a5/LICENSE",
+          "notes": []
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "002f776ed8b69bff30372e07273de199d065dcb55372dc74848f66d9470b1ee3",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "checkm8-arduino",
+      "head": "3c4b871f1f5a5419d6b8253bdcaff6f52e1645f9",
+      "commit_time": "2019-10-28T12:23:38+03:00",
+      "branch": "master",
+      "regular_files_hashed": 6,
+      "regular_bytes": 1267208,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 0,
+      "license_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0c9dbf66cd5f22f80d83bb67d9db2e22661cee984b5a0ad655eee4816c0dc8f1",
+          "text_family": "GPL v3 text",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/checkm8-arduino/LICENSE",
+          "notes": []
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "5036d8c9b8f2623859dd7353f3834dd39495443a96453aafcf4fea98051a7b87",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "eclipsa",
+      "head": "7fffffffe967a8a84df02cbe85e996a56b3b1396",
+      "commit_time": "2021-04-23T10:41:18+03:00",
+      "branch": "main",
+      "regular_files_hashed": 3,
+      "regular_bytes": 28476,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 0,
+      "license_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+          "text_family": "Apache-2.0 text",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/eclipsa/LICENSE",
+          "notes": []
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "9fbad9ef8e8c74aa916e5880d018fa965fbae757d8e87a671a7570992de7ba39",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "gaster",
+      "head": "7fffffff38a1bed1cdc1c5bae0df70f14395129b",
+      "commit_time": "2023-02-02T15:00:25+03:00",
+      "branch": "main",
+      "regular_files_hashed": 16,
+      "regular_bytes": 106499,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 0,
+      "license_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "text_family": "Apache-2.0 text",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/gaster/LICENSE",
+          "notes": []
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "d66c81afe66396f3f6a941835a5ffae428bb060312d03199c7c8d61cfe77f05b",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "ipwnder_lite",
+      "head": "cf6d1e6e60727e79c281cd559ebcafd43149e4c1",
+      "commit_time": "2022-06-13T23:39:18+09:00",
+      "branch": "main",
+      "regular_files_hashed": 23,
+      "regular_bytes": 80429,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 1,
+      "license_files": [],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "a87d3e3ce5d6406d557f70852caa490df10d584faabb860456a59e2eb5a48120",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "ipwndfu",
+      "head": "0e28932ec6a2a570b10fd77e50bda4216418cd98",
+      "commit_time": "2019-10-01T14:04:36-07:00",
+      "branch": "master",
+      "regular_files_hashed": 74,
+      "regular_bytes": 1670655,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 0,
+      "license_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
+          "text_family": "GPL v3 text",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/ipwndfu/LICENSE",
+          "notes": []
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "d04bb12b8a9e2ecfb017a42625428709d2ac9fbac5a6aebcc2c1ba10e56031ec",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "palera1n",
+      "head": "3ba32c40dbd90b9bcff1a71b5f9ee26c3388b0ad",
+      "commit_time": "2026-07-27T16:17:34+08:00",
+      "branch": "main",
+      "regular_files_hashed": 71,
+      "regular_bytes": 703347,
+      "symbolic_links_excluded": 3,
+      "submodule_entries_excluded": 0,
+      "license_files": [
+        {
+          "name": "LICENSE",
+          "sha256": "98357f1b693e30e955a1b849dd5862cb19c9da586058b35b6f3a55074804ae1f",
+          "text_family": "MIT text",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/palera1n/LICENSE",
+          "notes": []
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "4220d5d123254f8bdec51f59798ca546a3698c7f5ed91c9b42158582960add6a",
+      "tracked_regular_files_match_HEAD": true
+    },
+    {
+      "repository": "pongoOS",
+      "head": "4c9b7541629234147fcc778f0ce4162482aaccef",
+      "commit_time": "2021-11-04T20:28:46+01:00",
+      "branch": "master",
+      "regular_files_hashed": 199,
+      "regular_bytes": 2300565,
+      "symbolic_links_excluded": 0,
+      "submodule_entries_excluded": 1,
+      "license_files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "828ffabcf4bc25f7cac955e22ddef37e04f52b5257d19eab5387a2c0a82f0bdc",
+          "text_family": "MIT overall with separately licensed third-party components",
+          "snapshot": ".astra-snapshots/checkm8_oss_metadata/pongoOS/LICENSE.md",
+          "notes": [
+            "Top-level document states overall MIT and excludes included third-party components.",
+            "Includes Apache-2.0 and Apple Public Source License 2.0 text.",
+            "Also declares alternative license terms for libfdt."
+          ]
+        }
+      ],
+      "app_identical_file_hashes": [],
+      "origin_host": "github.com",
+      "origin_url_sha256": "1b29a2ee616d7ec3903ec5531e515a2cdc347be97db04855a9ceca9a5e7181b8",
+      "tracked_regular_files_match_HEAD": true
+    }
+  ],
+  "license_review_scope": "Top-level license documents only; does not certify every file, sublicense or submodule."
+}

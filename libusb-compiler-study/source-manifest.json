@@ -1,0 +1,313 @@
+{
+  "source": "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9",
+  "files": [
+    {
+      "relative": "AUTHORS",
+      "sha256": "02378f78b17d8c17626723cc08b1dbf6a906b48cb8babb2091cd6feb49d23f84"
+    },
+    {
+      "relative": "COPYING",
+      "sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a"
+    },
+    {
+      "relative": "ChangeLog",
+      "sha256": "6b1fa9fdb01a246d1f43d0716d354e28fd964af2ad1df03cd5efc5d403d4900f"
+    },
+    {
+      "relative": "INSTALL",
+      "sha256": "5e265c4567e60148617ebb0d89cf93e038dfcc7b7d427a697953013e7616181a"
+    },
+    {
+      "relative": "Makefile.am",
+      "sha256": "a743fe7458f2fa20bb2f1cdebfe29a8990188e2b1aab6da7acb3a9f291732d80"
+    },
+    {
+      "relative": "Makefile.in",
+      "sha256": "682dd2b07d5181e62de3cece20d35953a07cf4cc4e3e9e8e2125b2c29d75dbc2"
+    },
+    {
+      "relative": "NEWS",
+      "sha256": "435b5eb7ad1d60cd8e5b211c2faa2429ae9d1ae67b83fc534028ec2e5bc75eb8"
+    },
+    {
+      "relative": "PORTING",
+      "sha256": "69dd160231c9dbd2d5b8d7a2e1d3747660913802ff6d3600ce85dc9475c0acd8"
+    },
+    {
+      "relative": "README",
+      "sha256": "884895d4304cf3d35a963f6b90efb43e5075fd100f2004a8cab44363bfd067a8"
+    },
+    {
+      "relative": "THANKS",
+      "sha256": "fb33f28a441f6e7cb09db2c821e8a3852fd92012b6dd7116757552422fb233d7"
+    },
+    {
+      "relative": "TODO",
+      "sha256": "34015c304709754d9ec302ce6565e6bf15f82f13c4402304faea45a1132a686f"
+    },
+    {
+      "relative": "aclocal.m4",
+      "sha256": "e15f43a45cda51ebda9b796331a20ca714e2adfabf0f9c88a9441f8be3f5a4ad"
+    },
+    {
+      "relative": "compile",
+      "sha256": "9322c4265a9e444b38842d01736a75bfad7c90198321d9866228e80df1b3685b"
+    },
+    {
+      "relative": "config.guess",
+      "sha256": "6a1635a1927eb6711e8437ce413cb80863670309c297aee659dae995f9135885"
+    },
+    {
+      "relative": "config.h.in",
+      "sha256": "c235eaa54f111b7cb8aa85e9c213050bae2f32a0ac43dd63e1743b0284f6accb"
+    },
+    {
+      "relative": "config.sub",
+      "sha256": "3725e85b645f0b52b6a6c446cdd15832958a76447f0b0c82cd9dd68facb1b9af"
+    },
+    {
+      "relative": "configure",
+      "sha256": "e8ba2ffc3c63a0011f2e8e199d8fedb26034537b781981cabc8e8216c9c049d0"
+    },
+    {
+      "relative": "configure.ac",
+      "sha256": "18a49d0cf80e5139a3e872fd5e324584f3538a00d0b70826ccf2527bccb4ae34"
+    },
+    {
+      "relative": "depcomp",
+      "sha256": "20efdbd4f295e6b759a024fe045671de5db6066e2a210be3296eeb9c38a1b238"
+    },
+    {
+      "relative": "doc/Makefile.am",
+      "sha256": "de4cd8fa4bddf89b897a8d3beb33bd699512d56618e6ef6c70db4c43b8592843"
+    },
+    {
+      "relative": "doc/Makefile.in",
+      "sha256": "8aad24563f16b04d16d3345a9206ced471a5546f98c18d07755e62b26c43723f"
+    },
+    {
+      "relative": "doc/doxygen.cfg.in",
+      "sha256": "c7f2e5791611d7473ceee5e5504808e32b4585b89ab1ffafd7796c038b5450c3"
+    },
+    {
+      "relative": "examples/Makefile.am",
+      "sha256": "ef801280fd3754c8e54dac8361c07e2d9e82aa348f16b6da82f5e15403b8e942"
+    },
+    {
+      "relative": "examples/Makefile.in",
+      "sha256": "c53e88825d8a78393bd0faeaa48094642030285cf50ba08537dd9ad55b508e36"
+    },
+    {
+      "relative": "examples/dpfp.c",
+      "sha256": "ce71f6709f14e5748ab0f73a6364d0546a319f9c8965b3bddcb1180040af6c5f"
+    },
+    {
+      "relative": "examples/dpfp_threaded.c",
+      "sha256": "6a12b99f2612289669e119a9d14829abf923d7663df4f63ea8a288754706eada"
+    },
+    {
+      "relative": "examples/listdevs.c",
+      "sha256": "d151fee757daeda7bb78ab839633779981a135f622912ae07e970438f930a863"
+    },
+    {
+      "relative": "install-sh",
+      "sha256": "a42cce53f5b376a4b1251e8d06e96dead9e858396d07333ed0cc83aa4b510023"
+    },
+    {
+      "relative": "libusb/Makefile.am",
+      "sha256": "90ca40bfcbde3bd91730c12cd07236c4f4de17bb7a80c9eb7838816179b00985"
+    },
+    {
+      "relative": "libusb/Makefile.in",
+      "sha256": "262d86bd9ecd929f6f58b5bedc8eefe6361819e49a9bb38c9463db3c76f86f8c"
+    },
+    {
+      "relative": "libusb/core.c",
+      "sha256": "ddb3cb402ef0a9391ce41fa79db2784565268c66985a1a4c24c2bceb8bee7572"
+    },
+    {
+      "relative": "libusb/descriptor.c",
+      "sha256": "ffc93f2b143560076ee3f6f3ed13aeaea5be1f81c37f69e46f72a91e709772f4"
+    },
+    {
+      "relative": "libusb/io.c",
+      "sha256": "cb029749a3f7c28b9913fdc2390ff06e041231218621936efb402eb46ddbfabd"
+    },
+    {
+      "relative": "libusb/libusb-1.0.def",
+      "sha256": "6ddc978176491f9e8ed8ee9fbc6c043ba50eab5d99d92a0e041981a3cef6198e"
+    },
+    {
+      "relative": "libusb/libusb-1.0.rc",
+      "sha256": "1ce852243c5f67301582a4c657d4d1671e4fc967d3748fc6be40b90c0e8da9d7"
+    },
+    {
+      "relative": "libusb/libusb.h",
+      "sha256": "e8cc5d5f97dedcd15df3a1770f20b89fbe9def802b5293ebb7506b3d41a774a8"
+    },
+    {
+      "relative": "libusb/libusbi.h",
+      "sha256": "49ada1fdee944b0b5babc31b1c86a58173dca2cc875998716040da0e132bc683"
+    },
+    {
+      "relative": "libusb/os/darwin_usb.c",
+      "sha256": "e81ae20dd5d7d74434c3eed091aab04c96b35676af788873935cf9a0818cc4ae"
+    },
+    {
+      "relative": "libusb/os/darwin_usb.h",
+      "sha256": "23eb045e28c7605afa9c63ecb0591121bf96cfc8f501015b6ccba58b4ab46577"
+    },
+    {
+      "relative": "libusb/os/linux_usbfs.c",
+      "sha256": "c85e0ec895b650b3eb34fd657dab893986c8106d8f4f311d87b03b54d64d2b49"
+    },
+    {
+      "relative": "libusb/os/linux_usbfs.h",
+      "sha256": "b958a776bc1f08110808543b15ebeac8dc9ff6722253dc052c0b9d7d4d947025"
+    },
+    {
+      "relative": "libusb/os/openbsd_usb.c",
+      "sha256": "118e7d5020436bfa77c47fc0bbfb1e3cdb1c758c0720043d30c251dc69373fc9"
+    },
+    {
+      "relative": "libusb/os/poll_posix.h",
+      "sha256": "dd2f2438c82ba6902dd8dc533f1fee686747404a25af7ff5671c5acfeb21dcd4"
+    },
+    {
+      "relative": "libusb/os/poll_windows.c",
+      "sha256": "c80df1606bdbc4f4772886648340f44e3276ca1c13d3b4d1b0ad42a01ea1b4c0"
+    },
+    {
+      "relative": "libusb/os/poll_windows.h",
+      "sha256": "98de9701686dff656fed8763024644dd37761c1c2bc2c1455a3e309c3568e19b"
+    },
+    {
+      "relative": "libusb/os/threads_posix.c",
+      "sha256": "8825f360cec8d558f3c9f2308f143320eb5e3649d363c0e4c18b0f75c97607dc"
+    },
+    {
+      "relative": "libusb/os/threads_posix.h",
+      "sha256": "717d794b3efd94c27939e95445b0a89dd55946a1d5fc152c0aab63190b2f5d88"
+    },
+    {
+      "relative": "libusb/os/threads_windows.c",
+      "sha256": "e51b9bad5e38b3a29825990d731380b0926a3853fa725d8765230a5016e469b0"
+    },
+    {
+      "relative": "libusb/os/threads_windows.h",
+      "sha256": "7c9b5ddbb28ae1e63268a5198cc4b459b8442fe7a551046f5321d8f02e055994"
+    },
+    {
+      "relative": "libusb/os/windows_usb.c",
+      "sha256": "60dda1cf620ea3305d1bcbc685d8a8f238ec97e7b30942d539b305207fa3ae65"
+    },
+    {
+      "relative": "libusb/os/windows_usb.h",
+      "sha256": "f0a4d4667c9c944866ee4ad8120f6ac1abd9fe9c9e014498cec5d217389874d7"
+    },
+    {
+      "relative": "libusb/sync.c",
+      "sha256": "a245ac278be07ec6d4c77df77aeacc525f34439b02b1ceee68273343a5ba04d3"
+    },
+    {
+      "relative": "libusb/version.h",
+      "sha256": "e539f3bc3eec77070f70fd64039db5b1410fedc08884c1527c6931626c9fcbe8"
+    },
+    {
+      "relative": "libusb-1.0.pc.in",
+      "sha256": "db63d976326e88f6d0470f5b2ad6979b6e54ec4942dfd04d1e2d2f9bc365f566"
+    },
+    {
+      "relative": "ltmain.sh",
+      "sha256": "c62c7acb5e73f50ec28c7d09da686b01c4f362a2fdcc253036c9230812b7c6d2"
+    },
+    {
+      "relative": "missing",
+      "sha256": "fd08cdce99a06aeb2308dd3b78499edc15c29ebc2da23b059a931b38cc5b90f3"
+    },
+    {
+      "relative": "msvc/config.h",
+      "sha256": "3374ebb39591cbc26010ad15912f090dcbbaf78b3c0f7e400158b21df36c4cf9"
+    },
+    {
+      "relative": "msvc/ddk_build.cmd",
+      "sha256": "02f4e7179409c48fa2d49113c7df7d24c91c92079c0ad140a012015fc3c47ea1"
+    },
+    {
+      "relative": "msvc/inttypes.h",
+      "sha256": "d46c7c91b481b8938d49c29cfe6abce6e21576239e7593a1a39bc4a5abe9240f"
+    },
+    {
+      "relative": "msvc/libusb.dsw",
+      "sha256": "bf61b267b859a0ae394a34c040346de3cafbb83e7798d60b803d2935f0d86dc4"
+    },
+    {
+      "relative": "msvc/libusb_dll.dsp",
+      "sha256": "c96de9b6af015e9eaafb37cef2ab3222b2635f53147799094d57795d2f7909a9"
+    },
+    {
+      "relative": "msvc/libusb_dll.vcproj",
+      "sha256": "55b03a98f1d928a3ab8fdd6c3fab8bf12e661cfaf1d9946888217b97e7845fd0"
+    },
+    {
+      "relative": "msvc/libusb_dll.vcxproj",
+      "sha256": "18cf047038ce7e1ed89f6beed80b879e8c64a4362d7d1ebd9f3285066f2b8a0a"
+    },
+    {
+      "relative": "msvc/libusb_dll.vcxproj.filters",
+      "sha256": "7a1814a245420bbc607a6e8e72fca6e36e1742642b14b92bb9a444c897b94eef"
+    },
+    {
+      "relative": "msvc/libusb_sources",
+      "sha256": "fe7535f6d8e866f1a9c986851422b68b750ba3fb64f0783bce9a60cf588037a8"
+    },
+    {
+      "relative": "msvc/libusb_static.dsp",
+      "sha256": "d569530611b53b7700d4481f6d0c36e93bdc64ed1c276ecf354bd537c59cc144"
+    },
+    {
+      "relative": "msvc/libusb_static.vcproj",
+      "sha256": "81e0def201b22aefb65bf5a6d0dc16fa2bad920be97bc336fd5d417e488cc26a"
+    },
+    {
+      "relative": "msvc/libusb_static.vcxproj",
+      "sha256": "78d33b92b2f5d97a6e9fe426b9237daa1e1a5682141849f583ebdb1b4d4a07a5"
+    },
+    {
+      "relative": "msvc/libusb_static.vcxproj.filters",
+      "sha256": "aa0be1ca1873ec362c1993b48ea23dd4a917386a596e31d7d5ba841c35846270"
+    },
+    {
+      "relative": "msvc/libusb_vs2005.sln",
+      "sha256": "4a4d154f487ed81201b7a7e7f7229d6689645f12e9b49db736fadb0dbe14abf9"
+    },
+    {
+      "relative": "msvc/libusb_vs2010.sln",
+      "sha256": "93916993f62e8e4fea2c1803180559c041a4e0cd1f4247280bff4b17456a91af"
+    },
+    {
+      "relative": "msvc/listdevs.dsp",
+      "sha256": "93fa6f9b07aca275fa0dbc82235f7a5665c2ddd6041685cff41c593893e41324"
+    },
+    {
+      "relative": "msvc/listdevs.vcproj",
+      "sha256": "aea3e5ae7eef5dd01841655927e7644b8bb9f81f1eb5dc8c4d356dd4e8378b02"
+    },
+    {
+      "relative": "msvc/listdevs.vcxproj",
+      "sha256": "365778cf9a343e1f5186f96537beaad85b24131092c207b1b403b31ea810ac27"
+    },
+    {
+      "relative": "msvc/listdevs.vcxproj.filters",
+      "sha256": "d6dc3f324049d2719d5bc5ba25bb9a6364bc55a2e7d523706c2743b2423cfbe3"
+    },
+    {
+      "relative": "msvc/listdevs_sources",
+      "sha256": "59f98d2c1e9a786ef3b80d115e9018d79789eac823a3391c3760c570fa6c2150"
+    },
+    {
+      "relative": "msvc/stdint.h",
+      "sha256": "ba5ac499f51674515ebc317a8519cde2c19db57396f4272c9abe689d9bd4b929"
+    }
+  ]
+}

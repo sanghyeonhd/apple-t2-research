@@ -1,0 +1,17 @@
+build,function,source_type,baseline_signature,rechecked_signature,signature_unchanged,baseline_blocks,rechecked_blocks
+CLT_O0,libusb_get_bus_number,uint8_t (libusb_device *),undefined1 _libusb_get_bus_number(long param_1),undefined1 _libusb_get_bus_number(long param_1),True,1,1
+CLT_O0,libusb_get_device_speed,int (libusb_device *),undefined4 _libusb_get_device_speed(long param_1),undefined4 _libusb_get_device_speed(long param_1),True,1,1
+CLT_O0,libusb_get_max_packet_size,"int (libusb_device *, unsigned char)","uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)","uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",True,6,6
+CLT_O0,libusb_has_capability,int (uint32_t),bool _libusb_has_capability(int param_1),bool _libusb_has_capability(int param_1),True,1,1
+CLT_O0,libusb_error_name,const char *(int),char * _libusb_error_name(int param_1),char * _libusb_error_name(int param_1),True,3,18
+CLT_O0,libusb_get_version,const struct libusb_version *(void),undefined * _libusb_get_version(void),undefined * _libusb_get_version(void),True,1,1
+CLT_O0,usbi_parse_descriptor,"int (unsigned char *, const char *, void *, int)","long _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3,int param_4)","long _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3,int param_4)",True,11,11
+CLT_O0,libusb_free_config_descriptor,void (struct libusb_config_descriptor *),void _libusb_free_config_descriptor(void *param_1),void _libusb_free_config_descriptor(void *param_1),True,3,3
+XCODE_O0,libusb_get_bus_number,uint8_t (libusb_device *),undefined1 _libusb_get_bus_number(long param_1),undefined1 _libusb_get_bus_number(long param_1),True,1,1
+XCODE_O0,libusb_get_device_speed,int (libusb_device *),undefined4 _libusb_get_device_speed(long param_1),undefined4 _libusb_get_device_speed(long param_1),True,1,1
+XCODE_O0,libusb_get_max_packet_size,"int (libusb_device *, unsigned char)","uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)","uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",True,6,6
+XCODE_O0,libusb_has_capability,int (uint32_t),bool _libusb_has_capability(int param_1),bool _libusb_has_capability(int param_1),True,1,1
+XCODE_O0,libusb_error_name,const char *(int),char * _libusb_error_name(int param_1),char * _libusb_error_name(int param_1),True,3,18
+XCODE_O0,libusb_get_version,const struct libusb_version *(void),undefined * _libusb_get_version(void),undefined * _libusb_get_version(void),True,1,1
+XCODE_O0,usbi_parse_descriptor,"int (unsigned char *, const char *, void *, int)","long _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3,int param_4)","long _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3,int param_4)",True,11,11
+XCODE_O0,libusb_free_config_descriptor,void (struct libusb_config_descriptor *),void _libusb_free_config_descriptor(void *param_1),void _libusb_free_config_descriptor(void *param_1),True,3,3

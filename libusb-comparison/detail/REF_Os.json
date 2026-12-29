@@ -1,0 +1,274 @@
+[
+  {
+    "function_index": 1,
+    "source_function": "libusb_ref_device",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "pthread_mutex_lock"
+      },
+      {
+        "name": "pthread_mutex_unlock"
+      }
+    ],
+    "instruction_count": 14,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_ref_device.c"
+  },
+  {
+    "function_index": 7,
+    "source_function": "libusb_free_device_list",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "libusb_unref_device",
+        "function_index": 8
+      },
+      {
+        "name": "free"
+      }
+    ],
+    "instruction_count": 24,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_free_device_list.c"
+  },
+  {
+    "function_index": 9,
+    "source_function": "libusb_get_bus_number",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_get_bus_number.c"
+  },
+  {
+    "function_index": 10,
+    "source_function": "libusb_get_device_address",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_get_device_address.c"
+  },
+  {
+    "function_index": 11,
+    "source_function": "libusb_get_device_speed",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_get_device_speed.c"
+  },
+  {
+    "function_index": 12,
+    "source_function": "libusb_get_max_packet_size",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "libusb_get_active_config_descriptor",
+        "function_index": 40
+      },
+      {
+        "name": "find_endpoint",
+        "function_index": 13
+      },
+      {
+        "name": "libusb_free_config_descriptor",
+        "function_index": 45
+      },
+      {
+        "name": "usbi_log",
+        "function_index": 4
+      }
+    ],
+    "instruction_count": 36,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_get_max_packet_size.c"
+  },
+  {
+    "function_index": 14,
+    "source_function": "libusb_get_max_iso_packet_size",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "libusb_get_active_config_descriptor",
+        "function_index": 40
+      },
+      {
+        "name": "find_endpoint",
+        "function_index": 13
+      },
+      {
+        "name": "libusb_free_config_descriptor",
+        "function_index": 45
+      },
+      {
+        "name": "usbi_log",
+        "function_index": 4
+      }
+    ],
+    "instruction_count": 47,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_get_max_iso_packet_size.c"
+  },
+  {
+    "function_index": 20,
+    "source_function": "libusb_get_device",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_get_device.c"
+  },
+  {
+    "function_index": 31,
+    "source_function": "libusb_set_debug",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 10,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_set_debug.c"
+  },
+  {
+    "function_index": 34,
+    "source_function": "libusb_has_capability",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 7,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_has_capability.c"
+  },
+  {
+    "function_index": 36,
+    "source_function": "libusb_error_name",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 16,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_error_name.c"
+  },
+  {
+    "function_index": 37,
+    "source_function": "libusb_get_version",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_get_version.c"
+  },
+  {
+    "function_index": 38,
+    "source_function": "usbi_parse_descriptor",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 30,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_usbi_parse_descriptor.c"
+  },
+  {
+    "function_index": 43,
+    "source_function": "usbi_get_config_index_by_value",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 44,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_usbi_get_config_index_by_value.c"
+  },
+  {
+    "function_index": 44,
+    "source_function": "libusb_get_config_descriptor_by_value",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "usbi_get_config_index_by_value",
+        "function_index": 43
+      },
+      {
+        "name": "libusb_get_config_descriptor",
+        "function_index": 42
+      }
+    ],
+    "instruction_count": 28,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_get_config_descriptor_by_value.c"
+  },
+  {
+    "function_index": 45,
+    "source_function": "libusb_free_config_descriptor",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "clear_configuration",
+        "function_index": 46
+      },
+      {
+        "name": "free"
+      }
+    ],
+    "instruction_count": 14,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_libusb_free_config_descriptor.c"
+  },
+  {
+    "function_index": 48,
+    "source_function": "clear_interface",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "free"
+      },
+      {
+        "name": "free"
+      },
+      {
+        "name": "free"
+      },
+      {
+        "name": "free"
+      }
+    ],
+    "instruction_count": 58,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_clear_interface.c"
+  },
+  {
+    "function_index": 49,
+    "source_function": "usbi_mutex_init_recursive",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "pthread_mutexattr_settype"
+      },
+      {
+        "name": "pthread_mutex_init"
+      },
+      {
+        "name": "pthread_mutexattr_destroy"
+      },
+      {
+        "name": "pthread_mutexattr_init"
+      }
+    ],
+    "instruction_count": 41,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "REF_Os_usbi_mutex_init_recursive.c"
+  }
+]

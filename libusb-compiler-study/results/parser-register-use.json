@@ -1,0 +1,177 @@
+{
+  "note": "Register mentions alone do not establish live parameter use. Inspect flag consumers and register reassignments.",
+  "builds": [
+    {
+      "build": "CLT_O0",
+      "assembly_file": "results/CLT_O0/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "0000000000000014\tmovl\t%ecx, -0x1c(%rbp)",
+        "000000000000005e\tmovq\t%rax, %rcx",
+        "0000000000000061\taddq\t$0x1, %rcx",
+        "0000000000000065\tmovq\t%rcx, -0x28(%rbp)",
+        "0000000000000069\tmovb\t(%rax), %cl",
+        "000000000000007a\tmovb\t%cl, (%rax)",
+        "00000000000000a1\tmovq\t$-0x1, %rcx",
+        "00000000000000ba\tmovq\t-0x28(%rbp), %rcx",
+        "00000000000000be\tmovzbl\t(%rcx), %ecx",
+        "00000000000000c1\torl\t%ecx, %eax",
+        "00000000000000c7\tmovw\t-0x32(%rbp), %cx",
+        "00000000000000cf\tmovw\t%cx, (%rax)",
+        "0000000000000101\tmovq\t-0x8(%rbp), %rcx",
+        "0000000000000105\tsubq\t%rcx, %rax"
+      ]
+    },
+    {
+      "build": "CLT_O1",
+      "assembly_file": "results/CLT_O1/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000001a\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "CLT_O2",
+      "assembly_file": "results/CLT_O2/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000001d\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "CLT_O3",
+      "assembly_file": "results/CLT_O3/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "0000000000000007\ttestl\t%ecx, %ecx",
+        "0000000000000010\tmovl\t%edx, %ecx",
+        "0000000000000012\tandl\t$0x1, %ecx",
+        "0000000000000019\tmovw\t%r8w, (%rdx,%rcx)",
+        "0000000000000022\taddq\t%rcx, %rdx",
+        "000000000000002c\tmovzbl\t(%rsi), %ecx",
+        "000000000000002f\tcmpl\t$0x62, %ecx",
+        "0000000000000034\tcmpl\t$0x77, %ecx",
+        "0000000000000039\ttestl\t%ecx, %ecx",
+        "0000000000000040\tmovzbl\t(%rax), %ecx",
+        "0000000000000046\tmovb\t%cl, (%rdx)",
+        "000000000000004e\tmovzbl\t(%rsi), %ecx",
+        "0000000000000051\tcmpl\t$0x62, %ecx",
+        "0000000000000060\tmovl\t%edx, %ecx",
+        "0000000000000062\tandl\t$0x1, %ecx",
+        "0000000000000069\tmovw\t%r8w, (%rdx,%rcx)",
+        "0000000000000072\taddq\t%rcx, %rdx",
+        "000000000000007c\tmovzbl\t(%rsi), %ecx",
+        "000000000000007f\tcmpl\t$0x62, %ecx",
+        "0000000000000084\tcmpl\t$0x77, %ecx",
+        "0000000000000089\ttestl\t%ecx, %ecx",
+        "0000000000000090\tmovzbl\t(%rax), %ecx",
+        "0000000000000096\tmovb\t%cl, (%rdx)",
+        "000000000000009e\tmovzbl\t(%rsi), %ecx",
+        "00000000000000a1\tcmpl\t$0x62, %ecx"
+      ]
+    },
+    {
+      "build": "CLT_Os",
+      "assembly_file": "results/CLT_Os/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000002b\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "CLT_Oz",
+      "assembly_file": "results/CLT_Oz/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000002b\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "assembly_file": "results/CLT_O2_NOINLINE/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000001d\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "XCODE_O0",
+      "assembly_file": "results/XCODE_O0/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "0000000000000014\tmovl\t%ecx, -0x1c(%rbp)",
+        "000000000000005e\tmovq\t%rax, %rcx",
+        "0000000000000061\taddq\t$0x1, %rcx",
+        "0000000000000065\tmovq\t%rcx, -0x28(%rbp)",
+        "0000000000000069\tmovb\t(%rax), %cl",
+        "000000000000007a\tmovb\t%cl, (%rax)",
+        "00000000000000a1\tmovq\t$-0x1, %rcx",
+        "00000000000000ba\tmovq\t-0x28(%rbp), %rcx",
+        "00000000000000be\tmovzbl\t(%rcx), %ecx",
+        "00000000000000c1\torl\t%ecx, %eax",
+        "00000000000000c7\tmovw\t-0x32(%rbp), %cx",
+        "00000000000000cf\tmovw\t%cx, (%rax)",
+        "0000000000000101\tmovq\t-0x8(%rbp), %rcx",
+        "0000000000000105\tsubq\t%rcx, %rax"
+      ]
+    },
+    {
+      "build": "XCODE_O1",
+      "assembly_file": "results/XCODE_O1/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000001a\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "XCODE_O2",
+      "assembly_file": "results/XCODE_O2/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000001d\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "XCODE_O3",
+      "assembly_file": "results/XCODE_O3/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "0000000000000007\ttestl\t%ecx, %ecx",
+        "0000000000000010\tmovl\t%edx, %ecx",
+        "0000000000000012\tandl\t$0x1, %ecx",
+        "0000000000000019\tmovw\t%r8w, (%rdx,%rcx)",
+        "0000000000000022\taddq\t%rcx, %rdx",
+        "000000000000002c\tmovzbl\t(%rsi), %ecx",
+        "000000000000002f\tcmpl\t$0x62, %ecx",
+        "0000000000000034\tcmpl\t$0x77, %ecx",
+        "0000000000000039\ttestl\t%ecx, %ecx",
+        "0000000000000040\tmovzbl\t(%rax), %ecx",
+        "0000000000000046\tmovb\t%cl, (%rdx)",
+        "000000000000004e\tmovzbl\t(%rsi), %ecx",
+        "0000000000000051\tcmpl\t$0x62, %ecx",
+        "0000000000000060\tmovl\t%edx, %ecx",
+        "0000000000000062\tandl\t$0x1, %ecx",
+        "0000000000000069\tmovw\t%r8w, (%rdx,%rcx)",
+        "0000000000000072\taddq\t%rcx, %rdx",
+        "000000000000007c\tmovzbl\t(%rsi), %ecx",
+        "000000000000007f\tcmpl\t$0x62, %ecx",
+        "0000000000000084\tcmpl\t$0x77, %ecx",
+        "0000000000000089\ttestl\t%ecx, %ecx",
+        "0000000000000090\tmovzbl\t(%rax), %ecx",
+        "0000000000000096\tmovb\t%cl, (%rdx)",
+        "000000000000009e\tmovzbl\t(%rsi), %ecx",
+        "00000000000000a1\tcmpl\t$0x62, %ecx"
+      ]
+    },
+    {
+      "build": "XCODE_Os",
+      "assembly_file": "results/XCODE_Os/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000002b\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "XCODE_Oz",
+      "assembly_file": "results/XCODE_Oz/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000002b\ttestl\t%ecx, %ecx"
+      ]
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "assembly_file": "results/XCODE_O2_NOINLINE/usbi_parse_descriptor.asm.txt",
+      "register_mentions": [
+        "000000000000001d\ttestl\t%ecx, %ecx"
+      ]
+    }
+  ]
+}

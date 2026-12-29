@@ -1,0 +1,264 @@
+[
+  {
+    "function_index": 25,
+    "source_function": "libusb_ref_device",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "pthread_mutex_lock"
+      },
+      {
+        "name": "pthread_mutex_unlock"
+      }
+    ],
+    "instruction_count": 14,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_ref_device.c"
+  },
+  {
+    "function_index": 31,
+    "source_function": "libusb_free_device_list",
+    "completed": true,
+    "direct_calls": [
+      {
+        "function_index": 32
+      },
+      {
+        "name": "free"
+      }
+    ],
+    "instruction_count": 28,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_free_device_list.c"
+  },
+  {
+    "function_index": 33,
+    "source_function": "libusb_get_bus_number",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_get_bus_number.c"
+  },
+  {
+    "function_index": 34,
+    "source_function": "libusb_get_device_address",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_get_device_address.c"
+  },
+  {
+    "function_index": 35,
+    "source_function": "libusb_get_device_speed",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_get_device_speed.c"
+  },
+  {
+    "function_index": 36,
+    "source_function": "libusb_get_max_packet_size",
+    "completed": true,
+    "direct_calls": [
+      {
+        "function_index": 63
+      },
+      {
+        "function_index": 68
+      },
+      {
+        "function_index": 28
+      }
+    ],
+    "instruction_count": 71,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_get_max_packet_size.c"
+  },
+  {
+    "function_index": 37,
+    "source_function": "libusb_get_max_iso_packet_size",
+    "completed": true,
+    "direct_calls": [
+      {
+        "function_index": 63
+      },
+      {
+        "function_index": 68
+      },
+      {
+        "function_index": 28
+      }
+    ],
+    "instruction_count": 79,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_get_max_iso_packet_size.c"
+  },
+  {
+    "function_index": 43,
+    "source_function": "libusb_get_device",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_get_device.c"
+  },
+  {
+    "function_index": 54,
+    "source_function": "libusb_set_debug",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 9,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_set_debug.c"
+  },
+  {
+    "function_index": 57,
+    "source_function": "libusb_has_capability",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 7,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_has_capability.c"
+  },
+  {
+    "function_index": 59,
+    "source_function": "libusb_error_name",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 20,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_error_name.c"
+  },
+  {
+    "function_index": 60,
+    "source_function": "libusb_get_version",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 5,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_get_version.c"
+  },
+  {
+    "function_index": 61,
+    "source_function": "usbi_parse_descriptor",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 41,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_usbi_parse_descriptor.c"
+  },
+  {
+    "function_index": 66,
+    "source_function": "usbi_get_config_index_by_value",
+    "completed": true,
+    "direct_calls": [],
+    "instruction_count": 48,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_usbi_get_config_index_by_value.c"
+  },
+  {
+    "function_index": 67,
+    "source_function": "libusb_get_config_descriptor_by_value",
+    "completed": true,
+    "direct_calls": [
+      {
+        "function_index": 65
+      }
+    ],
+    "instruction_count": 49,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_get_config_descriptor_by_value.c"
+  },
+  {
+    "function_index": 68,
+    "source_function": "libusb_free_config_descriptor",
+    "completed": true,
+    "direct_calls": [
+      {
+        "function_index": 70
+      },
+      {
+        "name": "free"
+      },
+      {
+        "name": "free"
+      },
+      {
+        "name": "free"
+      }
+    ],
+    "instruction_count": 43,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_libusb_free_config_descriptor.c"
+  },
+  {
+    "function_index": 70,
+    "source_function": "clear_interface",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "free"
+      },
+      {
+        "name": "free"
+      },
+      {
+        "name": "free"
+      },
+      {
+        "name": "free"
+      }
+    ],
+    "instruction_count": 62,
+    "warnings": [],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_clear_interface.c"
+  },
+  {
+    "function_index": 138,
+    "source_function": "usbi_mutex_init_recursive",
+    "completed": true,
+    "direct_calls": [
+      {
+        "name": "pthread_mutexattr_init"
+      },
+      {
+        "name": "pthread_mutexattr_settype"
+      },
+      {
+        "name": "pthread_mutex_init"
+      },
+      {
+        "name": "pthread_mutexattr_destroy"
+      },
+      {
+        "name": "stack_chk_fail"
+      }
+    ],
+    "instruction_count": 47,
+    "warnings": [
+      "/* WARNING: Subroutine does not return */"
+    ],
+    "bad_flow_warning": false,
+    "decompiled_file": "D15_usbi_mutex_init_recursive.c"
+  }
+]

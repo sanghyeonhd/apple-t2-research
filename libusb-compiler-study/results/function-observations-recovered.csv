@@ -1,0 +1,113 @@
+build,function,ir_blocks,ir_edges,ir_instructions,decompiler_blocks,decompiler_cfg_usable,inferred_signature,warnings,baseline_decompiler_blocks,baseline_warnings,cfg_evidence
+CLT_O0,libusb_error_name,17,30,40,18,True,char * _libusb_error_name(int param_1),/* WARNING: Switch is manually overridden */,3,/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */ | /* WARNING: Treating indirect jump as call */,manually_bounded_and_source_validated
+CLT_O0,libusb_free_config_descriptor,4,4,12,3,True,void _libusb_free_config_descriptor(void *param_1),,3,,automatic_no_warning
+CLT_O0,libusb_get_bus_number,1,0,6,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+CLT_O0,libusb_get_device_speed,1,0,6,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+CLT_O0,libusb_get_max_packet_size,6,7,41,6,True,"uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",,6,,automatic_no_warning
+CLT_O0,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+CLT_O0,libusb_has_capability,4,4,14,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+CLT_O0,usbi_parse_descriptor,11,14,86,11,True,"long _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3,int param_4)",,11,,automatic_no_warning
+CLT_O1,libusb_error_name,16,29,17,16,True,char * _libusb_error_name(undefined4 param_1),,16,,automatic_no_warning
+CLT_O1,libusb_free_config_descriptor,9,13,31,10,True,void _libusb_free_config_descriptor(void *param_1),,10,,automatic_no_warning
+CLT_O1,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+CLT_O1,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+CLT_O1,libusb_get_max_packet_size,18,29,82,21,True,"ulong _libusb_get_max_packet_size(long param_1,char param_2)",,21,,automatic_no_warning
+CLT_O1,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+CLT_O1,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+CLT_O1,usbi_parse_descriptor,9,12,40,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+CLT_O2,libusb_error_name,16,29,17,16,True,char * _libusb_error_name(undefined4 param_1),,16,,automatic_no_warning
+CLT_O2,libusb_free_config_descriptor,10,14,33,11,True,void _libusb_free_config_descriptor(void *param_1),,11,,automatic_no_warning
+CLT_O2,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+CLT_O2,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+CLT_O2,libusb_get_max_packet_size,14,21,60,14,True,"ulong _libusb_get_max_packet_size(long param_1,char param_2)",,14,,automatic_no_warning
+CLT_O2,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+CLT_O2,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+CLT_O2,usbi_parse_descriptor,9,12,33,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+CLT_O3,libusb_error_name,16,29,17,16,True,char * _libusb_error_name(undefined4 param_1),,16,,automatic_no_warning
+CLT_O3,libusb_free_config_descriptor,10,14,33,11,True,void _libusb_free_config_descriptor(void *param_1),,11,,automatic_no_warning
+CLT_O3,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+CLT_O3,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+CLT_O3,libusb_get_max_packet_size,14,21,60,14,True,"ulong _libusb_get_max_packet_size(long param_1,char param_2)",,14,,automatic_no_warning
+CLT_O3,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+CLT_O3,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+CLT_O3,usbi_parse_descriptor,10,16,52,15,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined1 *param_3,int param_4)",,15,,automatic_no_warning
+CLT_Os,libusb_error_name,16,29,17,18,True,char * _libusb_error_name(int param_1),,18,,automatic_no_warning
+CLT_Os,libusb_free_config_descriptor,3,3,6,3,True,void _libusb_free_config_descriptor(void *param_1),,3,,automatic_no_warning
+CLT_Os,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+CLT_Os,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+CLT_Os,libusb_get_max_packet_size,5,6,21,6,True,"ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",,6,,automatic_no_warning
+CLT_Os,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+CLT_Os,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+CLT_Os,usbi_parse_descriptor,9,12,33,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+CLT_Oz,libusb_error_name,16,29,17,18,True,char * _libusb_error_name(int param_1),,18,,automatic_no_warning
+CLT_Oz,libusb_free_config_descriptor,3,3,6,3,True,void _libusb_free_config_descriptor(void *param_1),,3,,automatic_no_warning
+CLT_Oz,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+CLT_Oz,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+CLT_Oz,libusb_get_max_packet_size,5,6,21,6,True,"uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",,6,,automatic_no_warning
+CLT_Oz,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+CLT_Oz,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+CLT_Oz,usbi_parse_descriptor,9,12,33,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+CLT_O2_NOINLINE,libusb_error_name,16,29,17,16,True,char * _libusb_error_name(undefined4 param_1),,16,,automatic_no_warning
+CLT_O2_NOINLINE,libusb_free_config_descriptor,3,3,6,3,True,void _libusb_free_config_descriptor(void *param_1),,3,,automatic_no_warning
+CLT_O2_NOINLINE,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+CLT_O2_NOINLINE,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+CLT_O2_NOINLINE,libusb_get_max_packet_size,5,6,21,6,True,"ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",,6,,automatic_no_warning
+CLT_O2_NOINLINE,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+CLT_O2_NOINLINE,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+CLT_O2_NOINLINE,usbi_parse_descriptor,9,12,33,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+XCODE_O0,libusb_error_name,17,30,40,18,True,char * _libusb_error_name(int param_1),/* WARNING: Switch is manually overridden */,3,/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */ | /* WARNING: Treating indirect jump as call */,manually_bounded_and_source_validated
+XCODE_O0,libusb_free_config_descriptor,4,4,12,3,True,void _libusb_free_config_descriptor(void *param_1),,3,,automatic_no_warning
+XCODE_O0,libusb_get_bus_number,1,0,6,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+XCODE_O0,libusb_get_device_speed,1,0,6,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+XCODE_O0,libusb_get_max_packet_size,6,7,41,6,True,"uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",,6,,automatic_no_warning
+XCODE_O0,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+XCODE_O0,libusb_has_capability,4,4,14,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+XCODE_O0,usbi_parse_descriptor,11,14,86,11,True,"long _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3,int param_4)",,11,,automatic_no_warning
+XCODE_O1,libusb_error_name,16,29,17,16,True,char * _libusb_error_name(undefined4 param_1),,16,,automatic_no_warning
+XCODE_O1,libusb_free_config_descriptor,9,13,31,10,True,void _libusb_free_config_descriptor(void *param_1),,10,,automatic_no_warning
+XCODE_O1,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+XCODE_O1,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+XCODE_O1,libusb_get_max_packet_size,18,29,82,21,True,"ulong _libusb_get_max_packet_size(long param_1,char param_2)",,21,,automatic_no_warning
+XCODE_O1,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+XCODE_O1,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+XCODE_O1,usbi_parse_descriptor,9,12,40,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+XCODE_O2,libusb_error_name,16,29,17,16,True,char * _libusb_error_name(undefined4 param_1),,16,,automatic_no_warning
+XCODE_O2,libusb_free_config_descriptor,10,14,33,11,True,void _libusb_free_config_descriptor(void *param_1),,11,,automatic_no_warning
+XCODE_O2,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+XCODE_O2,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+XCODE_O2,libusb_get_max_packet_size,14,21,60,14,True,"ulong _libusb_get_max_packet_size(long param_1,char param_2)",,14,,automatic_no_warning
+XCODE_O2,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+XCODE_O2,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+XCODE_O2,usbi_parse_descriptor,9,12,33,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+XCODE_O3,libusb_error_name,16,29,17,16,True,char * _libusb_error_name(undefined4 param_1),,16,,automatic_no_warning
+XCODE_O3,libusb_free_config_descriptor,10,14,33,11,True,void _libusb_free_config_descriptor(void *param_1),,11,,automatic_no_warning
+XCODE_O3,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+XCODE_O3,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+XCODE_O3,libusb_get_max_packet_size,14,21,60,14,True,"ulong _libusb_get_max_packet_size(long param_1,char param_2)",,14,,automatic_no_warning
+XCODE_O3,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+XCODE_O3,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+XCODE_O3,usbi_parse_descriptor,10,16,52,15,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined1 *param_3,int param_4)",,15,,automatic_no_warning
+XCODE_Os,libusb_error_name,16,29,17,18,True,char * _libusb_error_name(int param_1),,18,,automatic_no_warning
+XCODE_Os,libusb_free_config_descriptor,3,3,6,3,True,void _libusb_free_config_descriptor(void *param_1),,3,,automatic_no_warning
+XCODE_Os,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+XCODE_Os,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+XCODE_Os,libusb_get_max_packet_size,5,6,21,6,True,"ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",,6,,automatic_no_warning
+XCODE_Os,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+XCODE_Os,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+XCODE_Os,usbi_parse_descriptor,9,12,33,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+XCODE_Oz,libusb_error_name,16,29,17,18,True,char * _libusb_error_name(int param_1),,18,,automatic_no_warning
+XCODE_Oz,libusb_free_config_descriptor,3,3,6,3,True,void _libusb_free_config_descriptor(void *param_1),,3,,automatic_no_warning
+XCODE_Oz,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+XCODE_Oz,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+XCODE_Oz,libusb_get_max_packet_size,5,6,21,6,True,"uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",,6,,automatic_no_warning
+XCODE_Oz,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+XCODE_Oz,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+XCODE_Oz,usbi_parse_descriptor,9,12,33,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning
+XCODE_O2_NOINLINE,libusb_error_name,16,29,17,16,True,char * _libusb_error_name(undefined4 param_1),,16,,automatic_no_warning
+XCODE_O2_NOINLINE,libusb_free_config_descriptor,3,3,6,3,True,void _libusb_free_config_descriptor(void *param_1),,3,,automatic_no_warning
+XCODE_O2_NOINLINE,libusb_get_bus_number,1,0,3,1,True,undefined1 _libusb_get_bus_number(long param_1),,1,,automatic_no_warning
+XCODE_O2_NOINLINE,libusb_get_device_speed,1,0,3,1,True,undefined4 _libusb_get_device_speed(long param_1),,1,,automatic_no_warning
+XCODE_O2_NOINLINE,libusb_get_max_packet_size,5,6,21,6,True,"ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",,6,,automatic_no_warning
+XCODE_O2_NOINLINE,libusb_get_version,1,0,1,1,True,undefined * _libusb_get_version(void),,1,,automatic_no_warning
+XCODE_O2_NOINLINE,libusb_has_capability,1,0,3,1,True,bool _libusb_has_capability(int param_1),,1,,automatic_no_warning
+XCODE_O2_NOINLINE,usbi_parse_descriptor,9,12,33,8,True,"int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",,8,,automatic_no_warning

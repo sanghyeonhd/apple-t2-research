@@ -1,0 +1,132 @@
+[
+  {
+    "target_id": "F02",
+    "function_index": 921,
+    "existing_symbol_names": [
+      "EC_GROUP_get_seed_len"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "F02",
+    "function_index": 1630,
+    "existing_symbol_names": [
+      "ENGINE_get_pkey_meths"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "MAIN",
+    "function_index": 9303,
+    "existing_symbol_names": [
+      "EC_GROUP_get_seed_len"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "MAIN",
+    "function_index": 9581,
+    "existing_symbol_names": [
+      "ENGINE_get_digests"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "MAIN",
+    "function_index": 12194,
+    "existing_symbol_names": [
+      "SSL_CTX_get0_param"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "U03",
+    "function_index": 803,
+    "existing_symbol_names": [
+      "BIO_meth_get_callback_ctrl"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "U03",
+    "function_index": 1854,
+    "existing_symbol_names": [
+      "DSA_get0_engine"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "U03",
+    "function_index": 1881,
+    "existing_symbol_names": [
+      "DSA_meth_get_keygen"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "U03",
+    "function_index": 2574,
+    "existing_symbol_names": [
+      "ENGINE_get_destroy_function"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "U03",
+    "function_index": 4584,
+    "existing_symbol_names": [
+      "RSA_meth_get_sign"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "U03",
+    "function_index": 5430,
+    "existing_symbol_names": [
+      "X509_STORE_get_cert_crl"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "U03",
+    "function_index": 5604,
+    "existing_symbol_names": [
+      "X509_STORE_CTX_get_get_crl"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  },
+  {
+    "target_id": "U08",
+    "function_index": 785,
+    "existing_symbol_names": [
+      "SSL_CTX_sess_get_new_cb"
+    ],
+    "source_pattern": "libusb_get_device",
+    "matched_bytes": 10,
+    "short_pattern": true
+  }
+]

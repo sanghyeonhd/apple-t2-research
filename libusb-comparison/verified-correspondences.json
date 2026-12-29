@@ -1,0 +1,339 @@
+{
+  "reviewed_correspondences": [
+    {
+      "D15_function_index": 25,
+      "source_function": "libusb_ref_device",
+      "source_file": "core.c",
+      "source_line": 839,
+      "evidence_level": "relocation_equivalent_35_bytes_and_callees",
+      "decompiled_file": "D15_libusb_ref_device.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 31,
+      "source_function": "libusb_free_device_list",
+      "source_file": "core.c",
+      "source_line": 665,
+      "evidence_level": "reviewed_control_flow_and_cleanup",
+      "decompiled_file": "D15_libusb_free_device_list.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 33,
+      "source_function": "libusb_get_bus_number",
+      "source_file": "core.c",
+      "source_line": 686,
+      "evidence_level": "exact_short_instruction_bytes",
+      "decompiled_file": "D15_libusb_get_bus_number.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 34,
+      "source_function": "libusb_get_device_address",
+      "source_file": "core.c",
+      "source_line": 696,
+      "evidence_level": "exact_short_instruction_bytes",
+      "decompiled_file": "D15_libusb_get_device_address.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 35,
+      "source_function": "libusb_get_device_speed",
+      "source_file": "core.c",
+      "source_line": 707,
+      "evidence_level": "exact_short_instruction_bytes",
+      "decompiled_file": "D15_libusb_get_device_speed.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 36,
+      "source_function": "libusb_get_max_packet_size",
+      "source_file": "core.c",
+      "source_line": 753,
+      "evidence_level": "reviewed_nested_lookup_and_return_values",
+      "decompiled_file": "D15_libusb_get_max_packet_size.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 37,
+      "source_function": "libusb_get_max_iso_packet_size",
+      "source_file": "core.c",
+      "source_line": 802,
+      "evidence_level": "reviewed_nested_lookup_and_bit_calculation",
+      "decompiled_file": "D15_libusb_get_max_iso_packet_size.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 43,
+      "source_function": "libusb_get_device",
+      "source_file": "core.c",
+      "source_line": 1172,
+      "evidence_level": "exact_short_instruction_bytes",
+      "decompiled_file": "D15_libusb_get_device.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 54,
+      "source_function": "libusb_set_debug",
+      "source_file": "core.c",
+      "source_line": 1559,
+      "evidence_level": "reviewed_default_context_and_debug_fixed_guard",
+      "decompiled_file": "D15_libusb_set_debug.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 57,
+      "source_function": "libusb_has_capability",
+      "source_file": "core.c",
+      "source_line": 1697,
+      "evidence_level": "reviewed_simple_capability_predicate_weak_alone",
+      "decompiled_file": "D15_libusb_has_capability.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 59,
+      "source_function": "libusb_error_name",
+      "source_file": "core.c",
+      "source_line": 1831,
+      "evidence_level": "exact_14_code_to_name_mapping_and_fallback",
+      "decompiled_file": "D15_libusb_error_name.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 60,
+      "source_function": "libusb_get_version",
+      "source_file": "core.c",
+      "source_line": 1872,
+      "evidence_level": "reviewed_version_object_layout_and_values",
+      "decompiled_file": "D15_libusb_get_version.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 61,
+      "source_function": "usbi_parse_descriptor",
+      "source_file": "descriptor.c",
+      "source_line": 42,
+      "evidence_level": "reviewed_byte_word_parser_alignment_and_length",
+      "decompiled_file": "D15_usbi_parse_descriptor.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 66,
+      "source_function": "usbi_get_config_index_by_value",
+      "source_file": "descriptor.c",
+      "source_line": 595,
+      "evidence_level": "reviewed_lookup_loop_error_propagation_and_missing_index",
+      "decompiled_file": "D15_usbi_get_config_index_by_value.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 67,
+      "source_function": "libusb_get_config_descriptor_by_value",
+      "source_file": "descriptor.c",
+      "source_line": 635,
+      "evidence_level": "reviewed_inlined_lookup_and_not_found_return",
+      "decompiled_file": "D15_libusb_get_config_descriptor_by_value.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 68,
+      "source_function": "libusb_free_config_descriptor",
+      "source_file": "descriptor.c",
+      "source_line": 656,
+      "evidence_level": "reviewed_nested_cleanup_and_null_guard",
+      "decompiled_file": "D15_libusb_free_config_descriptor.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 70,
+      "source_function": "clear_interface",
+      "source_file": "descriptor.c",
+      "source_line": 158,
+      "evidence_level": "reviewed_nested_cleanup_and_pointer_clear",
+      "decompiled_file": "D15_clear_interface.c",
+      "warnings": [],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    },
+    {
+      "D15_function_index": 138,
+      "source_function": "usbi_mutex_init_recursive",
+      "source_file": "os/threads_posix.c",
+      "source_line": 33,
+      "evidence_level": "reviewed_conditions_calls_and_error_returns_with_added_stack_guard",
+      "decompiled_file": "D15_usbi_mutex_init_recursive.c",
+      "warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "review_method": "manual source and decompiler correspondence, supplemented by separate byte and mapping checks; not formal equivalence"
+    }
+  ],
+  "error_mapping": {
+    "source": {
+      "0": "LIBUSB_SUCCESS",
+      "-1": "LIBUSB_ERROR_IO",
+      "-2": "LIBUSB_ERROR_INVALID_PARAM",
+      "-3": "LIBUSB_ERROR_ACCESS",
+      "-4": "LIBUSB_ERROR_NO_DEVICE",
+      "-5": "LIBUSB_ERROR_NOT_FOUND",
+      "-6": "LIBUSB_ERROR_BUSY",
+      "-7": "LIBUSB_ERROR_TIMEOUT",
+      "-8": "LIBUSB_ERROR_OVERFLOW",
+      "-9": "LIBUSB_ERROR_PIPE",
+      "-10": "LIBUSB_ERROR_INTERRUPTED",
+      "-11": "LIBUSB_ERROR_NO_MEM",
+      "-12": "LIBUSB_ERROR_NOT_SUPPORTED",
+      "-99": "LIBUSB_ERROR_OTHER"
+    },
+    "target": {
+      "0": "LIBUSB_SUCCESS",
+      "-12": "LIBUSB_ERROR_NOT_SUPPORTED",
+      "-11": "LIBUSB_ERROR_NO_MEM",
+      "-10": "LIBUSB_ERROR_INTERRUPTED",
+      "-9": "LIBUSB_ERROR_PIPE",
+      "-8": "LIBUSB_ERROR_OVERFLOW",
+      "-7": "LIBUSB_ERROR_TIMEOUT",
+      "-6": "LIBUSB_ERROR_BUSY",
+      "-5": "LIBUSB_ERROR_NOT_FOUND",
+      "-4": "LIBUSB_ERROR_NO_DEVICE",
+      "-3": "LIBUSB_ERROR_ACCESS",
+      "-2": "LIBUSB_ERROR_INVALID_PARAM",
+      "-1": "LIBUSB_ERROR_IO",
+      "-99": "LIBUSB_ERROR_OTHER"
+    },
+    "all_14_match": true,
+    "fallback_matches": true
+  },
+  "version": {
+    "source_version_fields": [
+      1,
+      0,
+      9,
+      0
+    ],
+    "target_version_fields": [
+      1,
+      0,
+      9,
+      0
+    ],
+    "exact_release_identity_proven": false
+  },
+  "recursive_mutex_pthread_call_sequence": [
+    "pthread_mutexattr_init",
+    "pthread_mutexattr_settype",
+    "pthread_mutex_init",
+    "pthread_mutexattr_destroy"
+  ],
+  "decompiled_context_count": 54,
+  "remaining_warnings": [
+    {
+      "id": "D15",
+      "source_function": "usbi_mutex_init_recursive",
+      "warnings": [
+        "/* WARNING: Subroutine does not return */"
+      ]
+    }
+  ],
+  "input_integrity": [
+    {
+      "id": "D15",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "REF_O2",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "REF_Os",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "REF_O1",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "REF_O0",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "F01",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "F02",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "F03",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "MAIN",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U01",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U02",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U03",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U04",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U05",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U06",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U07",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U08",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U09",
+      "matches_recorded_sha256": true
+    },
+    {
+      "id": "U10",
+      "matches_recorded_sha256": true
+    }
+  ],
+  "original_irecovery2_unchanged": true,
+  "installed_application_unchanged": true,
+  "limitations": [
+    "Reviewed correspondences are not an assertion that every function is unique to libusb",
+    "Same source behavior can exist across releases; exact historical commit and compiler remain unknown",
+    "Decompiler C has inferred types and may omit arguments for unresolved internal calls",
+    "No device-operation or authentication-bypass flows were reconstructed"
+  ]
+}

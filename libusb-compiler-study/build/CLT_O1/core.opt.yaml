@@ -1,0 +1,2484 @@
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 841, Column: 2 }
+Function:        libusb_ref_device
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_ref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 840, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 843, Column: 2 }
+Function:        libusb_ref_device
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_ref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 840, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 503, Column: 13 }
+Function:        discovered_devs_append
+Args:
+  - Callee:          realloc
+  - String:          ' will not be inlined into '
+  - Caller:          discovered_devs_append
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 489, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 495, Column: 28 }
+Function:        discovered_devs_append
+Args:
+  - String:          ''''
+  - Callee:          libusb_ref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 840, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          discovered_devs_append
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 489, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '50'
+  - String:          ', threshold='
+  - Threshold:       '337'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          discovered_devs_append
+  - String:          ':'
+  - Line:            '8'
+  - String:          ':'
+  - Column:          '28'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 507, Column: 28 }
+Function:        discovered_devs_append
+Args:
+  - String:          ''''
+  - Callee:          libusb_ref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 840, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          discovered_devs_append
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 489, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '50'
+  - String:          ', threshold='
+  - Threshold:       '337'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          discovered_devs_append
+  - String:          ':'
+  - Line:            '20'
+  - String:          ':'
+  - Column:          '28'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 530, Column: 30 }
+Function:        usbi_alloc_device
+Args:
+  - Callee:          calloc
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_alloc_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 528, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 536, Column: 6 }
+Function:        usbi_alloc_device
+Args:
+  - Callee:          pthread_mutex_init
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_alloc_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 528, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 538, Column: 3 }
+Function:        usbi_alloc_device
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_alloc_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 528, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 546, Column: 2 }
+Function:        usbi_alloc_device
+Args:
+  - Callee:          __memset_chk
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_alloc_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 528, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 548, Column: 2 }
+Function:        usbi_alloc_device
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_alloc_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 528, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 550, Column: 2 }
+Function:        usbi_alloc_device
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_alloc_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 528, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 549, Column: 2 }
+Function:        usbi_alloc_device
+Args:
+  - String:          ''''
+  - Callee:          list_add
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusbi.h', 
+                       Line: 89, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          usbi_alloc_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 528, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-10'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          usbi_alloc_device
+  - String:          ':'
+  - Line:            '23'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1771, Column: 2 }
+Function:        usbi_log_v
+Args:
+  - Callee:          gettimeofday
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_log_v
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1755, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1805, Column: 2 }
+Function:        usbi_log_v
+Args:
+  - Callee:          fprintf
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_log_v
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1755, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1808, Column: 2 }
+Function:        usbi_log_v
+Args:
+  - Callee:          vfprintf
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_log_v
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1755, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1810, Column: 2 }
+Function:        usbi_log_v
+Args:
+  - Callee:          fputc
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_log_v
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1755, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1819, Column: 2 }
+Function:        usbi_log
+Args:
+  - String:          ''''
+  - Callee:          usbi_log_v
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1755, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '390'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 570, Column: 3 }
+Function:        usbi_sanitize_device
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 570, Column: 3 }
+Function:        usbi_sanitize_device
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          usbi_sanitize_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 558, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 588, Column: 2 }
+Function:        usbi_get_device_by_session_id
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_get_device_by_session_id
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 584, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 594, Column: 2 }
+Function:        usbi_get_device_by_session_id
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_get_device_by_session_id
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 584, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 476, Column: 3 }
+Function:        discovered_devs_alloc
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          discovered_devs_alloc
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 474, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 859, Column: 2 }
+Function:        libusb_unref_device
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 861, Column: 2 }
+Function:        libusb_unref_device
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 869, Column: 3 }
+Function:        libusb_unref_device
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 871, Column: 3 }
+Function:        libusb_unref_device
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 873, Column: 3 }
+Function:        libusb_unref_device
+Args:
+  - Callee:          pthread_mutex_destroy
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 874, Column: 3 }
+Function:        libusb_unref_device
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 870, Column: 3 }
+Function:        libusb_unref_device
+Args:
+  - String:          ''''
+  - Callee:          list_del
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusbi.h', 
+                       Line: 108, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-10'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_unref_device
+  - String:          ':'
+  - Line:            '18'
+  - String:          ':'
+  - Column:          '3'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 521, Column: 2 }
+Function:        discovered_devs_free
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          discovered_devs_free
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 515, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 519, Column: 3 }
+Function:        discovered_devs_free
+Args:
+  - String:          ''''
+  - Callee:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          discovered_devs_free
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 515, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '270'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 640, Column: 8 }
+Function:        libusb_get_device_list
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 621, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 622, Column: 37 }
+Function:        libusb_get_device_list
+Args:
+  - String:          ''''
+  - Callee:          discovered_devs_alloc
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 621, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14975'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_device_list
+  - String:          ':'
+  - Line:            '3'
+  - String:          ':'
+  - Column:          '37'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 649, Column: 12 }
+Function:        libusb_get_device_list
+Args:
+  - String:          ''''
+  - Callee:          libusb_ref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 840, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 621, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '50'
+  - String:          ', threshold='
+  - Threshold:       '337'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_device_list
+  - String:          ':'
+  - Line:            '30'
+  - String:          ':'
+  - Column:          '12'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 654, Column: 2 }
+Function:        libusb_get_device_list
+Args:
+  - String:          ''''
+  - Callee:          discovered_devs_free
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 621, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14925'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_device_list
+  - String:          ':'
+  - Line:            '35'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 519, Column: 3 }
+Function:        libusb_get_device_list
+Args:
+  - String:          ''''
+  - Callee:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_get_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 621, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '270'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 678, Column: 2 }
+Function:        libusb_free_device_list
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_free_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 667, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 676, Column: 4 }
+Function:        libusb_free_device_list
+Args:
+  - String:          ''''
+  - Callee:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_free_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 667, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '260'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 760, Column: 6 }
+Function:        libusb_get_max_packet_size
+Args:
+  - Callee:          libusb_get_active_config_descriptor
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_max_packet_size
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 755, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 772, Column: 2 }
+Function:        libusb_get_max_packet_size
+Args:
+  - Callee:          libusb_free_config_descriptor
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_max_packet_size
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 755, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 762, Column: 3 }
+Function:        libusb_get_max_packet_size
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 762, Column: 3 }
+Function:        libusb_get_max_packet_size
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_get_max_packet_size
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 755, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 767, Column: 7 }
+Function:        libusb_get_max_packet_size
+Args:
+  - String:          ''''
+  - Callee:          find_endpoint
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 714, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_max_packet_size
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 755, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '120'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_max_packet_size
+  - String:          ':'
+  - Line:            '14'
+  - String:          ':'
+  - Column:          '7'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 811, Column: 6 }
+Function:        libusb_get_max_iso_packet_size
+Args:
+  - Callee:          libusb_get_active_config_descriptor
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_max_iso_packet_size
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 804, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 824, Column: 2 }
+Function:        libusb_get_max_iso_packet_size
+Args:
+  - Callee:          libusb_free_config_descriptor
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_max_iso_packet_size
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 804, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 813, Column: 3 }
+Function:        libusb_get_max_iso_packet_size
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 813, Column: 3 }
+Function:        libusb_get_max_iso_packet_size
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_get_max_iso_packet_size
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 804, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 818, Column: 7 }
+Function:        libusb_get_max_iso_packet_size
+Args:
+  - String:          ''''
+  - Callee:          find_endpoint
+  - String:          ''' inlined into '''
+  - Caller:          libusb_get_max_iso_packet_size
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 804, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14880'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_get_max_iso_packet_size
+  - String:          ':'
+  - Line:            '16'
+  - String:          ':'
+  - Column:          '7'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 891, Column: 2 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 893, Column: 2 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 896, Column: 6 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          _write
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 899, Column: 3 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 901, Column: 3 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 906, Column: 2 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          libusb_lock_events
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 909, Column: 6 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          _read
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 914, Column: 2 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 916, Column: 2 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 919, Column: 2 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          libusb_unlock_events
+  - String:          ' will not be inlined into '
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 898, Column: 3 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 898, Column: 3 }
+Function:        usbi_fd_notification
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 911, Column: 3 }
+Function:        usbi_fd_notification
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 911, Column: 3 }
+Function:        usbi_fd_notification
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 950, Column: 12 }
+Function:        libusb_open
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 954, Column: 6 }
+Function:        libusb_open
+Args:
+  - Callee:          pthread_mutex_init
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 956, Column: 3 }
+Function:        libusb_open
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 962, Column: 2 }
+Function:        libusb_open
+Args:
+  - Callee:          __memset_chk
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 968, Column: 3 }
+Function:        libusb_open
+Args:
+  - Callee:          pthread_mutex_destroy
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 969, Column: 3 }
+Function:        libusb_open
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 973, Column: 2 }
+Function:        libusb_open
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 975, Column: 2 }
+Function:        libusb_open
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 960, Column: 17 }
+Function:        libusb_open
+Args:
+  - String:          ''''
+  - Callee:          libusb_ref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 840, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '50'
+  - String:          ', threshold='
+  - Threshold:       '337'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_open
+  - String:          ':'
+  - Line:            '19'
+  - String:          ':'
+  - Column:          '17'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 967, Column: 3 }
+Function:        libusb_open
+Args:
+  - String:          ''''
+  - Callee:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '270'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 974, Column: 2 }
+Function:        libusb_open
+Args:
+  - String:          ''''
+  - Callee:          list_add
+  - String:          ''' inlined into '''
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15010'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_open
+  - String:          ':'
+  - Line:            '33'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 984, Column: 2 }
+Function:        libusb_open
+Args:
+  - String:          ''''
+  - Callee:          usbi_fd_notification
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 883, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '530'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1021, Column: 7 }
+Function:        libusb_open_device_with_vid_pid
+Args:
+  - Callee:          libusb_get_device_descriptor
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_open_device_with_vid_pid
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1008, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1016, Column: 6 }
+Function:        libusb_open_device_with_vid_pid
+Args:
+  - String:          ''''
+  - Callee:          libusb_get_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 621, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_open_device_with_vid_pid
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1008, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '390'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1031, Column: 7 }
+Function:        libusb_open_device_with_vid_pid
+Args:
+  - String:          ''''
+  - Callee:          libusb_open
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 943, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_open_device_with_vid_pid
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1008, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '515'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1037, Column: 2 }
+Function:        libusb_open_device_with_vid_pid
+Args:
+  - String:          ''''
+  - Callee:          libusb_free_device_list
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 667, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_open_device_with_vid_pid
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1008, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '75'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_open_device_with_vid_pid
+  - String:          ':'
+  - Line:            '31'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 676, Column: 4 }
+Function:        libusb_open_device_with_vid_pid
+Args:
+  - String:          ''''
+  - Callee:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_open_device_with_vid_pid
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1008, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '260'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1047, Column: 2 }
+Function:        do_close
+Args:
+  - Callee:          libusb_lock_events
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1050, Column: 2 }
+Function:        do_close
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1073, Column: 3 }
+Function:        do_close
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1076, Column: 3 }
+Function:        do_close
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1085, Column: 2 }
+Function:        do_close
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1087, Column: 2 }
+Function:        do_close
+Args:
+  - Callee:          libusb_unlock_events
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1089, Column: 2 }
+Function:        do_close
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1091, Column: 2 }
+Function:        do_close
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1095, Column: 2 }
+Function:        do_close
+Args:
+  - Callee:          pthread_mutex_destroy
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1096, Column: 2 }
+Function:        do_close
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1061, Column: 4 }
+Function:        do_close
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1061, Column: 4 }
+Function:        do_close
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1064, Column: 5 }
+Function:        do_close
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1064, Column: 5 }
+Function:        do_close
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1066, Column: 5 }
+Function:        do_close
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1066, Column: 5 }
+Function:        do_close
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1074, Column: 3 }
+Function:        do_close
+Args:
+  - String:          ''''
+  - Callee:          list_del
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusbi.h', 
+                       Line: 108, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-10'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          do_close
+  - String:          ':'
+  - Line:            '33'
+  - String:          ':'
+  - Column:          '3'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1090, Column: 2 }
+Function:        do_close
+Args:
+  - String:          ''''
+  - Callee:          list_del
+  - String:          ''' inlined into '''
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15010'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          do_close
+  - String:          ':'
+  - Line:            '49'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1094, Column: 2 }
+Function:        do_close
+Args:
+  - String:          ''''
+  - Callee:          libusb_unref_device
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 853, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '270'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1129, Column: 2 }
+Function:        libusb_close
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1131, Column: 2 }
+Function:        libusb_close
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1134, Column: 6 }
+Function:        libusb_close
+Args:
+  - Callee:          _write
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1138, Column: 3 }
+Function:        libusb_close
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1140, Column: 3 }
+Function:        libusb_close
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1145, Column: 2 }
+Function:        libusb_close
+Args:
+  - Callee:          libusb_lock_events
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1148, Column: 6 }
+Function:        libusb_close
+Args:
+  - Callee:          _read
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1156, Column: 2 }
+Function:        libusb_close
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1158, Column: 2 }
+Function:        libusb_close
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1161, Column: 2 }
+Function:        libusb_close
+Args:
+  - Callee:          libusb_unlock_events
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1136, Column: 3 }
+Function:        libusb_close
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1136, Column: 3 }
+Function:        libusb_close
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1137, Column: 3 }
+Function:        libusb_close
+Args:
+  - String:          ''''
+  - Callee:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '665'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1150, Column: 3 }
+Function:        libusb_close
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1150, Column: 3 }
+Function:        libusb_close
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Missed
+Pass:            inline
+Name:            TooCostly
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1153, Column: 2 }
+Function:        libusb_close
+Args:
+  - String:          ''''
+  - Callee:          do_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1043, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_close
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1111, Column: 0 }
+  - String:          ''' because too costly to inline '
+  - String:          '(cost='
+  - Cost:            '665'
+  - String:          ', threshold='
+  - Threshold:       '225'
+  - String:          ')'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1209, Column: 7 }
+Function:        libusb_get_configuration
+Args:
+  - Callee:          libusb_control_transfer
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_get_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1199, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1212, Column: 4 }
+Function:        libusb_get_configuration
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1212, Column: 4 }
+Function:        libusb_get_configuration
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_get_configuration
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1199, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1306, Column: 2 }
+Function:        libusb_claim_interface
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_claim_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1299, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1315, Column: 2 }
+Function:        libusb_claim_interface
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_claim_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1299, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1343, Column: 2 }
+Function:        libusb_release_interface
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_release_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1336, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1354, Column: 2 }
+Function:        libusb_release_interface
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_release_interface
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1336, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1387, Column: 2 }
+Function:        libusb_set_interface_alt_setting
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_set_interface_alt_setting
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1381, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1389, Column: 3 }
+Function:        libusb_set_interface_alt_setting
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_set_interface_alt_setting
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1381, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1392, Column: 2 }
+Function:        libusb_set_interface_alt_setting
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_set_interface_alt_setting
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1381, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1581, Column: 14 }
+Function:        libusb_init
+Args:
+  - Callee:          getenv
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1585, Column: 2 }
+Function:        libusb_init
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1589, Column: 3 }
+Function:        libusb_init
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1593, Column: 8 }
+Function:        libusb_init
+Args:
+  - Callee:          malloc
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1601, Column: 16 }
+Function:        libusb_init
+Args:
+  - Callee:          atoi
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1620, Column: 2 }
+Function:        libusb_init
+Args:
+  - Callee:          pthread_mutex_init
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1621, Column: 2 }
+Function:        libusb_init
+Args:
+  - Callee:          pthread_mutex_init
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1625, Column: 6 }
+Function:        libusb_init
+Args:
+  - Callee:          usbi_io_init
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1639, Column: 2 }
+Function:        libusb_init
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1644, Column: 2 }
+Function:        libusb_init
+Args:
+  - Callee:          pthread_mutex_destroy
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1645, Column: 2 }
+Function:        libusb_init
+Args:
+  - Callee:          pthread_mutex_destroy
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1647, Column: 2 }
+Function:        libusb_init
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1649, Column: 2 }
+Function:        libusb_init
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1622, Column: 2 }
+Function:        libusb_init
+Args:
+  - String:          ''''
+  - Callee:          list_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/libusbi.h', 
+                       Line: 84, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-25'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_init
+  - String:          ':'
+  - Line:            '43'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1623, Column: 2 }
+Function:        libusb_init
+Args:
+  - String:          ''''
+  - Callee:          list_init
+  - String:          ''' inlined into '''
+  - Caller:          libusb_init
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1580, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15025'
+  - String:          ', threshold='
+  - Threshold:       '487'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          libusb_init
+  - String:          ':'
+  - Line:            '44'
+  - String:          ':'
+  - Column:          '2'
+  - String:          ';'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1666, Column: 3 }
+Function:        libusb_exit
+Args:
+  - Callee:          pthread_mutex_lock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_exit
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1659, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1669, Column: 4 }
+Function:        libusb_exit
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_exit
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1659, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1674, Column: 3 }
+Function:        libusb_exit
+Args:
+  - Callee:          pthread_mutex_unlock
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_exit
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1659, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1682, Column: 2 }
+Function:        libusb_exit
+Args:
+  - Callee:          usbi_io_exit
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_exit
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1659, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1686, Column: 2 }
+Function:        libusb_exit
+Args:
+  - Callee:          pthread_mutex_destroy
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_exit
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1659, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1687, Column: 2 }
+Function:        libusb_exit
+Args:
+  - Callee:          pthread_mutex_destroy
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_exit
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1659, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1688, Column: 2 }
+Function:        libusb_exit
+Args:
+  - Callee:          free
+  - String:          ' will not be inlined into '
+  - Caller:          libusb_exit
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1659, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline-cost
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1680, Column: 3 }
+Function:        libusb_exit
+Args:
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ' has uninlinable pattern ('
+  - InlineResult:    varargs
+  - String:          ') and cost is not fully computed'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                   Line: 1680, Column: 3 }
+Function:        libusb_exit
+Args:
+  - String:          ''''
+  - Callee:          usbi_log
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1815, Column: 0 }
+  - String:          ''' not inlined into '''
+  - Caller:          libusb_exit
+    DebugLoc:        { File: 'libusb-compiler-study/source/libusb-1.0.9/libusb/core.c', 
+                       Line: 1659, Column: 0 }
+  - String:          ''' because it should never be inlined '
+  - String:          '(cost=never)'
+  - String:          ': '
+  - Reason:          varargs
+...

@@ -1,0 +1,120 @@
+[
+  {
+    "function": "libusb_error_name",
+    "source_unit": "core.c",
+    "source_line": 1831,
+    "signature_type": "const char *(int)",
+    "parameters": [
+      {
+        "name": "error_code",
+        "type": "int",
+        "canonical_type": null
+      }
+    ]
+  },
+  {
+    "function": "libusb_get_version",
+    "source_unit": "core.c",
+    "source_line": 1872,
+    "signature_type": "const struct libusb_version *(void)",
+    "parameters": []
+  },
+  {
+    "function": "libusb_get_bus_number",
+    "source_unit": "core.c",
+    "source_line": 686,
+    "signature_type": "uint8_t (libusb_device *)",
+    "parameters": [
+      {
+        "name": "dev",
+        "type": "libusb_device *",
+        "canonical_type": null
+      }
+    ]
+  },
+  {
+    "function": "libusb_get_device_speed",
+    "source_unit": "core.c",
+    "source_line": 707,
+    "signature_type": "int (libusb_device *)",
+    "parameters": [
+      {
+        "name": "dev",
+        "type": "libusb_device *",
+        "canonical_type": null
+      }
+    ]
+  },
+  {
+    "function": "libusb_has_capability",
+    "source_unit": "core.c",
+    "source_line": 1697,
+    "signature_type": "int (uint32_t)",
+    "parameters": [
+      {
+        "name": "capability",
+        "type": "uint32_t",
+        "canonical_type": "unsigned int"
+      }
+    ]
+  },
+  {
+    "function": "libusb_get_max_packet_size",
+    "source_unit": "core.c",
+    "source_line": 753,
+    "signature_type": "int (libusb_device *, unsigned char)",
+    "parameters": [
+      {
+        "name": "dev",
+        "type": "libusb_device *",
+        "canonical_type": null
+      },
+      {
+        "name": "endpoint",
+        "type": "unsigned char",
+        "canonical_type": null
+      }
+    ]
+  },
+  {
+    "function": "libusb_free_config_descriptor",
+    "source_unit": "descriptor.c",
+    "source_line": 656,
+    "signature_type": "void (struct libusb_config_descriptor *)",
+    "parameters": [
+      {
+        "name": "config",
+        "type": "struct libusb_config_descriptor *",
+        "canonical_type": null
+      }
+    ]
+  },
+  {
+    "function": "usbi_parse_descriptor",
+    "source_unit": "descriptor.c",
+    "source_line": 42,
+    "signature_type": "int (unsigned char *, const char *, void *, int)",
+    "parameters": [
+      {
+        "name": "source",
+        "type": "unsigned char *",
+        "canonical_type": null
+      },
+      {
+        "name": "descriptor",
+        "type": "const char *",
+        "canonical_type": null
+      },
+      {
+        "name": "dest",
+        "type": "void *",
+        "canonical_type": null
+      },
+      {
+        "name": "host_endian",
+        "type": "int",
+        "canonical_type": null
+      }
+    ]
+  }
+]

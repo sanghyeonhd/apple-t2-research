@@ -1,0 +1,63 @@
+{
+  "notes": "Historical restore review only. No inference of success or failure from missing, out-of-range, or incomplete records. Recent query stopped before completion.",
+  "windows": [
+    {
+      "from": "2023-04-05",
+      "to": "2023-04-10",
+      "returned_count": 255,
+      "within_interval_dates": {},
+      "excluded_wrong_date_count": 255,
+      "review_status": "outside_window"
+    },
+    {
+      "from": "2024-07-09",
+      "to": "2024-07-12",
+      "returned_count": 270,
+      "within_interval_dates": {},
+      "excluded_wrong_date_count": 270,
+      "review_status": "outside_window"
+    },
+    {
+      "from": "2024-09-04",
+      "to": "2024-09-06",
+      "returned_count": 287,
+      "within_interval_dates": {},
+      "excluded_wrong_date_count": 287,
+      "review_status": "outside_window"
+    },
+    {
+      "from": "2025-07-04",
+      "to": "2025-07-07",
+      "returned_count": 0,
+      "within_interval_dates": {},
+      "excluded_wrong_date_count": 0,
+      "review_status": "no_matching_events"
+    },
+    {
+      "from": "2026-04-28",
+      "to": "2026-04-29",
+      "returned_count": 0,
+      "within_interval_dates": {},
+      "excluded_wrong_date_count": 0,
+      "review_status": "no_matching_events"
+    },
+    {
+      "from": "2026-08-10",
+      "to": "2026-08-13",
+      "returned_count": 0,
+      "within_interval_dates": {},
+      "excluded_wrong_date_count": 0,
+      "review_status": "no_matching_events"
+    },
+    {
+      "from": "2026-12-10",
+      "to": "2026-12-18 23:01:30",
+      "returned_count": 4,
+      "within_interval_dates": {
+        "2026-12-11": 4
+      },
+      "excluded_wrong_date_count": 0,
+      "review_status": "partial_stopped"
+    }
+  ]
+}

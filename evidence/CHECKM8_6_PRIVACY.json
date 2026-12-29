@@ -1,0 +1,275 @@
+{
+  "study": "Checkm8 6.0 / static privacy and component review",
+  "measured_at": "2026-12-18T23:19:23+09:00",
+  "rea_commit": "220374038be5c7fedb465d81ba21b2c8a2886651",
+  "methods": [
+    "REA readMachoImage in isolated read-only process, no executable targets loaded",
+    "SHA-256 comparison against previous installation inventory",
+    "macOS codesign, otool, nm",
+    "plain printable ASCII and ASCII subset of UTF-16 LE/BE, static category matching only"
+  ],
+  "warnings": [
+    "Identifiers and contact words are labels, not actual device or account values.",
+    "Network symbol references are not proof of contact. No target processes or server tests.",
+    "Scope excludes reconstruction of access-control bypasses."
+  ],
+  "items": [
+    {
+      "id": "U01",
+      "sha256": "86957b95542928371771fa8130884667f247deb08e6f7c6578bacb1c9085782f",
+      "bytes": 18916,
+      "type": "execute",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "기기 진단 보조 도구",
+      "linked_count_rea_and_otool": 6,
+      "socket_symbols": false,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 2,
+        "plist_schema": 0
+      },
+      "privacy_markers": {
+        "structured_property_data": 2,
+        "diagnostic": 30,
+        "device_communication": 4
+      },
+      "device_label_strings_after_crypto_overlap_filter": 4
+    },
+    {
+      "id": "U02",
+      "sha256": "22b9aac4cf06fb4c1a2d21b376bb1da6bea34ffdaec968079c158ad2f40083a9",
+      "bytes": 19356,
+      "type": "execute",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "소켓 통신 중계 도구",
+      "linked_count_rea_and_otool": 3,
+      "socket_symbols": true,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 0
+      },
+      "privacy_markers": {
+        "device_communication": 6
+      },
+      "device_label_strings_after_crypto_overlap_filter": 1
+    },
+    {
+      "id": "U03",
+      "sha256": "5a620e15402337e92edd254ca13f584e280f0a6ed1b0c987fc29508d8cbf4d80",
+      "bytes": 2416296,
+      "type": "dylib",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "암호화·인증서 처리 라이브러리",
+      "linked_count_rea_and_otool": 1,
+      "socket_symbols": true,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 0
+      },
+      "privacy_markers": {
+        "certificate_related": 1193
+      },
+      "device_label_strings_after_crypto_overlap_filter": 0
+    },
+    {
+      "id": "U04",
+      "sha256": "f2f44a670c6b0eb3bbcc4db8bf20cefccf6c29a9a9aec87913ec44090ca246aa",
+      "bytes": 150292,
+      "type": "dylib",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "기기 정보·서비스 통신 라이브러리",
+      "linked_count_rea_and_otool": 5,
+      "socket_symbols": true,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 0
+      },
+      "privacy_markers": {
+        "device_name": 1,
+        "device_class_or_version": 1,
+        "pairing_fields": 5,
+        "structured_property_data": 7,
+        "certificate_related": 30,
+        "tls_features": 6,
+        "diagnostic": 16,
+        "device_communication": 33
+      },
+      "device_label_strings_after_crypto_overlap_filter": 2
+    },
+    {
+      "id": "U05",
+      "sha256": "ab779c3286001e284a32586b05ed549db620b5d34e6bac46553b5a5acdaa6b3c",
+      "bytes": 74016,
+      "type": "dylib",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "복구 상태의 기기와 통신하는 라이브러리",
+      "linked_count_rea_and_otool": 3,
+      "socket_symbols": false,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 0
+      },
+      "privacy_markers": {
+        "device_communication": 6
+      },
+      "device_label_strings_after_crypto_overlap_filter": 3
+    },
+    {
+      "id": "U06",
+      "sha256": "6664f177097f88cfb5a4953dcdf43d89156e0cc8c6594937de4a07ff3a4d1aa4",
+      "bytes": 62452,
+      "type": "dylib",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "Apple 속성 목록 처리 라이브러리 A",
+      "linked_count_rea_and_otool": 1,
+      "socket_symbols": false,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 1
+      },
+      "privacy_markers": {
+        "structured_property_data": 7
+      },
+      "device_label_strings_after_crypto_overlap_filter": 0
+    },
+    {
+      "id": "U07",
+      "sha256": "a4a36fdfff23436024bdc8a4f5907ee78084c7a4538fa08e080b8a9cb3281ffc",
+      "bytes": 55144,
+      "type": "dylib",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "Apple 속성 목록 처리 라이브러리 B",
+      "linked_count_rea_and_otool": 1,
+      "socket_symbols": false,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 1
+      },
+      "privacy_markers": {
+        "structured_property_data": 7
+      },
+      "device_label_strings_after_crypto_overlap_filter": 0
+    },
+    {
+      "id": "U08",
+      "sha256": "7a24db70c42aa315449e7270d37b61a470dcdcfce2457d636d16dc30de09d227",
+      "bytes": 490060,
+      "type": "dylib",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "TLS 보안 통신 라이브러리",
+      "linked_count_rea_and_otool": 2,
+      "socket_symbols": false,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 0
+      },
+      "privacy_markers": {
+        "certificate_related": 153,
+        "tls_features": 110
+      },
+      "device_label_strings_after_crypto_overlap_filter": 0
+    },
+    {
+      "id": "U09",
+      "sha256": "48fc001dd365ef4cca2829ab77ab064a744a08271bd262bc8e2e72f2339ebcc0",
+      "bytes": 44984,
+      "type": "dylib",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "장치 연결 다중화 클라이언트 A",
+      "linked_count_rea_and_otool": 2,
+      "socket_symbols": true,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 0
+      },
+      "privacy_markers": {
+        "structured_property_data": 5,
+        "device_communication": 84
+      },
+      "device_label_strings_after_crypto_overlap_filter": 2
+    },
+    {
+      "id": "U10",
+      "sha256": "3f0b6456117ffd78623990b214d872f639d7b956c9bae3657734980d7f8a974a",
+      "bytes": 40104,
+      "type": "dylib",
+      "architecture": "x86_64",
+      "codesign_no_signature": true,
+      "role_inferred": "장치 연결 다중화 클라이언트 B",
+      "linked_count_rea_and_otool": 2,
+      "socket_symbols": true,
+      "direct_web_import_hits_in_selected_set": 0,
+      "selected_keychain_query_imports": 0,
+      "selected_process_creation_imports": 0,
+      "URL_references_ASCII": {
+        "public_project": 0,
+        "plist_schema": 0
+      },
+      "privacy_markers": {
+        "structured_property_data": 6,
+        "device_communication": 81
+      },
+      "device_label_strings_after_crypto_overlap_filter": 2
+    }
+  ],
+  "similar_library_pairs": [
+    {
+      "first": "U06",
+      "second": "U07",
+      "first_exported_names": 76,
+      "second_exported_names": 62,
+      "common_exported_names": 62
+    },
+    {
+      "first": "U09",
+      "second": "U10",
+      "first_exported_names": 20,
+      "second_exported_names": 18,
+      "common_exported_names": 18
+    }
+  ],
+  "control_comparison": {
+    "main_app_hash": "48c5c2eefd6277d44dd8af2c397b2fc98ffefacd46c15166c5b6a85b45177f86",
+    "account_or_email_words_in_main_app_ASCII_strings": 4,
+    "also_in_frameworks_or_crypto": 4,
+    "sources_compared": 4,
+    "observed_transfer": "not measured",
+    "server_request_fields": "unknown",
+    "server_response_fields": "unknown"
+  }
+}

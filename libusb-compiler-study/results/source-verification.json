@@ -1,0 +1,62 @@
+{
+  "commit": "ab9cd5a7be637f7b793987971a706b1d11c27ded",
+  "transport": "system curl with TLS verification enabled",
+  "files": [
+    {
+      "file": "COPYING",
+      "url": "https://raw.githubusercontent.com/libusb/libusb/ab9cd5a7be637f7b793987971a706b1d11c27ded/COPYING",
+      "official_sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a",
+      "local_sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a",
+      "equal": true
+    },
+    {
+      "file": "libusb/core.c",
+      "url": "https://raw.githubusercontent.com/libusb/libusb/ab9cd5a7be637f7b793987971a706b1d11c27ded/libusb/core.c",
+      "official_sha256": "ddb3cb402ef0a9391ce41fa79db2784565268c66985a1a4c24c2bceb8bee7572",
+      "local_sha256": "ddb3cb402ef0a9391ce41fa79db2784565268c66985a1a4c24c2bceb8bee7572",
+      "equal": true
+    },
+    {
+      "file": "libusb/descriptor.c",
+      "url": "https://raw.githubusercontent.com/libusb/libusb/ab9cd5a7be637f7b793987971a706b1d11c27ded/libusb/descriptor.c",
+      "official_sha256": "ffc93f2b143560076ee3f6f3ed13aeaea5be1f81c37f69e46f72a91e709772f4",
+      "local_sha256": "ffc93f2b143560076ee3f6f3ed13aeaea5be1f81c37f69e46f72a91e709772f4",
+      "equal": true
+    },
+    {
+      "file": "libusb/libusb.h",
+      "url": "https://raw.githubusercontent.com/libusb/libusb/ab9cd5a7be637f7b793987971a706b1d11c27ded/libusb/libusb.h",
+      "official_sha256": "e8cc5d5f97dedcd15df3a1770f20b89fbe9def802b5293ebb7506b3d41a774a8",
+      "local_sha256": "e8cc5d5f97dedcd15df3a1770f20b89fbe9def802b5293ebb7506b3d41a774a8",
+      "equal": true
+    },
+    {
+      "file": "libusb/libusbi.h",
+      "url": "https://raw.githubusercontent.com/libusb/libusb/ab9cd5a7be637f7b793987971a706b1d11c27ded/libusb/libusbi.h",
+      "official_sha256": "49ada1fdee944b0b5babc31b1c86a58173dca2cc875998716040da0e132bc683",
+      "local_sha256": "49ada1fdee944b0b5babc31b1c86a58173dca2cc875998716040da0e132bc683",
+      "equal": true
+    },
+    {
+      "file": "libusb/os/threads_posix.c",
+      "url": "https://raw.githubusercontent.com/libusb/libusb/ab9cd5a7be637f7b793987971a706b1d11c27ded/libusb/os/threads_posix.c",
+      "official_sha256": "8825f360cec8d558f3c9f2308f143320eb5e3649d363c0e4c18b0f75c97607dc",
+      "local_sha256": "8825f360cec8d558f3c9f2308f143320eb5e3649d363c0e4c18b0f75c97607dc",
+      "equal": true
+    },
+    {
+      "file": "libusb/os/threads_posix.h",
+      "url": "https://raw.githubusercontent.com/libusb/libusb/ab9cd5a7be637f7b793987971a706b1d11c27ded/libusb/os/threads_posix.h",
+      "official_sha256": "717d794b3efd94c27939e95445b0a89dd55946a1d5fc152c0aab63190b2f5d88",
+      "local_sha256": "717d794b3efd94c27939e95445b0a89dd55946a1d5fc152c0aab63190b2f5d88",
+      "equal": true
+    },
+    {
+      "file": "libusb/version.h",
+      "url": "https://raw.githubusercontent.com/libusb/libusb/ab9cd5a7be637f7b793987971a706b1d11c27ded/libusb/version.h",
+      "official_sha256": "e539f3bc3eec77070f70fd64039db5b1410fedc08884c1527c6931626c9fcbe8",
+      "local_sha256": "e539f3bc3eec77070f70fd64039db5b1410fedc08884c1527c6931626c9fcbe8",
+      "equal": true
+    }
+  ]
+}

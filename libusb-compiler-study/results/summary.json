@@ -1,0 +1,1863 @@
+{
+  "scope": "Official libusb 1.0.9 source and these freshly built laboratory files only",
+  "validation": {
+    "builds": 14,
+    "source_copy_files_unchanged": 77,
+    "original_source_files_unchanged": 77,
+    "official_reference_files_equal": 8,
+    "compiled_input_hashes_unchanged": 14,
+    "baseline_function_build_contexts": 112,
+    "baseline_decompile_completed": 112,
+    "baseline_contexts_with_warnings": 2,
+    "source_type_control_contexts": 8,
+    "source_type_control_contexts_with_warnings": 0,
+    "runtime_device_tests": 0
+  },
+  "builds": [
+    {
+      "build": "CLT_O0",
+      "compiler": "CLT",
+      "optimization": "O0",
+      "object_text_bytes": 12925,
+      "inline_events": 0
+    },
+    {
+      "build": "CLT_O1",
+      "compiler": "CLT",
+      "optimization": "O1",
+      "object_text_bytes": 11101,
+      "inline_events": 40
+    },
+    {
+      "build": "CLT_O2",
+      "compiler": "CLT",
+      "optimization": "O2",
+      "object_text_bytes": 10464,
+      "inline_events": 40
+    },
+    {
+      "build": "CLT_O3",
+      "compiler": "CLT",
+      "optimization": "O3",
+      "object_text_bytes": 11184,
+      "inline_events": 40
+    },
+    {
+      "build": "CLT_Os",
+      "compiler": "CLT",
+      "optimization": "Os",
+      "object_text_bytes": 8506,
+      "inline_events": 29
+    },
+    {
+      "build": "CLT_Oz",
+      "compiler": "CLT",
+      "optimization": "Oz",
+      "object_text_bytes": 7696,
+      "inline_events": 16
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "compiler": "CLT",
+      "optimization": "O2_NOINLINE",
+      "object_text_bytes": 9103,
+      "inline_events": 0
+    },
+    {
+      "build": "XCODE_O0",
+      "compiler": "XCODE",
+      "optimization": "O0",
+      "object_text_bytes": 12925,
+      "inline_events": 0
+    },
+    {
+      "build": "XCODE_O1",
+      "compiler": "XCODE",
+      "optimization": "O1",
+      "object_text_bytes": 11101,
+      "inline_events": 40
+    },
+    {
+      "build": "XCODE_O2",
+      "compiler": "XCODE",
+      "optimization": "O2",
+      "object_text_bytes": 10464,
+      "inline_events": 40
+    },
+    {
+      "build": "XCODE_O3",
+      "compiler": "XCODE",
+      "optimization": "O3",
+      "object_text_bytes": 11184,
+      "inline_events": 40
+    },
+    {
+      "build": "XCODE_Os",
+      "compiler": "XCODE",
+      "optimization": "Os",
+      "object_text_bytes": 8889,
+      "inline_events": 34
+    },
+    {
+      "build": "XCODE_Oz",
+      "compiler": "XCODE",
+      "optimization": "Oz",
+      "object_text_bytes": 7696,
+      "inline_events": 16
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "compiler": "XCODE",
+      "optimization": "O2_NOINLINE",
+      "object_text_bytes": 9103,
+      "inline_events": 0
+    }
+  ],
+  "compiler_comparisons": [
+    {
+      "optimization": "O0",
+      "object_text_byte_equal_units": [
+        "core.c",
+        "descriptor.c",
+        "os/threads_posix.c"
+      ],
+      "same_selected_ir_metrics": [
+        "libusb_error_name",
+        "libusb_free_config_descriptor",
+        "libusb_get_bus_number",
+        "libusb_get_device_speed",
+        "libusb_get_max_packet_size",
+        "libusb_get_version",
+        "libusb_has_capability",
+        "usbi_parse_descriptor"
+      ]
+    },
+    {
+      "optimization": "O1",
+      "object_text_byte_equal_units": [
+        "core.c",
+        "descriptor.c",
+        "os/threads_posix.c"
+      ],
+      "same_selected_ir_metrics": [
+        "libusb_error_name",
+        "libusb_free_config_descriptor",
+        "libusb_get_bus_number",
+        "libusb_get_device_speed",
+        "libusb_get_max_packet_size",
+        "libusb_get_version",
+        "libusb_has_capability",
+        "usbi_parse_descriptor"
+      ]
+    },
+    {
+      "optimization": "O2",
+      "object_text_byte_equal_units": [
+        "core.c",
+        "descriptor.c",
+        "os/threads_posix.c"
+      ],
+      "same_selected_ir_metrics": [
+        "libusb_error_name",
+        "libusb_free_config_descriptor",
+        "libusb_get_bus_number",
+        "libusb_get_device_speed",
+        "libusb_get_max_packet_size",
+        "libusb_get_version",
+        "libusb_has_capability",
+        "usbi_parse_descriptor"
+      ]
+    },
+    {
+      "optimization": "O3",
+      "object_text_byte_equal_units": [
+        "core.c",
+        "descriptor.c",
+        "os/threads_posix.c"
+      ],
+      "same_selected_ir_metrics": [
+        "libusb_error_name",
+        "libusb_free_config_descriptor",
+        "libusb_get_bus_number",
+        "libusb_get_device_speed",
+        "libusb_get_max_packet_size",
+        "libusb_get_version",
+        "libusb_has_capability",
+        "usbi_parse_descriptor"
+      ]
+    },
+    {
+      "optimization": "Os",
+      "object_text_byte_equal_units": [
+        "core.c",
+        "os/threads_posix.c"
+      ],
+      "same_selected_ir_metrics": [
+        "libusb_error_name",
+        "libusb_free_config_descriptor",
+        "libusb_get_bus_number",
+        "libusb_get_device_speed",
+        "libusb_get_max_packet_size",
+        "libusb_get_version",
+        "libusb_has_capability",
+        "usbi_parse_descriptor"
+      ]
+    },
+    {
+      "optimization": "Oz",
+      "object_text_byte_equal_units": [
+        "core.c",
+        "descriptor.c",
+        "os/threads_posix.c"
+      ],
+      "same_selected_ir_metrics": [
+        "libusb_error_name",
+        "libusb_free_config_descriptor",
+        "libusb_get_bus_number",
+        "libusb_get_device_speed",
+        "libusb_get_max_packet_size",
+        "libusb_get_version",
+        "libusb_has_capability",
+        "usbi_parse_descriptor"
+      ]
+    },
+    {
+      "optimization": "O2_NOINLINE",
+      "object_text_byte_equal_units": [
+        "core.c",
+        "descriptor.c",
+        "os/threads_posix.c"
+      ],
+      "same_selected_ir_metrics": [
+        "libusb_error_name",
+        "libusb_free_config_descriptor",
+        "libusb_get_bus_number",
+        "libusb_get_device_speed",
+        "libusb_get_max_packet_size",
+        "libusb_get_version",
+        "libusb_has_capability",
+        "usbi_parse_descriptor"
+      ]
+    }
+  ],
+  "Os_inline_event_differences": {
+    "XCODE_extra": [
+      {
+        "caller": "parse_endpoint",
+        "callee": "usbi_parse_descriptor",
+        "count": 2
+      },
+      {
+        "caller": "parse_configuration",
+        "callee": "usbi_parse_descriptor",
+        "count": 1
+      },
+      {
+        "caller": "libusb_get_active_config_descriptor",
+        "callee": "usbi_parse_descriptor",
+        "count": 1
+      },
+      {
+        "caller": "libusb_get_config_descriptor",
+        "callee": "usbi_parse_descriptor",
+        "count": 1
+      }
+    ],
+    "CLT_extra": []
+  },
+  "warnings": [
+    {
+      "build": "CLT_O0",
+      "function": "libusb_error_name",
+      "warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "cfg_comparison_eligible": false
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "libusb_error_name",
+      "warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ],
+      "cfg_comparison_eligible": false
+    }
+  ],
+  "source_types": [
+    {
+      "function": "libusb_error_name",
+      "source_unit": "core.c",
+      "source_line": 1831,
+      "signature_type": "const char *(int)",
+      "parameters": [
+        {
+          "name": "error_code",
+          "type": "int",
+          "canonical_type": null
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_version",
+      "source_unit": "core.c",
+      "source_line": 1872,
+      "signature_type": "const struct libusb_version *(void)",
+      "parameters": []
+    },
+    {
+      "function": "libusb_get_bus_number",
+      "source_unit": "core.c",
+      "source_line": 686,
+      "signature_type": "uint8_t (libusb_device *)",
+      "parameters": [
+        {
+          "name": "dev",
+          "type": "libusb_device *",
+          "canonical_type": null
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_device_speed",
+      "source_unit": "core.c",
+      "source_line": 707,
+      "signature_type": "int (libusb_device *)",
+      "parameters": [
+        {
+          "name": "dev",
+          "type": "libusb_device *",
+          "canonical_type": null
+        }
+      ]
+    },
+    {
+      "function": "libusb_has_capability",
+      "source_unit": "core.c",
+      "source_line": 1697,
+      "signature_type": "int (uint32_t)",
+      "parameters": [
+        {
+          "name": "capability",
+          "type": "uint32_t",
+          "canonical_type": "unsigned int"
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_max_packet_size",
+      "source_unit": "core.c",
+      "source_line": 753,
+      "signature_type": "int (libusb_device *, unsigned char)",
+      "parameters": [
+        {
+          "name": "dev",
+          "type": "libusb_device *",
+          "canonical_type": null
+        },
+        {
+          "name": "endpoint",
+          "type": "unsigned char",
+          "canonical_type": null
+        }
+      ]
+    },
+    {
+      "function": "libusb_free_config_descriptor",
+      "source_unit": "descriptor.c",
+      "source_line": 656,
+      "signature_type": "void (struct libusb_config_descriptor *)",
+      "parameters": [
+        {
+          "name": "config",
+          "type": "struct libusb_config_descriptor *",
+          "canonical_type": null
+        }
+      ]
+    },
+    {
+      "function": "usbi_parse_descriptor",
+      "source_unit": "descriptor.c",
+      "source_line": 42,
+      "signature_type": "int (unsigned char *, const char *, void *, int)",
+      "parameters": [
+        {
+          "name": "source",
+          "type": "unsigned char *",
+          "canonical_type": null
+        },
+        {
+          "name": "descriptor",
+          "type": "const char *",
+          "canonical_type": null
+        },
+        {
+          "name": "dest",
+          "type": "void *",
+          "canonical_type": null
+        },
+        {
+          "name": "host_endian",
+          "type": "int",
+          "canonical_type": null
+        }
+      ]
+    }
+  ],
+  "function_observations": [
+    {
+      "build": "CLT_O0",
+      "function": "libusb_error_name",
+      "ir_blocks": 17,
+      "ir_edges": 30,
+      "ir_instructions": 40,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": false,
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "warnings": "/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */ | /* WARNING: Treating indirect jump as call */"
+    },
+    {
+      "build": "CLT_O0",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 4,
+      "ir_edges": 4,
+      "ir_instructions": 12,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O0",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 6,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O0",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 6,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O0",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 6,
+      "ir_edges": 7,
+      "ir_instructions": 41,
+      "decompiler_blocks": 6,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O0",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O0",
+      "function": "libusb_has_capability",
+      "ir_blocks": 4,
+      "ir_edges": 4,
+      "ir_instructions": 14,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O0",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 11,
+      "ir_edges": 14,
+      "ir_instructions": 86,
+      "decompiler_blocks": 11,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "long _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3,int param_4)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O1",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 16,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O1",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 13,
+      "ir_instructions": 31,
+      "decompiler_blocks": 10,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O1",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O1",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O1",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 18,
+      "ir_edges": 29,
+      "ir_instructions": 82,
+      "decompiler_blocks": 21,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,char param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O1",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O1",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O1",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 40,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 16,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 10,
+      "ir_edges": 14,
+      "ir_instructions": 33,
+      "decompiler_blocks": 11,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 14,
+      "ir_edges": 21,
+      "ir_instructions": 60,
+      "decompiler_blocks": 14,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,char param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 33,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O3",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 16,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O3",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 10,
+      "ir_edges": 14,
+      "ir_instructions": 33,
+      "decompiler_blocks": 11,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O3",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O3",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O3",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 14,
+      "ir_edges": 21,
+      "ir_instructions": 60,
+      "decompiler_blocks": 14,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,char param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O3",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O3",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O3",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 10,
+      "ir_edges": 16,
+      "ir_instructions": 52,
+      "decompiler_blocks": 15,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined1 *param_3,int param_4)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Os",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 18,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Os",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 3,
+      "ir_edges": 3,
+      "ir_instructions": 6,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Os",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Os",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Os",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 5,
+      "ir_edges": 6,
+      "ir_instructions": 21,
+      "decompiler_blocks": 6,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Os",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Os",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Os",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 33,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Oz",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 18,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Oz",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 3,
+      "ir_edges": 3,
+      "ir_instructions": 6,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Oz",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Oz",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Oz",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 5,
+      "ir_edges": 6,
+      "ir_instructions": 21,
+      "decompiler_blocks": 6,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Oz",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Oz",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_Oz",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 33,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 16,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 3,
+      "ir_edges": 3,
+      "ir_instructions": 6,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 5,
+      "ir_edges": 6,
+      "ir_instructions": 21,
+      "decompiler_blocks": 6,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "CLT_O2_NOINLINE",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 33,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "libusb_error_name",
+      "ir_blocks": 17,
+      "ir_edges": 30,
+      "ir_instructions": 40,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": false,
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "warnings": "/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */ | /* WARNING: Treating indirect jump as call */"
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 4,
+      "ir_edges": 4,
+      "ir_instructions": 12,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 6,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 6,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 6,
+      "ir_edges": 7,
+      "ir_instructions": 41,
+      "decompiler_blocks": 6,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "libusb_has_capability",
+      "ir_blocks": 4,
+      "ir_edges": 4,
+      "ir_instructions": 14,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O0",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 11,
+      "ir_edges": 14,
+      "ir_instructions": 86,
+      "decompiler_blocks": 11,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "long _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3,int param_4)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O1",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 16,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O1",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 13,
+      "ir_instructions": 31,
+      "decompiler_blocks": 10,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O1",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O1",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O1",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 18,
+      "ir_edges": 29,
+      "ir_instructions": 82,
+      "decompiler_blocks": 21,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,char param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O1",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O1",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O1",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 40,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 16,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 10,
+      "ir_edges": 14,
+      "ir_instructions": 33,
+      "decompiler_blocks": 11,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 14,
+      "ir_edges": 21,
+      "ir_instructions": 60,
+      "decompiler_blocks": 14,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,char param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 33,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O3",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 16,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O3",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 10,
+      "ir_edges": 14,
+      "ir_instructions": 33,
+      "decompiler_blocks": 11,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O3",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O3",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O3",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 14,
+      "ir_edges": 21,
+      "ir_instructions": 60,
+      "decompiler_blocks": 14,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,char param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O3",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O3",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O3",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 10,
+      "ir_edges": 16,
+      "ir_instructions": 52,
+      "decompiler_blocks": 15,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined1 *param_3,int param_4)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Os",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 18,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Os",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 3,
+      "ir_edges": 3,
+      "ir_instructions": 6,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Os",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Os",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Os",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 5,
+      "ir_edges": 6,
+      "ir_instructions": 21,
+      "decompiler_blocks": 6,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Os",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Os",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Os",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 33,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Oz",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 18,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Oz",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 3,
+      "ir_edges": 3,
+      "ir_instructions": 6,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Oz",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Oz",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Oz",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 5,
+      "ir_edges": 6,
+      "ir_instructions": 21,
+      "decompiler_blocks": 6,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "uint _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Oz",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Oz",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_Oz",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 33,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "function": "libusb_error_name",
+      "ir_blocks": 16,
+      "ir_edges": 29,
+      "ir_instructions": 17,
+      "decompiler_blocks": 16,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "char * _libusb_error_name(undefined4 param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "function": "libusb_free_config_descriptor",
+      "ir_blocks": 3,
+      "ir_edges": 3,
+      "ir_instructions": 6,
+      "decompiler_blocks": 3,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "function": "libusb_get_bus_number",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "function": "libusb_get_device_speed",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "function": "libusb_get_max_packet_size",
+      "ir_blocks": 5,
+      "ir_edges": 6,
+      "ir_instructions": 21,
+      "decompiler_blocks": 6,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "function": "libusb_get_version",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 1,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "function": "libusb_has_capability",
+      "ir_blocks": 1,
+      "ir_edges": 0,
+      "ir_instructions": 3,
+      "decompiler_blocks": 1,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": ""
+    },
+    {
+      "build": "XCODE_O2_NOINLINE",
+      "function": "usbi_parse_descriptor",
+      "ir_blocks": 9,
+      "ir_edges": 12,
+      "ir_instructions": 33,
+      "decompiler_blocks": 8,
+      "decompiler_cfg_usable": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": ""
+    }
+  ],
+  "source_type_control": [
+    {
+      "function": "libusb_error_name",
+      "completed": true,
+      "inferred_signature": "char * _libusb_error_name(int source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 16,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "int",
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "function": "libusb_free_config_descriptor",
+      "completed": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(libusb_config_descriptor *source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 11,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "libusb_config_descriptor *",
+          "bytes": 8
+        },
+        {
+          "name": "pvVar1",
+          "type": "void *",
+          "bytes": 8
+        },
+        {
+          "name": "lVar2",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "uVar3",
+          "type": "ulong",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_bus_number",
+      "completed": true,
+      "inferred_signature": "uchar _libusb_get_bus_number(libusb_device *source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "libusb_device *",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_device_speed",
+      "completed": true,
+      "inferred_signature": "int _libusb_get_device_speed(libusb_device *source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "libusb_device *",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_max_packet_size",
+      "completed": true,
+      "inferred_signature": "int _libusb_get_max_packet_size(libusb_device *source_arg_0,uchar source_arg_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 14,
+      "local_types": [
+        {
+          "name": "bVar1",
+          "type": "byte",
+          "bytes": 1
+        },
+        {
+          "name": "source_arg_0",
+          "type": "libusb_device *",
+          "bytes": 8
+        },
+        {
+          "name": "uVar2",
+          "type": "ushort",
+          "bytes": 2
+        },
+        {
+          "name": "lVar3",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "source_arg_1",
+          "type": "uchar",
+          "bytes": 1
+        },
+        {
+          "name": "lVar4",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "iVar5",
+          "type": "int",
+          "bytes": 4
+        },
+        {
+          "name": "in_RAX",
+          "type": "libusb_config_descriptor *",
+          "bytes": 8
+        },
+        {
+          "name": "uVar6",
+          "type": "ulong",
+          "bytes": 8
+        },
+        {
+          "name": "lVar7",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "lVar8",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "lVar9",
+          "type": "long",
+          "bytes": 8
+        },
+        {
+          "name": "local_28",
+          "type": "libusb_config_descriptor *",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_version",
+      "completed": true,
+      "inferred_signature": "libusb_version * _libusb_get_version(void)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1,
+      "local_types": []
+    },
+    {
+      "function": "libusb_has_capability",
+      "completed": true,
+      "inferred_signature": "int _libusb_has_capability(uint source_arg_0)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1,
+      "local_types": [
+        {
+          "name": "source_arg_0",
+          "type": "uint",
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "function": "usbi_parse_descriptor",
+      "completed": true,
+      "inferred_signature": "int _usbi_parse_descriptor (uchar *source_arg_0,char *source_arg_1,void *source_arg_2,int source_arg_3)",
+      "warnings": [],
+      "decompiled_basic_blocks": 8,
+      "local_types": [
+        {
+          "name": "cVar1",
+          "type": "char",
+          "bytes": 1
+        },
+        {
+          "name": "iVar3",
+          "type": "int",
+          "bytes": 4
+        },
+        {
+          "name": "source_arg_0",
+          "type": "uchar *",
+          "bytes": 8
+        },
+        {
+          "name": "source_arg_1",
+          "type": "char *",
+          "bytes": 8
+        },
+        {
+          "name": "uVar2",
+          "type": "uchar",
+          "bytes": 1
+        },
+        {
+          "name": "source_arg_2",
+          "type": "void *",
+          "bytes": 8
+        },
+        {
+          "name": "source_arg_3",
+          "type": "int",
+          "bytes": 4
+        }
+      ]
+    }
+  ],
+  "switch_recovery_followup": {
+    "details": "switch-recovery/validation.json",
+    "reconstruction_failure_contexts": 0,
+    "manual_annotation_contexts": 2,
+    "source_validated_repaired_cfgs": 2,
+    "total_cfg_usable_contexts_with_manual_provenance": 112,
+    "note": "Original baseline observations and their warnings are preserved. Repaired results retain manual-override provenance."
+  }
+}

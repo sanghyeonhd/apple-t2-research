@@ -1,0 +1,433 @@
+[
+  {
+    "function_index": 25,
+    "entry": "100003f60",
+    "metadata_end_exclusive": "100003f90",
+    "function_end": "100003f8f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "INC",
+      "MOV",
+      "CALL",
+      "MOV",
+      "ADD",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 31,
+    "entry": "1000042f0",
+    "metadata_end_exclusive": "100004340",
+    "function_end": "10000433f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "POP",
+      "POP",
+      "POP",
+      "JMP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [
+      "free"
+    ],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 33,
+    "entry": "1000043d0",
+    "metadata_end_exclusive": "1000043e0",
+    "function_end": "1000043df",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "PUSH",
+      "MOV",
+      "MOVZX",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 34,
+    "entry": "1000043e0",
+    "metadata_end_exclusive": "1000043f0",
+    "function_end": "1000043ef",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "PUSH",
+      "MOV",
+      "MOVZX",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 35,
+    "entry": "1000043f0",
+    "metadata_end_exclusive": "100004400",
+    "function_end": "1000043ff",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "PUSH",
+      "MOV",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 36,
+    "entry": "100004400",
+    "metadata_end_exclusive": "1000044f0",
+    "function_end": "1000044ef",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "MOV",
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 37,
+    "entry": "1000044f0",
+    "metadata_end_exclusive": "100004600",
+    "function_end": "1000045ff",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "MOV",
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 43,
+    "entry": "100004bb0",
+    "metadata_end_exclusive": "100004bc0",
+    "function_end": "100004bbf",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "PUSH",
+      "MOV",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 54,
+    "entry": "100004ea0",
+    "metadata_end_exclusive": "100004ec0",
+    "function_end": "100004ebf",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "MOV",
+      "TEST",
+      "CMOVZ",
+      "CMP",
+      "JNZ",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "DAT_100011808",
+        "address": "100011808",
+        "inferred_type": "undefined4 *",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__common",
+        "defined_type": "undefined8",
+        "defined_bytes": 8
+      }
+    ]
+  },
+  {
+    "function_index": 57,
+    "entry": "1000050f0",
+    "metadata_end_exclusive": "100005100",
+    "function_end": "1000050ff",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "PUSH",
+      "MOV",
+      "TEST",
+      "SETZ",
+      "MOVZX",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 59,
+    "entry": "100005280",
+    "metadata_end_exclusive": "100005360",
+    "function_end": "10000535f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "LEA",
+      "POP",
+      "RET",
+      "LEA",
+      "LEA",
+      "MOVSXD",
+      "ADD",
+      "JMP"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 60,
+    "entry": "100005360",
+    "metadata_end_exclusive": "100005370",
+    "function_end": "10000536f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "PUSH",
+      "MOV",
+      "LEA",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "UNK_100011378",
+        "address": "100011378",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__const",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 61,
+    "entry": "100005370",
+    "metadata_end_exclusive": "100005400",
+    "function_end": "1000053ff",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "LEA",
+      "MOV",
+      "INC",
+      "TEST",
+      "JNZ",
+      "SUB",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 66,
+    "entry": "100006120",
+    "metadata_end_exclusive": "1000061c0",
+    "function_end": "1000061bf",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "UNK_100011370",
+        "address": "100011370",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__const",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 67,
+    "entry": "1000061c0",
+    "metadata_end_exclusive": "100006260",
+    "function_end": "10000625f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "UNK_100011370",
+        "address": "100011370",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__const",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 68,
+    "entry": "100006260",
+    "metadata_end_exclusive": "1000062e0",
+    "function_end": "1000062df",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "POP",
+      "JMP",
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [
+      "free"
+    ],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 70,
+    "entry": "100006470",
+    "metadata_end_exclusive": "100006540",
+    "function_end": "10000653f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [
+      "free"
+    ],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": []
+  },
+  {
+    "function_index": 138,
+    "entry": "10000ded0",
+    "metadata_end_exclusive": "10000df61",
+    "function_end": "10000df60",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET",
+      "CALL"
+    ],
+    "recognized_standard_calls": [
+      "stack_chk_fail"
+    ],
+    "warning_comments": [
+      "/* WARNING: Subroutine does not return */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "PTR____stack_chk_guard_100011000",
+        "address": "100011000",
+        "inferred_type": "undefined *",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__got",
+        "defined_type": "pointer",
+        "defined_bytes": 8
+      }
+    ]
+  }
+]

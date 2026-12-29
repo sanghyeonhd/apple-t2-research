@@ -1,0 +1,116 @@
+[
+  {
+    "id": "D15",
+    "source": "/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/inputs/D15",
+    "sha256": "61b135f5ae430bb5d93bbe94f92a403b1f80a1b1edb3b812d0e8de926c888461",
+    "functions": 139
+  },
+  {
+    "id": "REF_O2",
+    "source": "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O2/REF_O2",
+    "sha256": "654aeea4518fb9855d75861f5aaab5641c3efa9cd4bb857c869509bbdd712306",
+    "functions": 48
+  },
+  {
+    "id": "REF_Os",
+    "source": "/Users/deniallee/Desktop/reverse/libusb-comparison/build/Os/REF_Os",
+    "sha256": "b3cb10a0643964e716a5934852206ac38ec866a18e1f852362d4bc0536cfaa1f",
+    "functions": 50
+  },
+  {
+    "id": "REF_O1",
+    "source": "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O1/REF_O1",
+    "sha256": "d803119dea3e782e93b27fdaa75ee1b2df3a569d978c415af4eefd8a800367e0",
+    "functions": 48
+  },
+  {
+    "id": "REF_O0",
+    "source": "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O0/REF_O0",
+    "sha256": "704a775688d81ed9d2810d93b9bf7264cb7cab42ee1fc2408b0db79ac03be3fa",
+    "functions": 60
+  },
+  {
+    "id": "F01",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F01",
+    "sha256": "69c7ea8d74c422e2e51df584e56728e537db2b0df1551a132668b2cbc4eb88be",
+    "functions": 3979
+  },
+  {
+    "id": "F02",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02",
+    "sha256": "8bacc26416dcd78b14d9f2256e2d8d5aa98630150dc89d1852c942ce024cbae6",
+    "functions": 4548
+  },
+  {
+    "id": "F03",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F03",
+    "sha256": "20c16551ce126079fbb8f8a014817aa8447fa8dd5245968a1a6457394175943d",
+    "functions": 68
+  },
+  {
+    "id": "MAIN",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN",
+    "sha256": "48c5c2eefd6277d44dd8af2c397b2fc98ffefacd46c15166c5b6a85b45177f86",
+    "functions": 13742
+  },
+  {
+    "id": "U01",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U01",
+    "sha256": "86957b95542928371771fa8130884667f247deb08e6f7c6578bacb1c9085782f",
+    "functions": 2
+  },
+  {
+    "id": "U02",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U02",
+    "sha256": "22b9aac4cf06fb4c1a2d21b376bb1da6bea34ffdaec968079c158ad2f40083a9",
+    "functions": 17
+  },
+  {
+    "id": "U03",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03",
+    "sha256": "5a620e15402337e92edd254ca13f584e280f0a6ed1b0c987fc29508d8cbf4d80",
+    "functions": 6386
+  },
+  {
+    "id": "U04",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U04",
+    "sha256": "f2f44a670c6b0eb3bbcc4db8bf20cefccf6c29a9a9aec87913ec44090ca246aa",
+    "functions": 389
+  },
+  {
+    "id": "U05",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05",
+    "sha256": "ab779c3286001e284a32586b05ed549db620b5d34e6bac46553b5a5acdaa6b3c",
+    "functions": 65
+  },
+  {
+    "id": "U06",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06",
+    "sha256": "6664f177097f88cfb5a4953dcdf43d89156e0cc8c6594937de4a07ff3a4d1aa4",
+    "functions": 151
+  },
+  {
+    "id": "U07",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07",
+    "sha256": "a4a36fdfff23436024bdc8a4f5907ee78084c7a4538fa08e080b8a9cb3281ffc",
+    "functions": 186
+  },
+  {
+    "id": "U08",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08",
+    "sha256": "7a24db70c42aa315449e7270d37b61a470dcdcfce2457d636d16dc30de09d227",
+    "functions": 1185
+  },
+  {
+    "id": "U09",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09",
+    "sha256": "48fc001dd365ef4cca2829ab77ab064a744a08271bd262bc8e2e72f2339ebcc0",
+    "functions": 63
+  },
+  {
+    "id": "U10",
+    "source": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U10",
+    "sha256": "3f0b6456117ffd78623990b214d872f639d7b956c9bae3657734980d7f8a974a",
+    "functions": 59
+  }
+]

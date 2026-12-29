@@ -1,0 +1,20 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+
+
+root@127.0.0.1's password: 
+# nvram -p
+
+backlight-nits	0x00b88000
+target-mode	1
+bootdelay	0
+obliteration	<unknown mode>: checkNVRAMProperty: Failed to find property with the key autoboot-oblit [gF: 0x0000000000000000]
+backlight-level	199
+com.apple.System.rtc-offset	0x359377118000
+boot-args	
+battery-health	{"Battery Service State":0,"waitFc":0,"tsPrev":1797956105,"version":65536,"nccAvg":7063,"nccAvgAlt":7209,"ncc":80,"fccAvgHistoryCount":1279,"Maximum Capacity Percent":83,"fccDaySampleCount":65,"fccDaySampleAvg":7302,"Battery Serial":"F5D00172J64K7LQAV","fccDaySampleAvgAlt":7448,"Battery Service Flags":3,"ts":1798051373,"nccAlt":82}
+auto-boot	true
+# exit
+
+Connection to 127.0.0.1 closed.
+

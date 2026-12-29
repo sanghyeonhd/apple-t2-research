@@ -1,0 +1,128 @@
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:449:18: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=5) at callsite libusb_get_device_descriptor:14:18; [-Rpass=inline]
+  449 |                 desc->bcdUSB = libusb_le16_to_cpu(desc->bcdUSB);
+      |                                ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:450:20: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=5) at callsite libusb_get_device_descriptor:15:20; [-Rpass=inline]
+  450 |                 desc->idVendor = libusb_le16_to_cpu(desc->idVendor);
+      |                                  ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:451:21: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=5) at callsite libusb_get_device_descriptor:16:21; [-Rpass=inline]
+  451 |                 desc->idProduct = libusb_le16_to_cpu(desc->idProduct);
+      |                                   ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:452:21: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-15035, threshold=5) at callsite libusb_get_device_descriptor:17:21; [-Rpass=inline]
+  452 |                 desc->bcdDevice = libusb_le16_to_cpu(desc->bcdDevice);
+      |                                   ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:88:2: remark: 'usbi_parse_descriptor' not inlined into 'parse_endpoint' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+   88 |         usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:104:3: remark: 'usbi_parse_descriptor' not inlined into 'parse_endpoint' because too costly to inline (cost=60, threshold=5) [-Rpass-missed=inline]
+  104 |                 usbi_parse_descriptor(buffer, "bbbbwbbb", endpoint, host_endian);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:106:3: remark: 'usbi_parse_descriptor' not inlined into 'parse_endpoint' because too costly to inline (cost=60, threshold=5) [-Rpass-missed=inline]
+  106 |                 usbi_parse_descriptor(buffer, "bbbbwb", endpoint, host_endian);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:116:3: remark: 'usbi_parse_descriptor' not inlined into 'parse_endpoint' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  116 |                 usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:172:6: remark: 'clear_endpoint' inlined into 'clear_interface' with (cost=-14995, threshold=5) at callsite clear_interface:14:6; [-Rpass=inline]
+  172 |                                         clear_endpoint((struct libusb_endpoint_descriptor *)
+      |                                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:212:3: remark: 'usbi_parse_descriptor' not inlined into 'parse_interface' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  212 |                 usbi_parse_descriptor(buffer, "bbbbbbbbb", ifp, 0);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:226:4: remark: 'usbi_parse_descriptor' not inlined into 'parse_interface' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  226 |                         usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:261:4: remark: 'usbi_parse_descriptor' not inlined into 'parse_interface' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  261 |                         usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:286:5: remark: 'usbi_parse_descriptor' not inlined into 'parse_interface' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  286 |                                 usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:294:9: remark: 'parse_endpoint' inlined into 'parse_interface' with (cost=-14450, threshold=5) at callsite parse_interface:111:9; [-Rpass=inline]
+  294 |                                 r = parse_endpoint(ctx, endpoint + i, buffer, size,
+      |                                     ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:315:2: remark: 'clear_interface' not inlined into 'parse_interface' because too costly to inline (cost=235, threshold=5) [-Rpass-missed=inline]
+  315 |         clear_interface(usb_interface);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:116:3: remark: 'usbi_parse_descriptor' not inlined into 'parse_interface' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  116 |                 usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:183:12: note: could not determine the original source location for libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:0:0
+  183 | static int parse_interface(libusb_context *ctx,
+      |            ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:183:12: remark: 'usbi_parse_descriptor' not inlined into 'parse_interface' because too costly to inline (cost=60, threshold=5) [-Rpass-missed=inline]
+  183 | static int parse_interface(libusb_context *ctx,
+      |            ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:183:12: note: could not determine the original source location for libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:0:0
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:88:2: remark: 'usbi_parse_descriptor' not inlined into 'parse_interface' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+   88 |         usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:324:4: remark: 'clear_interface' not inlined into 'clear_configuration' because too costly to inline (cost=235, threshold=5) [-Rpass-missed=inline]
+  324 |                         clear_interface((struct libusb_interface *)
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:343:2: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=60, threshold=5) [-Rpass-missed=inline]
+  343 |         usbi_parse_descriptor(buffer, "bbwbbbbb", config, host_endian);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:372:4: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  372 |                         usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:411:7: remark: 'parse_interface' inlined into 'parse_configuration' with (cost=-13475, threshold=5) at callsite parse_configuration:79:7; [-Rpass=inline]
+  411 |                 r = parse_interface(ctx, usb_interface + i, buffer, size, host_endian);
+      |                     ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:422:2: remark: 'clear_configuration' not inlined into 'parse_configuration' because too costly to inline (cost=145, threshold=5) [-Rpass-missed=inline]
+  422 |         clear_configuration(config);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:315:2: remark: 'clear_interface' not inlined into 'parse_configuration' because too costly to inline (cost=235, threshold=5) [-Rpass-missed=inline]
+  315 |         clear_interface(usb_interface);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:116:3: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  116 |                 usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:332:12: note: could not determine the original source location for libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:0:0
+  332 | static int parse_configuration(struct libusb_context *ctx,
+      |            ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:332:12: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=60, threshold=5) [-Rpass-missed=inline]
+  332 | static int parse_configuration(struct libusb_context *ctx,
+      |            ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:332:12: note: could not determine the original source location for libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:0:0
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:88:2: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+   88 |         usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:286:5: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  286 |                                 usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:261:4: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  261 |                         usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:226:4: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  226 |                         usbi_parse_descriptor(buffer, "bb", &header, 0);
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:212:3: remark: 'usbi_parse_descriptor' not inlined into 'parse_configuration' because too costly to inline (cost=45, threshold=5) [-Rpass-missed=inline]
+  212 |                 usbi_parse_descriptor(buffer, "bbbbbbbbb", ifp, 0);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:489:2: remark: 'usbi_parse_descriptor' not inlined into 'libusb_get_active_config_descriptor' because too costly to inline (cost=60, threshold=5) [-Rpass-missed=inline]
+  489 |         usbi_parse_descriptor(tmp, "bbw", _config, host_endian);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:501:6: remark: 'parse_configuration' not inlined into 'libusb_get_active_config_descriptor' because too costly to inline (cost=2175, threshold=5) [-Rpass-missed=inline]
+  501 |         r = parse_configuration(dev->ctx, _config, buf, host_endian);
+      |             ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:558:2: remark: 'usbi_parse_descriptor' not inlined into 'libusb_get_config_descriptor' because too costly to inline (cost=60, threshold=5) [-Rpass-missed=inline]
+  558 |         usbi_parse_descriptor(tmp, "bbw", _config, host_endian);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:571:6: remark: 'parse_configuration' not inlined into 'libusb_get_config_descriptor' because too costly to inline (cost=2175, threshold=5) [-Rpass-missed=inline]
+  571 |         r = parse_configuration(dev->ctx, _config, buf, host_endian);
+      |             ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:639:10: remark: 'usbi_get_config_index_by_value' not inlined into 'libusb_get_config_descriptor_by_value' because too costly to inline (cost=80, threshold=5) [-Rpass-missed=inline]
+  639 |         int r = usbi_get_config_index_by_value(dev, bConfigurationValue, &idx);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:645:10: remark: 'libusb_get_config_descriptor' not inlined into 'libusb_get_config_descriptor_by_value' because too costly to inline (cost=540, threshold=5) [-Rpass-missed=inline]
+  645 |                 return libusb_get_config_descriptor(dev, (uint8_t) idx, config);
+      |                        ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:662:2: remark: 'clear_configuration' not inlined into 'libusb_free_config_descriptor' because too costly to inline (cost=145, threshold=5) [-Rpass-missed=inline]
+  662 |         clear_configuration(config);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:697:6: remark: 'libusb_get_string_descriptor' not inlined into 'libusb_get_string_descriptor_ascii' because too costly to inline (cost=15, threshold=5) [-Rpass-missed=inline]
+  697 |         r = libusb_get_string_descriptor(dev, 0, 0, tbuf, sizeof(tbuf));
+      |             ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:706:6: remark: 'libusb_get_string_descriptor' not inlined into 'libusb_get_string_descriptor_ascii' because too costly to inline (cost=25, threshold=5) [-Rpass-missed=inline]
+  706 |         r = libusb_get_string_descriptor(dev, desc_index, langid, tbuf,
+      |             ^

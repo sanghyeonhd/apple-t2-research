@@ -1,0 +1,300 @@
+{
+  "builds": [
+    {
+      "build": "CLT_O0",
+      "input_sha256": "67f5b2b58b9953eee0a26facdaf8c19a64967ce27ebad6cf65e282224158f313",
+      "baseline_blocks": 3,
+      "baseline_edges": 2,
+      "recovered_blocks": 18,
+      "recovered_edges": 32,
+      "normalized_blocks": 17,
+      "normalized_edges": 30,
+      "source_ir_graph_equal_after_guard_normalization": true,
+      "table_labels_and_targets_checked": 100,
+      "source_case_returns_checked": 14,
+      "table_default_entries_checked": 86,
+      "reconstruction_failures": 0,
+      "remaining_annotation_notice": "/* WARNING: Switch is manually overridden */",
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "const_return_qualifier_recovered": false,
+      "normalization_rule": "Fold the verified unsigned range guard into the source switch default semantics",
+      "normalized_cfg_edges": [
+        [
+          "return:**UNKNOWN**",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_ACCESS",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_BUSY",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_INTERRUPTED",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_INVALID_PARAM",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_IO",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_NOT_FOUND",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_NOT_SUPPORTED",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_NO_DEVICE",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_NO_MEM",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_OTHER",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_OVERFLOW",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_PIPE",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_TIMEOUT",
+          "join"
+        ],
+        [
+          "return:LIBUSB_SUCCESS",
+          "join"
+        ],
+        [
+          "switch",
+          "return:**UNKNOWN**"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_ACCESS"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_BUSY"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_INTERRUPTED"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_INVALID_PARAM"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_IO"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_NOT_FOUND"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_NOT_SUPPORTED"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_NO_DEVICE"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_NO_MEM"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_OTHER"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_OVERFLOW"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_PIPE"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_TIMEOUT"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_SUCCESS"
+        ]
+      ]
+    },
+    {
+      "build": "XCODE_O0",
+      "input_sha256": "11c78d8587679de47cdc936eebd2ebca98da17314320cc4f70bc46c9d29e5c00",
+      "baseline_blocks": 3,
+      "baseline_edges": 2,
+      "recovered_blocks": 18,
+      "recovered_edges": 32,
+      "normalized_blocks": 17,
+      "normalized_edges": 30,
+      "source_ir_graph_equal_after_guard_normalization": true,
+      "table_labels_and_targets_checked": 100,
+      "source_case_returns_checked": 14,
+      "table_default_entries_checked": 86,
+      "reconstruction_failures": 0,
+      "remaining_annotation_notice": "/* WARNING: Switch is manually overridden */",
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "const_return_qualifier_recovered": false,
+      "normalization_rule": "Fold the verified unsigned range guard into the source switch default semantics",
+      "normalized_cfg_edges": [
+        [
+          "return:**UNKNOWN**",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_ACCESS",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_BUSY",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_INTERRUPTED",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_INVALID_PARAM",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_IO",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_NOT_FOUND",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_NOT_SUPPORTED",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_NO_DEVICE",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_NO_MEM",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_OTHER",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_OVERFLOW",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_PIPE",
+          "join"
+        ],
+        [
+          "return:LIBUSB_ERROR_TIMEOUT",
+          "join"
+        ],
+        [
+          "return:LIBUSB_SUCCESS",
+          "join"
+        ],
+        [
+          "switch",
+          "return:**UNKNOWN**"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_ACCESS"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_BUSY"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_INTERRUPTED"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_INVALID_PARAM"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_IO"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_NOT_FOUND"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_NOT_SUPPORTED"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_NO_DEVICE"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_NO_MEM"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_OTHER"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_OVERFLOW"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_PIPE"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_ERROR_TIMEOUT"
+        ],
+        [
+          "switch",
+          "return:LIBUSB_SUCCESS"
+        ]
+      ]
+    }
+  ],
+  "verified_table_slots_total": 200,
+  "rechecked_function_contexts": 16,
+  "input_files_unchanged": 2,
+  "original_and_copied_source_files_unchanged": 77,
+  "reconstruction_failure_contexts": 0,
+  "manual_annotation_contexts": 2,
+  "automatic_warning_free_contexts_from_original_study": 110,
+  "total_cfg_usable_contexts_with_manual_provenance": 112,
+  "limits": [
+    "Static source/table/CFG checks, no native execution.",
+    "Unsigned 32-bit range partition covers inputs outside the 100 slots by the default block.",
+    "The two repaired CFGs require explicit, byte-verified destination annotations.",
+    "Source const qualifiers and enum spelling are not automatically recovered."
+  ]
+}

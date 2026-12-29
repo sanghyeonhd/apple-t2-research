@@ -1,0 +1,114 @@
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:495:28: remark: 'libusb_ref_device' not inlined into 'discovered_devs_append' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  495 |                 discdevs->devices[len] = libusb_ref_device(dev);
+      |                                          ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:507:28: remark: 'libusb_ref_device' not inlined into 'discovered_devs_append' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  507 |                 discdevs->devices[len] = libusb_ref_device(dev);
+      |                                          ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:549:2: remark: 'list_add' not inlined into 'usbi_alloc_device' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  549 |         list_add(&dev->list, &ctx->usb_devs);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1819:2: remark: 'usbi_log_v' not inlined into 'usbi_log' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1819 |         usbi_log_v(ctx, level, function, format, args);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:570:3: remark: 'usbi_log' not inlined into 'usbi_sanitize_device' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  570 |                 usbi_err(DEVICE_CTX(dev), "too many configurations");
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:870:3: remark: 'list_del' not inlined into 'libusb_unref_device' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  870 |                 list_del(&dev->list);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:519:3: remark: 'libusb_unref_device' not inlined into 'discovered_devs_free' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  519 |                 libusb_unref_device(discdevs->devices[i]);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:622:37: remark: 'discovered_devs_alloc' not inlined into 'libusb_get_device_list' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  622 |         struct discovered_devs *discdevs = discovered_devs_alloc();
+      |                                            ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:649:12: remark: 'libusb_ref_device' not inlined into 'libusb_get_device_list' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  649 |                 ret[i] = libusb_ref_device(dev);
+      |                          ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:654:2: remark: 'discovered_devs_free' not inlined into 'libusb_get_device_list' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  654 |         discovered_devs_free(discdevs);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:676:4: remark: 'libusb_unref_device' not inlined into 'libusb_free_device_list' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  676 |                         libusb_unref_device(dev);
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:762:3: remark: 'usbi_log' not inlined into 'libusb_get_max_packet_size' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  762 |                 usbi_err(DEVICE_CTX(dev),
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:767:7: remark: 'find_endpoint' not inlined into 'libusb_get_max_packet_size' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  767 |         ep = find_endpoint(config, endpoint);
+      |              ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:813:3: remark: 'usbi_log' not inlined into 'libusb_get_max_iso_packet_size' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  813 |                 usbi_err(DEVICE_CTX(dev),
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:818:7: remark: 'find_endpoint' not inlined into 'libusb_get_max_iso_packet_size' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  818 |         ep = find_endpoint(config, endpoint);
+      |              ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:898:3: remark: 'usbi_log' not inlined into 'usbi_fd_notification' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  898 |                 usbi_warn(ctx, "internal signalling write failed");
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:911:3: remark: 'usbi_log' not inlined into 'usbi_fd_notification' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  911 |                 usbi_warn(ctx, "internal signalling read failed");
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:960:17: remark: 'libusb_ref_device' not inlined into 'libusb_open' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  960 |         _handle->dev = libusb_ref_device(dev);
+      |                        ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:967:3: remark: 'libusb_unref_device' not inlined into 'libusb_open' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  967 |                 libusb_unref_device(dev);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:974:2: remark: 'list_add' not inlined into 'libusb_open' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  974 |         list_add(&_handle->list, &ctx->open_devs);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:984:2: remark: 'usbi_fd_notification' not inlined into 'libusb_open' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+  984 |         usbi_fd_notification(ctx);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1016:6: remark: 'libusb_get_device_list' not inlined into 'libusb_open_device_with_vid_pid' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1016 |         if (libusb_get_device_list(ctx, &devs) < 0)
+      |             ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1031:7: remark: 'libusb_open' not inlined into 'libusb_open_device_with_vid_pid' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1031 |                 r = libusb_open(found, &handle);
+      |                     ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1037:2: remark: 'libusb_free_device_list' not inlined into 'libusb_open_device_with_vid_pid' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1037 |         libusb_free_device_list(devs, 1);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1061:4: remark: 'usbi_log' not inlined into 'do_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1061 |                         usbi_err(ctx, "Device handle closed while transfer was still being processed, but the device is still connected as far as we know");
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1064:5: remark: 'usbi_log' not inlined into 'do_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1064 |                                 usbi_warn(ctx, "A cancellation for an in-flight transfer hasn't completed but closing the device handle");
+      |                                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1066:5: remark: 'usbi_log' not inlined into 'do_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1066 |                                 usbi_err(ctx, "A cancellation hasn't even been scheduled on the transfer for which the device is closing");
+      |                                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1074:3: remark: 'list_del' not inlined into 'do_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1074 |                 list_del(&itransfer->list);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1090:2: remark: 'list_del' not inlined into 'do_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1090 |         list_del(&dev_handle->list);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1094:2: remark: 'libusb_unref_device' not inlined into 'do_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1094 |         libusb_unref_device(dev_handle->dev);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1136:3: remark: 'usbi_log' not inlined into 'libusb_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1136 |                 usbi_warn(ctx, "internal signalling write failed, closing anyway");
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1137:3: remark: 'do_close' not inlined into 'libusb_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1137 |                 do_close(ctx, dev_handle);
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1150:3: remark: 'usbi_log' not inlined into 'libusb_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1150 |                 usbi_warn(ctx, "internal signalling read failed, closing anyway");
+      |                 ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1153:2: remark: 'do_close' not inlined into 'libusb_close' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1153 |         do_close(ctx, dev_handle);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1212:4: remark: 'usbi_log' not inlined into 'libusb_get_configuration' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1212 |                         usbi_err(HANDLE_CTX(dev), "zero bytes returned in ctrl transfer?");
+      |                         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1622:2: remark: 'list_init' not inlined into 'libusb_init' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1622 |         list_init(&ctx->usb_devs);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1623:2: remark: 'list_init' not inlined into 'libusb_init' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1623 |         list_init(&ctx->open_devs);
+      |         ^
+/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c:1680:3: remark: 'usbi_log' not inlined into 'libusb_exit' because it should never be inlined (cost=never): noinline function attribute [-Rpass-missed=inline]
+ 1680 |                 usbi_warn(ctx, "application left some devices open");
+      |                 ^

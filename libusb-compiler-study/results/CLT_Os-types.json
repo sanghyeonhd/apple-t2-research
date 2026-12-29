@@ -1,0 +1,167 @@
+{
+  "build": "CLT_Os",
+  "baseline": [
+    {
+      "function": "libusb_error_name",
+      "completed": true,
+      "inferred_signature": "char * _libusb_error_name(int param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 18.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "int",
+          "bytes": 4.0
+        },
+        {
+          "name": "pcVar1",
+          "type": "char *",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_free_config_descriptor",
+      "completed": true,
+      "inferred_signature": "void _libusb_free_config_descriptor(void *param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 3.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "void *",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_bus_number",
+      "completed": true,
+      "inferred_signature": "undefined1 _libusb_get_bus_number(long param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "long",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_device_speed",
+      "completed": true,
+      "inferred_signature": "undefined4 _libusb_get_device_speed(long param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "long",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_max_packet_size",
+      "completed": true,
+      "inferred_signature": "ulong _libusb_get_max_packet_size(long param_1,undefined1 param_2)",
+      "warnings": [],
+      "decompiled_basic_blocks": 6.0,
+      "local_types": [
+        {
+          "name": "uVar3",
+          "type": "ulong",
+          "bytes": 8.0
+        },
+        {
+          "name": "local_20",
+          "type": "undefined8",
+          "bytes": 8.0
+        },
+        {
+          "name": "param_1",
+          "type": "long",
+          "bytes": 8.0
+        },
+        {
+          "name": "param_2",
+          "type": "undefined1",
+          "bytes": 1.0
+        },
+        {
+          "name": "iVar1",
+          "type": "int",
+          "bytes": 4.0
+        },
+        {
+          "name": "lVar2",
+          "type": "long",
+          "bytes": 8.0
+        }
+      ]
+    },
+    {
+      "function": "libusb_get_version",
+      "completed": true,
+      "inferred_signature": "undefined * _libusb_get_version(void)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1.0,
+      "local_types": []
+    },
+    {
+      "function": "libusb_has_capability",
+      "completed": true,
+      "inferred_signature": "bool _libusb_has_capability(int param_1)",
+      "warnings": [],
+      "decompiled_basic_blocks": 1.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "int",
+          "bytes": 4.0
+        }
+      ]
+    },
+    {
+      "function": "usbi_parse_descriptor",
+      "completed": true,
+      "inferred_signature": "int _usbi_parse_descriptor(undefined2 *param_1,char *param_2,undefined2 *param_3)",
+      "warnings": [],
+      "decompiled_basic_blocks": 8.0,
+      "local_types": [
+        {
+          "name": "param_1",
+          "type": "undefined2 *",
+          "bytes": 8.0
+        },
+        {
+          "name": "param_2",
+          "type": "char *",
+          "bytes": 8.0
+        },
+        {
+          "name": "param_3",
+          "type": "undefined2 *",
+          "bytes": 8.0
+        },
+        {
+          "name": "cVar1",
+          "type": "char",
+          "bytes": 1.0
+        },
+        {
+          "name": "uVar2",
+          "type": "undefined1",
+          "bytes": 1.0
+        },
+        {
+          "name": "iVar3",
+          "type": "int",
+          "bytes": 4.0
+        }
+      ]
+    }
+  ],
+  "expected_functions": 8
+}

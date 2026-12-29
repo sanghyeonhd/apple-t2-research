@@ -1,0 +1,31 @@
+{
+  "function": "libusb_ref_device",
+  "D15_function_index": 25,
+  "records": [
+    {
+      "id": "D15",
+      "instruction_bytes": 35,
+      "masked_instruction_bytes_match": true,
+      "masked_fields_are_only_two_rel32_calls": true,
+      "resolved_call_sequence": [
+        "pthread_mutex_lock",
+        "pthread_mutex_unlock"
+      ],
+      "last_byte_is_ret": true,
+      "sha256_of_instruction_bytes": "0658eec4a2949373f896acc7e2bd94613b27c924a5c3d925a7f62bc9cf50ffe1"
+    },
+    {
+      "id": "REF_O2",
+      "instruction_bytes": 35,
+      "masked_instruction_bytes_match": true,
+      "masked_fields_are_only_two_rel32_calls": true,
+      "resolved_call_sequence": [
+        "pthread_mutex_lock",
+        "pthread_mutex_unlock"
+      ],
+      "last_byte_is_ret": true,
+      "sha256_of_instruction_bytes": "e09191ed96f39175f33b7226b73cc6e548d31f963f95ee74319157e4b5a66408"
+    }
+  ],
+  "interpretation": "All 35 instruction bytes agree after relocating only the two direct calls; both callees independently resolve to the same pthread functions. Shared standard-library implementation strongly supported, not exact release attribution."
+}

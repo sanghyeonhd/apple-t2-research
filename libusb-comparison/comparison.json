@@ -1,0 +1,1738 @@
+{
+  "summary": {
+    "reference_signature_count": 77,
+    "source_functions_with_rankings": 27,
+    "scanned_function_entries": {
+      "D15": 139,
+      "F01": 3979,
+      "F02": 4548,
+      "F03": 68,
+      "MAIN": 13742,
+      "U01": 2,
+      "U02": 17,
+      "U03": 6386,
+      "U04": 389,
+      "U05": 65,
+      "U06": 151,
+      "U07": 186,
+      "U08": 1185,
+      "U09": 63,
+      "U10": 59
+    },
+    "match_pairs_by_target": {
+      "D15": 15,
+      "F02": 6,
+      "MAIN": 9,
+      "U03": 21,
+      "U08": 3
+    },
+    "long_reference_strings": 41
+  },
+  "signature_matches": [
+    {
+      "target_id": "D15",
+      "function_index": 25,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_ref_device",
+      "bytes": 35,
+      "instructions": 14,
+      "fixed_bits": 216,
+      "metadata_span": 48,
+      "match": "relocation_masked_candidate",
+      "short_pattern": false,
+      "candidate_sha256": "0658eec4a2949373f896acc7e2bd94613b27c924a5c3d925a7f62bc9cf50ffe1"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 25,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_ref_device",
+      "bytes": 35,
+      "instructions": 14,
+      "fixed_bits": 216,
+      "metadata_span": 48,
+      "match": "relocation_masked_candidate",
+      "short_pattern": false,
+      "candidate_sha256": "0658eec4a2949373f896acc7e2bd94613b27c924a5c3d925a7f62bc9cf50ffe1"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 25,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_ref_device",
+      "bytes": 35,
+      "instructions": 14,
+      "fixed_bits": 216,
+      "metadata_span": 48,
+      "match": "relocation_masked_candidate",
+      "short_pattern": false,
+      "candidate_sha256": "0658eec4a2949373f896acc7e2bd94613b27c924a5c3d925a7f62bc9cf50ffe1"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 33,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_bus_number",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "e924bce4e328ddb32088b0fbf598df491f0aee6d6c2f29eefab193582e6c6a70"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 33,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_bus_number",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "e924bce4e328ddb32088b0fbf598df491f0aee6d6c2f29eefab193582e6c6a70"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 33,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_bus_number",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "e924bce4e328ddb32088b0fbf598df491f0aee6d6c2f29eefab193582e6c6a70"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 34,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device_address",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "555c5ebcc68243dc5471c550a6c5b9a31e783ab0370bc8a6ae21fa2ad898721e"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 34,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device_address",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "555c5ebcc68243dc5471c550a6c5b9a31e783ab0370bc8a6ae21fa2ad898721e"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 34,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device_address",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "555c5ebcc68243dc5471c550a6c5b9a31e783ab0370bc8a6ae21fa2ad898721e"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 35,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device_speed",
+      "bytes": 9,
+      "instructions": 5,
+      "fixed_bits": 72,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "f90ae43b98029378dd92d15b6ad27737047dd0fde30ffaf9d28bb0c2ff76f413"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 35,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device_speed",
+      "bytes": 9,
+      "instructions": 5,
+      "fixed_bits": 72,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "f90ae43b98029378dd92d15b6ad27737047dd0fde30ffaf9d28bb0c2ff76f413"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 35,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device_speed",
+      "bytes": 9,
+      "instructions": 5,
+      "fixed_bits": 72,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "f90ae43b98029378dd92d15b6ad27737047dd0fde30ffaf9d28bb0c2ff76f413"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 43,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 43,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "D15",
+      "function_index": 43,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "F02",
+      "function_index": 921,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "F02",
+      "function_index": 921,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "F02",
+      "function_index": 921,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "F02",
+      "function_index": 1630,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "F02",
+      "function_index": 1630,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "F02",
+      "function_index": 1630,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 9303,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 9303,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 9303,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 9581,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 9581,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 9581,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 12194,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 12194,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "MAIN",
+      "function_index": 12194,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 16,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 803,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 803,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 803,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 1854,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 1854,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 1854,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 1881,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 1881,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 1881,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 2574,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 2574,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 2574,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 4584,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 4584,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 4584,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 5430,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 5430,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 5430,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 5604,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 5604,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U03",
+      "function_index": 5604,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U08",
+      "function_index": 785,
+      "reference_build": "REF_O1",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U08",
+      "function_index": 785,
+      "reference_build": "REF_O2",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    },
+    {
+      "target_id": "U08",
+      "function_index": 785,
+      "reference_build": "REF_Os",
+      "source_function": "libusb_get_device",
+      "bytes": 10,
+      "instructions": 5,
+      "fixed_bits": 80,
+      "metadata_span": 10,
+      "match": "exact_instruction_bytes",
+      "short_pattern": true,
+      "candidate_sha256": "dc82086a8a00ffc2a80e96c554253d7a2de5d2c90021f83b930e35c869cff97e"
+    }
+  ],
+  "structural_rankings_D15": {
+    "clear_configuration": [
+      {
+        "target_function_index": 68,
+        "reference_build": "REF_Os",
+        "score": 0.720248,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.825,
+        "pcode_cosine": 0.996466,
+        "source_instructions": 38,
+        "target_instructions": 43
+      },
+      {
+        "target_function_index": 31,
+        "reference_build": "REF_Os",
+        "score": 0.682738,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.8,
+        "pcode_cosine": 0.974039,
+        "source_instructions": 38,
+        "target_instructions": 28
+      },
+      {
+        "target_function_index": 24,
+        "reference_build": "REF_Os",
+        "score": 0.652721,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.666667,
+        "pcode_cosine": 0.950592,
+        "source_instructions": 38,
+        "target_instructions": 34
+      }
+    ],
+    "clear_endpoint": [
+      {
+        "target_function_index": 54,
+        "reference_build": "REF_O0",
+        "score": 0.832442,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.727273,
+        "pcode_cosine": 0.9135,
+        "source_instructions": 13,
+        "target_instructions": 9
+      },
+      {
+        "target_function_index": 17,
+        "reference_build": "REF_O0",
+        "score": 0.765796,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.592593,
+        "pcode_cosine": 0.761294,
+        "source_instructions": 13,
+        "target_instructions": 15
+      },
+      {
+        "target_function_index": 94,
+        "reference_build": "REF_O0",
+        "score": 0.733439,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.88,
+        "pcode_cosine": 0.956591,
+        "source_instructions": 13,
+        "target_instructions": 12
+      }
+    ],
+    "clear_interface": [
+      {
+        "target_function_index": 70,
+        "reference_build": "REF_O1",
+        "score": 0.88607,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.717949,
+        "pcode_cosine": 0.989617,
+        "source_instructions": 57,
+        "target_instructions": 62
+      },
+      {
+        "target_function_index": 99,
+        "reference_build": "REF_Os",
+        "score": 0.695435,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.738739,
+        "pcode_cosine": 0.982118,
+        "source_instructions": 58,
+        "target_instructions": 55
+      },
+      {
+        "target_function_index": 30,
+        "reference_build": "REF_O2",
+        "score": 0.656608,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.7,
+        "pcode_cosine": 0.985951,
+        "source_instructions": 61,
+        "target_instructions": 79
+      }
+    ],
+    "find_endpoint": [
+      {
+        "target_function_index": 61,
+        "reference_build": "REF_Os",
+        "score": 0.605861,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.493506,
+        "pcode_cosine": 0.992559,
+        "source_instructions": 37,
+        "target_instructions": 41
+      },
+      {
+        "target_function_index": 79,
+        "reference_build": "REF_O0",
+        "score": 0.599314,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.5,
+        "pcode_cosine": 0.928872,
+        "source_instructions": 67,
+        "target_instructions": 69
+      },
+      {
+        "target_function_index": 40,
+        "reference_build": "REF_O0",
+        "score": 0.598585,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.535211,
+        "pcode_cosine": 0.935804,
+        "source_instructions": 67,
+        "target_instructions": 77
+      }
+    ],
+    "libusb_error_name": [
+      {
+        "target_function_index": 51,
+        "reference_build": "REF_O1",
+        "score": 0.826985,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.695652,
+        "pcode_cosine": 0.820023,
+        "source_instructions": 12,
+        "target_instructions": 11
+      },
+      {
+        "target_function_index": 52,
+        "reference_build": "REF_O1",
+        "score": 0.826985,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.695652,
+        "pcode_cosine": 0.820023,
+        "source_instructions": 12,
+        "target_instructions": 11
+      },
+      {
+        "target_function_index": 53,
+        "reference_build": "REF_O1",
+        "score": 0.826985,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.695652,
+        "pcode_cosine": 0.820023,
+        "source_instructions": 12,
+        "target_instructions": 11
+      }
+    ],
+    "libusb_free_config_descriptor": [
+      {
+        "target_function_index": 68,
+        "reference_build": "REF_O1",
+        "score": 0.914555,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.810127,
+        "pcode_cosine": 0.994842,
+        "source_instructions": 38,
+        "target_instructions": 43
+      },
+      {
+        "target_function_index": 80,
+        "reference_build": "REF_O0",
+        "score": 0.83969,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.72,
+        "pcode_cosine": 0.899443,
+        "source_instructions": 14,
+        "target_instructions": 11
+      },
+      {
+        "target_function_index": 1,
+        "reference_build": "REF_Os",
+        "score": 0.831881,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.64,
+        "pcode_cosine": 0.966748,
+        "source_instructions": 14,
+        "target_instructions": 11
+      }
+    ],
+    "libusb_free_device_list": [
+      {
+        "target_function_index": 31,
+        "reference_build": "REF_O1",
+        "score": 0.933339,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.862745,
+        "pcode_cosine": 0.991498,
+        "source_instructions": 25,
+        "target_instructions": 28
+      },
+      {
+        "target_function_index": 76,
+        "reference_build": "REF_O1",
+        "score": 0.702118,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.76,
+        "pcode_cosine": 0.972959,
+        "source_instructions": 25,
+        "target_instructions": 26
+      },
+      {
+        "target_function_index": 130,
+        "reference_build": "REF_O1",
+        "score": 0.684284,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.693878,
+        "pcode_cosine": 0.971422,
+        "source_instructions": 25,
+        "target_instructions": 25
+      }
+    ],
+    "libusb_get_active_config_descriptor": [
+      {
+        "target_function_index": 104,
+        "reference_build": "REF_Os",
+        "score": 0.714462,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.789474,
+        "pcode_cosine": 0.980894,
+        "source_instructions": 94,
+        "target_instructions": 98
+      },
+      {
+        "target_function_index": 137,
+        "reference_build": "REF_Os",
+        "score": 0.693677,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.709677,
+        "pcode_cosine": 0.984299,
+        "source_instructions": 94,
+        "target_instructions": 94
+      },
+      {
+        "target_function_index": 30,
+        "reference_build": "REF_Os",
+        "score": 0.670442,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.728324,
+        "pcode_cosine": 0.964883,
+        "source_instructions": 94,
+        "target_instructions": 79
+      }
+    ],
+    "libusb_get_bus_number": [
+      {
+        "target_function_index": 33,
+        "reference_build": "REF_O1",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 34,
+        "reference_build": "REF_O1",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 35,
+        "reference_build": "REF_O1",
+        "score": 0.993866,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 0.979552,
+        "source_instructions": 5,
+        "target_instructions": 5
+      }
+    ],
+    "libusb_get_config_descriptor": [
+      {
+        "target_function_index": 104,
+        "reference_build": "REF_Os",
+        "score": 0.712364,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.79,
+        "pcode_cosine": 0.981726,
+        "source_instructions": 104,
+        "target_instructions": 98
+      },
+      {
+        "target_function_index": 65,
+        "reference_build": "REF_O2",
+        "score": 0.708901,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.761538,
+        "pcode_cosine": 0.985905,
+        "source_instructions": 129,
+        "target_instructions": 132
+      },
+      {
+        "target_function_index": 63,
+        "reference_build": "REF_O2",
+        "score": 0.697659,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.746988,
+        "pcode_cosine": 0.985051,
+        "source_instructions": 129,
+        "target_instructions": 121
+      }
+    ],
+    "libusb_get_config_descriptor_by_value": [
+      {
+        "target_function_index": 67,
+        "reference_build": "REF_O2",
+        "score": 0.743697,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.87234,
+        "pcode_cosine": 0.991871,
+        "source_instructions": 46,
+        "target_instructions": 49
+      },
+      {
+        "target_function_index": 66,
+        "reference_build": "REF_O2",
+        "score": 0.737578,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.847826,
+        "pcode_cosine": 0.990295,
+        "source_instructions": 46,
+        "target_instructions": 48
+      },
+      {
+        "target_function_index": 31,
+        "reference_build": "REF_Os",
+        "score": 0.712184,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.763636,
+        "pcode_cosine": 0.983036,
+        "source_instructions": 28,
+        "target_instructions": 28
+      }
+    ],
+    "libusb_get_device": [
+      {
+        "target_function_index": 43,
+        "reference_build": "REF_O1",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 35,
+        "reference_build": "REF_O1",
+        "score": 0.996791,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 0.989305,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 60,
+        "reference_build": "REF_O1",
+        "score": 0.994884,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 0.982946,
+        "source_instructions": 5,
+        "target_instructions": 5
+      }
+    ],
+    "libusb_get_device_address": [
+      {
+        "target_function_index": 33,
+        "reference_build": "REF_O1",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 34,
+        "reference_build": "REF_O1",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 35,
+        "reference_build": "REF_O1",
+        "score": 0.993866,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 0.979552,
+        "source_instructions": 5,
+        "target_instructions": 5
+      }
+    ],
+    "libusb_get_device_descriptor": [
+      {
+        "target_function_index": 85,
+        "reference_build": "REF_Os",
+        "score": 0.854189,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.666667,
+        "pcode_cosine": 0.979777,
+        "source_instructions": 22,
+        "target_instructions": 26
+      },
+      {
+        "target_function_index": 75,
+        "reference_build": "REF_Os",
+        "score": 0.840481,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.724138,
+        "pcode_cosine": 0.984554,
+        "source_instructions": 22,
+        "target_instructions": 36
+      },
+      {
+        "target_function_index": 54,
+        "reference_build": "REF_Os",
+        "score": 0.730597,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.516129,
+        "pcode_cosine": 0.961961,
+        "source_instructions": 22,
+        "target_instructions": 9
+      }
+    ],
+    "libusb_get_device_speed": [
+      {
+        "target_function_index": 35,
+        "reference_build": "REF_O1",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 43,
+        "reference_build": "REF_O1",
+        "score": 0.996791,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 0.989305,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 33,
+        "reference_build": "REF_O1",
+        "score": 0.993866,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 0.979552,
+        "source_instructions": 5,
+        "target_instructions": 5
+      }
+    ],
+    "libusb_get_max_iso_packet_size": [
+      {
+        "target_function_index": 37,
+        "reference_build": "REF_O2",
+        "score": 0.691402,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.710526,
+        "pcode_cosine": 0.994712,
+        "source_instructions": 76,
+        "target_instructions": 79
+      },
+      {
+        "target_function_index": 138,
+        "reference_build": "REF_Os",
+        "score": 0.690435,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.723404,
+        "pcode_cosine": 0.957479,
+        "source_instructions": 47,
+        "target_instructions": 47
+      },
+      {
+        "target_function_index": 119,
+        "reference_build": "REF_Os",
+        "score": 0.683314,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.717391,
+        "pcode_cosine": 0.962033,
+        "source_instructions": 47,
+        "target_instructions": 45
+      }
+    ],
+    "libusb_get_max_packet_size": [
+      {
+        "target_function_index": 27,
+        "reference_build": "REF_Os",
+        "score": 0.725738,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.821918,
+        "pcode_cosine": 0.986537,
+        "source_instructions": 36,
+        "target_instructions": 38
+      },
+      {
+        "target_function_index": 36,
+        "reference_build": "REF_O2",
+        "score": 0.698597,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.740741,
+        "pcode_cosine": 0.992629,
+        "source_instructions": 67,
+        "target_instructions": 71
+      },
+      {
+        "target_function_index": 75,
+        "reference_build": "REF_Os",
+        "score": 0.696447,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.722222,
+        "pcode_cosine": 0.978897,
+        "source_instructions": 36,
+        "target_instructions": 36
+      }
+    ],
+    "libusb_get_version": [
+      {
+        "target_function_index": 60,
+        "reference_build": "REF_O0",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 123,
+        "reference_build": "REF_O0",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 124,
+        "reference_build": "REF_O0",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 5,
+        "target_instructions": 5
+      }
+    ],
+    "libusb_has_capability": [
+      {
+        "target_function_index": 57,
+        "reference_build": "REF_O1",
+        "score": 0.940721,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.857143,
+        "pcode_cosine": 0.969071,
+        "source_instructions": 7,
+        "target_instructions": 7
+      },
+      {
+        "target_function_index": 96,
+        "reference_build": "REF_O1",
+        "score": 0.889491,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.833333,
+        "pcode_cosine": 0.968938,
+        "source_instructions": 7,
+        "target_instructions": 5
+      },
+      {
+        "target_function_index": 115,
+        "reference_build": "REF_O1",
+        "score": 0.832596,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.666667,
+        "pcode_cosine": 0.893376,
+        "source_instructions": 7,
+        "target_instructions": 8
+      }
+    ],
+    "libusb_ref_device": [
+      {
+        "target_function_index": 25,
+        "reference_build": "REF_O1",
+        "score": 1.0,
+        "same_cfg_shape": true,
+        "sequence_similarity": 1.0,
+        "pcode_cosine": 1.0,
+        "source_instructions": 14,
+        "target_instructions": 14
+      },
+      {
+        "target_function_index": 82,
+        "reference_build": "REF_O1",
+        "score": 0.911442,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.827586,
+        "pcode_cosine": 0.939288,
+        "source_instructions": 14,
+        "target_instructions": 15
+      },
+      {
+        "target_function_index": 94,
+        "reference_build": "REF_O0",
+        "score": 0.901175,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.857143,
+        "pcode_cosine": 0.96225,
+        "source_instructions": 16,
+        "target_instructions": 12
+      }
+    ],
+    "libusb_set_debug": [
+      {
+        "target_function_index": 54,
+        "reference_build": "REF_Os",
+        "score": 0.766163,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.947368,
+        "pcode_cosine": 0.998615,
+        "source_instructions": 10,
+        "target_instructions": 9
+      },
+      {
+        "target_function_index": 80,
+        "reference_build": "REF_Os",
+        "score": 0.69292,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.761905,
+        "pcode_cosine": 0.9663,
+        "source_instructions": 10,
+        "target_instructions": 11
+      },
+      {
+        "target_function_index": 1,
+        "reference_build": "REF_Os",
+        "score": 0.68209,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.761905,
+        "pcode_cosine": 0.930199,
+        "source_instructions": 10,
+        "target_instructions": 11
+      }
+    ],
+    "parse_configuration": [
+      {
+        "target_function_index": 64,
+        "reference_build": "REF_O1",
+        "score": 0.593073,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.541761,
+        "pcode_cosine": 0.98753,
+        "source_instructions": 785,
+        "target_instructions": 561
+      },
+      {
+        "target_function_index": 101,
+        "reference_build": "REF_O0",
+        "score": 0.572309,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.512821,
+        "pcode_cosine": 0.960757,
+        "source_instructions": 185,
+        "target_instructions": 129
+      },
+      {
+        "target_function_index": 126,
+        "reference_build": "REF_Os",
+        "score": 0.563245,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.397129,
+        "pcode_cosine": 0.977598,
+        "source_instructions": 585,
+        "target_instructions": 670
+      }
+    ],
+    "parse_endpoint": [
+      {
+        "target_function_index": 63,
+        "reference_build": "REF_O0",
+        "score": 0.56942,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.527076,
+        "pcode_cosine": 0.897793,
+        "source_instructions": 157,
+        "target_instructions": 121
+      },
+      {
+        "target_function_index": 104,
+        "reference_build": "REF_O0",
+        "score": 0.550991,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.505929,
+        "pcode_cosine": 0.934283,
+        "source_instructions": 157,
+        "target_instructions": 98
+      },
+      {
+        "target_function_index": 69,
+        "reference_build": "REF_O0",
+        "score": 0.546155,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.505747,
+        "pcode_cosine": 0.8929,
+        "source_instructions": 157,
+        "target_instructions": 106
+      }
+    ],
+    "parse_interface": [
+      {
+        "target_function_index": 21,
+        "reference_build": "REF_O0",
+        "score": 0.547403,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.40678,
+        "pcode_cosine": 0.864861,
+        "source_instructions": 271,
+        "target_instructions": 263
+      },
+      {
+        "target_function_index": 6,
+        "reference_build": "REF_O0",
+        "score": 0.541835,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.519187,
+        "pcode_cosine": 0.879366,
+        "source_instructions": 271,
+        "target_instructions": 174
+      },
+      {
+        "target_function_index": 133,
+        "reference_build": "REF_O0",
+        "score": 0.533156,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.404722,
+        "pcode_cosine": 0.884204,
+        "source_instructions": 271,
+        "target_instructions": 322
+      }
+    ],
+    "usbi_get_config_index_by_value": [
+      {
+        "target_function_index": 66,
+        "reference_build": "REF_O2",
+        "score": 0.961588,
+        "same_cfg_shape": true,
+        "sequence_similarity": 0.923077,
+        "pcode_cosine": 0.992952,
+        "source_instructions": 45,
+        "target_instructions": 48
+      },
+      {
+        "target_function_index": 67,
+        "reference_build": "REF_O2",
+        "score": 0.750931,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.903226,
+        "pcode_cosine": 0.990157,
+        "source_instructions": 45,
+        "target_instructions": 49
+      },
+      {
+        "target_function_index": 99,
+        "reference_build": "REF_O1",
+        "score": 0.716693,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.8,
+        "pcode_cosine": 0.973826,
+        "source_instructions": 53,
+        "target_instructions": 55
+      }
+    ],
+    "usbi_mutex_init_recursive": [
+      {
+        "target_function_index": 138,
+        "reference_build": "REF_Os",
+        "score": 0.74016,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.886364,
+        "pcode_cosine": 0.996939,
+        "source_instructions": 41,
+        "target_instructions": 47
+      },
+      {
+        "target_function_index": 47,
+        "reference_build": "REF_Os",
+        "score": 0.715538,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.790123,
+        "pcode_cosine": 0.97551,
+        "source_instructions": 41,
+        "target_instructions": 40
+      },
+      {
+        "target_function_index": 46,
+        "reference_build": "REF_Os",
+        "score": 0.705377,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.78481,
+        "pcode_cosine": 0.97223,
+        "source_instructions": 41,
+        "target_instructions": 38
+      }
+    ],
+    "usbi_parse_descriptor": [
+      {
+        "target_function_index": 40,
+        "reference_build": "REF_O0",
+        "score": 0.615385,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.516556,
+        "pcode_cosine": 0.955128,
+        "source_instructions": 76,
+        "target_instructions": 77
+      },
+      {
+        "target_function_index": 61,
+        "reference_build": "REF_O1",
+        "score": 0.609301,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.591549,
+        "pcode_cosine": 0.962814,
+        "source_instructions": 31,
+        "target_instructions": 41
+      },
+      {
+        "target_function_index": 30,
+        "reference_build": "REF_O0",
+        "score": 0.607677,
+        "same_cfg_shape": false,
+        "sequence_similarity": 0.503226,
+        "pcode_cosine": 0.957479,
+        "source_instructions": 76,
+        "target_instructions": 79
+      }
+    ]
+  },
+  "literal_marker_results": [
+    {
+      "id": "D15",
+      "long_reference_string_matches": [
+        "A cancellation for an in-flight transfer hasn't completed but closing the device handle",
+        "A cancellation hasn't even been scheduled on the transfer for which the device is closing",
+        "Device handle closed while transfer was still being processed, but the device is still connected as far as we know",
+        "LIBUSB_ERROR_ACCESS",
+        "LIBUSB_ERROR_BUSY",
+        "LIBUSB_ERROR_INTERRUPTED",
+        "LIBUSB_ERROR_INVALID_PARAM",
+        "LIBUSB_ERROR_NOT_FOUND",
+        "LIBUSB_ERROR_NOT_SUPPORTED",
+        "LIBUSB_ERROR_NO_DEVICE",
+        "LIBUSB_ERROR_NO_MEM",
+        "LIBUSB_ERROR_OTHER",
+        "LIBUSB_ERROR_OVERFLOW",
+        "LIBUSB_ERROR_PIPE",
+        "LIBUSB_ERROR_TIMEOUT",
+        "application left some devices open",
+        "could not retrieve active config descriptor",
+        "descriptor data still left",
+        "internal signalling read failed",
+        "internal signalling read failed, closing anyway",
+        "internal signalling write failed",
+        "internal signalling write failed, closing anyway",
+        "invalid descriptor length %d",
+        "invalid descriptor length of %d",
+        "invalid descriptor of length %d",
+        "libusb: %d.%06d %s [%s] ",
+        "libusb_get_active_config_descriptor",
+        "libusb_get_config_descriptor",
+        "libusb_get_configuration",
+        "libusb_get_max_iso_packet_size",
+        "libusb_get_max_packet_size",
+        "parse_configuration",
+        "parse_configuration failed with error %d",
+        "ran out of descriptors parsing",
+        "too many configurations",
+        "too many endpoints (%d)",
+        "too many interfaces (%d)",
+        "unexpected descriptor %x (expected %x)",
+        "usbi_fd_notification",
+        "usbi_sanitize_device",
+        "zero bytes returned in ctrl transfer?"
+      ],
+      "libusb_identifiers": [
+        "libusb_cancel_transfer",
+        "libusb_close",
+        "libusb_control_transfer",
+        "libusb_exit",
+        "libusb_get_active_config_descriptor",
+        "libusb_get_config_descriptor",
+        "libusb_get_configuration",
+        "libusb_get_max_iso_packet_size",
+        "libusb_get_max_packet_size",
+        "libusb_get_next_timeout",
+        "libusb_wait_for_event"
+      ]
+    },
+    {
+      "id": "F01",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "F02",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "F03",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "MAIN",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U01",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U02",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U03",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U04",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U05",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U06",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U07",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U08",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U09",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    },
+    {
+      "id": "U10",
+      "long_reference_string_matches": [],
+      "libusb_identifiers": []
+    }
+  ],
+  "limits": [
+    "Entry-aligned signature matches need full-function and reference-object validation",
+    "Short patterns and masked addresses do not establish library provenance",
+    "Rankings are prioritization heuristics, not probabilities",
+    "Current compiler and four optimization configurations do not cover all historical code generation"
+  ]
+}

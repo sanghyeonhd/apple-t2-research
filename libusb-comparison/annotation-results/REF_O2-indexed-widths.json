@@ -1,0 +1,16 @@
+[
+  {
+    "address": "4020",
+    "observed_indexed_access_bytes": [
+      8
+    ],
+    "supporting_accesses": 2,
+    "applied_type": "undefined8"
+  },
+  {
+    "address": "4028",
+    "observed_indexed_access_bytes": [],
+    "supporting_accesses": 0,
+    "status": "no_unambiguous_width"
+  }
+]

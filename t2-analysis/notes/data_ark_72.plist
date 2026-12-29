@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>-ActivationState</key>
+	<string>Unactivated</string>
+	<key>-BrickState</key>
+	<true/>
+	<key>-BuildVersion</key>
+	<string>24P6005</string>
+	<key>-FactoryUCRTForbidden</key>
+	<false/>
+	<key>-PreDawnDataMigrationCompleted</key>
+	<true/>
+	<key>-PreSydroDataMigrationCompleted</key>
+	<true/>
+	<key>-ProductVersion</key>
+	<string>11.0</string>
+	<key>-SoftwareUpdateUCRTForbidden</key>
+	<true/>
+	<key>-uuidString</key>
+	<string>F902879B-41CC-4B26-AD21-9E69EE217294</string>
+	<key>hactivationEnabled</key>
+	<true/>
+</dict>
+</plist>

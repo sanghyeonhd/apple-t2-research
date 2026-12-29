@@ -1,0 +1,188 @@
+{
+  "snapshot": "ARTEX",
+  "origin": "https://gitee.com/kiang70/ARTEX.git",
+  "branch": "main",
+  "head": "0ec51e37993aa50047317b009a05593c61bbdf1e",
+  "tree": "af221fb065b76ab8fd3803059e6d94dbdd14e8f6",
+  "commit_time": "2026-09-17T13:17:39-04:00",
+  "commit_subject": "docs(changelog): 定版 0.3.12",
+  "origin_main_cached": "0ec51e37993aa50047317b009a05593c61bbdf1e",
+  "checked_at": "2026-12-18T22:55:09+09:00",
+  "git_status_porcelain_entries": 0,
+  "total_entries": 549,
+  "files_identical_to_original_and_HEAD": 549,
+  "ignored_outside_HEAD": [
+    "skills/api-recon/scripts/__pycache__/harvest_static.cpython-313.pyc"
+  ],
+  "git_eol_crlf_normalized": [
+    "start.bat"
+  ],
+  "compared_original_git_metadata": [
+    "HEAD",
+    "config",
+    "index",
+    "packed-refs"
+  ],
+  "utf8_scanned_except_png_ico": 531,
+  "nontext_or_other": 18,
+  "top_files": {
+    "(root)": 19,
+    ".github": 1,
+    "agent": 53,
+    "cmd": 2,
+    "config": 2,
+    "db": 88,
+    "docs": 1,
+    "enrich": 1,
+    "evidence": 3,
+    "guard": 2,
+    "intercept": 7,
+    "llmpool": 4,
+    "llmrec": 4,
+    "mcphttp": 2,
+    "report": 2,
+    "screenshots": 15,
+    "selfupdate": 5,
+    "server": 97,
+    "sidequestion": 10,
+    "skills": 21,
+    "traffic": 8,
+    "web": 202
+  },
+  "directories_containing_files": 85,
+  "executables_by_git_mode": [
+    "build.sh",
+    "dev.sh",
+    "install.sh",
+    "reset-password.sh",
+    "start.sh",
+    "update.sh"
+  ],
+  "empty_submodules": {},
+  "file_extensions": {
+    ".go": 285,
+    ".tsx": 145,
+    ".ts": 34,
+    ".md": 19,
+    ".png": 17,
+    ".json": 10,
+    "(none)": 8,
+    ".sh": 6,
+    ".css": 5,
+    ".py": 4,
+    ".mjs": 4,
+    ".yml": 3,
+    ".js": 2,
+    ".example": 1,
+    ".sql": 1,
+    ".mod": 1,
+    ".sum": 1,
+    ".bat": 1,
+    ".svg": 1,
+    ".ico": 1
+  },
+  "dependencies": {
+    "go.mod direct": 12,
+    "go.mod indirect": 41,
+    "skills/api-recon/scripts/package.json dependencies": 1,
+    "web/package.json dependencies": 41,
+    "web/package.json devDependencies": 15
+  },
+  "lock_and_checksum_files": [
+    "go.sum",
+    "skills/api-recon/scripts/package-lock.json",
+    "web/package-lock.json"
+  ],
+  "terms": {
+    "checkm8": {
+      "regex": "check[ _-]?m8",
+      "text_files": 0,
+      "paths": 0
+    },
+    "checkra1n": {
+      "regex": "checkra1n",
+      "text_files": 0,
+      "paths": 0
+    },
+    "A2141": {
+      "regex": "a[ -]?2141",
+      "text_files": 0,
+      "paths": 0
+    },
+    "EMC 3347": {
+      "regex": "emc[ _-]?3347",
+      "text_files": 0,
+      "paths": 0
+    },
+    "MacBookPro16,1/4": {
+      "regex": "macbookpro16,[14]",
+      "text_files": 0,
+      "paths": 0
+    },
+    "Apple T2": {
+      "regex": "apple[ _-]*t2|t2[ _-]*security",
+      "text_files": 0,
+      "paths": 0
+    },
+    "T2": {
+      "regex": "\\bT2\\b",
+      "text_files": 1,
+      "paths": 0
+    },
+    "bridgeOS": {
+      "regex": "bridge[ _-]?os",
+      "text_files": 0,
+      "paths": 0
+    },
+    "iBridge": {
+      "regex": "\\bibridge\\b",
+      "text_files": 0,
+      "paths": 0
+    },
+    "IPSW": {
+      "regex": "\\bipsw\\b",
+      "text_files": 0,
+      "paths": 0
+    },
+    "DFU": {
+      "regex": "\\bdfu\\b",
+      "text_files": 0,
+      "paths": 0
+    },
+    "DfuSe": {
+      "regex": "dfuse",
+      "text_files": 0,
+      "paths": 0
+    },
+    "USB": {
+      "regex": "\\busb\\b",
+      "text_files": 0,
+      "paths": 0
+    },
+    "Apple Configurator": {
+      "regex": "apple[ _-]*configurator|\\bcfgutil\\b",
+      "text_files": 0,
+      "paths": 0
+    },
+    "Device Firmware Update": {
+      "regex": "device[ _-]*firmware[ _-]*update",
+      "text_files": 0,
+      "paths": 0
+    },
+    "USB libraries": {
+      "regex": "libusb|\\bIOUSB|libirecovery|libimobiledevice|AppleMobileDevice|MobileDevice\\.framework|IOKit\\.framework",
+      "text_files": 0,
+      "paths": 0
+    },
+    "Activation Lock": {
+      "regex": "activation[ _-]*lock",
+      "text_files": 0,
+      "paths": 0
+    },
+    "firmware": {
+      "regex": "firmware",
+      "text_files": 0,
+      "paths": 0
+    }
+  }
+}

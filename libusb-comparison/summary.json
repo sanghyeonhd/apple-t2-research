@@ -1,0 +1,26 @@
+{
+  "official_archive_sha256": "e920eedc2d06b09606611c99ec7304413c6784cba6e33928e78243d323195f9b",
+  "source_functions_screened": 27,
+  "source_reference_signatures": 77,
+  "reviewed_target_correspondences": 18,
+  "exact_short_instruction_matches": 4,
+  "relocation_equivalent_function_with_verified_callees": 1,
+  "additional_source_semantics_correspondences": 13,
+  "installed_macho_files": 14,
+  "installed_function_entries": 30840,
+  "installed_unique_short_getter_matches": 13,
+  "additional_attributable_libusb_reuse_in_installed_application": 0,
+  "historical_signatures_scanned": 17,
+  "excluded_noncontiguous_signature_names": [
+    "usbi_parse_descriptor"
+  ],
+  "decompiled_contexts": 54,
+  "all_original_inputs_unchanged": true,
+  "remaining_warning_contexts": 1,
+  "report_local_links_verified": 17,
+  "limits": [
+    "18 correspondences do not imply 18 byte-identical functions",
+    "No attributable match is not proof of total absence",
+    "Exact historical release, compiler and linking provenance remain unproven"
+  ]
+}

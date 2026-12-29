@@ -1,0 +1,132 @@
+{
+  "program": "REF_O0",
+  "import_thunks": [
+    {
+      "import": "memcpy_chk",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "memset_chk",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "atoi",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "calloc",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "fprintf",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "free",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "getenv",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "gettimeofday",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "libusb_control_transfer",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "libusb_lock_events",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "libusb_unlock_events",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "malloc",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutex_destroy",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutex_init",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutex_lock",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutex_unlock",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutexattr_destroy",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutexattr_init",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutexattr_settype",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "read",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "realloc",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "usbi_io_exit",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "usbi_io_init",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "vfprintf",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "write",
+      "stub_bytes": 6,
+      "non_returning": false
+    }
+  ],
+  "data_width_evidence": [],
+  "signature_source": "Local Apple SDK objc-auto.h declares void objc_registerThreadWithCollector(void)"
+}
