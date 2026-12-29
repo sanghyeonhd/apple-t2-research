@@ -2,7 +2,7 @@ openjdk version "25" 2025-09-16
 OpenJDK Runtime Environment (build 25+36-3489)
 OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
 INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
-INFO  Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/import-libraries.log (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/logs/import-libraries.log (LoggingInitialization)  
 INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
 INFO  Searching for classes... (ClassSearcher)  
 INFO  Class search complete (2333 ms) (ClassSearcher)  
@@ -37,16 +37,16 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/Libraries (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/Libraries (DefaultProject)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/Libraries (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/Libraries (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/Libraries (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F01 (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/Libraries (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F01 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F01?MD5=16b6fe0e2286e8f82d2b5375fd2dab3a...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F01?MD5=16b6fe0e2286e8f82d2b5375fd2dab3a...
 Skipping markup for large string at: 000b23af
 ------------------------------------------------
 
@@ -66,12 +66,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /F01: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /F01 (Libraries:/F01) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02?MD5=06dda4abebad965f6aa67305c8ba6b10...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F02?MD5=06dda4abebad965f6aa67305c8ba6b10...
 ------------------------------------------------
 
 Linking the External Programs of 'F02' to imported libraries...
@@ -89,12 +89,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /F02: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /F02 (Libraries:/F02) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F03 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F03 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F03?MD5=101af5a9efc5717a0c5b3411ce1c3574...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F03?MD5=101af5a9efc5717a0c5b3411ce1c3574...
 ------------------------------------------------
 
 Linking the External Programs of 'F03' to imported libraries...
@@ -108,12 +108,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /F03: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /F03 (Libraries:/F03) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U01 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U01 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U01?MD5=7661023d68615767b3aa86b1bc49205f...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U01?MD5=7661023d68615767b3aa86b1bc49205f...
 ------------------------------------------------
 
 Linking the External Programs of 'U01' to imported libraries...
@@ -130,12 +130,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U01: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U01 (Libraries:/U01) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U02 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U02 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U02?MD5=0059368a37156d8be6a6c5926d58eb90...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U02?MD5=0059368a37156d8be6a6c5926d58eb90...
 ------------------------------------------------
 
 Linking the External Programs of 'U02' to imported libraries...
@@ -149,12 +149,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U02: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U02 (Libraries:/U02) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03?MD5=51380ca29bee1a942c9e9569b3dd93ef...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U03?MD5=51380ca29bee1a942c9e9569b3dd93ef...
 ------------------------------------------------
 
 Linking the External Programs of 'U03' to imported libraries...
@@ -166,12 +166,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U03: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U03 (Libraries:/U03) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U04 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U04 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U04?MD5=bbc37735cc87c36d02cd7a7b2829e7a0...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U04?MD5=bbc37735cc87c36d02cd7a7b2829e7a0...
 ------------------------------------------------
 
 Linking the External Programs of 'U04' to imported libraries...
@@ -187,12 +187,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U04: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U04 (Libraries:/U04) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05?MD5=c261895e237ed94e18ea30958bb23bd3...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U05?MD5=c261895e237ed94e18ea30958bb23bd3...
 ------------------------------------------------
 
 Linking the External Programs of 'U05' to imported libraries...
@@ -206,12 +206,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U05: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U05 (Libraries:/U05) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06?MD5=190cd2a0b219038e30a505ed4b58d8c0...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U06?MD5=190cd2a0b219038e30a505ed4b58d8c0...
 ------------------------------------------------
 
 Linking the External Programs of 'U06' to imported libraries...
@@ -223,12 +223,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U06: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U06 (Libraries:/U06) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07?MD5=76140ff32e69f7bf8edbe94395b73149...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U07?MD5=76140ff32e69f7bf8edbe94395b73149...
 ------------------------------------------------
 
 Linking the External Programs of 'U07' to imported libraries...
@@ -240,12 +240,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U07: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U07 (Libraries:/U07) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08?MD5=de0de5882e4dd6b93dba1e4bc53edaf8...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U08?MD5=de0de5882e4dd6b93dba1e4bc53edaf8...
 ------------------------------------------------
 
 Linking the External Programs of 'U08' to imported libraries...
@@ -258,12 +258,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U08: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U08 (Libraries:/U08) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09?MD5=593a96e870036f6fd875357c2ffa5e51...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U09?MD5=593a96e870036f6fd875357c2ffa5e51...
 ------------------------------------------------
 
 Linking the External Programs of 'U09' to imported libraries...
@@ -276,12 +276,12 @@ INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)
 INFO  /U09: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U09 (Libraries:/U09) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U10 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U10 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U10?MD5=88859761a9dde2f6cff0b334d0b14440...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U10?MD5=88859761a9dde2f6cff0b334d0b14440...
 ------------------------------------------------
 
 Linking the External Programs of 'U10' to imported libraries...

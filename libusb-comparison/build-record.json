@@ -14,12 +14,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/core.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/core.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O0/core.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O0/core.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -38,12 +38,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/descriptor.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/descriptor.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O0/descriptor.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O0/descriptor.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -62,12 +62,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/os/threads_posix.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/os/threads_posix.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O0/threads_posix.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O0/threads_posix.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -84,10 +84,10 @@
         "-dynamiclib",
         "-Wl,-undefined,dynamic_lookup",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O0/REF_O0",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O0/core.o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O0/descriptor.o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O0/threads_posix.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O0/REF_O0",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O0/core.o",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O0/descriptor.o",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O0/threads_posix.o"
       ],
       "exit_code": 0,
       "diagnostics": ""
@@ -105,12 +105,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/core.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/core.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O1/core.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O1/core.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -129,12 +129,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/descriptor.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/descriptor.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O1/descriptor.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O1/descriptor.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -153,12 +153,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/os/threads_posix.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/os/threads_posix.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O1/threads_posix.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O1/threads_posix.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -175,10 +175,10 @@
         "-dynamiclib",
         "-Wl,-undefined,dynamic_lookup",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O1/REF_O1",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O1/core.o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O1/descriptor.o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O1/threads_posix.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O1/REF_O1",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O1/core.o",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O1/descriptor.o",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O1/threads_posix.o"
       ],
       "exit_code": 0,
       "diagnostics": ""
@@ -196,12 +196,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/core.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/core.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O2/core.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O2/core.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -220,12 +220,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/descriptor.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/descriptor.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O2/descriptor.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O2/descriptor.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -244,12 +244,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/os/threads_posix.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/os/threads_posix.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O2/threads_posix.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O2/threads_posix.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -266,10 +266,10 @@
         "-dynamiclib",
         "-Wl,-undefined,dynamic_lookup",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O2/REF_O2",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O2/core.o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O2/descriptor.o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/O2/threads_posix.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O2/REF_O2",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O2/core.o",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O2/descriptor.o",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/O2/threads_posix.o"
       ],
       "exit_code": 0,
       "diagnostics": ""
@@ -287,12 +287,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/core.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/core.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/Os/core.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/Os/core.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -311,12 +311,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/descriptor.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/descriptor.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/Os/descriptor.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/Os/descriptor.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -335,12 +335,12 @@
         "-fno-omit-frame-pointer",
         "-fvisibility=hidden",
         "-fno-stack-protector",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/build",
-        "-I/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build",
+        "-I/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb",
         "-c",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9/libusb/os/threads_posix.c",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9/libusb/os/threads_posix.c",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/Os/threads_posix.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/Os/threads_posix.o"
       ],
       "exit_code": 0,
       "diagnostics": "",
@@ -357,10 +357,10 @@
         "-dynamiclib",
         "-Wl,-undefined,dynamic_lookup",
         "-o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/Os/REF_Os",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/Os/core.o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/Os/descriptor.o",
-        "/Users/deniallee/Desktop/reverse/libusb-comparison/build/Os/threads_posix.o"
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/Os/REF_Os",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/Os/core.o",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/Os/descriptor.o",
+        "/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build/Os/threads_posix.o"
       ],
       "exit_code": 0,
       "diagnostics": ""

@@ -12,7 +12,7 @@
 ```bash
 # (호스트) DFU 0x1227 확인
 system_profiler SPUSBDataType | grep -c 0x1227
-cd /Users/deniallee/Desktop/reverse/checkm9
+cd /Users/deniallee/Desktop/apple-t2-research/checkm9
 GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py \
   ../bin/palera1n-macos-x86_64 -r ../t2-analysis/ramdisk/ramdisk_patched.dmg -f -v
 # iproxy 2222 44 &  (필요시) · expect: T2CMD='...' /usr/bin/expect -f /tmp/t2ssh.exp

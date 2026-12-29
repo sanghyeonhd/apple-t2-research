@@ -37,16 +37,16 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (DefaultProject)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-macos/MAC (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/t2-boot-control/macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/t2-boot-control/macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/t2-boot-control/macos_mobileactivationd.x86_64?MD5=c796dc74248d267bbfd727a3e817dee9...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/t2-boot-control/macos_mobileactivationd.x86_64?MD5=c796dc74248d267bbfd727a3e817dee9...
 Discovered 4666 DYLD_CHAINED_PTR_64_OFFSET chained pointers.
 Fixed up 4666 chained pointers.
 ------------------------------------------------
@@ -74,7 +74,7 @@ Linking the External Programs of 'macos_mobileactivationd.x86_64' to imported li
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/t2-boot-control/macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/t2-boot-control/macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
 INFO  hit non-returning function, restarting decompiler switch analyzer later (DecompilerSwitchAnalyzer)  
 ERROR Unexpected exception getting Decompiler result (InternalResultListener) java.util.concurrent.ExecutionException: java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 2
 	at java.base/java.util.concurrent.FutureTask.report(FutureTask.java:124)
@@ -139,7 +139,7 @@ INFO  -----------------------------------------------------
      Total Time   50 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/t2-boot-control/macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/t2-boot-control/macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
 INFO  /macos_mobileactivationd.x86_64: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /macos_mobileactivationd.x86_64 (MAC:/macos_mobileactivationd.x86_64) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

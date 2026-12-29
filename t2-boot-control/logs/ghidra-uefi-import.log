@@ -37,22 +37,22 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (DefaultProject)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-uefi/UEFI (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-uefi/UEFI (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/t2-boot-control/BDS_BootPicker.pe (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-uefi/UEFI (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/t2-boot-control/BDS_BootPicker.pe (HeadlessAnalyzer)  
 INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:windows (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Removing 1 unused filesystems from cache (FileSystemInstanceManager)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/t2-boot-control/BDS_BootPicker.pe?MD5=298ed9c519e6ac2be28e9365dd481c4b...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/t2-boot-control/BDS_BootPicker.pe?MD5=298ed9c519e6ac2be28e9365dd481c4b...
 ------------------------------------------------
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/t2-boot-control/BDS_BootPicker.pe (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/t2-boot-control/BDS_BootPicker.pe (HeadlessAnalyzer)  
 WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
 WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
 INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
@@ -93,7 +93,7 @@ INFO  -----------------------------------------------------
      Total Time   19 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/t2-boot-control/BDS_BootPicker.pe (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/t2-boot-control/BDS_BootPicker.pe (HeadlessAnalyzer)  
 INFO  /BDS_BootPicker.pe: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /BDS_BootPicker.pe (UEFI:/BDS_BootPicker.pe) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

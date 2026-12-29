@@ -13,7 +13,7 @@ INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustMa
 INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
 INFO  Headless startup complete (5325 ms) (AnalyzeHeadless)  
 INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
-WARN  REPORT: Could not find -scriptPath entry, skipping: /Users/deniallee/Desktop/reverse/libusb-comparison/scripts:/Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts (HeadlessAnalyzer)  
+WARN  REPORT: Could not find -scriptPath entry, skipping: /Users/deniallee/Desktop/apple-t2-research/libusb-comparison/scripts:/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts (HeadlessAnalyzer)  
 INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts

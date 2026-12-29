@@ -17,7 +17,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
@@ -38,11 +38,11 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra/T2Boot (HeadlessProject)  
 INFO  REPORT: Processing project file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: DecompileFuncs.java 'fffffff00664f41c' 'fffffff006652700' 'fffffff00664dbe8' 'fffffff006792d48' 'fffffff0066530cc'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
 INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff00664f41c @ fffffff00664f41c ===== (GhidraScript)  
 INFO  DecompileFuncs.java> 
 void FUN_fffffff00664f41c(long param_1)

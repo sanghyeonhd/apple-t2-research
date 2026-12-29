@@ -2,8 +2,8 @@
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 import os, urllib.parse
 
-ROOT='/Users/deniallee/Desktop/reverse/vm/httpout'
-IN='/Users/deniallee/Desktop/reverse/vm/httpin'
+ROOT='/Users/deniallee/Desktop/apple-t2-research/vm/httpout'
+IN='/Users/deniallee/Desktop/apple-t2-research/vm/httpin'
 
 class H(SimpleHTTPRequestHandler):
     def __init__(self,*a,**k): super().__init__(*a, directory=ROOT, **k)

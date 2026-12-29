@@ -37,7 +37,7 @@
 
 ### A. bridgeOS 11.0 으로 되돌리기 (데이터 초기화)
 1. DFU 진입 (USB 0x1227)
-2. `cd /Users/deniallee/Desktop/reverse/t2-analysis-84/fw`
+2. `cd /Users/deniallee/Desktop/apple-t2-research/t2-analysis-84/fw`
    `/tmp/idevicerestore/src/idevicerestore --variant "Customer Erase Install (IPSW)" iBridge_11.0_24P6005_Restore.ipsw`
    → "Restore Finished / DONE" (ECID 일치, 24P6005, signed)
    (참고: 11.0.1 IPSW 도 있음 `iBridge_11.0.1_24P6010_Restore.ipsw`. 10.6 이하 구버전은 전부 TSS 94 = 복원 불가.)
@@ -49,7 +49,7 @@
 
 ### C. 11.0 에서 Activated 상태 만들기 (우리 레시피)
 1. DFU + `gaster` ramdisk 부팅:
-   `cd /Users/deniallee/Desktop/reverse/checkm9 && GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py ../bin/palera1n-macos-x86_64 -r ../t2-analysis/ramdisk/ramdisk_patched.dmg -f -v`
+   `cd /Users/deniallee/Desktop/apple-t2-research/checkm9 && GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py ../bin/palera1n-macos-x86_64 -r ../t2-analysis/ramdisk/ramdisk_patched.dmg -f -v`
    → USB 0x8600 → SSH root@127.0.0.1:2222 (alpine) (iproxy 2222 44)
 2. 컨테이너의 `Library/activation_records/ucrt.pem` 에 **이 백업의 ucrt.pem (1617)** 배치:
    `mkdir -p <컨테이너>/Library/activation_records` + hex 로 쓰기
@@ -66,11 +66,11 @@
 - 그 후 위 A–C 절차로 상태 복원.
 
 ## 자산 위치
-- IPSW: `/Users/deniallee/Desktop/reverse/t2-analysis-84/fw/`
+- IPSW: `/Users/deniallee/Desktop/apple-t2-research/t2-analysis-84/fw/`
   - iBridge_11.0_24P6005_Restore.ipsw (742,648,126 B)
   - iBridge_11.0.1_24P6010_Restore.ipsw (742,591,465 B)
 - ucrt_fix.pem: `/tmp/ucrt_fix.pem` (백업 폴더 ucrt.pem 과 동일 1617 B)
 - final patch dylib: ramdisk_patched.dmg 안의 `/a` (51136 B) — `/tmp/final_patch_dmg.dylib` 사본
-- ret1 dylib: `/Users/deniallee/Desktop/reverse/t2-analysis-84/ret1_110.dylib` (50728 B)
+- ret1 dylib: `/Users/deniallee/Desktop/apple-t2-research/t2-analysis-84/ret1_110.dylib` (50728 B)
 - gaster 빌드: `../gaster-build/run_gaster.py`, palera1n `../bin/palera1n-macos-x86_64`
 - SSH expect: `/tmp/t2ssh.exp` (root@127.0.0.1:2222, pw alpine)

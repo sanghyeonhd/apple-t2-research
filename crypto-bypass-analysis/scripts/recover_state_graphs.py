@@ -7,7 +7,7 @@ import json, pathlib
 from capstone import *
 from capstone.x86 import *
 
-ROOT = pathlib.Path('/Users/deniallee/Desktop/reverse')
+ROOT = pathlib.Path('/Users/deniallee/Desktop/apple-t2-research')
 BIN = ROOT / 'full-decomp/inputs/MAIN'
 OUT = ROOT / 'crypto-bypass-analysis/evidence'
 

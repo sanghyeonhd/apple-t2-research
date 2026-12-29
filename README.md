@@ -61,6 +61,7 @@ cd checkm9
 
 - 이 저장소는 third-party 전체 코퍼스(`checkm8-oss`, `checkm8-real`)와 Apple 앱 디컴파일
   (`full-decomp`)은 포함하지 않습니다 — 용량과 라이선스 문제.
+  압축본은 비공개 릴리스 `large-artifacts-20261229`에 있습니다. 복원 방법은 [RESTORE.md](RESTORE.md)를 보세요.
 - 포함된 제3자 소스: gaster (0x7ff, Apache-2.0; MCMrARM T2 변형 포함), Achilles
   (alfiecg24, LICENSE.md 포함), macvdmtool (AsahiLinux, Apache-2.0), palera1n binary,
   HoolockLinux docs 의 Pongo.bin. 각 라이선스 파일을 참고하세요.
@@ -83,6 +84,8 @@ cd checkm9
 ## 저장소 구성 (2026-12-29 폴더 정리)
 
 - `docs/` — 최상위 분석 보고서 27개 (CHECKM8_*, T8012_*, LIBUSB_*, IRECOVERY2_*, REA_ANALYSIS 등)
+- `RESTORE.md` — 다른 컴퓨터에서 전체를 복원하는 방법 (`RELEASE_SHA256SUMS`: 릴리스 파일 체크섬)
+- `Deepseek/` — DeepSeek(dsh) 작업 세션 백업
 - `packages/` — Checkm8.info 설치 패키지/zip
 - `scripts/` — fix_efi_type.py
 - `T2UCRT/` — T2 UCRT·activation 연구 및 Sequoia/Tahoe 시도 기록 (2026-12-22~29)

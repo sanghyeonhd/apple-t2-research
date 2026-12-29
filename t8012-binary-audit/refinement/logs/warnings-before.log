@@ -25,7 +25,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -38,10 +38,10 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/projects/GenericLibraries (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/projects/GenericLibraries (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/projects/GenericLibraries (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/projects/GenericLibraries (HeadlessProject)  
 INFO  REPORT: Processing read-only project file: /D13 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: LibraryWarningDetails.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/warnings-before.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/LibraryWarningDetails.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibraryWarningDetails.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/warnings-before.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/LibraryWarningDetails.java (HeadlessAnalyzer)  
 WARN  Decompiling 100018478, pcode error at 100018626: Unable to resolve constructor at 100018626 (DecompileCallback)  
 INFO  LibraryWarningDetails.java> WARNING_DETAIL functions=13 (GhidraScript)  

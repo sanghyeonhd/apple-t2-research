@@ -26,7 +26,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
@@ -38,11 +38,11 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-macos/MAC (HeadlessProject)  
 INFO  REPORT: Processing project file: /macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: FindFuncByName.java 'bridge_call_and_response'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/FindFuncByName.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-scripts/FindFuncByName.java (HeadlessAnalyzer)  
 INFO  FindFuncByName.java> MATCH 100035122 _bridge_call_and_response_internal (GhidraScript)  
 INFO  FindFuncByName.java> MATCH 1000357a2 _bridge_call_and_response (GhidraScript)  
 INFO  FindFuncByName.java> TOTAL 2 (GhidraScript)  

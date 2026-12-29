@@ -542,102 +542,102 @@
   "report_links": [
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/readme-target-terms.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/readme-target-terms.json",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/repository-manifest.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/repository-manifest.json",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/source-structure.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/source-structure.json",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/CHECKM8_6_GHIDRA_PRIVACY.md",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/CHECKM8_6_GHIDRA_PRIVACY.md",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/NMSSH_PRIVACY_FOLLOWUP.md",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/NMSSH_PRIVACY_FOLLOWUP.md",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/ghidra-audit/summary.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/summary.json",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/binary-architecture-summary.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/binary-architecture-summary.json",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/common-components.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/common-components.json",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/dependency-mentions.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/dependency-mentions.json",
       "exists": true
     },
     {
       "report": "CHECKM8_REAL_T2_COMPARISON.md",
-      "target": "/Users/deniallee/Desktop/reverse/T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/T8012_DTS_MATERIALS_REVIEW.md",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/repository-manifest.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/repository-manifest.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-device-metadata.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/t8012-device-metadata.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-resource-metadata.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/t8012-resource-metadata.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-resource-format-check.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/t8012-resource-format-check.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/binary-architecture-summary.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/binary-architecture-summary.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-metadata-helper-analysis.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/t8012-metadata-helper-analysis.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-safe-source-snapshot.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/t8012-safe-source-snapshot.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-duplicate-helper-files.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/t8012-duplicate-helper-files.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-file-handling-observations.json",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/t2-repo-comparison/t8012-file-handling-observations.json",
       "exists": true
     },
     {
       "report": "T8012_DTS_MATERIALS_REVIEW.md",
-      "target": "/Users/deniallee/Desktop/reverse/CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/apple-t2-research/CHECKM8_REAL_T2_COMPARISON.md",
       "exists": true
     }
   ],

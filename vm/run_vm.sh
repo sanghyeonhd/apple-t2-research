@@ -1,6 +1,6 @@
 #!/bin/bash
 export DYLD_FRAMEWORK_PATH="/Volumes/UTM/UTM.app/Contents/Frameworks"
-VM=/Users/deniallee/Desktop/reverse/vm
+VM=/Users/deniallee/Desktop/apple-t2-research/vm
 exec $VM/qemu_launch \
  -machine q35,accel=hvf -cpu host -m 4096 -smp 4 \
  -device isa-applesmc,osk="ourhardworkbythesewordsguardedpleasedontsteal(c)AppleComputerInc" \

@@ -2,7 +2,7 @@
 
 **전제 상황**: Mac 지우기(초기화) 직후 · macOS 볼륨 없음 · bridgeOS **11.0.1 (24P6010)** · USB **0x1227 (DFU)** · 호스트 macOS
 **이 시트**를 위→아래 순서대로 하면 된다. 배경 설명은 `RUNBOOK.md`, 검사표는 `REPLAY_CHECKLIST.md`, 막히면 `RUNBOOK.md §13`.
-파일은 이 폴더의 `files/` 에 있다. 호스트 cwd = `/Users/deniallee/Desktop/reverse`
+파일은 이 폴더의 `files/` 에 있다. 호스트 cwd = `/Users/deniallee/Desktop/apple-t2-research`
 
 ---
 
@@ -34,7 +34,7 @@
 ## 0. 호스트 준비 (한 번)
 
 ```bash
-cd /Users/deniallee/Desktop/reverse
+cd /Users/deniallee/Desktop/apple-t2-research
 
 # (a) 파일 무결성 확인
 cd t2-success-1101/files && shasum -a 256 -c ../sha256.txt && cd ../..
@@ -57,7 +57,7 @@ cp t2-success-1101/files/blitz_cmds_after_erase.txt /tmp/blitz_cmds.txt
 
 ```bash
 system_profiler SPUSBDataType | grep -c 0x1227      # → 1 (DFU)
-cd /Users/deniallee/Desktop/reverse/checkm9
+cd /Users/deniallee/Desktop/apple-t2-research/checkm9
 GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py \
   ../bin/palera1n-macos-x86_64 -r ../t2-analysis/ramdisk/ramdisk_patched.dmg -f -v
 # → "Booting Kernel..." · RC 0 · USB 0x1227 → 0x8600

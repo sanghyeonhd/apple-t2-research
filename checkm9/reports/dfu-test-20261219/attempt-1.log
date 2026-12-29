@@ -1,23 +1,23 @@
 Traceback (most recent call last):
   File "<frozen runpy>", line 198, in _run_module_as_main
   File "<frozen runpy>", line 88, in _run_code
-  File "/Users/deniallee/Desktop/reverse/checkm9/checkm9/__main__.py", line 3, in <module>
+  File "/Users/deniallee/Desktop/apple-t2-research/checkm9/checkm9/__main__.py", line 3, in <module>
     raise SystemExit(main())
                      ~~~~^^
-  File "/Users/deniallee/Desktop/reverse/checkm9/checkm9/cli.py", line 79, in main
+  File "/Users/deniallee/Desktop/apple-t2-research/checkm9/checkm9/cli.py", line 79, in main
     return t2_main(args)
-  File "/Users/deniallee/Desktop/reverse/checkm9/checkm9/t2/cli.py", line 51, in main
+  File "/Users/deniallee/Desktop/apple-t2-research/checkm9/checkm9/t2/cli.py", line 51, in main
     print(json.dumps(flow.run(attempts=attempts, force=force),
                      ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/deniallee/Desktop/reverse/checkm9/checkm9/t2/flow.py", line 173, in run
+  File "/Users/deniallee/Desktop/apple-t2-research/checkm9/checkm9/t2/flow.py", line 173, in run
     first = pwn(progress=progress, force=force)
-  File "/Users/deniallee/Desktop/reverse/checkm9/checkm9/t2/flow.py", line 122, in pwn
+  File "/Users/deniallee/Desktop/apple-t2-research/checkm9/checkm9/t2/flow.py", line 122, in pwn
     checkm8.exploit()
     ~~~~~~~~~~~~~~~^^
-  File "/Users/deniallee/Desktop/reverse/checkm9/checkm9/t2/checkm8.py", line 543, in exploit
+  File "/Users/deniallee/Desktop/apple-t2-research/checkm9/checkm9/t2/checkm8.py", line 543, in exploit
     libusb1_async_ctrl_transfer(device, 0x21, 1, 0, 0, b'A' * 0x800, 0.0001)
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/deniallee/Desktop/reverse/checkm9/checkm9/t2/checkm8.py", line 52, in libusb1_async_ctrl_transfer
+  File "/Users/deniallee/Desktop/apple-t2-research/checkm9/checkm9/t2/checkm8.py", line 52, in libusb1_async_ctrl_transfer
     assert usb.backend.libusb1._lib.libusb_cancel_transfer(transfer_ptr) == 0
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError

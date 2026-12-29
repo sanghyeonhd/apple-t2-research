@@ -1,96 +1,96 @@
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:449:18: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=487) at callsite libusb_get_device_descriptor:14:18; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:449:18: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=487) at callsite libusb_get_device_descriptor:14:18; [-Rpass=inline]
   449 |                 desc->bcdUSB = libusb_le16_to_cpu(desc->bcdUSB);
       |                                ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:450:20: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=487) at callsite libusb_get_device_descriptor:15:20; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:450:20: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=487) at callsite libusb_get_device_descriptor:15:20; [-Rpass=inline]
   450 |                 desc->idVendor = libusb_le16_to_cpu(desc->idVendor);
       |                                  ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:451:21: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=487) at callsite libusb_get_device_descriptor:16:21; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:451:21: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-35, threshold=487) at callsite libusb_get_device_descriptor:16:21; [-Rpass=inline]
   451 |                 desc->idProduct = libusb_le16_to_cpu(desc->idProduct);
       |                                   ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:452:21: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-15035, threshold=487) at callsite libusb_get_device_descriptor:17:21; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:452:21: remark: 'libusb_cpu_to_le16' inlined into 'libusb_get_device_descriptor' with (cost=-15035, threshold=487) at callsite libusb_get_device_descriptor:17:21; [-Rpass=inline]
   452 |                 desc->bcdDevice = libusb_le16_to_cpu(desc->bcdDevice);
       |                                   ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:88:2: remark: 'usbi_parse_descriptor' inlined into 'parse_endpoint' with (cost=35, threshold=225) at callsite parse_endpoint:10:2; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:88:2: remark: 'usbi_parse_descriptor' inlined into 'parse_endpoint' with (cost=35, threshold=225) at callsite parse_endpoint:10:2; [-Rpass=inline]
    88 |         usbi_parse_descriptor(buffer, "bb", &header, 0);
       |         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:104:3: remark: 'usbi_parse_descriptor' inlined into 'parse_endpoint' with (cost=95, threshold=225) at callsite parse_endpoint:26:3; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:104:3: remark: 'usbi_parse_descriptor' inlined into 'parse_endpoint' with (cost=95, threshold=225) at callsite parse_endpoint:26:3; [-Rpass=inline]
   104 |                 usbi_parse_descriptor(buffer, "bbbbwbbb", endpoint, host_endian);
       |                 ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:106:3: remark: 'usbi_parse_descriptor' inlined into 'parse_endpoint' with (cost=95, threshold=225) at callsite parse_endpoint:28:3; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:106:3: remark: 'usbi_parse_descriptor' inlined into 'parse_endpoint' with (cost=95, threshold=225) at callsite parse_endpoint:28:3; [-Rpass=inline]
   106 |                 usbi_parse_descriptor(buffer, "bbbbwb", endpoint, host_endian);
       |                 ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:116:3: remark: 'usbi_parse_descriptor' inlined into 'parse_endpoint' with (cost=35, threshold=225) at callsite parse_endpoint:38:3; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:116:3: remark: 'usbi_parse_descriptor' inlined into 'parse_endpoint' with (cost=35, threshold=225) at callsite parse_endpoint:38:3; [-Rpass=inline]
   116 |                 usbi_parse_descriptor(buffer, "bb", &header, 0);
       |                 ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:172:6: remark: 'clear_endpoint' inlined into 'clear_interface' with (cost=-14985, threshold=225) at callsite clear_interface:14:6; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:172:6: remark: 'clear_endpoint' inlined into 'clear_interface' with (cost=-14985, threshold=225) at callsite clear_interface:14:6; [-Rpass=inline]
   172 |                                         clear_endpoint((struct libusb_endpoint_descriptor *)
       |                                         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:212:3: remark: 'usbi_parse_descriptor' inlined into 'parse_interface' with (cost=35, threshold=225) at callsite parse_interface:29:3; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:212:3: remark: 'usbi_parse_descriptor' inlined into 'parse_interface' with (cost=35, threshold=225) at callsite parse_interface:29:3; [-Rpass=inline]
   212 |                 usbi_parse_descriptor(buffer, "bbbbbbbbb", ifp, 0);
       |                 ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:226:4: remark: 'usbi_parse_descriptor' inlined into 'parse_interface' with (cost=35, threshold=225) at callsite parse_interface:43:4; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:226:4: remark: 'usbi_parse_descriptor' inlined into 'parse_interface' with (cost=35, threshold=225) at callsite parse_interface:43:4; [-Rpass=inline]
   226 |                         usbi_parse_descriptor(buffer, "bb", &header, 0);
       |                         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:261:4: remark: 'usbi_parse_descriptor' inlined into 'parse_interface' with (cost=35, threshold=225) at callsite parse_interface:78:4; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:261:4: remark: 'usbi_parse_descriptor' inlined into 'parse_interface' with (cost=35, threshold=225) at callsite parse_interface:78:4; [-Rpass=inline]
   261 |                         usbi_parse_descriptor(buffer, "bb", &header, 0);
       |                         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:286:5: remark: 'usbi_parse_descriptor' inlined into 'parse_interface' with (cost=35, threshold=225) at callsite parse_interface:103:5; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:286:5: remark: 'usbi_parse_descriptor' inlined into 'parse_interface' with (cost=35, threshold=225) at callsite parse_interface:103:5; [-Rpass=inline]
   286 |                                 usbi_parse_descriptor(buffer, "bb", &header, 0);
       |                                 ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:294:9: remark: 'parse_endpoint' inlined into 'parse_interface' with (cost=-14175, threshold=225) at callsite parse_interface:111:9; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:294:9: remark: 'parse_endpoint' inlined into 'parse_interface' with (cost=-14175, threshold=225) at callsite parse_interface:111:9; [-Rpass=inline]
   294 |                                 r = parse_endpoint(ctx, endpoint + i, buffer, size,
       |                                     ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:315:2: remark: 'clear_interface' not inlined into 'parse_interface' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:315:2: remark: 'clear_interface' not inlined into 'parse_interface' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
   315 |         clear_interface(usb_interface);
       |         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:324:4: remark: 'clear_interface' not inlined into 'clear_configuration' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:324:4: remark: 'clear_interface' not inlined into 'clear_configuration' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
   324 |                         clear_interface((struct libusb_interface *)
       |                         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:343:2: remark: 'usbi_parse_descriptor' inlined into 'parse_configuration' with (cost=95, threshold=225) at callsite parse_configuration:11:2; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:343:2: remark: 'usbi_parse_descriptor' inlined into 'parse_configuration' with (cost=95, threshold=225) at callsite parse_configuration:11:2; [-Rpass=inline]
   343 |         usbi_parse_descriptor(buffer, "bbwbbbbb", config, host_endian);
       |         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:372:4: remark: 'usbi_parse_descriptor' inlined into 'parse_configuration' with (cost=35, threshold=225) at callsite parse_configuration:40:4; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:372:4: remark: 'usbi_parse_descriptor' inlined into 'parse_configuration' with (cost=35, threshold=225) at callsite parse_configuration:40:4; [-Rpass=inline]
   372 |                         usbi_parse_descriptor(buffer, "bb", &header, 0);
       |                         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:411:7: remark: 'parse_interface' inlined into 'parse_configuration' with (cost=-13020, threshold=225) at callsite parse_configuration:79:7; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:411:7: remark: 'parse_interface' inlined into 'parse_configuration' with (cost=-13020, threshold=225) at callsite parse_configuration:79:7; [-Rpass=inline]
   411 |                 r = parse_interface(ctx, usb_interface + i, buffer, size, host_endian);
       |                     ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:422:2: remark: 'clear_configuration' inlined into 'parse_configuration' with (cost=150, threshold=225) at callsite parse_configuration:90:2; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:422:2: remark: 'clear_configuration' inlined into 'parse_configuration' with (cost=150, threshold=225) at callsite parse_configuration:90:2; [-Rpass=inline]
   422 |         clear_configuration(config);
       |         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:315:2: remark: 'clear_interface' not inlined into 'parse_configuration' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:315:2: remark: 'clear_interface' not inlined into 'parse_configuration' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
   315 |         clear_interface(usb_interface);
       |         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:324:4: remark: 'clear_interface' not inlined into 'parse_configuration' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:324:4: remark: 'clear_interface' not inlined into 'parse_configuration' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
   324 |                         clear_interface((struct libusb_interface *)
       |                         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:489:2: remark: 'usbi_parse_descriptor' inlined into 'libusb_get_active_config_descriptor' with (cost=95, threshold=225) at callsite libusb_get_active_config_descriptor:18:2; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:489:2: remark: 'usbi_parse_descriptor' inlined into 'libusb_get_active_config_descriptor' with (cost=95, threshold=225) at callsite libusb_get_active_config_descriptor:18:2; [-Rpass=inline]
   489 |         usbi_parse_descriptor(tmp, "bbw", _config, host_endian);
       |         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:501:6: remark: 'parse_configuration' not inlined into 'libusb_get_active_config_descriptor' because too costly to inline (cost=2920, threshold=225) [-Rpass-missed=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:501:6: remark: 'parse_configuration' not inlined into 'libusb_get_active_config_descriptor' because too costly to inline (cost=2920, threshold=225) [-Rpass-missed=inline]
   501 |         r = parse_configuration(dev->ctx, _config, buf, host_endian);
       |             ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:558:2: remark: 'usbi_parse_descriptor' inlined into 'libusb_get_config_descriptor' with (cost=95, threshold=225) at callsite libusb_get_config_descriptor:22:2; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:558:2: remark: 'usbi_parse_descriptor' inlined into 'libusb_get_config_descriptor' with (cost=95, threshold=225) at callsite libusb_get_config_descriptor:22:2; [-Rpass=inline]
   558 |         usbi_parse_descriptor(tmp, "bbw", _config, host_endian);
       |         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:571:6: remark: 'parse_configuration' not inlined into 'libusb_get_config_descriptor' because too costly to inline (cost=2920, threshold=225) [-Rpass-missed=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:571:6: remark: 'parse_configuration' not inlined into 'libusb_get_config_descriptor' because too costly to inline (cost=2920, threshold=225) [-Rpass-missed=inline]
   571 |         r = parse_configuration(dev->ctx, _config, buf, host_endian);
       |             ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:639:10: remark: 'usbi_get_config_index_by_value' inlined into 'libusb_get_config_descriptor_by_value' with (cost=70, threshold=225) at callsite libusb_get_config_descriptor_by_value:4:10; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:639:10: remark: 'usbi_get_config_index_by_value' inlined into 'libusb_get_config_descriptor_by_value' with (cost=70, threshold=225) at callsite libusb_get_config_descriptor_by_value:4:10; [-Rpass=inline]
   639 |         int r = usbi_get_config_index_by_value(dev, bConfigurationValue, &idx);
       |                 ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:645:10: remark: 'libusb_get_config_descriptor' not inlined into 'libusb_get_config_descriptor_by_value' because too costly to inline (cost=640, threshold=225) [-Rpass-missed=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:645:10: remark: 'libusb_get_config_descriptor' not inlined into 'libusb_get_config_descriptor_by_value' because too costly to inline (cost=640, threshold=225) [-Rpass-missed=inline]
   645 |                 return libusb_get_config_descriptor(dev, (uint8_t) idx, config);
       |                        ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:662:2: remark: 'clear_configuration' inlined into 'libusb_free_config_descriptor' with (cost=-14850, threshold=225) at callsite libusb_free_config_descriptor:6:2; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:662:2: remark: 'clear_configuration' inlined into 'libusb_free_config_descriptor' with (cost=-14850, threshold=225) at callsite libusb_free_config_descriptor:6:2; [-Rpass=inline]
   662 |         clear_configuration(config);
       |         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:324:4: remark: 'clear_interface' not inlined into 'libusb_free_config_descriptor' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:324:4: remark: 'clear_interface' not inlined into 'libusb_free_config_descriptor' because too costly to inline (cost=270, threshold=225) [-Rpass-missed=inline]
   324 |                         clear_interface((struct libusb_interface *)
       |                         ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:697:6: remark: 'libusb_get_string_descriptor' inlined into 'libusb_get_string_descriptor_ascii' with (cost=15, threshold=487) at callsite libusb_get_string_descriptor_ascii:19:6; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:697:6: remark: 'libusb_get_string_descriptor' inlined into 'libusb_get_string_descriptor_ascii' with (cost=15, threshold=487) at callsite libusb_get_string_descriptor_ascii:19:6; [-Rpass=inline]
   697 |         r = libusb_get_string_descriptor(dev, 0, 0, tbuf, sizeof(tbuf));
       |             ^
-/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:706:6: remark: 'libusb_get_string_descriptor' inlined into 'libusb_get_string_descriptor_ascii' with (cost=-14975, threshold=487) at callsite libusb_get_string_descriptor_ascii:28:6; [-Rpass=inline]
+/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c:706:6: remark: 'libusb_get_string_descriptor' inlined into 'libusb_get_string_descriptor_ascii' with (cost=-14975, threshold=487) at callsite libusb_get_string_descriptor_ascii:28:6; [-Rpass=inline]
   706 |         r = libusb_get_string_descriptor(dev, desc_index, langid, tbuf,
       |             ^

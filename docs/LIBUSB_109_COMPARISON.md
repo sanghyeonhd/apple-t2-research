@@ -12,7 +12,7 @@
 
 GitHub의 `1.0.9`와 `v1.0.9`는 서로 다른 참조였다. 실제 배포본의 `core.c`는 **`1.0.9` 태그**, 커밋 **`ab9cd5a7be637f7b793987971a706b1d11c27ded`**의 파일과 Git blob 해시까지 일치했다. 따라서 이름이 비슷한 `v1.0.9`를 같은 소스로 취급하지 않았다. [고정된 공식 소스](https://github.com/libusb/libusb/blob/ab9cd5a7be637f7b793987971a706b1d11c27ded/libusb/core.c)
 
-원본 배포 소스는 [로컬 소스 폴더](/Users/deniallee/Desktop/reverse/libusb-comparison/source/libusb-1.0.9)에, 다운로드 해시와 태그 구분 근거는 [출처 기록](/Users/deniallee/Desktop/reverse/libusb-comparison/source-provenance.json)에 보관했다. GitHub 대조는 `core.c`의 동일성을 확인한 것이며 배포 압축파일 전체와 Git 트리 전체의 바이트 동일성을 주장하지 않는다.
+원본 배포 소스는 [로컬 소스 폴더](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source/libusb-1.0.9)에, 다운로드 해시와 태그 구분 근거는 [출처 기록](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/source-provenance.json)에 보관했다. GitHub 대조는 `core.c`의 동일성을 확인한 것이며 배포 압축파일 전체와 Git 트리 전체의 바이트 동일성을 주장하지 않는다.
 
 ## 비교 방법과 범위
 
@@ -28,7 +28,7 @@ GitHub의 `1.0.9`와 `v1.0.9`는 서로 다른 참조였다. 실제 배포본의
 | Checkm8 함수 시작점 검사 | 30,840곳, 파일 간 중복 포함 |
 | 검증된 irecovery2 코드로 추가 검사 | 연속 바이트 지문 17개 |
 
-공식 `core.c`, `descriptor.c`, `os/threads_posix.c`를 Apple Clang 17.0.0으로 x86_64 참조 파일로 컴파일했다. 공식 소스 파일은 수정하지 않았고 별도 분석용 `config.h`를 사용했다. 참조 파일에는 해결되지 않은 OS 백엔드 의존성이 남아 있으며 실제 사용을 위한 설치용 빌드가 아니다. [빌드 명령과 설정](/Users/deniallee/Desktop/reverse/libusb-comparison/build-record.json)
+공식 `core.c`, `descriptor.c`, `os/threads_posix.c`를 Apple Clang 17.0.0으로 x86_64 참조 파일로 컴파일했다. 공식 소스 파일은 수정하지 않았고 별도 분석용 `config.h`를 사용했다. 참조 파일에는 해결되지 않은 OS 백엔드 의존성이 남아 있으며 실제 사용을 위한 설치용 빌드가 아니다. [빌드 명령과 설정](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build-record.json)
 
 이 빌드는 과거 컴파일러의 완전한 재현이 아니다. 특히 참조 빌드는 스택 보호를 끈 상태이므로, 대상의 스택 보호 코드 차이를 라이브러리 로직 변경으로 판정하지 않았다. 정확한 당시 컴파일러·옵션·소스 수정 내역은 미확인이다.
 
@@ -59,13 +59,13 @@ GitHub의 `1.0.9`와 `v1.0.9`는 서로 다른 참조였다. 실제 배포본의
 | 70 | `clear_interface` | 하위 배열·추가 데이터 해제, 최종 포인터를 NULL로 바꾸는 동작 대응 |
 | 138 | `usbi_mutex_init_recursive` | 임시 속성 객체 선택, 오류 반환, pthread 호출 순서와 조건부 정리 대응. 대상에는 스택 보호 경로 추가 |
 
-이 대응 관계는 일부 반복되는 작은 구현만 따로 본 결과가 아니다. 참조 파일의 `__cstring`에서 길이 16바이트 이상으로 선별한 문자열 **41개 전부가 irecovery2에서도 발견**됐다. 문자열은 보조 근거이며 각 문자열이 실제 실행된다는 의미는 아니다. [함수 대응과 검증 결과](/Users/deniallee/Desktop/reverse/libusb-comparison/verified-correspondences.json) · [지문·구조·문자열 비교](/Users/deniallee/Desktop/reverse/libusb-comparison/comparison.json)
+이 대응 관계는 일부 반복되는 작은 구현만 따로 본 결과가 아니다. 참조 파일의 `__cstring`에서 길이 16바이트 이상으로 선별한 문자열 **41개 전부가 irecovery2에서도 발견**됐다. 문자열은 보조 근거이며 각 문자열이 실제 실행된다는 의미는 아니다. [함수 대응과 검증 결과](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/verified-correspondences.json) · [지문·구조·문자열 비교](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/comparison.json)
 
 ### 후보 25: 주소 마스킹 이후 실제 호출 대상까지 확인
 
 `libusb_ref_device` 참조와 후보 25는 각각 14개 명령어, 35바이트다. 차이가 나는 부분은 두 `CALL rel32`의 4바이트 상대 주소뿐이었다. Mach-O 임포트 표를 별도로 읽어 두 주소를 해석했더니 양쪽 모두 `pthread_mutex_lock` → `pthread_mutex_unlock`으로 연결됐다. 참조 카운터 증가와 반환 부분의 나머지 바이트는 그대로 일치한다.
 
-따라서 단순히 “호출 주소를 지우니 닮았다”는 수준보다 강한 구현 일치 근거다. 다만 이 함수가 여러 libusb 릴리스에서 유지됐을 수 있으므로, 이 결과 하나로 정확한 릴리스를 특정하지 않는다. [바이트·호출 대상 독립 검증](/Users/deniallee/Desktop/reverse/libusb-comparison/ref-device-proof.json)
+따라서 단순히 “호출 주소를 지우니 닮았다”는 수준보다 강한 구현 일치 근거다. 다만 이 함수가 여러 libusb 릴리스에서 유지됐을 수 있으므로, 이 결과 하나로 정확한 릴리스를 특정하지 않는다. [바이트·호출 대상 독립 검증](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/ref-device-proof.json)
 
 ### 후보 59·60: 문자열 집합에서 실제 대응 관계로 확장
 
@@ -85,7 +85,7 @@ irecovery2에 추가된 스택 canary 검사와 `stack_chk_fail` 경로는 일�
 
 ## Checkm8 6.0의 포함 여부
 
-설치 폴더를 다시 조사한 결과 Mach-O 파일은 기존과 같은 14개였다. 알려진 압축파일 확장자의 추가 리소스는 발견되지 않았고, 14개 모두 기존 사본의 해시와 일치했다. 동적 의존성 목록에도 직접적인 libusb 항목이 없었다. 두 libirecovery 사본에서는 IOKit·CoreFoundation·libSystem 의존성을 확인했다. 이는 동적 의존성에 대한 사실이며, 그것만으로 정적 포함 가능성을 배제하지는 않았다. [설치 파일과 의존성 목록](/Users/deniallee/Desktop/reverse/libusb-comparison/installed-inventory.json)
+설치 폴더를 다시 조사한 결과 Mach-O 파일은 기존과 같은 14개였다. 알려진 압축파일 확장자의 추가 리소스는 발견되지 않았고, 14개 모두 기존 사본의 해시와 일치했다. 동적 의존성 목록에도 직접적인 libusb 항목이 없었다. 두 libirecovery 사본에서는 IOKit·CoreFoundation·libSystem 의존성을 확인했다. 이는 동적 의존성에 대한 사실이며, 그것만으로 정적 포함 가능성을 배제하지는 않았다. [설치 파일과 의존성 목록](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/installed-inventory.json)
 
 | 검사 | Checkm8 6.0에서 관찰한 결과 |
 |---|---|
@@ -97,7 +97,7 @@ irecovery2에 추가된 스택 canary 검사와 `stack_chk_fail` 경로는 일�
 
 일치한 13개는 `EC_GROUP_get_seed_len`, `ENGINE_get_pkey_meths`, `RSA_meth_get_sign`, `SSL_CTX_get0_param` 등으로 이름이 남아 있는 암호화 라이브러리 계열 getter였다. 구조체의 특정 위치에서 값을 읽어 반환하는 짧은 명령어가 libusb의 getter와 같았다. 이를 libusb 재사용으로 집계하지 않았다.
 
-최적화 설정 3가지가 같은 getter 지문을 만들어 첫 검사에는 **39개 비교 쌍**으로 기록됐지만, 실제 대상 함수는 **13개**다. 이 중복을 제거한 뒤에도 libusb에 고유한 구현 일치는 남지 않았다. [13개 짧은 패턴의 기존 심볼](/Users/deniallee/Desktop/reverse/libusb-comparison/short-pattern-collisions.json) · [irecovery2 실제 코드로 재검사](/Users/deniallee/Desktop/reverse/libusb-comparison/historical-comparison.json)
+최적화 설정 3가지가 같은 getter 지문을 만들어 첫 검사에는 **39개 비교 쌍**으로 기록됐지만, 실제 대상 함수는 **13개**다. 이 중복을 제거한 뒤에도 libusb에 고유한 구현 일치는 남지 않았다. [13개 짧은 패턴의 기존 심볼](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/short-pattern-collisions.json) · [irecovery2 실제 코드로 재검사](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/historical-comparison.json)
 
 `usbi_parse_descriptor`는 디코딩된 명령어 사이에 간격이 있어, 단일 연속 바이트 지문을 요구하는 추가 검사에서는 제외했다. 이 함수의 소스·분기·자료 처리 검토는 위 18개 대응 관계에 포함돼 있다. 따라서 추가 검사의 지문 수는 18개가 아닌 17개다.
 
@@ -105,20 +105,20 @@ irecovery2에 추가된 스택 canary 검사와 `stack_chk_fail` 경로는 일�
 
 ## 분석 상태와 재현 자료
 
-상세 디컴파일 54개 조합이 모두 완료됐다. 새로 확인한 전역 데이터의 접근 폭도 보정해 자료형 중첩 경고를 해소했다. 최종 결과에는 후보 138의 정상적인 비복귀 호출 안내 한 곳만 남았다. [최종 분석 로그](/Users/deniallee/Desktop/reverse/libusb-comparison/logs/detail-widths-final.log)
+상세 디컴파일 54개 조합이 모두 완료됐다. 새로 확인한 전역 데이터의 접근 폭도 보정해 자료형 중첩 경고를 해소했다. 최종 결과에는 후보 138의 정상적인 비복귀 호출 안내 한 곳만 남았다. [최종 분석 로그](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/logs/detail-widths-final.log)
 
-핵심 수치와 검사 범위는 [최종 집계](/Users/deniallee/Desktop/reverse/libusb-comparison/summary.json)에 정리했다.
+핵심 수치와 검사 범위는 [최종 집계](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/summary.json)에 정리했다.
 
 추정 C의 모든 인자형·내부 호출 규약을 원본 소스와 동일하게 복원했다고 주장하지 않는다. 특히 해결되지 않은 내부 호출에서는 디컴파일러가 인자를 생략할 수 있다. 이번 판정은 추정 C만 사용하지 않고 실제 명령어, 임포트 표, 공개 소스, 반환 자료를 함께 확인했다. 형식적인 전체 프로그램 동등성 검증이나 특정 커밋의 독점적인 출처 증명은 아니다.
 
 재현 자료는 다음과 같다.
 
-- [참조 컴파일 스크립트](/Users/deniallee/Desktop/reverse/libusb-comparison/build_reference.py)
-- [공식 참조 지문 비교 스크립트](/Users/deniallee/Desktop/reverse/libusb-comparison/compare_reference.py)
-- [irecovery2 실제 지문 검사 스크립트](/Users/deniallee/Desktop/reverse/libusb-comparison/scan_historical_code.py)
-- [소스 대응표·오류 매핑·원본 해시 검증](/Users/deniallee/Desktop/reverse/libusb-comparison/verify_source_correspondence.py)
-- [Ghidra 분석 프로젝트](/Users/deniallee/Desktop/reverse/libusb-comparison/projects/LibusbProvenance.gpr)
-- [함수별 상세 기록](/Users/deniallee/Desktop/reverse/libusb-comparison/detail)
-- [선별된 일반 라이브러리 함수의 추정 C](/Users/deniallee/Desktop/reverse/libusb-comparison/decompiled)
+- [참조 컴파일 스크립트](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/build_reference.py)
+- [공식 참조 지문 비교 스크립트](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/compare_reference.py)
+- [irecovery2 실제 지문 검사 스크립트](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/scan_historical_code.py)
+- [소스 대응표·오류 매핑·원본 해시 검증](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/verify_source_correspondence.py)
+- [Ghidra 분석 프로젝트](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/projects/LibusbProvenance.gpr)
+- [함수별 상세 기록](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/detail)
+- [선별된 일반 라이브러리 함수의 추정 C](/Users/deniallee/Desktop/apple-t2-research/libusb-comparison/decompiled)
 
 장치 제어 절차나 인증 우회 흐름의 복원은 이번 비교에 포함하지 않았다.

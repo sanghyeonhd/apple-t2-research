@@ -9,7 +9,7 @@
 
 ```
 cd t2-boot-control/sim
-/Users/deniallee/Desktop/reverse/checkm9/.venv/bin/python t2act_sim.py
+/Users/deniallee/Desktop/apple-t2-research/checkm9/.venv/bin/python t2act_sim.py
 ```
 
 ## 모델이 하는 일

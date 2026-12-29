@@ -1,6 +1,6 @@
 # 문서 전수조사 보고서 — t2-success-1101
 
-**조사 시각:** 2026-12-27 14:58 KST · **대상:** `/Users/deniallee/Desktop/reverse/t2-success-1101/` 전체
+**조사 시각:** 2026-12-27 14:58 KST · **대상:** `/Users/deniallee/Desktop/apple-t2-research/t2-success-1101/` 전체
 **목적:** "성공한 방식 그대로 다시 하면 성공하는가" + "어디서 실패해도 올바른 길로 돌아갈 수 있는가" 를
 문서만 보고 판단할 수 있게 점검·수정.
 

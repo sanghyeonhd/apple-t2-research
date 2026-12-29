@@ -2,7 +2,7 @@ openjdk version "25" 2025-09-16
 OpenJDK Runtime Environment (build 25+36-3489)
 OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
 INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
-INFO  Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/libraries-focused.log (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/logs/libraries-focused.log (LoggingInitialization)  
 INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
 INFO  Searching for classes... (ClassSearcher)  
 INFO  Class search complete (1933 ms) (ClassSearcher)  
@@ -31,23 +31,23 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries (DefaultProject)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02?MD5=06dda4abebad965f6aa67305c8ba6b10...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F02?MD5=06dda4abebad965f6aa67305c8ba6b10...
 ------------------------------------------------
 
 Linking the External Programs of 'F02' to imported libraries...
@@ -63,11 +63,11 @@ Linking the External Programs of 'F02' to imported libraries...
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
 WARN  Decompiling 0002ab40, pcode error at 0002c4a1: Unable to resolve constructor at 0002c4a1 (DecompileCallback)  
 WARN  Decompiling 00055a40, pcode error at 00055ed8: Unable to resolve constructor at 00055ed8 (DecompileCallback)  
 WARN  Decompiling 00124300: Unable to read bytes at ram:005274ff (DecompileCallback)  
@@ -105,21 +105,21 @@ INFO  -----------------------------------------------------
      Total Time   163 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-ERROR REPORT: Analysis timed out at 150 seconds. Processing not completed for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+ERROR REPORT: Analysis timed out at 150 seconds. Processing not completed for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
 INFO  PrivacyInventory.java> PRIVACY_RESULT F02 functions=4755 reviewed=23 decompiled=23 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
 INFO  /F02: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /F02 (FocusedLibraries:/F02) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03?MD5=51380ca29bee1a942c9e9569b3dd93ef...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U03?MD5=51380ca29bee1a942c9e9569b3dd93ef...
 ------------------------------------------------
 
 Linking the External Programs of 'U03' to imported libraries...
@@ -129,11 +129,11 @@ Linking the External Programs of 'U03' to imported libraries...
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              1.308 secs
@@ -168,21 +168,21 @@ INFO  -----------------------------------------------------
      Total Time   83 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
 INFO  PrivacyInventory.java> PRIVACY_RESULT U03 functions=6517 reviewed=25 decompiled=25 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
 INFO  /U03: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U03 (FocusedLibraries:/U03) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05?MD5=c261895e237ed94e18ea30958bb23bd3...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U05?MD5=c261895e237ed94e18ea30958bb23bd3...
 ------------------------------------------------
 
 Linking the External Programs of 'U05' to imported libraries...
@@ -194,11 +194,11 @@ Linking the External Programs of 'U05' to imported libraries...
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.063 secs
@@ -235,21 +235,21 @@ INFO  -----------------------------------------------------
      Total Time   2 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
 INFO  PrivacyInventory.java> PRIVACY_RESULT U05 functions=130 reviewed=4 decompiled=4 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
 INFO  /U05: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U05 (FocusedLibraries:/U05) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06?MD5=190cd2a0b219038e30a505ed4b58d8c0...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U06?MD5=190cd2a0b219038e30a505ed4b58d8c0...
 ------------------------------------------------
 
 Linking the External Programs of 'U06' to imported libraries...
@@ -259,11 +259,11 @@ Linking the External Programs of 'U06' to imported libraries...
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.007 secs
@@ -299,21 +299,21 @@ INFO  -----------------------------------------------------
      Total Time   2 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
 INFO  PrivacyInventory.java> PRIVACY_RESULT U06 functions=183 reviewed=0 decompiled=0 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
 INFO  /U06: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U06 (FocusedLibraries:/U06) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07?MD5=76140ff32e69f7bf8edbe94395b73149...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U07?MD5=76140ff32e69f7bf8edbe94395b73149...
 ------------------------------------------------
 
 Linking the External Programs of 'U07' to imported libraries...
@@ -323,11 +323,11 @@ Linking the External Programs of 'U07' to imported libraries...
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.007 secs
@@ -363,21 +363,21 @@ INFO  -----------------------------------------------------
      Total Time   1 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
 INFO  PrivacyInventory.java> PRIVACY_RESULT U07 functions=216 reviewed=0 decompiled=0 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
 INFO  /U07: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U07 (FocusedLibraries:/U07) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08?MD5=de0de5882e4dd6b93dba1e4bc53edaf8...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U08?MD5=de0de5882e4dd6b93dba1e4bc53edaf8...
 ------------------------------------------------
 
 Linking the External Programs of 'U08' to imported libraries...
@@ -388,11 +388,11 @@ Linking the External Programs of 'U08' to imported libraries...
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.101 secs
@@ -429,21 +429,21 @@ INFO  -----------------------------------------------------
      Total Time   9 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
 INFO  PrivacyInventory.java> PRIVACY_RESULT U08 functions=1635 reviewed=3 decompiled=3 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
 INFO  /U08: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U08 (FocusedLibraries:/U08) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09?MD5=593a96e870036f6fd875357c2ffa5e51...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U09?MD5=593a96e870036f6fd875357c2ffa5e51...
 ------------------------------------------------
 
 Linking the External Programs of 'U09' to imported libraries...
@@ -454,11 +454,11 @@ Linking the External Programs of 'U09' to imported libraries...
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.007 secs
@@ -494,12 +494,12 @@ INFO  -----------------------------------------------------
      Total Time   3 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
 INFO  PrivacyInventory.java> PRIVACY_RESULT U09 functions=145 reviewed=12 decompiled=12 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
 INFO  /U09: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /U09 (FocusedLibraries:/U09) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

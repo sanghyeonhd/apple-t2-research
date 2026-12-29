@@ -26,7 +26,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
@@ -38,11 +38,11 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-mam/MAM (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-mam/MAM (HeadlessProject)  
 INFO  REPORT: Processing project file: /MobileActivationMacOS (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: DecompileFuncs.java '7ff81ce8d527'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
 INFO  DecompileFuncs.java> ===== FUNC _MAEActivateMacOSWithError @ 7ff81ce8d527 ===== (GhidraScript)  
 INFO  DecompileFuncs.java> 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */

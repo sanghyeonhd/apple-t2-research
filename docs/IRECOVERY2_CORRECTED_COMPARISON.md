@@ -1,6 +1,6 @@
 # irecovery2 함수 경계·자료형 보정 후 재비교
 
-후속 조사에서는 공식 libusb 1.0.9 소스와 함수 18개를 대조하고 Checkm8 전체 Mach-O 파일에 대한 지문 검사를 진행했다. 최신 결과는 [libusb 공식 소스 비교 보고서](/Users/deniallee/Desktop/reverse/LIBUSB_109_COMPARISON.md)에 있다.
+후속 조사에서는 공식 libusb 1.0.9 소스와 함수 18개를 대조하고 Checkm8 전체 Mach-O 파일에 대한 지문 검사를 진행했다. 최신 결과는 [libusb 공식 소스 비교 보고서](/Users/deniallee/Desktop/apple-t2-research/LIBUSB_109_COMPARISON.md)에 있다.
 
 **이전에 남았던 제어 흐름 복원 실패와 전역 자료형 중첩 경고를 해소하고, 대상 18개와 Checkm8 6.0의 libirecovery 참조 16개를 다시 분석했다. 이 범위에서 추가 libirecovery 코드 재사용을 확정할 근거는 확보하지 못했다.** 대신 후보 59·60을 libusb 계열 함수로 분류할 강한 근거를 확보했다. 후보 60이 반환하는 데이터에 기록된 버전은 **1.0.9**다.
 
@@ -26,7 +26,7 @@
 | 최종 디컴파일 완료 | — | 34/34 |
 | 함수 본문이 기록된 시작점·종료 범위 안에 있음 | — | 34/34 |
 
-분기표 복원 실패와 간접 점프 경고는 같은 후보 138에서 발생했으므로 경고 줄 수와 함수 수는 다르다. 마지막 범위 검사는 원래 메타데이터와의 일관성 검사이며, 모든 함수의 의미와 경계가 완벽하게 복원됐다는 증명은 아니다. [집계 및 원본 무결성 검증](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/summary.json)
+분기표 복원 실패와 간접 점프 경고는 같은 후보 138에서 발생했으므로 경고 줄 수와 함수 수는 다르다. 마지막 범위 검사는 원래 메타데이터와의 일관성 검사이며, 모든 함수의 의미와 경계가 완벽하게 복원됐다는 증명은 아니다. [집계 및 원본 무결성 검증](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/summary.json)
 
 ## 실제 보정 내용
 
@@ -38,7 +38,7 @@ Mach-O 임포트 정보로 외부 함수와 스텁을 연결하고, `stack_chk_f
 
 임포트 연결은 D15 97개, F03 65개, U05 65개로 총 227개다. Objective-C 함수의 `void (void)` 선언은 로컬 [Apple SDK 헤더](/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/objc/objc-auto.h:113)로 확인했다. 현재 SDK의 선언을 자료형 근거로 사용했으며, 과거 런타임의 내부 구현까지 동일하다고 가정하지 않았다.
 
-[독립 임포트 표](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/import-stubs.json) · [보정 전 D15 경고](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/before/D15-warnings.json) · [최종 D15 분석](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/rechecked/D15-semantic.json)
+[독립 임포트 표](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/import-stubs.json) · [보정 전 D15 경고](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/before/D15-warnings.json) · [최종 D15 분석](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/rechecked/D15-semantic.json)
 
 ### 전역 데이터 11곳: 접근 폭에 근거한 자료형 보정
 
@@ -50,7 +50,7 @@ Mach-O 임포트 정보로 외부 함수와 스텁을 연결하고, `stack_chk_f
 
 분석 정보에는 `undefined8` 또는 `undefined4`를 적용했다. 폭만 확인됐으므로 구조체 필드 이름이나 콜백의 상세 인자형까지 추측해서 지정하지 않았다. 이를 통해 기존 자료형 중첩 경고 14개가 사라졌다.
 
-[D15 직접 접근 근거](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/D15-annotations.json) · [D15 인덱스 접근 근거](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/D15-indexed-widths.json) · [F03](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/F03-annotations.json) · [U05](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/U05-annotations.json)
+[D15 직접 접근 근거](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/D15-annotations.json) · [D15 인덱스 접근 근거](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/D15-indexed-widths.json) · [F03](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/F03-annotations.json) · [U05](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/U05-annotations.json)
 
 ### 후보 51·52·53: 간접 꼬리 호출의 함수 경계
 
@@ -58,7 +58,7 @@ Mach-O 임포트 정보로 외부 함수와 스텁을 연결하고, `stack_chk_f
 
 최종 결과는 세 함수 모두 기본 블록 3개, 간접 호출 1개, 호출 결과 또는 상수 반환 형태다. 보정 도중 후보 51이 호출 대상의 내부 흐름까지 포함해 44개 블록으로 나타났던 문제도 해소됐다. 이들의 호출 대상 역할이나 인자 구조는 확정하지 않았다.
 
-따라서 앞선 보고서에서 후보 51에 관찰됐던 속성 조회 호출은 **래퍼 자체의 기능을 확정하는 근거로 사용하지 않는다.** 경계 보정 후에는 일반적인 간접 호출 래퍼로 해석해야 한다. [꼬리 호출 보정 근거](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/D15-wrapper-tails.json)
+따라서 앞선 보고서에서 후보 51에 관찰됐던 속성 조회 호출은 **래퍼 자체의 기능을 확정하는 근거로 사용하지 않는다.** 경계 보정 후에는 일반적인 간접 호출 래퍼로 해석해야 한다. [꼬리 호출 보정 근거](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/D15-wrapper-tails.json)
 
 ## 새로 확인한 libusb 계열 근거
 
@@ -68,7 +68,7 @@ Mach-O 임포트 정보로 외부 함수와 스텁을 연결하고, `stack_chk_f
 
 **내장된 버전 값 1.0.9를 확인한 것이며, 수정되지 않은 공식 libusb 1.0.9 바이너리 또는 특정 소스 커밋과의 완전 일치를 증명한 것은 아니다.** 함수 이름은 제거돼 있으므로 이 귀속은 반환 문자열·자료구조·함수 형태를 종합한 판단이다. 두 후보의 귀속을 irecovery2 전체의 출처로 확대하지 않는다.
 
-[libusb 계열 증거](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/libusb-family-evidence.json) · [바이너리를 실행하지 않는 재현 스크립트](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/identify_libusb_family.py)
+[libusb 계열 증거](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/libusb-family-evidence.json) · [바이너리를 실행하지 않는 재현 스크립트](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/identify_libusb_family.py)
 
 ## 다시 대조한 결과
 
@@ -91,8 +91,8 @@ Mach-O 임포트 정보로 외부 함수와 스텁을 연결하고, `stack_chk_f
 
 최종 결과에 남은 `Subroutine does not return` 안내는 D15 후보 138, F03 후보 43, U05 후보 41의 세 곳이다. 모두 `stack_chk_fail` 호출이 확인된 경로이며, 실패하면 정상 반환하지 않는다는 정보를 표현한다. 경고를 문자열에서 삭제하거나 무시하도록 설정하지 않았다.
 
-최종 실행은 [재분석 로그](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/logs/recompare-boundaries.log)에, 최종 산출물은 [D15](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/rechecked/D15-semantic.json), [F03](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/rechecked/F03-semantic.json), [U05](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/rechecked/U05-semantic.json)에 있다. 중간 `results/after/*-warnings.json`은 자료형 보정 직후 기록이며, 최종 판단에는 꼬리 호출 보정까지 반영한 `results/rechecked/`를 사용했다.
+최종 실행은 [재분석 로그](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/logs/recompare-boundaries.log)에, 최종 산출물은 [D15](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/rechecked/D15-semantic.json), [F03](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/rechecked/F03-semantic.json), [U05](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/rechecked/U05-semantic.json)에 있다. 중간 `results/after/*-warnings.json`은 자료형 보정 직후 기록이며, 최종 판단에는 꼬리 호출 보정까지 반영한 `results/rechecked/`를 사용했다.
 
-재현용 분석 도구는 [임포트·자료형 보정](/Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoveryRepairAnnotations.java), [상수 주소 전파와 접근 폭 확인](/Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoveryIndexedDataWidths.java), [래퍼 꼬리 호출 보정](/Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoveryWrapperTailCalls.java), [선별 재분석](/Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoverySemanticRecheck.java), [집계·해시 검증](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/summarize_corrections.py)이다. 수정된 분석 프로젝트는 [별도 Ghidra 프로젝트](/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/projects/IRecoveryStructure.gpr)에 보관했다.
+재현용 분석 도구는 [임포트·자료형 보정](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoveryRepairAnnotations.java), [상수 주소 전파와 접근 폭 확인](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoveryIndexedDataWidths.java), [래퍼 꼬리 호출 보정](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoveryWrapperTailCalls.java), [선별 재분석](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoverySemanticRecheck.java), [집계·해시 검증](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/summarize_corrections.py)이다. 수정된 분석 프로젝트는 [별도 Ghidra 프로젝트](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/projects/IRecoveryStructure.gpr)에 보관했다.
 
 대상 실행 파일이나 설치 앱을 실행하지 않았고, 제품 서버에 접속하거나 연결된 Mac의 상태를 변경하지 않았다. 분석용 Java·Python 도구만 실행했다.

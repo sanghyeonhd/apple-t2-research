@@ -1,6 +1,6 @@
 # Ghidra 완료 후 조사 체크리스트 (kernelcache.release.ibridge2p.dec — iBridge2,14)
 
-대상: `/Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec`
+대상: `/Users/deniallee/Desktop/apple-t2-research/macefi/kernelcache.release.ibridge2p.dec`
 (모델 iBridge2,14 / j152f — BuildManifest Identity ApBoardID 0x3A 기준)
 
 Ghidra 완료 후 실행: 

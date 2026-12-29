@@ -5,7 +5,7 @@
 ## 0. DFU → Sequoia 복원 (시작점)
 1. 16인치 DFU(USB 0x1227) 확인. (호스트 15인치에서)
    ```
-   cd /Users/deniallee/Desktop/reverse/checkm9
+   cd /Users/deniallee/Desktop/apple-t2-research/checkm9
    GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py ../bin/palera1n-macos-x86_64 \
      -r ../t2-analysis/ramdisk/ramdisk_patched.dmg -f -v      # 0x1227 → 0x8600
    ```

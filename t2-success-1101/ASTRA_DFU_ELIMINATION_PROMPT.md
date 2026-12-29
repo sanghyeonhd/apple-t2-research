@@ -1,6 +1,6 @@
 # [Astra/Codex 지시] DFU 없이 부팅 항목 자동 복구 — OpenCore NVRAM Write(프리부트) + bootguard(bless·auto-reboot)
 
-작업 폴더: /Users/deniallee/Desktop/reverse/t2-success-1101  (호스트는 MacBookPro15,1 · 15.7.4 — 대상 16인치가 아님)
+작업 폴더: /Users/deniallee/Desktop/apple-t2-research/t2-success-1101  (호스트는 MacBookPro15,1 · 15.7.4 — 대상 16인치가 아님)
 대상: MacBookPro16,1 (iBridge2,14 J152fAP) · bridgeOS 11.0.1 (24P6010) · macOS 15.7.4 (24G517) — **지금 Sequoia 정상 부팅 상태**
 
 ## 0. 목표
@@ -30,7 +30,7 @@ Tahoe 시도 등으로 boot entry 가 Tahoe 쪽으로 바뀌면 **DFU(0x1227)→
   - 현재 `bootguard.sh` 는 nvram 직접 쓰기만; `bless` 없음 · auto-reboot 없음.
 - 문서: `ONE_SHOT_SUCCESS_GUIDE.md`, `OPTION_BOOT_SUCCESS_RECIPE.md`, `TAHOE_BOOT_DECISION_PLAN.md`, `TAHOE_ATTEMPT_AND_RECOVERY.md`(Astra 1차 조사 포함), `AUDIT_REPORT.md`
 - dumps/: success_dump_1750.txt 등 (성공 상태 원문)
-- OpenCore 자료: ~/Desktop/Tahoe-OpenCore-Installation/ (07~10 문서, EFI 등), ~/Desktop/reverse/efiboot/, vm/OpenCore.img (이전 사용 흔적)
+- OpenCore 자료: ~/Desktop/Tahoe-OpenCore-Installation/ (07~10 문서, EFI 등), ~/Desktop/apple-t2-research/efiboot/, vm/OpenCore.img (이전 사용 흔적)
 - DFU 복구 경로(백업 플랜): `TAHOE_RECOVERY_HOWTO_DETAIL.md` — gaster: `cd checkm9 && GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py ../bin/palera1n-macos-x86_64 -r ../t2-analysis/ramdisk/ramdisk_patched.dmg -f -v` · SSH `T2CMD='...' /usr/bin/expect -f /tmp/t2ssh.exp` (pw alpine)
 
 ## 3. 할 일

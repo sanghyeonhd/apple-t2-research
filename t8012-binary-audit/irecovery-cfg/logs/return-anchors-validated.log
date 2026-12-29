@@ -25,7 +25,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -38,17 +38,17 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/projects/IRecoveryStructure (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/projects/IRecoveryStructure (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/projects/IRecoveryStructure (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/projects/IRecoveryStructure (HeadlessProject)  
 INFO  REPORT: Processing read-only project file: /inputs/F03 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: IRecoveryReturnAnchors.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoveryReturnAnchors.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: IRecoveryReturnAnchors.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoveryReturnAnchors.java (HeadlessAnalyzer)  
 INFO  IRecoveryReturnAnchors.java> IRECOVERY_RETURN_ANCHORS F03 functions=2 (GhidraScript)  
 INFO  REPORT: Processing read-only project file: /inputs/D15 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: IRecoveryReturnAnchors.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoveryReturnAnchors.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: IRecoveryReturnAnchors.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoveryReturnAnchors.java (HeadlessAnalyzer)  
 INFO  IRecoveryReturnAnchors.java> IRECOVERY_RETURN_ANCHORS D15 functions=4 (GhidraScript)  
 INFO  REPORT: Processing read-only project file: /inputs/U05 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: IRecoveryReturnAnchors.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoveryReturnAnchors.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: IRecoveryReturnAnchors.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoveryReturnAnchors.java (HeadlessAnalyzer)  
 INFO  IRecoveryReturnAnchors.java> IRECOVERY_RETURN_ANCHORS U05 functions=2 (GhidraScript)  

@@ -1,5 +1,5 @@
 2026-12-19 01:43:13 INFO  (LoggingInitialization) Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-19 01:43:13 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/reverse/t8012-binary-audit/logs/d13-validation.log  
+2026-12-19 01:43:13 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/logs/d13-validation.log  
 2026-12-19 01:43:13 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
 2026-12-19 01:43:13 INFO  (Preferences) Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences  
 2026-12-19 01:43:13 INFO  (ClassSearcher) Searching for classes...  
@@ -23,7 +23,7 @@
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -36,11 +36,11 @@
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts  
 2026-12-19 01:43:17 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-19 01:43:17 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/projects/GenericLibraries  
-2026-12-19 01:43:17 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/projects/GenericLibraries  
+2026-12-19 01:43:17 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/projects/GenericLibraries  
+2026-12-19 01:43:17 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/projects/GenericLibraries  
 2026-12-19 01:43:19 DEBUG (SleighLanguage) Took 804ms (310ms inside lock) to initialize language /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.slaspec -> /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.sla  
 2026-12-19 01:43:20 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /D13  
-2026-12-19 01:43:21 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/results'   
-2026-12-19 01:43:22 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
+2026-12-19 01:43:21 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/results'   
+2026-12-19 01:43:22 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
 2026-12-19 01:43:27 WARN  (DecompileCallback) Decompiling 100018478, pcode error at 100018626: Unable to resolve constructor at 100018626  
 2026-12-19 01:43:27 INFO  (GhidraScript) GenericLibraryFingerprint.java> GENERIC_RESULT D13 selected=35 decompiled=35  

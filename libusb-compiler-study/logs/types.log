@@ -31,23 +31,23 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts
+    /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/projects/LibusbCompilerStudy (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/projects/LibusbCompilerStudy (DefaultProject)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/projects/LibusbCompilerStudy (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/projects/LibusbCompilerStudy (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/projects/LibusbCompilerStudy (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/projects/LibusbCompilerStudy (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47...
 ------------------------------------------------
 
 Linking the External Programs of 'CLT_O2_NOINLINE' to imported libraries...
@@ -56,7 +56,7 @@ Linking the External Programs of 'CLT_O2_NOINLINE' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
 INFO  Packed database cache: /var/tmp/deniallee-ghidra/packed-db-cache (PackedDatabaseCache)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
@@ -94,8 +94,8 @@ INFO  -----------------------------------------------------
      Total Time   6 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
 ERROR StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
   f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
                                                                                                                                                                                                 ^
@@ -103,7 +103,7 @@ ERROR StudyTypes.java:22: error: no suitable method found for replaceParameters(
       (argument mismatch; ghidra.program.model.listing.Function.FunctionUpdateType cannot be converted to java.util.List<? extends ghidra.program.model.listing.Variable>)
     method ghidra.program.model.listing.Function.replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,ghidra.program.model.listing.Variable...) is not applicable
       (varargs mismatch; java.util.List<ghidra.program.model.listing.Parameter> cannot be converted to ghidra.program.model.listing.Variable)
-skipping /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java
+skipping /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/StudyTypes.java
  (HeadlessAnalyzer)  
 ERROR REPORT SCRIPT ERROR: StudyTypes.java : The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: StudyTypes not found by e29be882 [1]
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
@@ -130,17 +130,17 @@ Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
 	... 12 more
  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2_NOINLINE?MD5=7d0d001e3167b28c5333478edfb79f47 (HeadlessAnalyzer)  
 INFO  /inputs/CLT_O2_NOINLINE: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/CLT_O2_NOINLINE (LibusbCompilerStudy:/inputs/CLT_O2_NOINLINE) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0...
 ------------------------------------------------
 
 Linking the External Programs of 'CLT_O3' to imported libraries...
@@ -149,7 +149,7 @@ Linking the External Programs of 'CLT_O3' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.021 secs
@@ -186,9 +186,9 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
 StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
   f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
                                                                                                                                                                                                 ^
@@ -223,17 +223,17 @@ Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
 	... 12 more
  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O3?MD5=7d476e586c20f94306e3310db071b7c0 (HeadlessAnalyzer)  
 INFO  /inputs/CLT_O3: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/CLT_O3 (LibusbCompilerStudy:/inputs/CLT_O3) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d...
 ------------------------------------------------
 
 Linking the External Programs of 'XCODE_O2_NOINLINE' to imported libraries...
@@ -242,7 +242,7 @@ Linking the External Programs of 'XCODE_O2_NOINLINE' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.013 secs
@@ -279,9 +279,9 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
 StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
   f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
                                                                                                                                                                                                 ^
@@ -316,17 +316,17 @@ Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
 	... 12 more
  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2_NOINLINE?MD5=c2622b16688d1d55fc93b35fb0f3966d (HeadlessAnalyzer)  
 INFO  /inputs/XCODE_O2_NOINLINE: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/XCODE_O2_NOINLINE (LibusbCompilerStudy:/inputs/XCODE_O2_NOINLINE) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585...
 ------------------------------------------------
 
 Linking the External Programs of 'XCODE_O0' to imported libraries...
@@ -335,7 +335,7 @@ Linking the External Programs of 'XCODE_O0' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.016 secs
@@ -372,9 +372,9 @@ INFO  -----------------------------------------------------
      Total Time   3 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
 StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
   f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
                                                                                                                                                                                                 ^
@@ -409,17 +409,17 @@ Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
 	... 12 more
  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
 INFO  /inputs/XCODE_O0: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/XCODE_O0 (LibusbCompilerStudy:/inputs/XCODE_O0) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98...
 ------------------------------------------------
 
 Linking the External Programs of 'XCODE_O1' to imported libraries...
@@ -428,7 +428,7 @@ Linking the External Programs of 'XCODE_O1' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.006 secs
@@ -465,9 +465,9 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
 StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
   f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
                                                                                                                                                                                                 ^
@@ -502,17 +502,17 @@ Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
 	... 12 more
  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O1?MD5=e7c9d00a66ab07f20d723ab8096f7c98 (HeadlessAnalyzer)  
 INFO  /inputs/XCODE_O1: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/XCODE_O1 (LibusbCompilerStudy:/inputs/XCODE_O1) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f...
 ------------------------------------------------
 
 Linking the External Programs of 'XCODE_Oz' to imported libraries...
@@ -521,7 +521,7 @@ Linking the External Programs of 'XCODE_Oz' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.009 secs
@@ -558,9 +558,9 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
 StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
   f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
                                                                                                                                                                                                 ^
@@ -595,17 +595,17 @@ Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
 	... 12 more
  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Oz?MD5=ad10598731002858ec4897e6283b912f (HeadlessAnalyzer)  
 INFO  /inputs/XCODE_Oz: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/XCODE_Oz (LibusbCompilerStudy:/inputs/XCODE_Oz) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f...
 ------------------------------------------------
 
 Linking the External Programs of 'XCODE_Os' to imported libraries...
@@ -614,7 +614,7 @@ Linking the External Programs of 'XCODE_Os' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.010 secs
@@ -651,9 +651,9 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-ERROR /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+ERROR /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts hasn't changed, with 1 file failing in previous build(s):
 StudyTypes.java:22: error: no suitable method found for replaceParameters(ghidra.program.model.listing.Function.FunctionUpdateType,boolean,ghidra.program.model.symbol.SourceType,java.util.List<ghidra.program.model.listing.Parameter>)
   f.setReturnType(result,SourceType.USER_DEFINED);List<Parameter> params=new ArrayList<>();for(int i=0;i<args.length;i++)params.add(new ParameterImpl("source_arg_"+i,args[i],currentProgram));f.replaceParameters(Function.FunctionUpdateType.DYNAMIC_STORAGE_ALL_PARAMS,true,SourceType.USER_DEFINED,params);
                                                                                                                                                                                                 ^
@@ -688,17 +688,17 @@ Caused by: java.lang.ClassNotFoundException: StudyTypes not found by e29be882 [1
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
 	... 12 more
  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Os?MD5=717437aaf987de0cc39fabcb2aaf762f (HeadlessAnalyzer)  
 INFO  /inputs/XCODE_Os: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/XCODE_Os (LibusbCompilerStudy:/inputs/XCODE_Os) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97...
 ------------------------------------------------
 
 Linking the External Programs of 'CLT_O2' to imported libraries...
@@ -707,7 +707,7 @@ Linking the External Programs of 'CLT_O2' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.011 secs
@@ -744,11 +744,11 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
 INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_O2 functions=8 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
 INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
 INFO  -----------------------------------------------------
     Call Convention ID                         1.688 secs
@@ -757,16 +757,16 @@ INFO  -----------------------------------------------------
      Total Time   1 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2?MD5=254be49331f71b395b32ac6c4a1e0e97 (HeadlessAnalyzer)  
 INFO  /inputs/CLT_O2: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/CLT_O2 (LibusbCompilerStudy:/inputs/CLT_O2) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3...
 ------------------------------------------------
 
 Linking the External Programs of 'CLT_O0' to imported libraries...
@@ -775,7 +775,7 @@ Linking the External Programs of 'CLT_O0' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.009 secs
@@ -812,21 +812,21 @@ INFO  -----------------------------------------------------
      Total Time   2 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
 INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_O0 functions=8 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
 INFO  /inputs/CLT_O0: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/CLT_O0 (LibusbCompilerStudy:/inputs/CLT_O0) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6...
 ------------------------------------------------
 
 Linking the External Programs of 'XCODE_O3' to imported libraries...
@@ -835,7 +835,7 @@ Linking the External Programs of 'XCODE_O3' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.007 secs
@@ -872,21 +872,21 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
 INFO  StudyTypes.java> SOURCE_STUDY_TYPES XCODE_O3 functions=8 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O3?MD5=d2dc7ad9f6bfebf8d515b2d28e0bffa6 (HeadlessAnalyzer)  
 INFO  /inputs/XCODE_O3: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/XCODE_O3 (LibusbCompilerStudy:/inputs/XCODE_O3) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c...
 ------------------------------------------------
 
 Linking the External Programs of 'CLT_Os' to imported libraries...
@@ -895,7 +895,7 @@ Linking the External Programs of 'CLT_Os' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.008 secs
@@ -932,21 +932,21 @@ INFO  -----------------------------------------------------
      Total Time   3 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
 INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_Os functions=8 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Os?MD5=c8fe5edb0db1925524ae254c9444054c (HeadlessAnalyzer)  
 INFO  /inputs/CLT_Os: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/CLT_Os (LibusbCompilerStudy:/inputs/CLT_Os) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865...
 ------------------------------------------------
 
 Linking the External Programs of 'XCODE_O2' to imported libraries...
@@ -955,7 +955,7 @@ Linking the External Programs of 'XCODE_O2' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.010 secs
@@ -992,21 +992,21 @@ INFO  -----------------------------------------------------
      Total Time   3 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
 INFO  StudyTypes.java> SOURCE_STUDY_TYPES XCODE_O2 functions=8 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2?MD5=3498540c5d91a0004ffec8b5c75ea865 (HeadlessAnalyzer)  
 INFO  /inputs/XCODE_O2: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/XCODE_O2 (LibusbCompilerStudy:/inputs/XCODE_O2) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce...
 ------------------------------------------------
 
 Linking the External Programs of 'CLT_O1' to imported libraries...
@@ -1015,7 +1015,7 @@ Linking the External Programs of 'CLT_O1' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.011 secs
@@ -1052,21 +1052,21 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
 INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_O1 functions=8 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O1?MD5=43d79dbf5ffa59632f5a0896d086afce (HeadlessAnalyzer)  
 INFO  /inputs/CLT_O1: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/CLT_O1 (LibusbCompilerStudy:/inputs/CLT_O1) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4...
 ------------------------------------------------
 
 Linking the External Programs of 'CLT_Oz' to imported libraries...
@@ -1075,7 +1075,7 @@ Linking the External Programs of 'CLT_Oz' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.005 secs
@@ -1112,12 +1112,12 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: StudyTypes.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/StudyTypes.java (HeadlessAnalyzer)  
 INFO  StudyTypes.java> SOURCE_STUDY_TYPES CLT_Oz functions=8 (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Oz?MD5=804694cb46c24647ed0a1e9800dbb5d4 (HeadlessAnalyzer)  
 INFO  /inputs/CLT_Oz: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/CLT_Oz (LibusbCompilerStudy:/inputs/CLT_Oz) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

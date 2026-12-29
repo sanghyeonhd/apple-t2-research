@@ -3,7 +3,7 @@ from cryptography.x509.oid import NameOID, ObjectIdentifier
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec
 import datetime, sys
-sys.path.insert(0, '/Users/deniallee/Desktop/reverse/t2-analysis/scripts')
+sys.path.insert(0, '/Users/deniallee/Desktop/apple-t2-research/t2-analysis/scripts')
 import oid_nested
 import oid101real
 

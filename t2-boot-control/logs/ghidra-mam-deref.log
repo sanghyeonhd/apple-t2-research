@@ -26,7 +26,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
@@ -38,11 +38,11 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-mam/MAM (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-mam/MAM (HeadlessProject)  
 INFO  REPORT: Processing project file: /MobileActivationMacOS (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: DerefStr.java '7ff8429bf428' '7ff8429bf208' '7ff8429bf1a8' '7ff8429bf1f0' '7ff8429bd508'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DerefStr.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra-scripts/DerefStr.java (HeadlessAnalyzer)  
 INFO  DerefStr.java> 7ff8429bf428 -> 0x2001ff8295b (GhidraScript)  
 ERROR REPORT SCRIPT ERROR:  (HeadlessAnalyzer) ghidra.program.model.mem.MemoryAccessException: Address ram:2001ff8295b does not exist in memory
 	at ghidra.program.database.mem.MemoryMapDB.getByte(MemoryMapDB.java:1249)

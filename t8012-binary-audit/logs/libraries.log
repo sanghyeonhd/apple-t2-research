@@ -1,5 +1,5 @@
 2026-12-19 01:42:25 INFO  (LoggingInitialization) Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-19 01:42:25 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/reverse/t8012-binary-audit/logs/libraries.log  
+2026-12-19 01:42:25 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/logs/libraries.log  
 2026-12-19 01:42:25 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
 2026-12-19 01:42:25 INFO  (Preferences) Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences  
 2026-12-19 01:42:25 INFO  (ClassSearcher) Searching for classes...  
@@ -23,7 +23,7 @@
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -36,34 +36,34 @@
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts  
 2026-12-19 01:42:28 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-19 01:42:28 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries  
-2026-12-19 01:42:28 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries  
+2026-12-19 01:42:28 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries  
+2026-12-19 01:42:28 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries  
 2026-12-19 01:42:30 DEBUG (SleighLanguage) Took 672ms (252ms inside lock) to initialize language /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.slaspec -> /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.sla  
 2026-12-19 01:42:31 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /F02  
-2026-12-19 01:42:32 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/results'   
-2026-12-19 01:42:32 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
+2026-12-19 01:42:32 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/results'   
+2026-12-19 01:42:32 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
 2026-12-19 01:42:33 INFO  (GhidraScript) GenericLibraryFingerprint.java> GENERIC_RESULT F02 selected=12 decompiled=12  
 2026-12-19 01:42:34 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /U03  
-2026-12-19 01:42:34 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/results'   
-2026-12-19 01:42:34 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
+2026-12-19 01:42:34 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/results'   
+2026-12-19 01:42:34 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
 2026-12-19 01:42:35 INFO  (GhidraScript) GenericLibraryFingerprint.java> GENERIC_RESULT U03 selected=12 decompiled=12  
 2026-12-19 01:42:35 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /U06  
-2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/results'   
-2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
+2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/results'   
+2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
 2026-12-19 01:42:36 INFO  (GhidraScript) GenericLibraryFingerprint.java> GENERIC_RESULT U06 selected=23 decompiled=23  
 2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /U05  
-2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/results'   
-2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
+2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/results'   
+2026-12-19 01:42:36 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
 2026-12-19 01:42:37 INFO  (GhidraScript) GenericLibraryFingerprint.java> GENERIC_RESULT U05 selected=5 decompiled=5  
 2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /U08  
-2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/results'   
-2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
+2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/results'   
+2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
 2026-12-19 01:42:37 INFO  (GhidraScript) GenericLibraryFingerprint.java> GENERIC_SKIP U08  
 2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /U07  
-2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/results'   
-2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
+2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/results'   
+2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
 2026-12-19 01:42:37 INFO  (GhidraScript) GenericLibraryFingerprint.java> GENERIC_RESULT U07 selected=23 decompiled=23  
 2026-12-19 01:42:37 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /U09  
-2026-12-19 01:42:38 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/results'   
-2026-12-19 01:42:38 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
+2026-12-19 01:42:38 INFO  (HeadlessAnalyzer) REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/results'   
+2026-12-19 01:42:38 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java  
 2026-12-19 01:42:38 INFO  (GhidraScript) GenericLibraryFingerprint.java> GENERIC_SKIP U09  

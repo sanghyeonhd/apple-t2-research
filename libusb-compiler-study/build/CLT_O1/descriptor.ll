@@ -1,5 +1,5 @@
-; ModuleID = '/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c'
-source_filename = "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c"
+; ModuleID = '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c'
+source_filename = "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c"
 target datalayout = "e-m:o-p270:32:32-p271:32:32-p272:64:64-i64:64-i128:128-f80:128-n8:16:32:64-S128"
 target triple = "x86_64-apple-macosx10.13.0"
 

@@ -25,7 +25,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -38,19 +38,19 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries (HeadlessProject)  
 INFO  REPORT: Processing read-only project file: /U07 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: RefineLibraryBoundaries.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/RefineLibraryBoundaries.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefineLibraryBoundaries.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/RefineLibraryBoundaries.java (HeadlessAnalyzer)  
 INFO  RefineLibraryBoundaries.java> REFINED_BOUNDARIES declared=186 generic_functions_disassembled=116 (GhidraScript)  
-INFO  REPORT: Execute script: RefineLibraryFlows.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/RefineLibraryFlows.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefineLibraryFlows.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/RefineLibraryFlows.java (HeadlessAnalyzer)  
 INFO  RefineLibraryFlows.java> LIBRARY_FLOW_ANNOTATIONS U07 count=18 known_no_return_symbols=4 (GhidraScript)  
-INFO  REPORT: Execute script: FixLibraryConstantTypes.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/u07-constant-types.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/FixLibraryConstantTypes.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: FixLibraryConstantTypes.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/u07-constant-types.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/FixLibraryConstantTypes.java (HeadlessAnalyzer)  
 INFO  FixLibraryConstantTypes.java> LIBRARY_CONSTANT_TYPES changes=1 (GhidraScript)  
-INFO  REPORT: Execute script: ExpandedLibraryDecompile.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/ExpandedLibraryDecompile.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ExpandedLibraryDecompile.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/ExpandedLibraryDecompile.java (HeadlessAnalyzer)  
 INFO  ExpandedLibraryDecompile.java> EXPANDED_LIBRARY_DECOMPILE U07 count=11 (GhidraScript)  
 INFO  REPORT: Discarding changes to the following read-only file: /U07 (HeadlessAnalyzer)  

@@ -2,7 +2,7 @@
 
 ## 실행 (DFU 들어오면)
 ```
-cd /Users/deniallee/Desktop/reverse/checkm9
+cd /Users/deniallee/Desktop/apple-t2-research/checkm9
 .venv/bin/python t2_session_orchestrator.py
 ```
 - 시작 상태 판별: PWND → post_pwn / PONGO → 성공 / DFU → 래더 / 그 외 → 재진입 안내
@@ -84,7 +84,7 @@ cd /Users/deniallee/Desktop/reverse/checkm9
 
 ## 원격 DFU (USB-PD VDM) 시도 — Intel host 결과
 - 공개 도구 macvdmtool (AsahiLinux, hack-different) 를 받아 빌드:
-  `/Users/deniallee/Desktop/reverse/macvdmtool-src/macvdmtool`
+  `/Users/deniallee/Desktop/apple-t2-research/macvdmtool-src/macvdmtool`
   - 공식: "Apple Silicon to Apple Silicon" / README: "Intel Mac 가능하지만 추가 패칭 필요"
 - sudo 없이: "Found ... AppleHPMIECS" → IOCreatePlugInInterfaceForService failed.
 - 관리자 권한(osascript prompt)으로: Found AppleHPMIECS

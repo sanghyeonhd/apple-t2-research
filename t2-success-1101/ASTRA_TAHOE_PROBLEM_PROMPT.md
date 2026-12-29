@@ -1,6 +1,6 @@
 # [Astra 지시] MacBookPro16,1 T2 — macOS 26.7.5 Tahoe 가 실기에서 부팅되지 않는 문제의 원인 규명·해결
 
-작업 디렉터리: /Users/deniallee/Desktop/reverse  (문서: t2-success-1101/)
+작업 디렉터리: /Users/deniallee/Desktop/apple-t2-research  (문서: t2-success-1101/)
 기기: MacBookPro16,1 (A2141, 1TB, iBridge2,14 J152fAP), ECID 0x0001293234028026
 
 ## 1. 지금 상태 (2026-12-29, Revive 후 재적용 완료 = 성공 상태 복귀)

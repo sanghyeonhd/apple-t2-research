@@ -76,7 +76,7 @@
     "source": "resources/bin/iPwnder32",
     "bytes": 1103712,
     "sha256": "25aeaf74c5aca6cdef1e5a76ddd2cfb029971293b40fef2ef9ef76b4a768cbf5",
-    "file": "Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64:Mach-O 64-bit executable arm64]\n/Users/deniallee/Desktop/reverse/t8012-binary-audit/inputs/D10 (for architecture x86_64):\tMach-O 64-bit executable x86_64\n/Users/deniallee/Desktop/reverse/t8012-binary-audit/inputs/D10 (for architecture arm64):\tMach-O 64-bit executable arm64",
+    "file": "Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64:Mach-O 64-bit executable arm64]\n/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/inputs/D10 (for architecture x86_64):\tMach-O 64-bit executable x86_64\n/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/inputs/D10 (for architecture arm64):\tMach-O 64-bit executable arm64",
     "installed_identical_ids": []
   },
   {

@@ -25,7 +25,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -38,19 +38,19 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessProject)  
 INFO  REPORT: Processing project file: /D13 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: RefineLibraryFlows.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/RefineLibraryFlows.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefineLibraryFlows.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/RefineLibraryFlows.java (HeadlessAnalyzer)  
 INFO  RefineLibraryFlows.java> LIBRARY_FLOW_ANNOTATIONS D13 count=62 known_no_return_symbols=6 (GhidraScript)  
-INFO  REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java (HeadlessAnalyzer)  
 INFO  GenericLibraryFingerprint.java> GENERIC_RESULT D13 selected=35 decompiled=35 (GhidraScript)  
-INFO  REPORT: Execute script: LibraryWarningDetails.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/warnings-final.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/LibraryWarningDetails.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibraryWarningDetails.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/warnings-final.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/LibraryWarningDetails.java (HeadlessAnalyzer)  
 INFO  LibraryWarningDetails.java> WARNING_DETAIL functions=13 (GhidraScript)  
-INFO  REPORT: Execute script: LibraryCodeSignatures.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/signatures'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/LibraryCodeSignatures.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibraryCodeSignatures.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/signatures'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/LibraryCodeSignatures.java (HeadlessAnalyzer)  
 INFO  LibraryCodeSignatures.java> LIBRARY_SIGNATURES D13 functions=129 (GhidraScript)  
 INFO  REPORT: Save succeeded for processed file: /D13 (HeadlessAnalyzer)  

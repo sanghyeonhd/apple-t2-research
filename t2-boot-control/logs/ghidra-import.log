@@ -39,16 +39,16 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (DefaultProject)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra/T2Boot (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: AARCH64:LE:64:AppleSilicon:default (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec?MD5=7ba630766031c95f7c73aae05a864934...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/macefi/kernelcache.release.ibridge2p.dec?MD5=7ba630766031c95f7c73aae05a864934...
 SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - BSDKernel.kext
 SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - Libkern.kext
 SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - Mach.kext
@@ -60,7 +60,7 @@ SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - MACFramework.kext
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
 WARN  WARNING! Repairing body of function at fffffff007392cb0 (ClearFlowAndRepairCmd)  
 ERROR ... function body repair failed due to overlap with another function: fffffff007392cb0 (ClearFlowAndRepairCmd)  
 WARN  Decompiling fffffff0071f9928, pcode error at ffffffc0000019f4: Could not follow disassembly flow into non-existing memory at ffffffc0000019f4 (DecompileCallback)  
@@ -118,7 +118,7 @@ INFO  -----------------------------------------------------
      Total Time   3819 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
 INFO  /kernelcache.release.ibridge2p.dec: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /kernelcache.release.ibridge2p.dec (T2Boot:/kernelcache.release.ibridge2p.dec) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

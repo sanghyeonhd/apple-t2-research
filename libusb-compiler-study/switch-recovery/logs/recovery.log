@@ -31,23 +31,23 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts
+    /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/project/SwitchRecovery (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/project/SwitchRecovery (DefaultProject)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/project/SwitchRecovery (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/project/SwitchRecovery (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/project/SwitchRecovery (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/project/SwitchRecovery (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585...
 ------------------------------------------------
 
 Linking the External Programs of 'XCODE_O0' to imported libraries...
@@ -56,7 +56,7 @@ Linking the External Programs of 'XCODE_O0' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
 INFO  Packed database cache: /var/tmp/deniallee-ghidra/packed-db-cache (PackedDatabaseCache)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
@@ -94,9 +94,9 @@ INFO  -----------------------------------------------------
      Total Time   4 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: RecoverOfficialSwitch.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/switch-evidence.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/results' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/RecoverOfficialSwitch.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverOfficialSwitch.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/switch-evidence.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/results' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/RecoverOfficialSwitch.java (HeadlessAnalyzer)  
 INFO  RecoverOfficialSwitch.java> baseline _libusb_error_name blocks=3 warnings=[/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */, /* WARNING: Treating indirect jump as call */] (GhidraScript)  
 INFO  RecoverOfficialSwitch.java> limit_4096_only _libusb_error_name blocks=3 warnings=[/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */, /* WARNING: Treating indirect jump as call */] (GhidraScript)  
 INFO  RecoverOfficialSwitch.java> table_body_and_flow_refs _libusb_error_name blocks=3 warnings=[/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */, /* WARNING: Treating indirect jump as call */] (GhidraScript)  
@@ -110,18 +110,18 @@ INFO  RecoverOfficialSwitch.java> revalidated_without_source_types _libusb_get_v
 INFO  RecoverOfficialSwitch.java> revalidated_without_source_types _usbi_parse_descriptor blocks=11 warnings=[] (GhidraScript)  
 INFO  RecoverOfficialSwitch.java> revalidated_without_source_types _libusb_free_config_descriptor blocks=3 warnings=[] (GhidraScript)  
 INFO  RecoverOfficialSwitch.java> source_prototype_control _libusb_error_name blocks=18 warnings=[/* WARNING: Switch is manually overridden */] (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
 INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/XCODE_O0?MD5=d9aff564812609ade733fb3aac4e4585 (HeadlessAnalyzer)  
 INFO  /inputs/XCODE_O0: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/XCODE_O0 (SwitchRecovery:/inputs/XCODE_O0) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3...
 ------------------------------------------------
 
 Linking the External Programs of 'CLT_O0' to imported libraries...
@@ -130,7 +130,7 @@ Linking the External Programs of 'CLT_O0' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
 INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
     ASCII Strings                              0.021 secs
@@ -167,9 +167,9 @@ INFO  -----------------------------------------------------
      Total Time   2 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: RecoverOfficialSwitch.java '/Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/switch-evidence.json' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/results' '/Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts/RecoverOfficialSwitch.java (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverOfficialSwitch.java '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/switch-evidence.json' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/results' '/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts/RecoverOfficialSwitch.java (HeadlessAnalyzer)  
 INFO  RecoverOfficialSwitch.java> baseline _libusb_error_name blocks=3 warnings=[/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */, /* WARNING: Treating indirect jump as call */] (GhidraScript)  
 INFO  RecoverOfficialSwitch.java> limit_4096_only _libusb_error_name blocks=3 warnings=[/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */, /* WARNING: Treating indirect jump as call */] (GhidraScript)  
 INFO  RecoverOfficialSwitch.java> table_body_and_flow_refs _libusb_error_name blocks=3 warnings=[/* WARNING: Could not recover jumptable at 0x00002174. Too many branches */, /* WARNING: Treating indirect jump as call */] (GhidraScript)  
@@ -183,9 +183,9 @@ INFO  RecoverOfficialSwitch.java> revalidated_without_source_types _libusb_get_v
 INFO  RecoverOfficialSwitch.java> revalidated_without_source_types _usbi_parse_descriptor blocks=11 warnings=[] (GhidraScript)  
 INFO  RecoverOfficialSwitch.java> revalidated_without_source_types _libusb_free_config_descriptor blocks=3 warnings=[] (GhidraScript)  
 INFO  RecoverOfficialSwitch.java> source_prototype_control _libusb_error_name blocks=18 warnings=[/* WARNING: Switch is manually overridden */] (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
 INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs/CLT_O0?MD5=864526de34878841eb8a9142a31b74d3 (HeadlessAnalyzer)  
 INFO  /inputs/CLT_O0: file created (deniallee) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /inputs/CLT_O0 (SwitchRecovery:/inputs/CLT_O0) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

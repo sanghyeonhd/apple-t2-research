@@ -56,7 +56,7 @@ Recovery Assistant "Mac 활성화"
   sealed root snapshot `com.apple.os.update-DD55…` (only 1) readonly; launchd configs in
   /private/var/db/com.apple.xpc.launchd (config dir empty); EnvironmentVariables key only per job.
 
-## Files (t2-boot-control repo, /Users/deniallee/Desktop/reverse/t2-boot-control/)
+## Files (t2-boot-control repo, /Users/deniallee/Desktop/apple-t2-research/t2-boot-control/)
 - README.md; notes/ (ghidra-policy-loader-findings.md, uefi-bdspicker-findings.md,
   im4p-t2-cases.md, activation-and-image4-plan.md, post-ghidra-checklist.md,
   efivars-20261225.txt, NVRAM_NEW.snapshot-…bin)
@@ -102,7 +102,7 @@ Recovery Assistant "Mac 활성화"
 
 ## Tools
 - ipsw at /usr/local/bin/ipsw: `ipsw dyld a2s <dsc> <addr>`, `ipsw dyld extract <dsc> <name> -o dir`.
-- python venv: /Users/deniallee/Desktop/reverse/checkm9/.venv/bin/python (+ pyimg4, uefi_firmware)
+- python venv: /Users/deniallee/Desktop/apple-t2-research/checkm9/.venv/bin/python (+ pyimg4, uefi_firmware)
 - ghidra: ~/Applications/ghidra_12.2_PUBLIC/support/analyzeHeadless
 - DFU gaster: cd checkm9; GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py
   ../bin/palera1n-macos-x86_64 -r ../t2-analysis/ramdisk/ramdisk_patched.dmg -f -v

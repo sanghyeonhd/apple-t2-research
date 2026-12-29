@@ -25,7 +25,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -38,16 +38,16 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/Libraries (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/Libraries (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/Libraries (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/Libraries (HeadlessProject)  
 INFO  REPORT: Processing read-only project file: /F03 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: RefineLibraryBoundaries.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/RefineLibraryBoundaries.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefineLibraryBoundaries.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/RefineLibraryBoundaries.java (HeadlessAnalyzer)  
 INFO  RefineLibraryBoundaries.java> REFINED_BOUNDARIES declared=68 generic_functions_disassembled=5 (GhidraScript)  
-INFO  REPORT: Execute script: RefineLibraryFlows.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/RefineLibraryFlows.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefineLibraryFlows.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/RefineLibraryFlows.java (HeadlessAnalyzer)  
 INFO  RefineLibraryFlows.java> LIBRARY_FLOW_ANNOTATIONS F03 count=0 known_no_return_symbols=2 (GhidraScript)  
-INFO  REPORT: Execute script: LibraryCodeSignatures.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/signatures'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/LibraryCodeSignatures.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibraryCodeSignatures.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/signatures'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/LibraryCodeSignatures.java (HeadlessAnalyzer)  
 INFO  LibraryCodeSignatures.java> LIBRARY_SIGNATURES F03 functions=5 (GhidraScript)  
 INFO  REPORT: Discarding changes to the following read-only file: /F03 (HeadlessAnalyzer)  

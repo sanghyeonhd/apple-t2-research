@@ -16,7 +16,7 @@
 
 이것은 Ghidra의 함수·흐름·자료형 정보 보정이다. 명령어 바이트를 고치거나 경고 출력 옵션을 끄지 않았다. 함수 시작점 선언 자체는 다른 함수의 구현 분석을 뜻하지 않으며, 명령어 분석은 허용 목록에 있는 일반 라이브러리 함수로 제한했다.
 
-기존 경고 대상은 `plist_new_dict`, `plist_new_array`, `plist_new_string`, `plist_new_bool`, `plist_new_uint`, `plist_new_uid`, `plist_new_real`, `plist_new_data`, `plist_new_date`, `plist_free`, `plist_copy`, `SHA1_Transform`, `SHA256_Transform`이다. 이 13개 모두 최종 결과에서 기존 경고 표식이 없어졌다. [보정 전 경고](/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/warnings-before.json) · [보정 후 경고](/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/warnings-final.json) · [상수 자료형 근거](/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/constant-types.json)
+기존 경고 대상은 `plist_new_dict`, `plist_new_array`, `plist_new_string`, `plist_new_bool`, `plist_new_uint`, `plist_new_uid`, `plist_new_real`, `plist_new_data`, `plist_new_date`, `plist_free`, `plist_copy`, `SHA1_Transform`, `SHA256_Transform`이다. 이 13개 모두 최종 결과에서 기존 경고 표식이 없어졌다. [보정 전 경고](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/warnings-before.json) · [보정 후 경고](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/warnings-final.json) · [상수 자료형 근거](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/constant-types.json)
 
 추가로 보조 함수를 포함한 11개 함수 쌍을 양쪽 파일에서 디컴파일했다. `plist_copy_node`에는 비반환 오류 처리에 대한 주석이, `plist_from_xml`에는 비반환 호출 및 도달 불가능한 블록을 제거했다는 주석이 남는다. 양쪽 파일에서 관찰되는 이 진단을 숨기지 않았다. 추가 대상에서 잘못된 명령어나 `halt_baddata` 표식은 확인되지 않았다. 따라서 **기존 13개의 경고 해소**와 **모든 보조 구현에 진단 메시지가 전혀 없음**은 구분해야 한다.
 
@@ -38,7 +38,7 @@
 | `node_list_insert` | 140바이트 |
 | `node_list_remove` | 115바이트 |
 
-이 결과는 단일한 짧은 getter보다 공통 libplist 계열 구현의 포함을 뒷받침하는 근거가 강하다. 다만 정확한 업스트림 릴리스, 직접 복사 방향, 동일 빌드 환경, 전체 제품 구현의 동일성은 확정하지 않는다. 같은 함수의 명령어 바이트라도 참조 데이터와 호출 대상까지 모두 동일하다고 검증한 것은 아니다. 정규화한 C 본문 역시 의미 동등성의 수학적 증명이 아니다. [검증 결과 및 함수별 목록](/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/verified-findings.json)
+이 결과는 단일한 짧은 getter보다 공통 libplist 계열 구현의 포함을 뒷받침하는 근거가 강하다. 다만 정확한 업스트림 릴리스, 직접 복사 방향, 동일 빌드 환경, 전체 제품 구현의 동일성은 확정하지 않는다. 같은 함수의 명령어 바이트라도 참조 데이터와 호출 대상까지 모두 동일하다고 검증한 것은 아니다. 정규화한 C 본문 역시 의미 동등성의 수학적 증명이 아니다. [검증 결과 및 함수별 목록](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/verified-findings.json)
 
 **심볼이 제거된 파일을 포함한 비교 범위**
 
@@ -53,7 +53,7 @@
 | `irecovery2` | 139 | 텍스트 영역의 정의 심볼은 1개만 남지만 함수 시작점은 139개. 선택한 지문과 일치 없음 |
 | `pzb` | 2,105 | 선택한 지문과 일치 없음 |
 
-217개 지문은 모든 라이브러리 함수나 모든 빌드를 대표하지 않는다. 다른 컴파일러, 최적화, 코드 배치, 인라인화, 누락된 함수 시작점, 짧거나 비연속적인 함수는 일치를 놓칠 수 있다. 특히 `irecovery2`의 결과는 전수 의미 분석이나 전체 libirecovery 구현 비교가 아니다. [함수 경계·일반 심볼 메타데이터](/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json) · [이름에 의존하지 않은 비교 결과](/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/stripped-candidates.json)
+217개 지문은 모든 라이브러리 함수나 모든 빌드를 대표하지 않는다. 다른 컴파일러, 최적화, 코드 배치, 인라인화, 누락된 함수 시작점, 짧거나 비연속적인 함수는 일치를 놓칠 수 있다. 특히 `irecovery2`의 결과는 전수 의미 분석이나 전체 libirecovery 구현 비교가 아니다. [함수 경계·일반 심볼 메타데이터](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json) · [이름에 의존하지 않은 비교 결과](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/stripped-candidates.json)
 
 원시 검사에서는 추가로 매우 짧은 getter와 같은 바이트가 다른 위치에서도 14건 발견됐다. 이들은 라이브러리 출처를 특정할 수 없어 위 44개에 포함하지 않았다. 재배치에 따라 달라질 수 있는 주소 피연산자 등을 가린 지문이 맞는 후보 55쌍도 발견했으나, 해당 호출 대상·참조 데이터의 의미까지 검증하지 않아 확정 일치 수에는 포함하지 않았다. 후보 수를 코드 재사용 확정 수로 합산하지 않았다.
 
@@ -61,7 +61,7 @@
 
 저장소 입력 19개와 설치본 Mach-O 14개, 각각의 분석 사본이 기존 SHA-256 기록과 일치하는지 다시 확인했다. 모두 일치했다. 별도 분석 프로젝트 외에 원본 저장소·설치 앱·대상 장치는 변경하지 않았다.
 
-분석·검증 도구와 결과는 [refinement 폴더](/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement), [함수 경계 보정 스크립트](/Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/RefineLibraryBoundaries.java), [흐름 보정 스크립트](/Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/RefineLibraryFlows.java), [원본 바이트 독립 검증 도구](/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/verify_findings.py)에 있다. 이전 결과는 [첫 바이너리 비교 보고서](/Users/deniallee/Desktop/reverse/T8012_CHECKM8_BINARY_REUSE.md)에 보존했다.
+분석·검증 도구와 결과는 [refinement 폴더](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement), [함수 경계 보정 스크립트](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/RefineLibraryBoundaries.java), [흐름 보정 스크립트](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/RefineLibraryFlows.java), [원본 바이트 독립 검증 도구](/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/verify_findings.py)에 있다. 이전 결과는 [첫 바이너리 비교 보고서](/Users/deniallee/Desktop/apple-t2-research/T8012_CHECKM8_BINARY_REUSE.md)에 보존했다.
 
 아래 목록의 함수 이름은 비교를 위해 선행 밑줄을 정리한 표기다. 로컬 내부 함수도 포함되므로 모두 공개 API라는 뜻은 아니다.
 

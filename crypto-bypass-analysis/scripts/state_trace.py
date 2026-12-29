@@ -8,7 +8,7 @@ import json, sys
 from capstone import *
 from capstone.x86 import *
 
-BIN='/Users/deniallee/Desktop/reverse/full-decomp/inputs/MAIN'
+BIN='/Users/deniallee/Desktop/apple-t2-research/full-decomp/inputs/MAIN'
 DATA=open(BIN,'rb').read()
 # address in __TEXT maps 1:1 (vmaddr - 0x100000000 == file offset)
 def read_code(start, end):

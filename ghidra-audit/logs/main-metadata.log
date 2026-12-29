@@ -1,5 +1,5 @@
 2026-12-19 00:54:40 INFO  (LoggingInitialization) Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-19 00:54:40 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/main-metadata.log  
+2026-12-19 00:54:40 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/logs/main-metadata.log  
 2026-12-19 00:54:40 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
 2026-12-19 00:54:40 INFO  (Preferences) Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences  
 2026-12-19 00:54:40 INFO  (ClassSearcher) Searching for classes...  
@@ -29,19 +29,19 @@
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts  
 2026-12-19 00:54:44 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-19 00:54:44 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/MainPrivacy  
-2026-12-19 00:54:45 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/MainPrivacy  
+2026-12-19 00:54:44 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/MainPrivacy  
+2026-12-19 00:54:45 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/MainPrivacy  
 2026-12-19 00:54:46 DEBUG (SleighLanguage) Took 828ms (296ms inside lock) to initialize language /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.slaspec -> /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.sla  
 2026-12-19 00:54:47 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /MAIN  
-2026-12-19 00:54:48 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
-2026-12-19 00:54:51 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 00:54:48 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'   
+2026-12-19 00:54:51 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java  
 2026-12-19 00:54:53 ERROR (DecompileProcessFactory) os/mac_x86_64/decompile does not exist (see GettingStarted.md, 'Building Native Components')  
 2026-12-19 00:54:55 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT MAIN functions=240 reviewed=0 decompiled=0  
 2026-12-19 00:54:55 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /MAIN  

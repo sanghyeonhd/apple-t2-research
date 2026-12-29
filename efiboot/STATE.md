@@ -32,7 +32,7 @@
 ## 이식 절차 (다음 세션에서 실행)
 1. 사용자가 외장을 타깃 USB-C 포트에 **직결**(허브 금지, Micro-B 케이블).
 2. 타깃 DFU 진입.
-3. `cd /Users/deniallee/Desktop/reverse/checkm9`
+3. `cd /Users/deniallee/Desktop/apple-t2-research/checkm9`
    `GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py ../bin/palera1n-macos-x86_64 -f -v`
    (SSH 루트ful 부팅, iproxy 2222 44 필요)
 4. SSH(root/alpine)에서 Mac NVRAM 쓰기:
@@ -52,5 +52,5 @@
   → USB-C 플래시 드라이브에 installer 재생성(호스트 `/Applications/Install macOS Catalina.app` 7.7GB 있음) 이 가장 확실한 대안.
 
 ## 이전 세션 재개 포인트
-- `/Users/deniallee/Desktop/reverse/efiboot/STATE.md` (본 파일)
+- `/Users/deniallee/Desktop/apple-t2-research/efiboot/STATE.md` (본 파일)
 - 호스트 재부팅 후: Desktop `deepseek-web.command` 로 DSH 세션 재오픈

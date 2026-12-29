@@ -4,7 +4,7 @@ import struct, sys
 from unicorn import *
 from unicorn.x86_const import *
 
-BIN = '/Users/deniallee/Desktop/reverse/full-decomp/inputs/MAIN'
+BIN = '/Users/deniallee/Desktop/apple-t2-research/full-decomp/inputs/MAIN'
 BASE = 0x100000000
 
 def load_image(path):
@@ -73,4 +73,4 @@ for m in re.finditer(rb'[ -~]{6,}', after):
 print('new strings', len(new))
 for a,s in new[:200]: print(a, repr(s))
 
-open('/Users/deniallee/Desktop/reverse/full-decomp/flatten-work/deobf/main_after_strdec.bin','wb').write(after)
+open('/Users/deniallee/Desktop/apple-t2-research/full-decomp/flatten-work/deobf/main_after_strdec.bin','wb').write(after)

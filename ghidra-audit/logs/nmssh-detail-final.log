@@ -1,5 +1,5 @@
 2026-12-19 01:27:24 INFO  (LoggingInitialization) Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-19 01:27:24 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/nmssh-detail-final.log  
+2026-12-19 01:27:24 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/logs/nmssh-detail-final.log  
 2026-12-19 01:27:24 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
 2026-12-19 01:27:24 INFO  (Preferences) Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences  
 2026-12-19 01:27:24 INFO  (ClassSearcher) Searching for classes...  
@@ -29,17 +29,17 @@
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts  
 2026-12-19 01:27:28 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-19 01:27:28 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries  
-2026-12-19 01:27:28 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries  
+2026-12-19 01:27:28 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries  
+2026-12-19 01:27:28 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedLibraries  
 2026-12-19 01:27:29 DEBUG (SleighLanguage) Took 554ms (190ms inside lock) to initialize language /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.slaspec -> /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.sla  
 2026-12-19 01:27:30 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /F02  
-2026-12-19 01:27:30 INFO  (HeadlessAnalyzer) REPORT: Execute script: NMSSHPrivacyDetail.java '/Users/deniallee/Desktop/reverse/ghidra-audit/nmssh-detail'   
-2026-12-19 01:27:32 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/NMSSHPrivacyDetail.java  
+2026-12-19 01:27:30 INFO  (HeadlessAnalyzer) REPORT: Execute script: NMSSHPrivacyDetail.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/nmssh-detail'   
+2026-12-19 01:27:32 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/NMSSHPrivacyDetail.java  
 2026-12-19 01:27:34 INFO  (GhidraScript) NMSSHPrivacyDetail.java> NMSSH_PRIVACY_METHODS 17  

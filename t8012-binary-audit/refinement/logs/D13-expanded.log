@@ -25,7 +25,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -38,9 +38,9 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessProject)  
 INFO  REPORT: Processing read-only project file: /D13 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: ExpandedLibraryDecompile.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/ExpandedLibraryDecompile.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ExpandedLibraryDecompile.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/ExpandedLibraryDecompile.java (HeadlessAnalyzer)  
 INFO  ExpandedLibraryDecompile.java> EXPANDED_LIBRARY_DECOMPILE D13 count=11 (GhidraScript)  

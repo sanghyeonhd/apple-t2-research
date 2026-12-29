@@ -34,8 +34,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -43,14 +43,14 @@
             "-g0",
             "-O0",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -62,8 +62,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -72,9 +72,9 @@
             "-O0",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/core.ll"
           ],
           "exit_code": 0
         },
@@ -86,8 +86,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -95,14 +95,14 @@
             "-g0",
             "-O0",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -114,8 +114,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -124,9 +124,9 @@
             "-O0",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -138,8 +138,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -147,14 +147,14 @@
             "-g0",
             "-O0",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -166,8 +166,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -176,9 +176,9 @@
             "-O0",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -193,15 +193,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O0/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O0",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O0/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O0",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O0",
       "sha256": "67f5b2b58b9953eee0a26facdaf8c19a64967ce27ebad6cf65e282224158f313",
       "bytes": 34456
     },
@@ -218,8 +218,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -227,14 +227,14 @@
             "-g0",
             "-O1",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -246,8 +246,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -256,9 +256,9 @@
             "-O1",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/core.ll"
           ],
           "exit_code": 0
         },
@@ -270,8 +270,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -279,14 +279,14 @@
             "-g0",
             "-O1",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -298,8 +298,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -308,9 +308,9 @@
             "-O1",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -322,8 +322,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -331,14 +331,14 @@
             "-g0",
             "-O1",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -350,8 +350,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -360,9 +360,9 @@
             "-O1",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -377,15 +377,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O1/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O1",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O1/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O1",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O1",
       "sha256": "013f0d205f150ef2285aae779a97ceaa8e9e90815b5770f6012449fc539f0a38",
       "bytes": 29256
     },
@@ -402,8 +402,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -411,14 +411,14 @@
             "-g0",
             "-O2",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -430,8 +430,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -440,9 +440,9 @@
             "-O2",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/core.ll"
           ],
           "exit_code": 0
         },
@@ -454,8 +454,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -463,14 +463,14 @@
             "-g0",
             "-O2",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -482,8 +482,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -492,9 +492,9 @@
             "-O2",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -506,8 +506,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -515,14 +515,14 @@
             "-g0",
             "-O2",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -534,8 +534,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -544,9 +544,9 @@
             "-O2",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -561,15 +561,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2",
       "sha256": "6e8f1b123ad8993fe586916363b2c0b70f863d10a77b59b3b8c570b984266fa6",
       "bytes": 29256
     },
@@ -586,8 +586,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -595,14 +595,14 @@
             "-g0",
             "-O3",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -614,8 +614,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -624,9 +624,9 @@
             "-O3",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/core.ll"
           ],
           "exit_code": 0
         },
@@ -638,8 +638,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -647,14 +647,14 @@
             "-g0",
             "-O3",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -666,8 +666,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -676,9 +676,9 @@
             "-O3",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -690,8 +690,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -699,14 +699,14 @@
             "-g0",
             "-O3",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -718,8 +718,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -728,9 +728,9 @@
             "-O3",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -745,15 +745,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O3/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O3",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O3/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O3",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O3",
       "sha256": "a47213d2a7cd4d4e4348c10b1064067c7e7231f7882a019437f9dc6dc405b794",
       "bytes": 29256
     },
@@ -770,8 +770,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -779,14 +779,14 @@
             "-g0",
             "-Os",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -798,8 +798,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -808,9 +808,9 @@
             "-Os",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/core.ll"
           ],
           "exit_code": 0
         },
@@ -822,8 +822,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -831,14 +831,14 @@
             "-g0",
             "-Os",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -850,8 +850,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -860,9 +860,9 @@
             "-Os",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -874,8 +874,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -883,14 +883,14 @@
             "-g0",
             "-Os",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -902,8 +902,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -912,9 +912,9 @@
             "-Os",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -929,15 +929,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Os/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Os",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Os/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Os",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Os",
       "sha256": "6ea29b29abd6126f4ecd448170bb55e664f41296063b3638e04ae16410070e07",
       "bytes": 29440
     },
@@ -954,8 +954,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -963,14 +963,14 @@
             "-g0",
             "-Oz",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -982,8 +982,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -992,9 +992,9 @@
             "-Oz",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/core.ll"
           ],
           "exit_code": 0
         },
@@ -1006,8 +1006,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1015,14 +1015,14 @@
             "-g0",
             "-Oz",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1034,8 +1034,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1044,9 +1044,9 @@
             "-Oz",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -1058,8 +1058,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1067,14 +1067,14 @@
             "-g0",
             "-Oz",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1086,8 +1086,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1096,9 +1096,9 @@
             "-Oz",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -1113,15 +1113,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_Oz/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Oz",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_Oz/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_Oz",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_Oz",
       "sha256": "44a833f2500e170ae78ff7eaf043230c2d081b98655962800dc6b073999e8273",
       "bytes": 25464
     },
@@ -1138,8 +1138,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1148,14 +1148,14 @@
             "-O2",
             "-fno-inline",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1167,8 +1167,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1178,9 +1178,9 @@
             "-fno-inline",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/core.ll"
           ],
           "exit_code": 0
         },
@@ -1192,8 +1192,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1202,14 +1202,14 @@
             "-O2",
             "-fno-inline",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1221,8 +1221,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1232,9 +1232,9 @@
             "-fno-inline",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -1246,8 +1246,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1256,14 +1256,14 @@
             "-O2",
             "-fno-inline",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1275,8 +1275,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1286,9 +1286,9 @@
             "-fno-inline",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -1303,15 +1303,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/CLT_O2_NOINLINE/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2_NOINLINE",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/CLT_O2_NOINLINE/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/CLT_O2_NOINLINE",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/CLT_O2_NOINLINE",
       "sha256": "7a59fdd8d1d427646204b148c7c66be0ccc32a88685abcd1c8e9c7a606003676",
       "bytes": 30368
     },
@@ -1328,8 +1328,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1337,14 +1337,14 @@
             "-g0",
             "-O0",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1356,8 +1356,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1366,9 +1366,9 @@
             "-O0",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/core.ll"
           ],
           "exit_code": 0
         },
@@ -1380,8 +1380,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1389,14 +1389,14 @@
             "-g0",
             "-O0",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1408,8 +1408,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1418,9 +1418,9 @@
             "-O0",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -1432,8 +1432,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1441,14 +1441,14 @@
             "-g0",
             "-O0",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1460,8 +1460,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1470,9 +1470,9 @@
             "-O0",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -1487,15 +1487,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O0/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O0",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O0/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O0",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O0",
       "sha256": "11c78d8587679de47cdc936eebd2ebca98da17314320cc4f70bc46c9d29e5c00",
       "bytes": 34456
     },
@@ -1512,8 +1512,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1521,14 +1521,14 @@
             "-g0",
             "-O1",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1540,8 +1540,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1550,9 +1550,9 @@
             "-O1",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/core.ll"
           ],
           "exit_code": 0
         },
@@ -1564,8 +1564,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1573,14 +1573,14 @@
             "-g0",
             "-O1",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1592,8 +1592,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1602,9 +1602,9 @@
             "-O1",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -1616,8 +1616,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1625,14 +1625,14 @@
             "-g0",
             "-O1",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1644,8 +1644,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1654,9 +1654,9 @@
             "-O1",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -1671,15 +1671,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O1/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O1",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O1/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O1",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O1",
       "sha256": "a24268dbe1d7b5321d5a41930fbeb5e2743c242acf8d55831e96d4001c629455",
       "bytes": 29248
     },
@@ -1696,8 +1696,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1705,14 +1705,14 @@
             "-g0",
             "-O2",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1724,8 +1724,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1734,9 +1734,9 @@
             "-O2",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/core.ll"
           ],
           "exit_code": 0
         },
@@ -1748,8 +1748,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1757,14 +1757,14 @@
             "-g0",
             "-O2",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1776,8 +1776,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1786,9 +1786,9 @@
             "-O2",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -1800,8 +1800,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1809,14 +1809,14 @@
             "-g0",
             "-O2",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1828,8 +1828,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1838,9 +1838,9 @@
             "-O2",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -1855,15 +1855,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2",
       "sha256": "62e8b138ec2bb3e0e655a5b41ad594ea39e7aeacc5fb6ef54fd18b11cbf82295",
       "bytes": 29248
     },
@@ -1880,8 +1880,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1889,14 +1889,14 @@
             "-g0",
             "-O3",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1908,8 +1908,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1918,9 +1918,9 @@
             "-O3",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/core.ll"
           ],
           "exit_code": 0
         },
@@ -1932,8 +1932,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1941,14 +1941,14 @@
             "-g0",
             "-O3",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -1960,8 +1960,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1970,9 +1970,9 @@
             "-O3",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -1984,8 +1984,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -1993,14 +1993,14 @@
             "-g0",
             "-O3",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2012,8 +2012,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2022,9 +2022,9 @@
             "-O3",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -2039,15 +2039,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O3/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O3",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O3/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O3",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O3",
       "sha256": "a164e1dacae6da3c9551c472c23f7e47ecc8843c3e790fedadb9df065fa7de67",
       "bytes": 29248
     },
@@ -2064,8 +2064,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2073,14 +2073,14 @@
             "-g0",
             "-Os",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2092,8 +2092,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2102,9 +2102,9 @@
             "-Os",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/core.ll"
           ],
           "exit_code": 0
         },
@@ -2116,8 +2116,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2125,14 +2125,14 @@
             "-g0",
             "-Os",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2144,8 +2144,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2154,9 +2154,9 @@
             "-Os",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -2168,8 +2168,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2177,14 +2177,14 @@
             "-g0",
             "-Os",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2196,8 +2196,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2206,9 +2206,9 @@
             "-Os",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -2223,15 +2223,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Os/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Os",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Os/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Os",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Os",
       "sha256": "4964cdf447bd7db4ddfa73bde83c27bdfdfb88e97538885bb8fe1388dc07fa46",
       "bytes": 29440
     },
@@ -2248,8 +2248,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2257,14 +2257,14 @@
             "-g0",
             "-Oz",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2276,8 +2276,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2286,9 +2286,9 @@
             "-Oz",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/core.ll"
           ],
           "exit_code": 0
         },
@@ -2300,8 +2300,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2309,14 +2309,14 @@
             "-g0",
             "-Oz",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2328,8 +2328,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2338,9 +2338,9 @@
             "-Oz",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -2352,8 +2352,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2361,14 +2361,14 @@
             "-g0",
             "-Oz",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2380,8 +2380,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2390,9 +2390,9 @@
             "-Oz",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -2407,15 +2407,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_Oz/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Oz",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_Oz/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_Oz",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_Oz",
       "sha256": "e0fc6b72851248acd0b275d858398b533867466328e65f9ef5af8fa24d3a9ea7",
       "bytes": 25464
     },
@@ -2432,8 +2432,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2442,14 +2442,14 @@
             "-O2",
             "-fno-inline",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/core.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/core.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/core.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2461,8 +2461,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2472,9 +2472,9 @@
             "-fno-inline",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/core.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/core.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/core.ll"
           ],
           "exit_code": 0
         },
@@ -2486,8 +2486,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2496,14 +2496,14 @@
             "-O2",
             "-fno-inline",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/descriptor.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/descriptor.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/descriptor.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2515,8 +2515,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2526,9 +2526,9 @@
             "-fno-inline",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/descriptor.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/descriptor.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/descriptor.ll"
           ],
           "exit_code": 0
         },
@@ -2540,8 +2540,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2550,14 +2550,14 @@
             "-O2",
             "-fno-inline",
             "-c",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/threads_posix.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/threads_posix.o",
             "-Rpass=inline",
             "-Rpass-missed=inline",
             "-fsave-optimization-record=yaml",
             "-foptimization-record-passes=inline",
-            "-foptimization-record-file=/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/threads_posix.opt.yaml"
+            "-foptimization-record-file=/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/threads_posix.opt.yaml"
           ],
           "exit_code": 0
         },
@@ -2569,8 +2569,8 @@
             "x86_64-apple-macos10.13",
             "-isysroot",
             "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/config",
-            "-I/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/config",
+            "-I/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb",
             "-fno-lto",
             "-fno-omit-frame-pointer",
             "-fno-stack-protector",
@@ -2580,9 +2580,9 @@
             "-fno-inline",
             "-S",
             "-emit-llvm",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/source/libusb-1.0.9/libusb/os/threads_posix.c",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/threads_posix.ll"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/threads_posix.ll"
           ],
           "exit_code": 0
         },
@@ -2597,15 +2597,15 @@
             "-dynamiclib",
             "-Wl,-undefined,dynamic_lookup",
             "-o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/core.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/descriptor.o",
-            "/Users/deniallee/Desktop/reverse/libusb-compiler-study/build/XCODE_O2_NOINLINE/threads_posix.o"
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2_NOINLINE",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/core.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/descriptor.o",
+            "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build/XCODE_O2_NOINLINE/threads_posix.o"
           ],
           "exit_code": 0
         }
       ],
-      "library": "/Users/deniallee/Desktop/reverse/libusb-compiler-study/inputs/XCODE_O2_NOINLINE",
+      "library": "/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/inputs/XCODE_O2_NOINLINE",
       "sha256": "28d6267c78de9a229ad6bef422464055b75824f95609e19467484b6ffca54cc4",
       "bytes": 30368
     }

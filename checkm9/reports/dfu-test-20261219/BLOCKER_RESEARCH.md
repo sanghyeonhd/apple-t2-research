@@ -36,8 +36,8 @@
    "stuck after Booting pongoOS... but device visually boots" 가능)
 - 즉 palera1n 내장 checkra1n (patched) 이 T2 에서 동작한다는 의미.
 - palera1n v2.4 (2026-07-27) macOS x86_64 binary + HoolockLinux Pongo.bin (238096 B) 확보:
-  - `/Users/deniallee/Desktop/reverse/palera1n-dl/palera1n-macos-x86_64`
-  - `/Users/deniallee/Desktop/reverse/checkm8-oss/10-linux-on-checkm8/HoolockLinux__docs/binaries/Pongo.bin`
+  - `/Users/deniallee/Desktop/apple-t2-research/palera1n-dl/palera1n-macos-x86_64`
+  - `/Users/deniallee/Desktop/apple-t2-research/checkm8-oss/10-linux-on-checkm8/HoolockLinux__docs/binaries/Pongo.bin`
   - help: "iOS/iPadOS/tvOS 15-26, bridgeOS 5-10 arm64 jailbreaking tool"; `-l` rootless, `-p` pongo shell, `-k` pongo image
 - 관련: Hackers-In-inTrusion/T2_PWN_PongoOS (04-checkra1n-pongoos) 는 T2 전용 PongoOS.
   README: `checkra1n -c -v -k PongoConsolidated.bin -p` (modded checkra1n = checkrainb, 바이너리는 미확보).

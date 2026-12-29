@@ -16,7 +16,7 @@
 
 ## DFU 세션 순서 (권장)
 ```
-cd /Users/deniallee/Desktop/reverse/checkm9
+cd /Users/deniallee/Desktop/apple-t2-research/checkm9
 GASTER_TIMEOUT=900 .venv/bin/python -u ../gaster-build/run_gaster.py \
   ../bin/palera1n-macos-x86_64 \
   -r ../t2-analysis/ramdisk/ramdisk_patched.lzma -f -v

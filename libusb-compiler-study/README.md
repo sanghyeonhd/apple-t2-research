@@ -2,9 +2,9 @@
 
 This directory contains an independent experiment on copied official libusb source. It does not consume installed applications or earlier binary-analysis inputs. The generated libraries are static-analysis fixtures; they are not loaded, executed, installed, or used with a USB device.
 
-Read the [Korean findings](/Users/deniallee/Desktop/reverse/LIBUSB_COMPILER_STUDY.md) and [validation summary](/Users/deniallee/Desktop/reverse/libusb-compiler-study/results/summary.json).
+Read the [Korean findings](/Users/deniallee/Desktop/apple-t2-research/LIBUSB_COMPILER_STUDY.md) and [validation summary](/Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/results/summary.json).
 
-The two O0 switch failures have a separate [recovery report](/Users/deniallee/Desktop/reverse/LIBUSB_SWITCH_RECOVERY.md). Byte-verified destination overrides restore both CFGs; the decompiler retains an explicit manual-override notice. Baseline files remain unchanged. `results/function-observations-recovered.csv` distinguishes the 110 original automatic observations from the two manually repaired observations. See `switch-recovery/README.md` for the follow-up procedure.
+The two O0 switch failures have a separate [recovery report](/Users/deniallee/Desktop/apple-t2-research/LIBUSB_SWITCH_RECOVERY.md). Byte-verified destination overrides restore both CFGs; the decompiler retains an explicit manual-override notice. Baseline files remain unchanged. `results/function-observations-recovered.csv` distinguishes the 110 original automatic observations from the two manually repaired observations. See `switch-recovery/README.md` for the follow-up procedure.
 
 The experiment uses two Apple Clang 17 builds, seven optimization settings, three translation units and eight representative functions. Compiler commands, fixed flags, SDK and input hashes are in `build-manifest.json`. The three source units are `core.c`, `descriptor.c`, and `os/threads_posix.c`. The backend is not linked into a working libusb distribution.
 
@@ -13,7 +13,7 @@ The original source is read from `../libusb-comparison/source/libusb-1.0.9`. Onl
 To rebuild the source-only experiment on this machine:
 
 ```sh
-cd /Users/deniallee/Desktop/reverse/libusb-compiler-study
+cd /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study
 python3 build_study.py
 python3 analyze_ir.py
 python3 collect_reference.py

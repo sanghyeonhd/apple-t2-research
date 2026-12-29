@@ -43,10 +43,10 @@ real way to steer the boot (OpenCore on external EFI partition: GPT type EFI,
 
 | path | what |
 |---|---|
-| `/Users/deniallee/Desktop/reverse/macefi/J152F.RELEASE.payload` | `Firmware/MacEFI/J152F.RELEASE.im4p` → IM4P payload, 8,388,608 B, "Intel serial flash for PCH ROM" — the x86 UEFI flash image |
-| `/Users/deniallee/Desktop/reverse/macefi/iBoot.j152f.dec` | `Firmware/all_flash/iBoot.j152f.RELEASE.im4p` → LZFSE decompressed, 1,518,712 B |
-| `/Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec` | KernelCache for iBridge2,14 (BuildManifest BuildIdentity ApBoardID 0x3A) — decompressed 40,058,908 B |
-| `/Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2d.dec` | the other kernelcache (not our board), 38,338,588 B |
+| `/Users/deniallee/Desktop/apple-t2-research/macefi/J152F.RELEASE.payload` | `Firmware/MacEFI/J152F.RELEASE.im4p` → IM4P payload, 8,388,608 B, "Intel serial flash for PCH ROM" — the x86 UEFI flash image |
+| `/Users/deniallee/Desktop/apple-t2-research/macefi/iBoot.j152f.dec` | `Firmware/all_flash/iBoot.j152f.RELEASE.im4p` → LZFSE decompressed, 1,518,712 B |
+| `/Users/deniallee/Desktop/apple-t2-research/macefi/kernelcache.release.ibridge2p.dec` | KernelCache for iBridge2,14 (BuildManifest BuildIdentity ApBoardID 0x3A) — decompressed 40,058,908 B |
+| `/Users/deniallee/Desktop/apple-t2-research/macefi/kernelcache.release.ibridge2d.dec` | the other kernelcache (not our board), 38,338,588 B |
 | `notes/efivars-20261225.txt` | ioreg `"Variables"` dump (88,744 B) — all EFI variables at 18:35 KST |
 | `notes/NVRAM_NEW.snapshot-20261225.bin` | `/private/var/db/NVRAM_NEW.snapshot` (15,514 B) — Secure-boot key material, NOT the nvram -m store |
 

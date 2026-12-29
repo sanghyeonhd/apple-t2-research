@@ -1,6 +1,6 @@
 [MacBookPro16,1 T2 — macOS 26 Tahoe 를 "새 APFS 볼륨"에 설치 시도 — 인수인계 프롬프트]
 
-# 0. 작업 전에 반드시 읽을 것 (이 폴더 = /Users/deniallee/Desktop/reverse/t2-success-1101)
+# 0. 작업 전에 반드시 읽을 것 (이 폴더 = /Users/deniallee/Desktop/apple-t2-research/t2-success-1101)
 - START_HERE.md · OPTION_BOOT_SUCCESS_RECIPE.md · CAUTIONS_AFTER_SUCCESS.md
 - TAHOE_NEW_VOLUME_HANDOFF.md (이 작업의 위험·체크)
 - APPLICATION: APPLICABILITY_OTHER_MACS.md · OPTION_BOOT_OTHER_MACS.md (offset 자가진단)
@@ -63,8 +63,8 @@ macOS 26 설치/업데이트는 **bridgeOS(T2 펌웨어)도 올린다**. 우리 
 - 위험 때문에 중단한 경우 그 이유
 
 # 8. 참고 경로
-- 성공 폴더: /Users/deniallee/Desktop/reverse/t2-success-1101/
-- DFU 도구: /Users/deniallee/Desktop/reverse/checkm9/.venv/bin/python + ../gaster-build/run_gaster.py
+- 성공 폴더: /Users/deniallee/Desktop/apple-t2-research/t2-success-1101/
+- DFU 도구: /Users/deniallee/Desktop/apple-t2-research/checkm9/.venv/bin/python + ../gaster-build/run_gaster.py
   + ../bin/palera1n-macos-x86_64 + ../t2-analysis/ramdisk/ramdisk_patched.dmg (EXECUTION_SHEET §1)
 - t2ssh: tmp_archive/t2ssh.exp, iproxy 2222 44
 

@@ -25,7 +25,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -38,16 +38,16 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessAnalyzer)  
-INFO  Creating project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/projects/RefinedLibraries (DefaultProject)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/projects/RefinedLibraries (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/t8012-binary-audit/inputs/D13 (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/projects/RefinedLibraries (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/inputs/D13 (HeadlessAnalyzer)  
 INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
 INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/t8012-binary-audit/inputs/D13?MD5=5b6dda0ea1af1a282494c7fb2bcb19db...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/inputs/D13?MD5=5b6dda0ea1af1a282494c7fb2bcb19db...
 ------------------------------------------------
 
 Linking the External Programs of 'D13' to imported libraries...
@@ -58,15 +58,15 @@ Linking the External Programs of 'D13' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: RefineLibraryBoundaries.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/macho-metadata.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/RefineLibraryBoundaries.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefineLibraryBoundaries.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/macho-metadata.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/RefineLibraryBoundaries.java (HeadlessAnalyzer)  
 INFO  RefineLibraryBoundaries.java> REFINED_BOUNDARIES declared=5861 generic_functions_disassembled=129 (GhidraScript)  
-INFO  REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/GenericLibraryFingerprint.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: GenericLibraryFingerprint.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/GenericLibraryFingerprint.java (HeadlessAnalyzer)  
 WARN  Decompiling 100018478, pcode error at 100018626: Unable to resolve constructor at 100018626 (DecompileCallback)  
 INFO  GenericLibraryFingerprint.java> GENERIC_RESULT D13 selected=35 decompiled=35 (GhidraScript)  
-INFO  REPORT: Execute script: LibraryWarningDetails.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/refinement/warnings-after.json'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/LibraryWarningDetails.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LibraryWarningDetails.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/refinement/warnings-after.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/LibraryWarningDetails.java (HeadlessAnalyzer)  
 WARN  Decompiling 100018478, pcode error at 100018626: Unable to resolve constructor at 100018626 (DecompileCallback)  
 INFO  LibraryWarningDetails.java> WARNING_DETAIL functions=13 (GhidraScript)  
 INFO  /D13: file created (deniallee) (LocalFileSystem)  

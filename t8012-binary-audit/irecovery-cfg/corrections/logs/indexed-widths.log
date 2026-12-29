@@ -25,7 +25,7 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
@@ -38,11 +38,11 @@ INFO  HEADLESS Script Paths:
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/projects/IRecoveryStructure (HeadlessAnalyzer)  
-INFO  Opening project: /Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/projects/IRecoveryStructure (HeadlessProject)  
+INFO  Opening existing project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/projects/IRecoveryStructure (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/projects/IRecoveryStructure (HeadlessProject)  
 INFO  REPORT: Processing project file: /inputs/D15 (HeadlessAnalyzer)  
-INFO  REPORT: Execute script: IRecoveryIndexedDataWidths.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/before' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoveryIndexedDataWidths.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: IRecoveryIndexedDataWidths.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/before' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoveryIndexedDataWidths.java (HeadlessAnalyzer)  
 ERROR REPORT SCRIPT ERROR:  (HeadlessAnalyzer) java.lang.NullPointerException: Cannot invoke "java.lang.Long.longValue()" because the return value of "java.util.Map.get(Object)" is null
 	at IRecoveryIndexedDataWidths.value(IRecoveryIndexedDataWidths.java:15)
 	at IRecoveryIndexedDataWidths.run(IRecoveryIndexedDataWidths.java:37)
@@ -60,7 +60,7 @@ ERROR REPORT SCRIPT ERROR:  (HeadlessAnalyzer) java.lang.NullPointerException: C
 	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
 	at ghidra.Ghidra.main(Ghidra.java:41)
  
-INFO  REPORT: Execute script: IRecoveryWarningDetails.java '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/warning-selection.json' '/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/corrections/results/after'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t8012-binary-audit/scripts/IRecoveryWarningDetails.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: IRecoveryWarningDetails.java '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/metadata.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/warning-selection.json' '/Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/irecovery-cfg/corrections/results/after'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/apple-t2-research/t8012-binary-audit/scripts/IRecoveryWarningDetails.java (HeadlessAnalyzer)  
 INFO  IRecoveryWarningDetails.java> IRECOVERY_WARNING_DETAILS D15 count=7 (GhidraScript)  
 INFO  REPORT: Save succeeded for processed file: /inputs/D15 (HeadlessAnalyzer)  

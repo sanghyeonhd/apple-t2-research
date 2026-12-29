@@ -5,7 +5,7 @@ Only the `CLT_O0` and `XCODE_O0` libraries from this study are allowed. `switch-
 The byte-reading preparation and final validation are repeatable without altering the captured analysis project:
 
 ```sh
-cd /Users/deniallee/Desktop/reverse/libusb-compiler-study
+cd /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study
 python3 prepare_switch_recovery.py
 python3 validate_switch_recovery.py
 python3 assemble_results.py
@@ -18,15 +18,15 @@ The recorded Ghidra run used the command below. For a fresh reproduction, use NE
 ```sh
 JAVA_HOME=/Users/deniallee/Library/Java/JavaVirtualMachines/openjdk-25/Contents/Home \
 /Users/deniallee/Applications/ghidra_12.2_PUBLIC/support/analyzeHeadless \
-  /Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/project \
+  /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/project \
   SwitchRecovery \
-  -import /Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/inputs \
+  -import /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/inputs \
   -recursive -analysisTimeoutPerFile 90 \
-  -scriptPath /Users/deniallee/Desktop/reverse/libusb-compiler-study/scripts \
+  -scriptPath /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/scripts \
   -postScript RecoverOfficialSwitch.java \
-    /Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/switch-evidence.json \
-    /Users/deniallee/Desktop/reverse/libusb-compiler-study/switch-recovery/results \
-    /Users/deniallee/Desktop/reverse/libusb-compiler-study/build-manifest.json
+    /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/switch-evidence.json \
+    /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/switch-recovery/results \
+    /Users/deniallee/Desktop/apple-t2-research/libusb-compiler-study/build-manifest.json
 ```
 
 `RecoverOfficialSwitch.java` captures the baseline, tests a larger entry limit, annotates the table/flow/body, supplies byte-verified unique destinations as an explicit switch override, rechecks eight representative functions, and finally captures a separate source-prototype control. Each stage has independent C output and JSON metadata. The input SHA-256 is enforced before analysis annotations.

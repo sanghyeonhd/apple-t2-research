@@ -1,5 +1,5 @@
 2026-12-19 01:09:11 INFO  (LoggingInitialization) Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-19 01:09:11 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/markers-main.log  
+2026-12-19 01:09:11 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/logs/markers-main.log  
 2026-12-19 01:09:11 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
 2026-12-19 01:09:11 INFO  (Preferences) Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences  
 2026-12-19 01:09:11 INFO  (ClassSearcher) Searching for classes...  
@@ -29,17 +29,17 @@
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts  
 2026-12-19 01:09:15 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-19 01:09:15 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedMain  
-2026-12-19 01:09:15 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedMain  
+2026-12-19 01:09:15 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedMain  
+2026-12-19 01:09:15 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/FocusedMain  
 2026-12-19 01:09:17 DEBUG (SleighLanguage) Took 835ms (259ms inside lock) to initialize language /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.slaspec -> /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.sla  
 2026-12-19 01:09:18 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /MAIN  
-2026-12-19 01:09:19 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyMarkers.java '/Users/deniallee/Desktop/reverse/ghidra-audit/markers'   
-2026-12-19 01:09:19 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyMarkers.java  
+2026-12-19 01:09:19 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyMarkers.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/markers'   
+2026-12-19 01:09:19 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyMarkers.java  
 2026-12-19 01:09:21 INFO  (GhidraScript) PrivacyMarkers.java> PRIVACY_MARKERS MAIN  

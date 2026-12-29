@@ -1,5 +1,5 @@
 2026-12-19 00:53:50 INFO  (LoggingInitialization) Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-19 00:53:50 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/import-main.log  
+2026-12-19 00:53:50 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/logs/import-main.log  
 2026-12-19 00:53:50 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
 2026-12-19 00:53:50 INFO  (Preferences) Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences  
 2026-12-19 00:53:50 INFO  (ClassSearcher) Searching for classes...  
@@ -31,20 +31,20 @@
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
     /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts  
 2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/MainPrivacy  
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) Creating project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/MainPrivacy  
 2026-12-19 00:53:54 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
 2026-12-19 00:53:54 DEBUG (DefaultProjectManager) 	no recent project directories found  
-2026-12-19 00:53:54 INFO  (DefaultProject) Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/MainPrivacy  
+2026-12-19 00:53:54 INFO  (DefaultProject) Creating project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/MainPrivacy  
 2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
-2026-12-19 00:53:54 INFO  (HeadlessAnalyzer)      project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/MainPrivacy  
-2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN  
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer)      project: /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/projects/MainPrivacy  
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) IMPORTING: file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/MAIN  
 2026-12-19 00:53:59 WARN  (SleighCompile) 390 NOP constructors found  
 2026-12-19 00:53:59 WARN  (SleighCompile) Use -n switch to list each individually  
 2026-12-19 00:53:59 WARN  (SleighCompile) ia.sinc:1029: Table 'pcRelSimm32_32' exports size 0  
@@ -59,7 +59,7 @@
 2026-12-19 00:54:03 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:64:default:gcc  
 2026-12-19 00:54:03 INFO  (ProgramLoader) Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java]  
 2026-12-19 00:54:15 INFO  (ProgramLoader) Additional info:
-Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN?MD5=7025bef42c12729ee2a92c1a18213168...
+Loading file:///Users/deniallee/Desktop/apple-t2-research/ghidra-audit/inputs/MAIN?MD5=7025bef42c12729ee2a92c1a18213168...
 ------------------------------------------------
 
 Linking the External Programs of 'MAIN' to imported libraries...
@@ -78,11 +78,11 @@ Linking the External Programs of 'MAIN' to imported libraries...
 
   
 2026-12-19 00:54:15 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
-2026-12-19 00:54:15 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 00:54:15 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/apple-t2-research/ghidra-audit/results'   
 2026-12-19 00:54:16 ERROR (HeadlessAnalyzer) PrivacyInventory.java:122: error: ')' or ',' expected
    "setAllowsInvalidSSLCertificate:","shouldTrustHost:"]));
                                                        ^
-skipping /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java
+skipping /Users/deniallee/Desktop/apple-t2-research/ghidra-audit/scripts/PrivacyInventory.java
   
 2026-12-19 00:54:16 ERROR (HeadlessAnalyzer) REPORT SCRIPT ERROR: PrivacyInventory.java : The class could not be found. It must be the public class of the .java file: PrivacyInventory not found by 94abc7b2 [1] ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: PrivacyInventory not found by 94abc7b2 [1]
 	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)

@@ -125,7 +125,7 @@
 ## 빌드/호스트 조건 (요약)
 
 - 대상 기기 bridgeOS **11.0.1 (24P6010)** (패치 주소가 11.0/11.0.1 용)
-- 호스트: `/Users/deniallee/Desktop/reverse/checkm9/.venv` python, `gaster-build/run_gaster.py`, `bin/palera1n-macos-x86_64`,
+- 호스트: `/Users/deniallee/Desktop/apple-t2-research/checkm9/.venv` python, `gaster-build/run_gaster.py`, `bin/palera1n-macos-x86_64`,
   `t2-analysis/ramdisk/ramdisk_patched.dmg`, `iproxy 2222 44`, `expect`, USB-C
 - DFU 진입은 물리 조작. DFU→gaster 후 SSH 는 1~2분내에 끊김(지구본) → 한 SSH 세션에서 일괄.
 
