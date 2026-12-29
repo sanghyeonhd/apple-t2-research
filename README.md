@@ -78,3 +78,16 @@ cd checkm9
 - `EFI-Check-1227/` · `WD-FAT32-1227/` — EFI/외장 FAT32 점검 기록
 - `T2-500GB-20261224-202647.YzSF3e/` (+ .zip) — 500GB 볼륨 레코드
 - `DeepSeek/` — 관련 프롬프트·증거
+
+
+## 저장소 구성 (2026-12-29 폴더 정리)
+
+- `docs/` — 최상위 분석 보고서 27개 (CHECKM8_*, T8012_*, LIBUSB_*, IRECOVERY2_*, REA_ANALYSIS 등)
+- `packages/` — Checkm8.info 설치 패키지/zip
+- `scripts/` — fix_efi_type.py
+- `T2UCRT/` — T2 UCRT·activation 연구 및 Sequoia/Tahoe 시도 기록 (2026-12-22~29)
+- `t2-success-1101/` — 15.7.4 성공 상태 문서·덤프·bootguard·프롬프트 모음
+- `t2-analysis/`, `t2-analysis-84/`, `t8012-binary-audit/`, `ghidra-audit/`, `macefi/`, `full-decomp/` — T2 펌웨어 분석
+- `checkm9/`, `achilles-build/`, `gaster-build/`, `gaster-good/`, `checkm8-oss/`, `checkm8-real/` — checkm8 / DFU 툴
+- `vm/`, `opencore/`, `efiboot/`, `checkra1n-dmg/`, `palera1n-dl/` — VM·EFI·도구
+- `evidence/`, `t2-state-backup-20261225/`, `t2-boot-control/`, `t2-repo-comparison/`, `libusb-comparison/`, `libusb-compiler-study/`, `crypto-bypass-analysis/`, `macvdmtool-src/`, `reference/`, `bin/` — 기타 자료
