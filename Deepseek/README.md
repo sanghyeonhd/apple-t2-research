@@ -12,7 +12,7 @@
 - `storages/`, `llm-deepseek/` — 세션 관련 저장 데이터
 - `profiles/` — `web`, `headless` 프로필 설정
 
-로그인 파일(`.credentials.yaml`)과 익명 사용자 ID(`.anonymous-user-id`)는 뺐습니다. 새 컴퓨터에서 다시 로그인해야 합니다.
+로그인 파일(`.credentials.yaml`)과 익명 사용자 ID(`.anonymous-user-id`)는 이 폴더에 없고, 비공개 릴리스의 `dsh-login.tar.gz`에 따로 있습니다.
 
 ## 다른 컴퓨터에서 복원
 

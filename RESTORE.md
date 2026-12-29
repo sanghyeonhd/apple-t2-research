@@ -31,7 +31,7 @@ gh release download large-artifacts-20261229 --repo sanghyeonhd/apple-t2-researc
 (cd ~/Downloads/t2-release && shasum -a 256 -c ~/Desktop/apple-t2-research/RELEASE_SHA256SUMS)
 ```
 
-12개가 모두 `OK`여야 합니다. `FAILED`가 나온 파일은 지우고 위 명령을 다시 실행하세요.
+13개가 모두 `OK`여야 합니다. `FAILED`가 나온 파일은 지우고 위 명령을 다시 실행하세요.
 
 ## 3. 압축 풀기
 
@@ -71,12 +71,20 @@ shasum -a 256 -c SHA256SUMS
 cat dsh-sessions.tar.gz.part-* | tar -xzf - -C ~
 ```
 
-작업 폴더에서 dsh를 열고 DeepSeek 계정으로 로그인합니다. 로그인 파일은 백업에 없습니다.
+로그인 파일을 풉니다. 이 파일은 이 계정으로 접속할 수 있는 정보라서 저장소가 아닌 비공개 릴리스에만 있습니다.
+
+```bash
+tar -xzf ~/Downloads/t2-release/dsh-login.tar.gz -C ~
+```
+
+작업 폴더에서 dsh를 엽니다. 로그인 화면이 나오면 로그인 정보가 만료됐거나 새 컴퓨터에서 인정되지 않은 것이니 DeepSeek 계정으로 다시 로그인하세요.
 
 ```bash
 cd ~/Desktop/apple-t2-research
 dsh web
 ```
+
+저장소를 공개로 바꾸거나 다른 사람을 초대하기 전에는 릴리스에서 `dsh-login.tar.gz`를 먼저 삭제하고 로그인을 새로 하세요.
 
 ## 경로 변경 기록 (2026-12-29)
 
