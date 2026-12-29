@@ -1,0 +1,231 @@
+== boot time
+#오후
+{ sec = 1798361031, usec = 608076 } Sun Dec 27 17:43:51 2026
+18:04  up 21 mins, 3 users, load averages: 7.27 7.01 6.68
+== last reboots
+reboot time                                일 12 27 17:43
+reboot time                                일 12 27 05:16
+shutdown time                              일 12 27 05:04
+reboot time                                일 12 27 04:59
+shutdown time                              일 12 27 04:49
+reboot time                                일 12 27 01:43
+shutdown time                              일 12 27 01:42
+reboot time                                일 12 27 01:42
+== system_profiler SPHardwareDataType (activation/lock)
+      Model Name: MacBook Pro
+      Model Identifier: MacBookPro16,1
+      Serial Number (system): C02CF0NRMD6W
+      Provisioning UDID: 449273BA-5BB4-5FE5-843C-6F2A7EE5A14B
+      Activation Lock Status: Disabled
+== sealed root / SIP
+System Integrity Protection status: enabled.
+Authenticated Root status: enabled
+== snapshot list (full names)
+disk1 is not an APFS Volume
+== activation-related unified log around success boot (last 2h)
+2026-12-27 18:00:37.694 Df mobileactivationd[436:9205] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.SDCRT.OOB (0x7ff5b1d24800), dict
+2026-12-27 18:00:37.694 Df mobileactivationd[436:935d] [com.apple.xpc.activity:Client] xpc_activity_set_criteria, lower half: com.apple.mobileactivationd.SDCRT.OOB (0x7ff5b1d24800), dict
+2026-12-27 18:00:37.694 Df mobileactivationd[436:935d] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: com.apple.mobileactivationd.SDCRT.OOB (0x7ff5b1d24800), dict
+2026-12-27 18:00:37.694 Df mobileactivationd[436:935d] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: xpc_set_event com.apple.mobileactivationd.SDCRT.OOB, 1
+2026-12-27 18:00:37.694 Df mobileactivationd[436:935d] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.SDCRT.OOB (0x7ff5b1d24800), setting state now to 1
+2026-12-27 18:00:37.694 Df mobileactivationd[436:935d] [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.mobileactivationd.SDCRT.OOB (0x7ff5b1d24800), 1
+2026-12-27 18:00:37.695 Df UserEventAgent[129:93af] [com.apple.xpc.activity:Internal] Creating on XPC add event: com.apple.mobileactivationd.SDCRT.OOB
+2026-12-27 18:00:37.695 Df UserEventAgent[129:93af] [com.apple.xpc.activity:Internal] Created: com.apple.mobileactivationd.SDCRT.OOB (0x7fab47c102a0)
+2026-12-27 18:00:37.695 Df UserEventAgent[129:93af] [com.apple.duetactivityscheduler:client] SUBMITTING: 0:com.apple.mobileactivationd.SDCRT.OOB:318338
+2026-12-27 18:00:37.695 Df UserEventAgent[129:93af] [com.apple.xpc.activity:Activities] Registered: com.apple.mobileactivationd.SDCRT.OOB (0x7fab47c102a0)
+2026-12-27 18:00:37.697 Df dasd[180:8e03] [com.apple.duetactivityscheduler:default] Submitted: 0:com.apple.mobileactivationd.SDCRT.OOB:318338 at priority 30 (Sun Dec 27 18:16:37 2026 - Sun Dec 27 18:17:07 2026)
+2026-12-27 18:00:37.837 Df mobileactivationd[436:935d] [com.apple.network:tcp] tcp_input [C105.1.1:3] flags=[F.] seq=2145054788, ack=2393010440, win=51 state=FIN_WAIT_1 rcv_nxt=2145054788, snd_una=2393010415
+2026-12-27 18:00:38.100 Df mobileactivationd[436:935d] [com.apple.CFNetwork:Default] Task <C43B1017-25C2-4D8E-8791-5B5BA2B01525>.<1> received response, status 400 content K
+2026-12-27 18:00:38.100 Df mobileactivationd[436:935d] [com.apple.CFNetwork:Default] Task <C43B1017-25C2-4D8E-8791-5B5BA2B01525>.<1> response ended
+2026-12-27 18:00:38.100 Df mobileactivationd[436:935d] [com.apple.CFNetwork:Default] Task <C43B1017-25C2-4D8E-8791-5B5BA2B01525>.<1> done using Connection 106
+2026-12-27 18:00:38.100 Df mobileactivationd[436:935d] [com.apple.network:connection] [C106] event: client:connection_idle @1.734s
+2026-12-27 18:00:38.100 Df mobileactivationd[436:935d] [com.apple.network:connection] [C106] event: client:connection_idle @1.735s
+2026-12-27 18:00:38.100 Df mobileactivationd[436:9205] [com.apple.CFNetwork:Summary] Task <C43B1017-25C2-4D8E-8791-5B5BA2B01525>.<1> summary for task success {transaction_duration_ms=1736, response_status=400, connection=106, prot
+2026-12-27 18:00:38.100 Df mobileactivationd[436:9205] [com.apple.CFNetwork:Default] Task <C43B1017-25C2-4D8E-8791-5B5BA2B01525>.<1> finished successfully
+2026-12-27 18:00:38.101 Df mobileactivationd[436:9319] [com.apple.CFNetwork:Default] Connection 106: cleaning up
+2026-12-27 18:00:38.101 Df mobileactivationd[436:9319] [com.apple.network:connection] [C106 47F00B0B-0C8D-4BD0-9456-B153AC02B9B4 Hostname#1dfb991d:443 tcp, url hash: ca29335f, tls, definite, attribution: developer] cancel
+2026-12-27 18:00:38.101 Df mobileactivationd[436:9319] [com.apple.network:connection] [C106 47F00B0B-0C8D-4BD0-9456-B153AC02B9B4 Hostname#1dfb991d:443 tcp, url hash: ca29335f, tls, definite, attribution: developer] cancelled
+	[C106.1.1 9C046596-BE25-424A-91BE-226DD470FF95 2001:e60:8521:88e0:899b:21a:56dd:67e0.53636<->IPv6#9f2e1c6c.443]
+	Connected Path: satisfied (Path is satisfied), viable, interface: en0[802.11], ipv4, ipv6, dns, uses wifi
+	Privacy Stance: Not Eligible
+	Duration: 1.735s, DNS @0.000s took 0.002s, TCP @0.003s took 0.279s, TLS 1.3 took 0.290s
+	bytes in/out: 3585/33872, packets in/out: 25/14, rtt: 0.406s, retransmitted bytes: 0, out-of-order bytes: 0
+	ecn packets sent/acked/marked/lost: 0/0/0/0
+2026-12-27 18:00:38.101 Df mobileactivationd[436:9319] [com.apple.network:tcp] nw_protocol_tcp_log_summary [C106.1.1:3] 
+	[8A002E90-4300-4105-833F-BDE3D0BB41E5 <private>:53636<-><private>:443]
+	Init: 1, Conn_Time: 279.364ms, SYNs: 1, WR_T: 0/0, RD_T: 0/0, TFO: 0/0/0, ECN: 0/0/0, Accurate ECN (client/server): Disabled/Disabled, TS: 1, TSO: 1
+	rtt_cache: none, rtt_upd: 24, rtt: 406.281ms, rtt_var: 12.062ms rtt_nc: 406.281ms, rtt_var_nc: 12.062ms base rtt: 250ms
+	ACKs-compressed: 0, ACKs delayed: 0 delayed ACKs sent: 0
+2026-12-27 18:00:38.101 Df mobileactivationd[436:9319] [com.apple.network:connection] nw_flow_disconnected [C106 IPv6#9f2e1c6c.443 cancelled parent-flow ((null))] Output protocol disconnected
+2026-12-27 18:00:38.101 Df mobileactivationd[436:9319] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C106] reporting state cancelled
+2026-12-27 18:00:38.101 Df mobileactivationd[436:9319] [com.apple.CFNetwork:Default] Connection 106: done
+2026-12-27 18:00:38.101 Df mobileactivationd[436:9319] [com.apple.network:tcp] tcp_output [C106.1.1:3] flags=[F.] seq=330690398, ack=2579359300, win=2048 state=FIN_WAIT_1 rcv_nxt=2579359300, snd_una=330690374
+2026-12-27 18:00:38.102 Df mobileactivationd[436:9319] [com.apple.xpc:connection] [0x7ff5b492ab00] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 18:00:38.103 Df remoted[146:92d7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Returning service "com.apple.mobileactivationd.bridge" (client="<private>")
+2026-12-27 18:00:38.103 Df mobileactivationd[436:9319] [com.apple.xpc:connection] [0x7ff5b1922ca0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 18:00:38.108 Df mobileactivationd[436:935c] [com.apple.xpc.remote:connection] xpc_remote_connection_connect_complete setup_nw_listener
+2026-12-27 18:00:38.108 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_socket_set_connected_fd  Not guarding connected fd 61
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:listener] [L50 tcp, definite, server, attribution: developer, context: remotexpc_realtime_messaging (private), proc: 990365DB-6B98-3C47-ABA2-695E472ABDEE, l
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:listener] nw_listener_set_state_on_queue [L50] reporting state ready ((null))
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] [C109 BA6A8A6E-D7C6-4390-A469-E05A46CDF865 IPv6#9547c125%en5.49167 tcp, definite, prohibit joining, attribution: developer, context: remotexpc_r
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] [C109 IPv6#9547c125%en5.49167 initial socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] event: path:start @0.000s
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] [C109 IPv6#9547c125%en5.49167 waiting socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] event: path:satisfied @0.000s, uuid: 
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] [C109 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] event: flow:start_connect @0.000s
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C109] reporting state preparing
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_flow_connected [C109 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] Transport proto
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] [C109 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] event: flow:finish_transport @0.0
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_flow_connected [C109 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] Output protocol
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] [C109 IPv6#9547c125%en5.49167 ready socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:finish_connect @0.0
+2026-12-27 18:00:38.109 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C109] reporting state ready
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] [C109 IPv6#9547c125%en5.49167 ready socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:changed_viability @
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_connection_send_viability_changed_on_nw_queue [C109] viability_changed_handler(true)
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] [C110 DAB1ECF5-A8D8-4309-977D-175C69728EC3 IPv6#9547c125%en5.49167 tcp, definite, prohibit joining, attribution: developer, context: remotexpc_r
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] [C110 IPv6#9547c125%en5.49167 initial socket-flow ((null))] event: path:start @0.000s
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] [C110 IPv6#9547c125%en5.49167 waiting socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: path:satisfied @0.000s
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] [C110 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:start_connect
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C110] reporting state preparing
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_flow_connected [C110 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] Output 
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] [C110 IPv6#9547c125%en5.49167 ready socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:finish_connect @0.0
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C110] reporting state ready
+2026-12-27 18:00:38.110 Df mobileactivationd[436:9205] [com.apple.network:connection] [C110 IPv6#9547c125%en5.49167 ready socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:changed_viability @
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.mobileactivationd:daemon] Failed to perform DCRT OOB: Error Domain=com.apple.MobileActivation.ErrorDomain Code=-6 "Server error: 400 (bad request)" UserInfo={NSLoca
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] (CrashReporterSupport) reading _CRCopyDiagnosticMessagesHistoryValue key AutoSubmit-#5 (stat 0: 2478, mode: 100664)
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.osanalytics.preferences:default] AutoSubmitPreference is (null)
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.mobileactivationd:daemon] Rescheduling DCRT OOB for 960 seconds.
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.xpc.activity:Client] xpc_activity_register: com.apple.mobileactivationd.DCRT.OOB, criteria: dictionary
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.xpc.activity:Client] _xpc_activity_register: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), 0
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), dict
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] xpc_activity_set_criteria, lower half: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), dict
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), dict
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: xpc_set_event com.apple.mobileactivationd.DCRT.OOB, 1
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), setting state now to 1
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), 1
+2026-12-27 18:00:38.142 Df UserEventAgent[129:8e07] [com.apple.xpc.activity:Internal] Creating on XPC add event: com.apple.mobileactivationd.DCRT.OOB
+2026-12-27 18:00:38.143 Df UserEventAgent[129:8e07] [com.apple.xpc.activity:Internal] Created: com.apple.mobileactivationd.DCRT.OOB (0x7fab478117c0)
+2026-12-27 18:00:38.143 Df UserEventAgent[129:8e07] [com.apple.duetactivityscheduler:client] SUBMITTING: 0:com.apple.mobileactivationd.DCRT.OOB:05C8B7
+2026-12-27 18:00:38.143 Df UserEventAgent[129:8e07] [com.apple.xpc.activity:Activities] Registered: com.apple.mobileactivationd.DCRT.OOB (0x7fab478117c0)
+2026-12-27 18:00:38.146 Df dasd[180:8e03] [com.apple.duetactivityscheduler:default] Submitted: 0:com.apple.mobileactivationd.DCRT.OOB:05C8B7 at priority 30 (Sun Dec 27 18:16:38 2026 - Sun Dec 27 18:17:08 2026)
+2026-12-27 18:00:38.492 Df mobileactivationd[436:9319] [com.apple.network:tcp] tcp_input [C106.1.1:3] flags=[F.] seq=2579359300, ack=330690398, win=51 state=FIN_WAIT_1 rcv_nxt=2579359300, snd_una=330690398
+2026-12-27 18:00:38.492 Df mobileactivationd[436:9319] [com.apple.network:tcp] tcp_output [C106.1.1:3] flags=[F.] seq=330690398, ack=2579359301, win=2048 state=CLOSING rcv_nxt=2579359301, snd_una=330690398
+2026-12-27 18:01:01.057 E  kernel[0:8e04] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: mobileactivationd(436) deny(1) file-read-data /Library/Application Support/CrashReporter/DiagnosticMessagesHistory.p
+2026-12-27 18:01:36.362 Df mobileactivationd[436:97f5] [com.apple.xpc:connection] [0x7ff5b1f1f6d0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-27 18:04:39.033 Df findmydeviced[219:a4c2] [com.apple.xpc:connection] [0x7f884ba0adb0] activating connection: mach=true listener=false peer=false name=com.apple.mobileactivationd
+2026-12-27 18:04:39.033 Df mobileactivationd[436:a4d0] [com.apple.xpc:connection] [0x7ff5b1d335b0] activating connection: mach=false listener=false peer=true name=com.apple.mobileactivationd.peer[219].0x7ff5b1d335b0
+2026-12-27 18:04:39.034 Df mobileactivationd[436:a4d0] [com.apple.mobileactivationd:daemon] Activation lock state requested by findmydeviced
+2026-12-27 18:04:39.034 Df mobileactivationd[436:a4d0] [com.apple.xpc:connection] [0x7ff5b1d39fa0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 18:04:39.034 Df remoted[146:a427] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Returning service "com.apple.mobileactivationd.bridge" (client="<private>")
+2026-12-27 18:04:39.034 Df mobileactivationd[436:a4d0] [com.apple.xpc:connection] [0x7ff5b1f21070] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 18:04:39.036 Df mobileactivationd[436:a422] [com.apple.xpc.remote:connection] xpc_remote_connection_connect_complete setup_nw_listener
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_socket_set_connected_fd  Not guarding connected fd 60
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:listener] [L51 tcp, definite, server, attribution: developer, context: remotexpc_realtime_messaging (private), proc: 990365DB-6B98-3C47-ABA2-695E472ABDEE, l
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:listener] nw_listener_set_state_on_queue [L51] reporting state ready ((null))
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C111 8E174124-CD21-44B2-A80E-BD8F6C065BFE IPv6#9547c125%en5.49167 tcp, definite, prohibit joining, attribution: developer, context: remotexpc_r
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C111 IPv6#9547c125%en5.49167 initial socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] event: path:start @0.000s
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C111 IPv6#9547c125%en5.49167 waiting socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] event: path:satisfied @0.000s, uuid: 
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C111 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] event: flow:start_connect @0.000s
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C111] reporting state preparing
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_flow_connected [C111 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] Transport proto
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C111 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] event: flow:finish_transport @0.0
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_flow_connected [C111 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), interface: en5, scoped)] Output protocol
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C111 IPv6#9547c125%en5.49167 ready socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:finish_connect @0.0
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C111] reporting state ready
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C111 IPv6#9547c125%en5.49167 ready socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:changed_viability @
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_connection_send_viability_changed_on_nw_queue [C111] viability_changed_handler(true)
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C112 78A9B1A3-216B-4F6F-A0C7-A28546FCF146 IPv6#9547c125%en5.49167 tcp, definite, prohibit joining, attribution: developer, context: remotexpc_r
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C112 IPv6#9547c125%en5.49167 initial socket-flow ((null))] event: path:start @0.000s
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C112 IPv6#9547c125%en5.49167 waiting socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: path:satisfied @0.000s
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C112 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:start_connect
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C112] reporting state preparing
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_flow_connected [C112 IPv6#9547c125%en5.49167 in_progress socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] Output 
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C112 IPv6#9547c125%en5.49167 ready socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:finish_connect @0.0
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C112] reporting state ready
+2026-12-27 18:04:39.037 Df mobileactivationd[436:a509] [com.apple.network:connection] [C112 IPv6#9547c125%en5.49167 ready socket-flow (satisfied (Path is satisfied), viable, interface: en5, scoped)] event: flow:changed_viability @
+2026-12-27 18:04:39.062 Df findmydeviced[219:a4c2] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-27 18:04:39.062 Df findmydeviced[219:a4c2] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-27 18:04:39.062 Df mobileactivationd[436:a4d0] [com.apple.xpc:connection] [0x7ff5b1d335b0] invalidated because the client process (pid 219) either cancelled the connection or exited
+== bridge / T2 related log (last 2h)
+    accessoryCategoryNumber = "<private>";
+    accessoryMarketingName = "<private>";
+    accessoryProductLabelV2 = "<private>";
+    signature = "<private>";
+    signatureV2 = "<private>";
+    verificationCertificateKey = "<private>";
+}>
+2026-12-27 17:54:19.068 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 17:54:20.068 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 17:54:20.449 Df accessoryupdaterd[138:682b] [com.apple.accessoryupdater.uarp:iCloudAssetManager] -[UARPiCloudManager(CHIP) handleRemoteFetchRequestSyncForCHIPAccessoriesMetadata:productGroup:batchRequest:]_block_invoke:
+    accessoryCategoryNumber = "<private>";
+    accessoryMarketingName = "<private>";
+    accessoryProductLabelV2 = "<private>";
+    signature = "<private>";
+    signatureV2 = "<private>";
+    verificationCertificateKey = "<private>";
+}>
+2026-12-27 17:54:32.135 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 17:54:33.245 Df accessoryupdaterd[138:7127] [com.apple.accessoryupdater.uarp:iCloudAssetManager] -[UARPiCloudManager(CHIP) handleRemoteFetchRequestSyncForCHIPAccessoriesMetadata:productGroup:batchRequest:]_block_invoke:
+    accessoryCategoryNumber = "<private>";
+    accessoryMarketingName = "<private>";
+    accessoryProductLabelV2 = "<private>";
+    signature = "<private>";
+    signatureV2 = "<private>";
+    verificationCertificateKey = "<private>";
+}>
+2026-12-27 17:55:54.071 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 17:55:55.075 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 17:58:54.845 Df airportd[218:875d] (IO80211) Apple80211EventMonitoringInit2: opaque=0x7f8907725580
+2026-12-27 17:58:54.845 Df airportd[218:875d] (IO80211) Apple80211EventMonitoringInit2: Using IOUC event pipe
+2026-12-27 17:58:54.859 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 17:58:55.378 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 17:59:31.861 Df timed[171:e00] [com.apple.timed:data] cmd,ntpPacket,result,0,t1,83aa822c.b1b62bd8,t2,eedb51f5.735fdba1,t3,eedb51f5.7362701d,t4,83aa822d.31857f27,leap,00,delay,00.00,dispersion,00.08,
+2026-12-27 17:59:32.462 Df timed[171:e00] [com.apple.timed:data] cmd,ntpPacket,result,0,t1,83aa822d.323e4c89,t2,eedb51f5.f1bcee43,t3,eedb51f5.f28915db,t4,83aa822d.cb53d8d2,leap,00,delay,00.00,dispersion,00.07,
+2026-12-27 17:59:32.916 Df timed[171:e00] [com.apple.timed:data] cmd,ntpPacket,result,0,t1,83aa822d.cc15b7e2,t2,eedb51f6.f1beff77,t3,eedb51f6.f279684b,t4,83aa822e.3f8f00b5,leap,00,delay,00.00,dispersion,00.08,
+2026-12-27 18:00:15.073 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 18:00:16.076 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 18:00:21.004 Df rtcreportingd[437:51e5] [com.apple.rtcreportingd:session] session mT2Voq9AQRS34ZqcCq1IPw== (CA:com.apple.coreaudio:audiodeviceusage_session) sending message 3 9:6<private>
+2026-12-27 18:01:47.072 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+2026-12-27 18:01:48.076 Df mDNSResponder[226:5bd] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[4]: {domain: <mask.hash: 'T2nS/JaP/FBh45rG6ZdfjQ=='>, name server count: 0}
+== pmset / sleep
+System-wide power settings:
+Currently in use:
+ lidwake              1
+ lowpowermode         0
+ standbydelayhigh     86400
+ standbydelaylow      10800
+ standby              1
+ proximitywake        1
+ ttyskeepawake        1
+ hibernatemode        3
+ powernap             1
+ gpuswitch            2
+ hibernatefile        /var/vm/sleepimage
+ highstandbythreshold 50
+ womp                 1
+== mobileactivationd (macOS) pid & launchctl
+436 mobileactivatio
+system/com.apple.mobileactivationd = {
+	active count = 3
+	path = /System/Library/LaunchDaemons/com.apple.mobileactivationd.plist
+	type = LaunchDaemon
+	state = running
+
+	program = /usr/libexec/mobileactivationd
+	arguments = {
+		/usr/libexec/mobileactivationd
+	}
+
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		MallocSpaceEfficient => 1
+		XPC_SERVICE_NAME => com.apple.mobileactivationd
+	}
+
+	domain = system
+	minimum runtime = 10
+	base minimum runtime = 10
+	exit timeout = 5
+	runs = 1
+== /var/db activation files
+== done: /Users/deniallee/success_deep_20261227_180438.txt

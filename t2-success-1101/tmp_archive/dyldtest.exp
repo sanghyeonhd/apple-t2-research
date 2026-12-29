@@ -1,0 +1,13 @@
+#!/usr/bin/expect -f
+set timeout 60
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+expect -re "(?i)password:"
+send "alpine\r"
+expect -re {[#$] $}
+set fh [open "/tmp/dyldtest_cmds.txt" r]
+while {[gets $fh line] >= 0} {
+  send -- "$line\r"
+  expect -re {[#$] $}
+}
+close $fh
+expect eof

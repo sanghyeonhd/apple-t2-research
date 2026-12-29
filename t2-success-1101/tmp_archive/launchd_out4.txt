@@ -1,0 +1,45 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo P1; ls -ld /AppleInternal /AppleInternal/Library/LaunchDaemons /System/nternal /AppleInternal/Library/LaunchDaemons /System/                         <Library/DeveloperModeLaunbrary/LaunchDaemons /System/Library/DeveloperModeLaun                         <chDaemons 2>&1; echo P2; em/Library/DeveloperModeLaunchDaemons 2>&1; echo P2;                          <ls /System/Library/DeveloaunchDaemons 2>&1; echo P2; ls /System/Library/Develo                         <perModeLaunchDaemons 2>/d2; ls /System/Library/DeveloperModeLaunchDaemons 2>/d                         <ev/null | head; echo P3; eloperModeLaunchDaemons 2>/dev/null | head; echo P3;                          <grep -ao "/private/[A-Za->/dev/null | head; echo P3; grep -ao "/private/[A-Za-                         <z/._-]*" /sbin/launchd | 3; grep -ao "/private/[A-Za-z/._-]*" /sbin/launchd |                          <head -20; echo P4; ls /prZa-z/._-]*" /sbin/launchd | head -20; echo P4; ls /pr                         <ivate/var/db | head -20
+P1
+ls: /AppleInternal: No such file or directory
+ls: /AppleInternal/Library/LaunchDaemons: No such file or directory
+drwxr-xr-x  4 root  wheel  128 Dec  8 04:07 /System/Library/DeveloperModeLaunchDaemons
+P2
+com.apple.instruments.deviceservice.plist
+com.apple.sysmond.plist
+P3
+/private/var/mobile/Library/Trial/NamespaceDescriptors/v
+/private/var/mobile/tmp
+/private/preboot
+/private/
+/private/var/log/com.apple.xpc.launchd
+/private/var/db/com.apple.xpc.launchd
+/private/etc/com.apple.xpc.launchd.limits.plist
+/private/var/db/launchd.db
+/private/var/db/launchd.db
+/private/var/MobileSoftwareUpdate/
+P4
+ConnectivityPowerTableUpdates
+DumpPanic
+ExtensibleSSO
+IntelME.snapshot
+MacEFI.hash
+NVRAM_NEW.snapshot
+Sandbox
+UpdateMetrics
+accessoryupdater
+analyticsd
+aonsensed
+astris
+biome
+com.apple.DumpPanic.panicLogPathBreadcrumb
+com.apple.devicemanagementclient
+com.apple.dt.automationmode
+com.apple.findmy.findmybeaconingd
+com.apple.naturallanguaged
+com.apple.xpc.launchd
+com.apple.xpc.roleaccountd.staging
+# exit
+Connection to 127.0.0.1 closed.

@@ -1,0 +1,26 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo K1; ls -ld /private/etc /private/etc/launchd.conf 2>&1; echo K2; df /pre/etc /private/etc/launchd.conf 2>&1; echo K2; df /pr                         <ivate/etc 2>&1 | tail -2;d.conf 2>&1; echo K2; df /private/etc 2>&1 | tail -2;                         < echo K3; grep -a -o "lau/private/etc 2>&1 | tail -2; echo K3; grep -a -o "lau                         <nchd.conf" /sbin/launchd -2; echo K3; grep -a -o "launchd.conf" /sbin/launchd                          <| head -3; echo K4; ls /plaunchd.conf" /sbin/launchd | head -3; echo K4; ls /p                         <rivate/etc | head -20
+K1
+ls: /private/etc/launchd.conf: No such file or directory
+drwxr-xr-x  14 root  wheel  448 Dec  8 04:07 /private/etc
+K2
+Filesystem   512-blocks   Used Available Capacity iused    ifree %iused  Mounted on
+/dev/disk1s1    3854248 414944   3285192    12%    3575 16425960    0%   /
+K3
+K4
+asl
+asl.conf
+group
+hosts
+hosts.equiv
+master.passwd
+networks
+notify.conf
+passwd
+protocols
+services
+ttys
+# exit
+Connection to 127.0.0.1 closed.

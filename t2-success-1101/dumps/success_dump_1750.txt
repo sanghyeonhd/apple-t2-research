@@ -1,0 +1,253 @@
+== sw_vers
+ProductName:		macOS
+ProductVersion:		15.7.4
+BuildVersion:		24G517
+== SPiBridge
+Controller:
+
+    컨트롤러 정보:
+
+      Model Name: Apple T2 보안 칩
+      Firmware Version: 24P6010
+      Boot UUID: 4FC0240F-8442-4935-B6F7-9AFA9E065DC7
+
+== nvram
+StartupManagerManagedPolicy	%00
+HW_BOOT_DATA	%01%00%00%00%07F%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00G%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00H%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00I%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00J%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00K%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00L%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00M%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00D%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00E%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00
+StartupManagerPolicy	%03
+bluetoothExternalDongleFailed	%00
+AppleSecureBootPolicy	%01
+gpu-policy	%01
+bluetoothInternalControllerInfo	%00%00%00%00%00%00%00%00<"%fb?%8c\
+SystemStartupMute	%00
+prev-lang:kbd	ko:252
+BootOrder	8000
+prev-lang-diags:kbd	ko%00
+efi-boot-device-data	%02%01%0c%00%d0A%03%0a%00%00%00%00%01%01%06%00%00%1b%01%01%06%00%00%00%03%16%10%00%01%00%00%00%00%00%00%00%00%00%00%00%04%01*%00%02%00%00%00%06,%01%00%00%00%00%00%10[%12%0e%00%00%00%00E%97%de%e2%88,gC%98%f3%dbm%bb)j%09%02%02%04%03$%00%f7%fct%be|%0b%f3I%91G%01%f4%04.hB%a5u>P%af'%00K%a7teRx%eb%d7C%04%04%9a%00\%001%003%00A%000%004%002%003%00D%00-%005%00B%002%00C%00-%004%005%009%00D%00-%009%00D%009%007%00-%008%005%002%003%00E%008%009%008%007%005%009%003%00\%00S%00y%00s%00t%00e%00m%00\%00L%00i%00b%00r%00a%00r%00y%00\%00C%00o%00r%00e%00S%00e%00r%00v%00i%00c%00e%00s%00\%00b%00o%00o%00t%00.%00e%00f%00i%00%00%00%7f%ff%04%00
+efi-boot-device	<array><dict><key>IOMatch</key><dict><key>IOProviderClass</key><string>IOMedia</string><key>IOPropertyMatch</key><dict><key>UUID</key><string>503E75A5-27AF-4B00-A774-655278EBD743</string></dict></dict><key>BLLastBSDName</key><string>disk3s3</string></dict><dict><key>IOEFIDevicePathType</key><string>MediaFilePath</string><key>Path</key><string>\13A0423D-5B2C-459D-9D97-8523E8987593\System\Library\CoreServices\boot.efi</string></dict></array>%00
+Boot0080	%01%00%00%00%14%01%00%00%02%01%0c%00%d0A%03%0a%00%00%00%00%01%01%06%00%00%1b%01%01%06%00%00%00%03%16%10%00%01%00%00%00%00%00%00%00%00%00%00%00%04%01*%00%02%00%00%00%06,%01%00%00%00%00%00%10[%12%0e%00%00%00%00$%f6@%17%85%cdWN%9b%a4%d77%17%d9/%e5%02%02%04%03$%00%f7%fct%be|%0b%f3I%91G%01%f4%04.hB%a5u>P%af'%00K%a7teRx%eb%d7C%04%04%9a%00\%001%003%00A%000%004%002%003%00D%00-%005%00B%002%00C%00-%004%005%009%00D%00-%009%00D%009%007%00-%008%005%002%003%00E%008%009%008%007%005%009%003%00\%00S%00y%00s%00t%00e%00m%00\%00L%00i%00b%00r%00a%00r%00y%00\%00C%00o%00r%00e%00S%00e%00r%00v%00i%00c%00e%00s%00\%00b%00o%00o%00t%00.%00e%00f%00i%00%00%00%7f%ff%04%00
+backlight-level	%99%00
+== bless
+        2339 => Blessed System File is /System/Volumes/Preboot/13A0423D-5B2C-459D-9D97-8523E8987593/System/Library/CoreServices/boot.efi
+        2332 => Blessed System Folder is /System/Volumes/Preboot/13A0423D-5B2C-459D-9D97-8523E8987593/System/Library/CoreServices
+The blessed volume in this APFS container is /dev/disk1s1, which is not mounted.
+Lookup of blessed APFS snapshot for this volume requires it be mounted.
+== diskutil
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk0
+   1:                        EFI EFI                     314.6 MB   disk0s1
+   2:                 Apple_APFS Container disk1         967.0 GB   disk0s2
+   3:                  Apple_HFS Install macOS Sequoia   33.1 GB    disk0s3
+
+/dev/disk1 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +967.0 GB   disk1
+                                 Physical Store disk0s2
+   1:                APFS Volume Macintosh HD            11.3 GB    disk1s1
+   2:              APFS Snapshot com.apple.os.update-... 11.3 GB    disk1s1s1
+   3:                APFS Volume Macintosh HD - 데이터   318.6 GB   disk1s2
+   4:                APFS Volume Preboot                 5.0 GB     disk1s3
+   5:                APFS Volume Recovery                1.3 GB     disk1s4
+   6:                APFS Volume VM                      20.5 KB    disk1s5
+
+/dev/disk2 (external, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk2
+   1:       Microsoft Basic Data Elements                874.3 GB   disk2s1
+   2:                        EFI EFI                     200.0 MB   disk2s2
+   3:                  Apple_HFS Install macOS Catalina  15.9 GB    disk2s3
+   4:                 Apple_APFS Container disk3         76.0 GB    disk2s4
+   5:                  Apple_HFS Install macOS Sequoia   33.5 GB    disk2s5
+
+/dev/disk3 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +76.0 GB    disk3
+                                 Physical Store disk2s4
+   1:                APFS Volume CatalinaExternal        15.7 GB    disk3s1
+
+/dev/disk4 (disk image):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:                                                   +4.2 MB     disk4
+
+/dev/disk5 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +4.2 MB     disk5
+                                 Physical Store disk4
+   1:                APFS Volume Creedence11M6270.SEC... 692.2 KB   disk5s1
+
+/dev/disk6 (disk image):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:                                                   +6.3 MB     disk6
+
+/dev/disk7 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +6.3 MB     disk7
+                                 Physical Store disk6
+   1:                APFS Volume Creedence11M6692.SEC... 2.4 MB     disk7s1
+
+APFS Containers (4 found)
+|
++-- Container disk1 ED5E619B-6EB5-4712-B5CB-E252BDFCD096
+|   ====================================================
+|   APFS Container Reference:     disk1
+|   Size (Capacity Ceiling):      966999998464 B (967.0 GB)
+|   Capacity In Use By Volumes:   336409792512 B (336.4 GB) (34.8% used)
+|   Capacity Not Allocated:       630590205952 B (630.6 GB) (65.2% free)
+|   |
+|   +-< Physical Store disk0s2 E2DE9745-2C88-4367-98F3-DB6DBB296A09
+|   |   -----------------------------------------------------------
+|   |   APFS Physical Store Disk:   disk0s2
+|   |   Size:                       966999998464 B (967.0 GB)
+|   |
+|   +-> Volume disk1s1 6450286D-74E9-448A-AB98-0BE05E41EABD
+|   |   ---------------------------------------------------
+|   |   APFS Volume Disk (Role):   disk1s1 (System)
+|   |   Name:                      Macintosh HD (Case-insensitive)
+|   |   Mount Point:               Not Mounted
+|   |   Capacity Consumed:         11261009920 B (11.3 GB)
+|   |   Sealed:                    Yes
+|   |   FileVault:                 No (Encrypted at rest)
+|   |   |
+|   |   Snapshot:                  38227E18-213A-4617-AF94-B87C629426B0
+|   |   Snapshot Disk:             disk1s1s1
+|   |   Snapshot Mount Point:      /
+|   |   Snapshot Sealed:           Yes
+|   |
+|   +-> Volume disk1s2 13A0423D-5B2C-459D-9D97-8523E8987593
+|   |   ---------------------------------------------------
+|   |   APFS Volume Disk (Role):   disk1s2 (Data)
+|   |   Name:                      Macintosh HD - 데이터 (Case-insensitive)
+|   |   Mount Point:               /System/Volumes/Data
+|   |   Capacity Consumed:         318628724736 B (318.6 GB)
+|   |   Sealed:                    No
+|   |   FileVault:                 No (Encrypted at rest)
+|   |
+|   +-> Volume disk1s3 503E75A5-27AF-4B00-A774-655278EBD743
+|   |   ---------------------------------------------------
+|   |   APFS Volume Disk (Role):   disk1s3 (Preboot)
+|   |   Name:                      Preboot (Case-insensitive)
+|   |   Mount Point:               /System/Volumes/Preboot
+|   |   Capacity Consumed:         4984614912 B (5.0 GB)
+|   |   Sealed:                    No
+|   |   FileVault:                 No
+|   |
+|   +-> Volume disk1s4 8A58CE03-AD6C-4AEE-99AB-E9FEC4FA65F1
+|   |   ---------------------------------------------------
+|   |   APFS Volume Disk (Role):   disk1s4 (Recovery)
+|   |   Name:                      Recovery (Case-insensitive)
+|   |   Mount Point:               Not Mounted
+|   |   Capacity Consumed:         1330528256 B (1.3 GB)
+|   |   Sealed:                    No
+|   |   FileVault:                 No
+|   |
+|   +-> Volume disk1s5 7AEFF1E1-66B6-4CBC-A3C1-0052078493FA
+|       ---------------------------------------------------
+|       APFS Volume Disk (Role):   disk1s5 (VM)
+|       Name:                      VM (Case-insensitive)
+|       Mount Point:               /System/Volumes/VM
+|       Capacity Consumed:         20480 B (20.5 KB)
+|       Sealed:                    No
+|       FileVault:                 No
+|
++-- Container disk3 9D5A6959-AB13-430B-9E55-4AF60F09A417
+|   ====================================================
+|   APFS Container Reference:     disk3
+|   Size (Capacity Ceiling):      75999997952 B (76.0 GB)
+|   Capacity In Use By Volumes:   15836569600 B (15.8 GB) (20.8% used)
+|   Capacity Not Allocated:       60163428352 B (60.2 GB) (79.2% free)
+|   |
+|   +-< Physical Store disk2s4 0C556492-BAB9-4A34-9C81-38BE704BD6DD
+|   |   -----------------------------------------------------------
+|   |   APFS Physical Store Disk:   disk2s4
+|   |   Size:                       75999997952 B (76.0 GB)
+|   |
+|   +-> Volume disk3s1 7C59EB05-65CC-4DA1-9743-CACCCE1E5369
+|       ---------------------------------------------------
+|       APFS Volume Disk (Role):   disk3s1 (No specific role)
+|       Name:                      CatalinaExternal (Case-insensitive)
+|       Mount Point:               /Volumes/CatalinaExternal
+|       Capacity Consumed:         15714967552 B (15.7 GB)
+|       Sealed:                    No
+|       FileVault:                 No
+|
++-- Container disk5 1A6CB6F0-7399-4DDF-8286-2CD9E323D74A
+|   ====================================================
+|   APFS Container Reference:     disk5
+|   Size (Capacity Ceiling):      4194304 B (4.2 MB)
+|   Capacity In Use By Volumes:   1044480 B (1.0 MB) (24.9% used)
+|   Capacity Not Allocated:       3149824 B (3.1 MB) (75.1% free)
+|   |
+|   +-< Physical Store disk4 (No UUID)
+|   |   ------------------------------
+|   |   APFS Physical Store Disk:   disk4
+|   |   Size:                       4194304 B (4.2 MB)
+|   |
+|   +-> Volume disk5s1 A4B97E21-47AA-4E5E-A5D5-1F7563C37536
+|       ---------------------------------------------------
+|       APFS Volume Disk (Role):   disk5s1 (No specific role)
+|       Name:                      Creedence11M6270.SECUREPKITRUSTSTOREASSETS_SECUREPKITRUSTSTORE_Cryptex (Case-sensitive)
+|       Mount Point:               /System/Library/AssetsV2/com_apple_MobileAsset_PKITrustStore/purpose_auto/6dd55b0d06633a00de6f57ccb910a66a5ba2409a.asset/.AssetData
+|       Capacity Consumed:         692224 B (692.2 KB)
+|       Sealed:                    Yes
+|       FileVault:                 No
+|
++-- Container disk7 59701F85-96A8-4AA3-8266-B0DB92A4CEE0
+    ====================================================
+    APFS Container Reference:     disk7
+    Size (Capacity Ceiling):      6291456 B (6.3 MB)
+    Capacity In Use By Volumes:   2740224 B (2.7 MB) (43.6% used)
+    Capacity Not Allocated:       3551232 B (3.6 MB) (56.4% free)
+    |
+    +-< Physical Store disk6 (No UUID)
+    |   ------------------------------
+    |   APFS Physical Store Disk:   disk6
+    |   Size:                       6291456 B (6.3 MB)
+    |
+    +-> Volume disk7s1 80A51857-771C-40A4-821F-8362EAE825E0
+        ---------------------------------------------------
+        APFS Volume Disk (Role):   disk7s1 (No specific role)
+        Name:                      Creedence11M6692.SECUREPKITRUSTSTOREASSETS_SECUREPKITRUSTSTORE_Cryptex (Case-sensitive)
+        Mount Point:               /System/Library/AssetsV2/com_apple_MobileAsset_PKITrustStore/purpose_auto/d1b36c40ecf011c1a2dfeacc93215881ad4cf525.asset/.AssetData
+        Capacity Consumed:         2387968 B (2.4 MB)
+        Sealed:                    Yes
+        FileVault:                 No
+== EFI vars
+    |         "StartupManagerPolicy" = <03>
+    |         "AppleSecureBootPolicy" = <01>
+    |         "BootOrder" = <"8000">
+    |         "efi-boot-device-data" = <02010c00d041030a0000000001010600001b0101060000000316100001000000000000000000000004012a0002000000062c010000000000105b120e000000004597dee2882c674398f3db6dbb296a09020204032400f7fc74be7c0bf349914701f4042e6842a5753e50af27004ba774655278ebd74304049a005c00310033004100
+    |         "efi-boot-device" = <"<array><dict><key>IOMatch</key><dict><key>IOProviderClass</key><string>IOMedia</string><key>IOPropertyMatch</key><dict><key>UUID</key><string>503E75A5-27AF-4B00-A774-655278EBD743</string></dict></dict><key>BLLastBSDName</key><string>disk3s3</string></dict><dict><k
+    |         "Boot0080" = <010000001401000002010c00d041030a0000000001010600001b0101060000000316100001000000000000000000000004012a0002000000062c010000000000105b120e0000000024f6401785cd574e9ba4d73717d92fe5020204032400f7fc74be7c0bf349914701f4042e6842a5753e50af27004ba774655278ebd74304049a005c0031003300
+== activation log
+Wall Clock adjustment detected - results might be strange while using --end
+2026-12-27 17:52:05.797 Df triald[559:4dd6] [com.apple.triald:server] Not scheduling deactivation BGST as there's no scheduled deactivation tasks
+2026-12-27 17:52:51.090 Df transparencyd[579:6543] (DeviceIdentity) Error Domain=com.apple.MobileActivation.ErrorDomain Code=-3 "Not supported on this device." UserInfo={NSLocalizedDescription=Not supported on this device.}
+2026-12-27 17:52:51.091 E  transparencyd[579:6543] [com.apple.Transparency:default] Error fetching BAA cert, starting exponential backoff to request a new cert. Error Domain=TransparencyErrorBAACertFetch Code=-393 "Error fetching BAA cert" UserInfo={NSLocalizedDescription=Error fetching BAA cert, NSUnderlyingError=0x7f7b19f0f680 {Error Domain=com.apple.MobileActivation.ErrorDomain Code=-3 "Not supported on this device." UserInfo={NSLocalizedDescription=Not supported on this device.}}}
+2026-12-27 17:53:16.748 Df UniversalControl[1993:5427] [com.apple.universalcontrol:LINK] CID ECEF0006: P2PDirectLink Activation Complete
+2026-12-27 17:53:29.579 Df launchd[1:6449] [gui/501 [100002]:] failed activation: name = com.apple.notifyd.matching, flags = 0x10, requestor = betaenrollmenta[2609], error = 37: Operation already in progress
+2026-12-27 17:53:31.756 Df UniversalControl[1993:5427] [com.apple.universalcontrol:LINK] CID ECEF0007: P2PDirectLink Activation Complete
+2026-12-27 17:53:38.573 Df nsattributedstringagent[2634:6bc3] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 0
+2026-12-27 17:53:38.573 Df nsattributedstringagent[2634:6bc1] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 0
+2026-12-27 17:53:38.573 Df nsattributedstringagent[2634:6bc2] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:38.576 Df nsattributedstringagent[2634:6bc1] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:38.576 Df nsattributedstringagent[2634:6bc3] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:38.581 Df nsattributedstringagent[2633:6bc9] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:38.581 Df nsattributedstringagent[2633:6bce] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 0
+2026-12-27 17:53:38.585 Df nsattributedstringagent[2633:6b9a] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 0
+2026-12-27 17:53:38.586 Df nsattributedstringagent[2633:6bce] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:38.586 Df nsattributedstringagent[2633:6b9a] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:38.590 Df nsattributedstringagent[2634:6bc2] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:38.603 Df nsattributedstringagent[2633:6bc9] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:38.993 Df launchd[1:6775] [pid/619 [deleted]:] failed activation: name = com.apple.MailCacheDelete, flags = 0x0, requestor = MailCacheDelete[2643], error = 37: Operation already in progress
+2026-12-27 17:53:39.024 Df launchd[1:6775] [pid/619 [deleted]:] failed activation: name = com.apple.TV.TVCacheExtension, flags = 0x0, requestor = TVCacheExtensio[2645], error = 37: Operation already in progress
+2026-12-27 17:53:39.059 Df launchd[1:6775] [pid/619 [deleted]:] failed activation: name = com.apple.Music.MusicCacheExtension, flags = 0x0, requestor = MusicCacheExten[2646], error = 37: Operation already in progress
+2026-12-27 17:53:39.456 Df launchd[1:6cc4] [pid/619 [deleted]:] failed activation: name = com.apple.Safari.CacheDeleteExtension, flags = 0x0, requestor = CacheDeleteExte[2644], error = 37: Operation already in progress
+2026-12-27 17:53:46.763 Df UniversalControl[1993:5427] [com.apple.universalcontrol:LINK] CID ECEF0008: P2PDirectLink Activation Complete
+2026-12-27 17:53:46.763 Df UniversalControl[1993:5427] [com.apple.universalcontrol:LINK] CID ECEF0008: P2PDirectLink Activation Complete
+2026-12-27 17:53:46.876 Df nsattributedstringagent[2634:6b95] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:46.877 Df nsattributedstringagent[2634:6b95] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:46.877 Df nsattributedstringagent[2634:6bc1] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 0
+2026-12-27 17:53:46.877 Df nsattributedstringagent[2634:6bc1] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1
+2026-12-27 17:53:46.878 Df nsattributedstringagent[2634:6bbb] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 0
+2026-12-27 17:53:46.878 Df nsattributedstringagent[2634:6bbb] [com.apple.sharekit:Framework] Service with identifier <private> passes activation rule: 1

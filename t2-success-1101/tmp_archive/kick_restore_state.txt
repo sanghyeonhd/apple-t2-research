@@ -1,0 +1,13 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# launchctl kickstart -k system/com.apple.mobileactivationd; sleep 3; echo K=$system/com.apple.mobileactivationd; sleep 3; echo K=$                         <?; tail -3 /private/var/mtivationd; sleep 3; echo K=$?; tail -3 /private/var/m                         <obile/Library/Logs/mobileK=$?; tail -3 /private/var/mobile/Library/Logs/mobile                         <activationd/mobileactivatr/mobile/Library/Logs/mobileactivationd/mobileactivat                         <iond.log.0 | cut -c1-200;ileactivationd/mobileactivationd.log.0 | cut -c1-200;                         < xxd -p -c 100 /private/vvationd.log.0 | cut -c1-200; xxd -p -c 100 /private/v                         <ar/containers/Data/System00; xxd -p -c 100 /private/var/containers/Data/System                         </47584581-603A-4C90-B4A9-e/var/containers/Data/System/47584581-603A-4C90-B4A9-                         <12AD6CA7D44D/Library/intetem/47584581-603A-4C90-B4A9-12AD6CA7D44D/Library/inte                         <rnal/data_ark.plist | heaA9-12AD6CA7D44D/Library/internal/data_ark.plist | hea                         <d -3; sync; reboot
+K=0
+Sun Dec 27 06:24:45 2026 [73] <debug> (0x16f147000) MA: main: ____________________________________________________________________
+Sun Dec 27 06:24:46 2026 [73] <debug> (0x16f147000) MA: dealwith_activation: Successfully validated production UCRT.
+Sun Dec 27 06:24:46 2026 [73] <debug> (0x16f147000) MA: dealwith_activation: Activation State: Activated
+62706c6973743030d90102030405060708090a0a0c0a0a0f1011125f101e2d5072654461776e446174614d6967726174696f6e436f6d706c657465645f101c2d536f66747761726555706461746555435254466f7262696464656e5f100f2d50726f6475
+637456657273696f6e5f10152d466163746f727955435254466f7262696464656e5f101f2d507265537964726f446174614d6967726174696f6e436f6d706c657465645f10102d41637469766174696f6e53746174655b2d427269636b53746174655b2d
+75756964537472696e675d2d4275696c6456657273696f6e09095631312e302e31090959416374697661746564085f102432384545433742442d454533312d343743382d393437372d31423246383642444343363157323450363031300008001b003c00
+# exit
+Connection to 127.0.0.1 closed.

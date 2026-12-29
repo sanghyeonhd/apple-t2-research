@@ -1,0 +1,10 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# mount -u -w /; echo MOUNT_RC=$?; /private/var/tmp/snapctl create test-persisNT_RC=$?; /private/var/tmp/snapctl create test-persis                         <t-probe2 2>&1; /private/vp/snapctl create test-persist-probe2 2>&1; /private/v                         <ar/tmp/snapctl list 2>&1
+MOUNT_RC=0
+create test-persist-probe2 rc=-1 errno=1
+SNAP com.apple.os.update-EFC6C0553C2B4DD53B5F3925232B59173196FE1F772708B413FCBE0658C7245FA096943D5568F3D55A12BD671CA7D912
+list rc=0 errno=2
+# exit
+Connection to 127.0.0.1 closed.

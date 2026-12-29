@@ -1,0 +1,17 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo A; xxd -p -s 30676 -l 8 /usr/libexec/mobileactivationd; echo B; launchc -l 8 /usr/libexec/mobileactivationd; echo B; launchc                         <tl print-disabled system activationd; echo B; launchctl print-disabled system                          <2>/dev/null | grep -i actchctl print-disabled system 2>/dev/null | grep -i act                         <; echo C; ls /private/varem 2>/dev/null | grep -i act; echo C; ls /private/var                         </containers/Data/System/;act; echo C; ls /private/var/containers/Data/System/;                         < echo D; xxd -p -c 100 /pvar/containers/Data/System/; echo D; xxd -p -c 100 /p                         <rivate/var/containers/Datm/; echo D; xxd -p -c 100 /private/var/containers/Dat                         <a/System/47584581-603A-4C /private/var/containers/Data/System/47584581-603A-4C                         <90-B4A9-12AD6CA7D44D/LibrData/System/47584581-603A-4C90-B4A9-12AD6CA7D44D/Libr                         <ary/internal/data_ark.pli-4C90-B4A9-12AD6CA7D44D/Library/internal/data_ark.pli                         <st | head -3
+A
+20008052c0035fd6
+B
+		"com.apple.mobileactivationd" => enabled
+C
+05644FD8-7D15-40EA-9A5E-7959DC14491F	A8702B74-B547-43B0-8FD7-89E7D16EBF62
+47584581-603A-4C90-B4A9-12AD6CA7D44D
+D
+62706c6973743030d90102030405060708090a0a0c0a0a0f1011125f101e2d5072654461776e446174614d6967726174696f6e436f6d706c657465645f101c2d536f66747761726555706461746555435254466f7262696464656e5f100f2d50726f6475
+637456657273696f6e5f10152d466163746f727955435254466f7262696464656e5f101f2d507265537964726f446174614d6967726174696f6e436f6d706c657465645f10102d41637469766174696f6e53746174655b2d75756964537472696e675b2d
+427269636b53746174655d2d4275696c6456657273696f6e09095631312e302e310909594163746976617465645f102432384545433742442d454533312d343743382d393437372d3142324638364244434336310857323450363031300008001b003c00
+# exit
+Connection to 127.0.0.1 closed.

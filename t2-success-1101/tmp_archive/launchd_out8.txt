@@ -1,0 +1,36 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo J1; strings /System/Library/LaunchDaemons/com.apple.eligibilityd.plist m/Library/LaunchDaemons/com.apple.eligibilityd.plist                          <2>/dev/null | head -10 ||om.apple.eligibilityd.plist 2>/dev/null | head -10 ||                         < grep -a -o "[ -~]*" /Sysst 2>/dev/null | head -10 || grep -a -o "[ -~]*" /Sys                         <tem/Library/LaunchDaemons || grep -a -o "[ -~]*" /System/Library/LaunchDaemons                         </com.apple.eligibilityd.pSystem/Library/LaunchDaemons/com.apple.eligibilityd.p                         <list | head -10; echo J2;ons/com.apple.eligibilityd.plist | head -10; echo J2;                         < grep -a -o "/[A-Za-z0-9/d.plist | head -10; echo J2; grep -a -o "/[A-Za-z0-9/                         <._-]*" /System/Library/LaJ2; grep -a -o "/[A-Za-z0-9/._-]*" /System/Library/La                         <unchDaemons/com.apple.eli-9/._-]*" /System/Library/LaunchDaemons/com.apple.eli                         <gibilityd.plist | head -2/LaunchDaemons/com.apple.eligibilityd.plist | head -2                         <0; echo J3; grep -a -o "/eligibilityd.plist | head -20; echo J3; grep -a -o "/                         <[A-Za-z0-9/._-]*" /System -20; echo J3; grep -a -o "/[A-Za-z0-9/._-]*" /System                         </Library/LaunchDaemons/co "/[A-Za-z0-9/._-]*" /System/Library/LaunchDaemons/co                         <m.apple.bridgeOSUpdated.ptem/Library/LaunchDaemons/com.apple.bridgeOSUpdated.p                         <list | head -20; echo J4;/com.apple.bridgeOSUpdated.plist | head -20; echo J4;                         < grep -a -o "/[A-Za-z0-9/d.plist | head -20; echo J4; grep -a -o "/[A-Za-z0-9/                         <._-]*" /System/Library/LaJ4; grep -a -o "/[A-Za-z0-9/._-]*" /System/Library/La                         <unchDaemons/com.apple.rem-9/._-]*" /System/Library/LaunchDaemons/com.apple.rem                         <oted.plist | head -20
+J1
+J2
+/com.apple.coregraphics.GUIConsoleSessionChanged_
+/private/var/db/os_eligibility/eligibility.plist_
+/private/var/db/eligibilityd/eligibility.plist
+/usr/libexec/eligibilityd
+J3
+//Apple//DTD
+//EN
+//www.apple.com/DTDs/PropertyList-1.0.dtd
+/key
+/string
+/key
+/usr/libexec/bridgeOSUpdated
+/string
+/array
+/key
+/string
+/key
+/key
+/key
+/string
+/key
+/key
+/
+/dict
+/dict
+J4
+/private/var/tmp/com.apple.remotedP
+/usr/libexec/remoted
+# exit
+Connection to 127.0.0.1 closed.

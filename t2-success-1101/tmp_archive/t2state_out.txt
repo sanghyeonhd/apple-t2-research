@@ -1,0 +1,16 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo STATE; ls -la /private/var/containers/Data/System/47584581-603A-4C90-B4vate/var/containers/Data/System/47584581-603A-4C90-B4                         <A9-12AD6CA7D44D/Library/iSystem/47584581-603A-4C90-B4A9-12AD6CA7D44D/Library/i                         <nternal/ 2>&1 | head -5; -B4A9-12AD6CA7D44D/Library/internal/ 2>&1 | head -5;                          <ls -la /private/var/contay/internal/ 2>&1 | head -5; ls -la /private/var/conta                         <iners/Data/System/47584585; ls -la /private/var/containers/Data/System/4758458                         <1-603A-4C90-B4A9-12AD6CA7ntainers/Data/System/47584581-603A-4C90-B4A9-12AD6CA7                         <D44D/Library/activation_r4581-603A-4C90-B4A9-12AD6CA7D44D/Library/activation_r                         <ecords 2>&1 | head -5; laCA7D44D/Library/activation_records 2>&1 | head -5; la                         <unchctl print-disabled syn_records 2>&1 | head -5; launchctl print-disabled sy                         <stem 2>/dev/null | grep - launchctl print-disabled system 2>/dev/null | grep -                         <i act; echo HEXSTART; xxd system 2>/dev/null | grep -i act; echo HEXSTART; xxd                         < -p /private/var/containep -i act; echo HEXSTART; xxd -p /private/var/containe                         <rs/Data/System/47584581-6xxd -p /private/var/containers/Data/System/47584581-6                         <03A-4C90-B4A9-12AD6CA7D44iners/Data/System/47584581-603A-4C90-B4A9-12AD6CA7D44                         <D/Library/internal/data_a1-603A-4C90-B4A9-12AD6CA7D44D/Library/internal/data_a                         <rk.plist 2>/dev/null | trD44D/Library/internal/data_ark.plist 2>/dev/null | tr                         < -d "\n"; echo HEXEND; lsa_ark.plist 2>/dev/null | tr -d "\n"; echo HEXEND; ls                         < -la /cores/a
+STATE
+total 8
+drwxr-xr-x+ 3 root    nobody   96 Dec 26 18:30 .
+d---------+ 6 nobody  nobody  192 Dec 26 18:30 ..
+-rw-rw-rw-+ 1 root    nobody  365 Dec 26 20:27 data_ark.plist
+ls: /private/var/containers/Data/System/47584581-603A-4C90-B4A9-12AD6CA7D44D/Library/activation_records: No such file or directory
+HEXSTART
+sh: tr: inaccessible or not found
+HEXEND
+-rwxr-xr-x@ 1 mobile  staff  51136 Dec 22 11:20 /cores/a
+# exit
+Connection to 127.0.0.1 closed.

@@ -1,0 +1,16 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# ls /System/Library/LaunchDaemons | grep -i activ; echo ===LIB; ls -ld /LibrachDaemons | grep -i activ; echo ===LIB; ls -ld /Libra                         <ry 2>&1; echo ===MOUNT0; ; echo ===LIB; ls -ld /Library 2>&1; echo ===MOUNT0;                          <mount | head -4; echo ===brary 2>&1; echo ===MOUNT0; mount | head -4; echo ===                         <LD; ls /System/Library/La0; mount | head -4; echo ===LD; ls /System/Library/La                         <unchDaemons/*mobileact* 2===LD; ls /System/Library/LaunchDaemons/*mobileact* 2                         <>&1
+com.apple.mobileactivationd.plist
+===LIB
+drwxr-xr-x  17 root  wheel  544 Dec  8 04:07 /Library
+===MOUNT0
+/dev/disk1s1 on / (apfs, sealed, local, read-only, journaled, noatime)
+devfs on /dev (devfs, local, nosuid, nobrowse)
+/dev/md0 on /cores (hfs, local, nosuid)
+/dev/disk3 on /cores/binpack (hfs, local, nosuid, read-only)
+===LD
+/System/Library/LaunchDaemons/com.apple.mobileactivationd.plist
+# exit
+Connection to 127.0.0.1 closed.

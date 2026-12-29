@@ -1,0 +1,225 @@
+Macintosh HD2  |  내장 SSD, macOS Tahoe 물리 디스크 점검
+2026-12-29 02:40:25 KST    MacBookPro16,1    Apple T2 펌웨어 24P6010
+실물 시동 전 검사  |  Sequoia에서 내장 512GB의 Tahoe를 조회
+
+시동 경로와 봉인된 스냅샷을 확인했고 핵심 시동 파일 2개가 일치한다.
+⌥ 메뉴 표시, T2 시동 검증, 초기 설정 및 로그인 성공 여부는 아직 미확인
+실행 OS   Macintosh HD · macOS 15.7.4 (24G517) · disk2s1s1
+검사 OS   Macintosh HD2 · 26.7.5 (25G450) · disk0s3 · 512GB
+시동 메뉴용 레이블 Macintosh Tahoe · 볼륨 이름과 불일치 · Bootable true · 시동 스냅샷 sealed
+Preboot의 .root_uuid  15인치 원본의 그룹과 일치. 이 복제본의 그룹과 다름. 실제 영향 미확인
+기본 시동 정보 조회   EFI XML과 시동 정보 불일치 경고 (종료 코드 2)
+
+I. 실제 저장 장치와 APFS 구성
+────────────────────────────────────────────────────────────
+[00] 실행 환경   Tahoe의 실행 커널, 서비스, Wi-Fi 및 실제 루트 볼륨은 Tahoe 시동 후 확인
+     kern.hv_vmm_present = 0 · 현재 실행 환경에서 가상머신 감지 안 됨
+[01] 내장 디스크 disk0 · Physical · SSD · PCI-Express
+[02] 파티션      disk0s3 · B25D52AD-AFF9-4684-95E7-6FA06EFD9C96
+     컨테이너    disk1 · C8E6BFDD-7B18-4F21-9E48-17595A12E73E
+[03] System      disk1s1 · Macintosh HD2 · 818917AA-A111-469F-BBC2-0B21F2ECA65F
+[04] Preboot     disk1s4 · BAD3D8D2-1202-47F0-B7A2-C934046E65F3
+[05] 그룹 폴더   1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136
+     .root_uuid  1A097231-3ECF-4F97-8A15-47C9F38D1407 · 15인치 원본의 그룹과 일치. 이 복제본의 그룹과 다름. 실제 영향 미확인
+[06] 시동 파일   Preboot 볼륨 기준 경로
+     /1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136/System/Library/CoreServices/boot.efi
+     PlatformSupport.plist에서 MacBookPro16,1 확인 결과   모델 포함
+[07] bless 정보   그룹 경로 일치 · 검사한 스냅샷 일치
+[08] 스냅샷 수 1 · 검사한 스냅샷 05735E15-694A-4C25-B56D-05AAAF1B4FDC
+     XID 672 · RootTo false · 초기 복원본과 일치
+     com.apple.os.update-CFC5626A3C871A75A125DD50E9294C9E3A95EB653F552E70549A18A5606ECBB6
+     사전 검사에서는 bless가 지정한 UUID로 판정한다. RootTo 하나로 판단하지 않는다.
+     실제 시동 후에는 실행 중인 루트 스냅샷을 우선한다. 업데이트 후 UUID는 바뀔 수 있다.
+
+II. 시동 전·후를 구분한 검사
+────────────────────────────────────────────────────────────
+[09] 현재 실행 OS의 보호 상태
+     System Integrity Protection status: enabled.
+     Authenticated Root status: enabled
+[10] 이 검사 도구는 본체의 NVRAM 원문을 출력하거나 시동 변수를 변경하지 않는다. 29번 참조.
+[11] Tahoe의 설치 이력 첫 항목   macOS 26.7.5
+     최근 60줄 중 7507 0줄, 1100 5줄, bridge device 조회 실패 0줄
+     설치 이력은 복원 전 원본에서 복사된 기록을 포함할 수 있다.
+     이 로그만으로 현재 물리 Mac의 T2 오류나 부팅 실패를 판정하지 않는다.
+[12] SystemVersion   시스템 26.7.5 (25G450)
+     Preboot 26.7.5 (25G450) · 빌드 일치
+[13] 실제 시스템의 Wi-Fi 포트   Tahoe 실행 전
+     Tahoe에 저장된 인터페이스 설정   가상 이더넷 기록 미확인
+[14] APFS 볼륨별 장치, 역할, UUID, 사용량
+  disk1s1    System     818917AA-A111-469F-BBC2-0B21F2ECA65F    12638081024 B
+  disk1s2    Update     432B8E82-43A8-4837-BD4F-0AEBC5A4AE0C         368640 B
+  disk1s3    Data       1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136    10991112192 B
+  disk1s4    Preboot    BAD3D8D2-1202-47F0-B7A2-C934046E65F3     5351133184 B
+  disk1s5    Recovery   43567819-4E47-40EA-8437-C48161D1DD4B     1467248640 B
+  disk1s6    VM         590896C7-7107-4C40-AF11-55440E0C1488          20480 B
+     여기서 VM은 APFS 가상 메모리용 볼륨이다.
+
+[15] 시스템 구성 요소   Finder, 설정 지원 실행 파일 확인
+     AppleQEMUGuestAgent   시스템 파일과 서비스 정의 확인 · 실행 상태   Tahoe 실행 전
+     파일의 존재만으로 현재 실행 환경이 가상머신이라고 판단하지 않는다.
+[16] System 그룹 UUID   1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136
+[17] System이 참조하는 Preboot 장치   disk1s4
+     지정된 Preboot 마운트 확인   확인
+[18] APFS 물리 저장소 수 1 · 실제 장치 disk0s3
+[19] 기반 System의 Sealed 값   Broken
+     검사한 스냅샷의 마운트 상태   sealed
+     지정된 스냅샷만 읽기 전용으로 열어 대조 후 해제
+     기반 볼륨과 시동 스냅샷의 봉인 표시는 별개다.
+[20] SHA-256 대조
+     boot.efi                  일치
+       시스템    7238ca9bf02800584d66211da823f8c611f34cec0980c6dc98d23ad0bf849759
+       Preboot   7238ca9bf02800584d66211da823f8c611f34cec0980c6dc98d23ad0bf849759
+     BootKernelExtensions.kc  일치
+       시스템    2f469f66d44fbbf31e0507126be546c69e8fbe50b66535c6d09565edc5b264a1
+       Preboot   2f469f66d44fbbf31e0507126be546c69e8fbe50b66535c6d09565edc5b264a1
+[21] 전체 512000000000 B · 공용 여유 481389289472 B
+     System  /Volumes/Macintosh HD2
+     Data    /Volumes/Macintosh HD2 - Data
+[22] 원래 Sequoia 그룹   13A0423D-5B2C-459D-9D97-8523E8987593
+     현재 실행 중인 그룹 13A0423D-5B2C-459D-9D97-8523E8987593
+     과거 장치 번호를 재사용하지 않고 물리 저장소와 볼륨 그룹으로 구분했다.
+[23] Tahoe FileVault   System false · Data false
+     내장 SSD의 하드웨어 보호와 FileVault 설정은 구분한다.
+[24] mobileactivationd   파일 있음 · Tahoe 서비스 상태 Tahoe 실행 전
+[25] 기기 활성화 성공 여부 미판정. 계정·기기 관련 로그 원문을 수집하지 않는다.
+[26] 초기 설정   완료 표식 있음 · 설치 앱 이름 미발견
+     표식만으로 사용자 로그인 성공이나 설정 화면 표시를 단정하지 않는다.
+
+III. 시동 결과와 대조할 값
+────────────────────────────────────────────────────────────
+[27] 디스크 관계   disk0s3 → disk1 → disk1s1 → disk1s4 · 06번 경로 참조
+[28] 판정   시동 경로와 봉인된 스냅샷을 확인했고 핵심 시동 파일 2개가 일치한다.
+[29] 현재 실행 OS   Macintosh HD · 15.7.4 (24G517) · disk2s1s1
+     실제 루트 스냅샷   38227E18-213A-4617-AF94-B87C629426B0
+     기본 시동 장치 조회   EFI XML과 시동 정보 불일치 경고 (종료 코드 2)
+     이 항목은 현재 실행 중인 OS 기준이다. 시동 설정을 바꾸지 않는다.
+[30] 부트 파일   EFI x86-64 · 723512 B
+     MD5 610041c24e5fb7d06d37e3d84565a138 (이전 보고서와의 식별 대조용)
+[31] 전달용 식별자   Preboot BAD3D8D2-1202-47F0-B7A2-C934046E65F3
+     그룹 1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136 · 펌웨어 설정 파일은 만들지 않는다.
+[32] 15인치 원본 복제 기준 26.7.5 (25G450) · 이번 검사 빌드 25G450
+[33] Recovery 장치 disk1s5 · 역할별 UUID는 14번 참조
+[34] 데이터 볼륨   disk1s3 · 1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136
+[35] 컨테이너 1개, 대상 그룹 1개, 이 컨테이너에서 확인한 볼륨 6개
+     ⌥ 메뉴 표시, T2 시동 검증, 초기 설정 및 로그인 성공 여부는 아직 미확인
+
+직접 확인할 항목
+  □ ⌥ 메뉴에서 Tahoe 후보와 Sequoia를 구분할 수 있는가
+     Tahoe의 메뉴용 레이블은 Macintosh Tahoe, 볼륨 이름은 Macintosh HD2이다.
+     Sequoia의 볼륨 이름은 Macintosh HD다. 구분이 안 되면 임의로 선택하지 않는다.
+  □ 대상 이름을 확인해 선택했을 때 이 Mac에서 로그인하고 바탕화면이 열리는가
+  □ 내장 키보드, 트랙패드, 화면, Wi-Fi가 정상 작동하는가
+
+검사 방법
+  HD2-Tahoe-Physical-Check-25G450.command를 일반 계정에서 연다.
+  Sequoia에서 실행하면 Preflight, 이 내장 Tahoe에서 실행하면 Native로 구분한다.
+  두 경우 모두 실행한 계정의 다운로드 폴더에 날짜와 시간이 붙은 새 TXT를 저장한다.
+  기존 extract_tahoe_vm_info.sh의 00~35번을 이 내장 SSD에 맞게 재구성했다.
+  가상 디스크 번호와 VM 펌웨어 값 대신 물리 파티션과 APFS 그룹 UUID를 대조했다.
+  Tahoe로 직접 시동한 뒤에는 Sequoia 쪽 다운로드 폴더에서 이 검사 파일을 열 수 있다.
+  이전 복원본용 Macintosh-Tahoe-Physical-Check.command는 이 복제본에 사용하지 않는다.
+  사전 검사에서 필요한 경우 Preboot와 스냅샷을 읽기 전용으로 연결하고 직접 연결한 항목만 해제한다.
+  시동 후 검사에서는 이미 연결된 루트와 Preboot를 읽는다. 실행 중인 OS의 설정은 바꾸지 않는다.
+  이 점검은 설치, 펌웨어 변경, 시동 설정 변경, 재시동 및 종료를 실행하지 않는다.
+
+IV. 2026년 12월 29일 실물 복제본 추가 대조
+────────────────────────────────────────────────────────────
+이번 사전 검사에서만 확인한 증거를 기록했다. 이후 .command로 만든 TXT는 00~35번을 다시 검사한다.
+
+1. ⌥ 시동 메뉴에서 구분할 이름
+  • macOS Tahoe 26.7.5    디스크 유틸리티에서 Macintosh HD2, 시동용 레이블은 Macintosh Tahoe
+  • macOS Sequoia 15.7.4  현재 실행 중인 Macintosh HD
+  • .disk_label.contentDetails와 .disk_label 비트맵의 글자가 모두 Macintosh Tahoe다.
+    실제 펌웨어가 표시하는 이름은 이 Mac의 ⌥ 화면에서만 확정할 수 있다.
+  • Tahoe는 초기 설정 완료 표식이 있고 일반 사용자 홈으로 보이는 디렉터리가 1개다.
+    새 설정 화면보다 로그인 화면이 예상된다. 계정 인증과 개인 파일 전체는 검사하지 않았다.
+
+2. 원본과 대상의 차이
+  15인치 원본의 복제 전 기록    사용자 홈 아래 Desktop/Tahoe/Tahoe-source.md
+  원본 기록 SHA-256              1f3a9712c7649cbba70ebdaffaf1e0509ded28ee11c1c06ef4e4c630e83cf870
+  원본 MacBookPro15,1            Macintosh Tahoe · macOS 26.7.5 (25G450)
+  원본 볼륨 그룹                 1A097231-3ECF-4F97-8A15-47C9F38D1407
+  복제한 16인치 MacBookPro16,1  Macintosh HD2 · macOS 26.7.5 (25G450)
+  새 그룹 및 Data                1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136
+  새 시동 스냅샷                 05735E15-694A-4C25-B56D-05AAAF1B4FDC
+  원본 기록의 System 약 12.6GB, Data 약 11.2GB. 복제본은 각각 약 12.64GB와 10.99GB다.
+  이 사용량은 APFS가 집계한 크기다. 파일 누락 여부를 판정하는 전수 대조는 하지 않았다.
+
+  Preboot의 .root_uuid는 원본 기록에 적힌 15인치 그룹과 정확히 같다.
+  파일이 들어 있는 디렉터리와 bless가 가리키는 경로는 새 16인치 그룹에 속한다.
+  현재 정상 실행 중인 Sequoia의 해당 파일에는 그 OS의 루트 스냅샷 UUID가 들어 있다.
+  따라서 이 값을 항상 새 그룹 UUID로 덮어써야 한다고 볼 근거는 없다. 시동 영향 미확인, 수정하지 않음.
+
+  원본 기록상 15인치에서는 Lilu 1.7.2와 T2TahoeFixup 1.2.0이 로드됐고
+  인증된 루트 보호가 꺼져 있었다. 현재 16인치의 Sequoia에서는 SIP와 인증된 루트 보호가 켜져 있다.
+  복제한 Data의 Library/Extensions에서 위 확장 이름을 찾지 못했다. Preboot의 BootKernelExtensions.kc,
+  Data의 AuxiliaryKernelExtensions.kc에서 두 확장을 나타내는 제한된 문자열도 찾지 못했다.
+  System의 CoreServices와 일부 앱 및 서비스 폴더에서도 OpenCore 관련 이름은 검출되지 않았다.
+  제한된 이름 검색으로 OpenCore 의존 여부 전부를 판단할 수 없다. EFI 파티션은 열지 않았다.
+  Apple은 MacBook Pro 16(2019년)을 Tahoe 호환 모델로 명시한다. 특정 복제본의 시동까지 보장하지는 않는다.
+
+3. APFS와 시동
+  Preboot의 UUID 디렉터리 1개와 Recovery의 대상 경로가 모두 새 그룹에 해당한다.
+  실제 시동 대상으로 지정된 스냅샷을 읽기 전용으로 연결했다. 마운트 표시에 sealed가 있었다.
+  기반 System의 Broken과 목록의 RootTo false도 그대로 기록했다. 이 두 표시만으로 시동 오류를 확정할 수 없다.
+  아래 결과는 디스크에 기록된 시동 경로 조회값이다. 본체 기본 시동 디스크를 가리키는 값과 구분한다.
+
+        1422 => Blessed System File is /Volumes/Preboot/1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136/System/Library/CoreServices/boot.efi
+        1418 => Blessed System Folder is /Volumes/Preboot/1BF7E8AE-6C6B-45E0-AB01-FD12D04E0136/System/Library/CoreServices
+The blessed volume in this APFS container is "/Volumes/Macintosh HD2".
+The blessed APFS snapshot for this volume is "05735E15-694A-4C25-B56D-05AAAF1B4FDC".
+  스냅샷과 Preboot, Recovery 모두 26.7.5 (25G450)다. 양쪽 PlatformSupport에 MacBookPro16,1이 있다.
+  EFI 시동 파일은 x86-64다. 스냅샷의 커널과 Finder, loginwindow, 설정 지원 실행 파일이 있다.
+  이 기종에 해당하는 j152fap 표기의 IM4M 파일 4개가 있다. 파일 존재와 T2의 시동 승인 여부는 별개다.
+  Recovery의 BaseSystem.dmg는 1,463,910,174 B, BaseSystem.chunklist는 5,332 B다. 복구 시동은 하지 않았다.
+  11번의 SUOSUErrorDomain 1100은 원본에서 넘어온 설치 로그의 문자열이다. 표시 시각은
+  12월 28일 07시 46분과 12월 29일 00시 48분이다. 이 Mac에서 새 복제본을 시동한 결과로 해석하지 않는다.
+
+4. 기존 Sequoia 보존 확인
+  현재 루트는 Macintosh HD 15.7.4 (24G517), 물리 저장소 disk0s2 약 455GB다. 대상은 disk0s3 512GB다.
+  12월 28일 보관값과 대조한 Boot0080, BootOrder, efi-boot-device, efi-boot-device-data 네 값이 같다.
+  기존 시스템과 Preboot의 boot.efi 2개, 커널 컬렉션 2개 및 시동 레이블 3개의 SHA-256도 보관값과 같다.
+  BootNext, efi-boot-next, efi-boot-next-data는 조회에서 발견되지 않았다.
+  bless --getBoot는 기존과 같은 XML 불일치 경고를 반환했다. 따라서 기본 시동 대상은 이 명령으로 확정되지 않았다.
+  이 경고와 Tahoe .root_uuid의 차이는 서로 다른 항목이다. 어느 쪽도 변경하지 않았다.
+  실제 시동, 전원 재인가, T2 시동 검증, 사용자 로그인 및 Sequoia로의 복귀는 시험하지 않았다.
+
+5. 파일 대조 기록
+  원본 검사 항목   VMWARE_ASTRA_BUNDLE_20261227/extract_tahoe_vm_info.sh
+  원본 SHA-256     d8a8563ea0b916338e8c4a8adb38f994c6c10fc3e8444d381440ba16013ad0f2
+  물리 검사 도구   HD2-Tahoe-Physical-Check-25G450.command
+  도구 SHA-256     216d596e2631c04b51a38a91c78848ffda99aba74ac47807bc391d201ada1246
+  기록 형식        SHA-256  바이트 수  상대 경로
+
+  정식 시동 대상으로 지정된 System 스냅샷
+  7238ca9bf02800584d66211da823f8c611f34cec0980c6dc98d23ad0bf849759  723512  System/Library/CoreServices/boot.efi
+  2f469f66d44fbbf31e0507126be546c69e8fbe50b66535c6d09565edc5b264a1  67551232  System/Library/KernelCollections/BootKernelExtensions.kc
+  740f5517c110bf785ebc77268f8ea3ef6f92092fca5a4594550840e219b06d3a  604  System/Library/CoreServices/SystemVersion.plist
+  06ffc188ff2bccd233b594e3e43ba4e6a9b57a168e27489839b7a3b0d2f28107  790  System/Library/CoreServices/PlatformSupport.plist
+  47049a872cc8de3803fd687c7c1e28747a2339f5e4b97d119566e01893795f15  25767360  System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  3183b3ddeb9f2df9138a35e32c1b72af488b99f2e421b33ced0af91c909579c2  7253568  System/Library/CoreServices/Setup Assistant.app/Contents/MacOS/Setup Assistant
+  40186da3e81f57d5b6a7286ba199e131f30b9fc5bb463f67250785ef82da4b26  3251456  System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  ecae42e0e3935b3620aa0d1cc5387c9ee0318d46ed359e1d18b6d1c9d661fe33  21105448  System/Library/Kernels/kernel
+  020e004bc4e0ceb2ef880619a156bddadfa61a6d7bdf9526488a4ae3ae0d17ea  259296  usr/libexec/AppleQEMUGuestAgent
+
+  Preboot의 새 그룹 디렉터리
+  7238ca9bf02800584d66211da823f8c611f34cec0980c6dc98d23ad0bf849759  723512  System/Library/CoreServices/boot.efi
+  2f469f66d44fbbf31e0507126be546c69e8fbe50b66535c6d09565edc5b264a1  67551232  boot/System/Library/KernelCollections/BootKernelExtensions.kc
+  740f5517c110bf785ebc77268f8ea3ef6f92092fca5a4594550840e219b06d3a  604  System/Library/CoreServices/SystemVersion.plist
+  06ffc188ff2bccd233b594e3e43ba4e6a9b57a168e27489839b7a3b0d2f28107  790  System/Library/CoreServices/PlatformSupport.plist
+  8e52934fb0f57643a23529d5f93c6a3de5388992f7799790172be989c5bd3d28  941  System/Library/CoreServices/.disk_label
+  26f305d93cc2c62cd86cc6a6fe879979dd4d0b96abb1c6d73cb2f38094df2638  3749  System/Library/CoreServices/.disk_label_2x
+  fbdf48dcee2952d75df876bd2bbbbb6eddd6781bb3d508fc518746e949279d98  15  System/Library/CoreServices/.disk_label.contentDetails
+  56cb8e78318029c3384dd0ca020e03442d4e13ba6bdff0bd5a6e0b96bcd11063  36  System/Library/CoreServices/.root_uuid
+  ea5f9adf6343485eb7d18e98ad67c196485474aa693399e17c5549b62fea4a12  3657  System/Library/CoreServices/boot.efi.j152fap.im4m
+  ea5f9adf6343485eb7d18e98ad67c196485474aa693399e17c5549b62fea4a12  3657  boot/System/Library/KernelCollections/BootKernelExtensions.kc.j152fap.im4m
+  e5e436d75438dffca58d734b402eeb0c2a4965a302ae8daa14f9d6413faaa93c  229  usr/standalone/OS.dmg.root_hash
+  ea5f9adf6343485eb7d18e98ad67c196485474aa693399e17c5549b62fea4a12  3657  usr/standalone/OS.dmg.root_hash.j152fap.im4m
+  b91d0944ef689050676051c07d67a288539d569f00c4a9cdca665507c0c305b5  71897804  usr/standalone/OS.dmg.mtree
+  ea5f9adf6343485eb7d18e98ad67c196485474aa693399e17c5549b62fea4a12  3657  usr/standalone/OS.dmg.mtree.j152fap.im4m
+
+Apple 참고 자료
+  Tahoe 호환 모델  https://support.apple.com/ko-kr/122867
+  한 번만 시동 디스크 선택  https://support.apple.com/ko-kr/guide/mac-help/mchlp1034/mac
+  T2 시동 보안  https://support.apple.com/ko-kr/102522
+  서명된 시스템 볼륨  https://support.apple.com/ko-kr/guide/security/secd698747c9/web

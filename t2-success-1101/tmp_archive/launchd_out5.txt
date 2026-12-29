@@ -1,0 +1,17 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo Q1; ls -la /private/var/db/com.apple.xpc.launchd 2>&1 | head -20; echo e/var/db/com.apple.xpc.launchd 2>&1 | head -20; echo                          <Q2; ls -la /private/var/dunchd 2>&1 | head -20; echo Q2; ls -la /private/var/d                         <b/launchd.db 2>&1 | head ho Q2; ls -la /private/var/db/launchd.db 2>&1 | head                          <-10; echo Q3; ls -la /prir/db/launchd.db 2>&1 | head -10; echo Q3; ls -la /pri                         <vate/var/db/com.apple.xpcad -10; echo Q3; ls -la /private/var/db/com.apple.xpc                         <.launchd/*.plist 2>/dev/nprivate/var/db/com.apple.xpc.launchd/*.plist 2>/dev/n                         <ull | head
+Q1
+total 8
+drwxr-xr-x   5 root  wheel   160 Dec 26 20:31 .
+drwxr-xr-x  49 root  wheel  1568 Dec 27 04:51 ..
+drwxr-xr-x   2 root  wheel    64 Dec  8 04:07 config
+-rw-r--r--   1 root  wheel     0 Dec 26 18:30 disabled.migrated
+-rw-r--r--   1 root  wheel   237 Dec 26 20:31 disabled.plist
+Q2
+ls: /private/var/db/launchd.db: No such file or directory
+Q3
+-rw-r--r--  1 root  wheel  237 Dec 26 20:31 /private/var/db/com.apple.xpc.launchd/disabled.plist
+# exit
+Connection to 127.0.0.1 closed.

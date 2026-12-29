@@ -1,0 +1,13 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# C=/private/var/containers/Data/System; ls $C; echo ===; ls -la $C/47584581-6rs/Data/System; ls $C; echo ===; ls -la $C/47584581-6                         <03A-4C90-B4A9-12AD6CA7D44ho ===; ls -la $C/47584581-603A-4C90-B4A9-12AD6CA7D44                         <D/Library/activation_reco1-603A-4C90-B4A9-12AD6CA7D44D/Library/activation_reco                         <rds/ 2>&1 | tail -2; launD44D/Library/activation_records/ 2>&1 | tail -2; laun                         <chctl enable system/com.aecords/ 2>&1 | tail -2; launchctl enable system/com.a                         <pple.mobileactivationd; eaunchctl enable system/com.apple.mobileactivationd; e                         <cho ENABLE=$?; launchctl m.apple.mobileactivationd; echo ENABLE=$?; launchctl                          <print-disabled system 2>/; echo ENABLE=$?; launchctl print-disabled system 2>/                         <dev/null | grep -i act; xtl print-disabled system 2>/dev/null | grep -i act; x                         <xd -p -c 100000 $C/4758452>/dev/null | grep -i act; xxd -p -c 100000 $C/475845                         <81-603A-4C90-B4A9-12AD6CA; xxd -p -c 100000 $C/47584581-603A-4C90-B4A9-12AD6CA                         <7D44D/Library/internal/da84581-603A-4C90-B4A9-12AD6CA7D44D/Library/internal/da                         <ta_ark.plist | head -c 206CA7D44D/Library/internal/data_ark.plist | head -c 20                         <0
+05644FD8-7D15-40EA-9A5E-7959DC14491F	A8702B74-B547-43B0-8FD7-89E7D16EBF62
+47584581-603A-4C90-B4A9-12AD6CA7D44D
+===
+d---------+ 7 nobody  nobody   224 Dec 27 05:04 ..
+-rw-r--r--+ 1 root    nobody  1613 Dec 27 05:04 ucrt.pem
+ENABLE=0
+		"com.apple.mobileactivationd" => enabled
+62706c6973743030d90102030405060708090a0b0c0b0b0f10110b5d2d4275696c6456657273696f6e5f101c2d536f66747761726555706461746555435254466f7262696464656e5f100f2d50726f6475637456657273696f6e5f10152d466163746f72# exit
+Connection to 127.0.0.1 closed.

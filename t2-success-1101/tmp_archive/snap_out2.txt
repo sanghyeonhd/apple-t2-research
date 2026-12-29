@@ -1,0 +1,71 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo M1; ls /sbin | head -30; echo M2; ls /cores/binpack/usr/bin | head -40;d -30; echo M2; ls /cores/binpack/usr/bin | head -40;                         < echo M3; ls /cores/binpa/binpack/usr/bin | head -40; echo M3; ls /cores/binpa                         <ck/usr/sbin 2>/dev/null |40; echo M3; ls /cores/binpack/usr/sbin 2>/dev/null |                         < head -20
+M1
+fsck
+fsck_apfs
+fsck_hfs
+ifconfig
+launchd
+mount
+mount_apfs
+mount_hfs
+mount_tmpfs
+newfs_apfs
+newfs_hfs
+route
+umount
+M2
+arch
+bsdtar
+bunzip2
+captoinfo
+chflags
+clear
+curl
+cut
+dbclient
+dropbearconvert
+dropbearkey
+dropbearmulti
+du
+ee
+egrep
+env
+ex
+false
+fgrep
+find
+fs_usage
+grep
+gunzip
+gzip
+head
+hexdump
+hostinfo
+id
+infocmp
+infotocap
+killall
+ldid
+ldid2
+less
+login
+lsmp
+mksh
+more
+nohup
+passwd
+M3
+chown
+dropbear
+kextstat
+ltop
+p1ctl
+palera1nd
+pwd_mkdb
+sysctl
+taskpolicy
+# exit
+Connection to 127.0.0.1 closed.

@@ -1,0 +1,9 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# /private/var/tmp/snapctl delete com.apple.os.update-EFC6C0553C2B4DD53B5F3925l delete com.apple.os.update-EFC6C0553C2B4DD53B5F3925                         <232B59173196FE1F772708B41ate-EFC6C0553C2B4DD53B5F3925232B59173196FE1F772708B41                         <3FCBE0658C7245FA096943D55925232B59173196FE1F772708B413FCBE0658C7245FA096943D55                         <68F3D55A12BD671CA7D912 2>B413FCBE0658C7245FA096943D5568F3D55A12BD671CA7D912 2>                         <&1; /private/var/tmp/snapD5568F3D55A12BD671CA7D912 2>&1; /private/var/tmp/snap                         <ctl list 2>&1
+delete com.apple.os.update-EFC6C0553C2B4DD53B5F3925232B59173196FE1F772708B413FCBE0658C7245FA096943D5568F3D55A12BD671CA7D912 rc=-1 errno=1
+SNAP com.apple.os.update-EFC6C0553C2B4DD53B5F3925232B59173196FE1F772708B413FCBE0658C7245FA096943D5568F3D55A12BD671CA7D912
+list rc=0 errno=2
+# exit
+Connection to 127.0.0.1 closed.

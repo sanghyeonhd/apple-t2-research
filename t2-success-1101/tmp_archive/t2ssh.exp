@@ -1,0 +1,10 @@
+#!/usr/bin/expect -f
+set timeout 60
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+expect -re "(?i)password:"
+send "alpine\r"
+expect -re {[#$] $}
+send -- "$env(T2CMD)\r"
+expect -re {[#$] $}
+send "exit\r"
+expect eof

@@ -1,0 +1,24 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo F1; ls -la /cores | head -20; echo F2; find / -maxdepth 4 -iname "*twea| head -20; echo F2; find / -maxdepth 4 -iname "*twea                         <k*" 2>/dev/null | head -2 / -maxdepth 4 -iname "*tweak*" 2>/dev/null | head -2                         <0; echo F3; grep -a -l "Tweak*" 2>/dev/null | head -20; echo F3; grep -a -l "T                         <weakLoader" /usr/lib/* /u -20; echo F3; grep -a -l "TweakLoader" /usr/lib/* /u                         <sr/libexec/* /sbin/* 2>/d "TweakLoader" /usr/lib/* /usr/libexec/* /sbin/* 2>/d                         <ev/null | head
+F1
+total 632
+drwxr-xr-x   9 root    wheel     544 Dec 27 04:51 .
+drwxr-xr-x  18 root    wheel     576 Dec  8 04:07 ..
+drwx------+  2 root    wheel      68 Dec 27 04:51 .fseventsd
+-rwxr-xr-x@  1 mobile  staff   51136 Dec 22 11:20 a
+drwxr-xr-x   7 root    wheel     340 Jul 22 03:18 binpack
+drwxr-xr-x   2 root    wheel     102 Jul 22 03:18 cores
+drwxr-xr-x   2 root    wheel      68 Jul 22 03:18 dev
+-rwxr-xr-x@  1 root    wheel   69728 Dec 22 03:07 dyld
+drwxr-xr-x   4 root    wheel     136 Jul 22 03:18 fs
+-rwxr-xr-x   1 root    wheel  130304 Jul 22 03:18 payload
+-rwxr-xr-x   1 root    wheel   58528 Jul 22 03:18 payload.dylib
+lrw-r--r--   1 root    wheel       7 Jul 22 03:18 ploosh -> payload
+drwxr-xr-x   2 root    wheel     102 Jul 22 03:18 sbin
+drwxr-xr-x   3 root    wheel     102 Jul 22 03:18 usr
+F2
+F3
+# exit
+Connection to 127.0.0.1 closed.

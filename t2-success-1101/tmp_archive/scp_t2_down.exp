@@ -1,0 +1,5 @@
+#!/usr/bin/expect -f
+set timeout 120
+spawn scp -O -P 2222 -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@127.0.0.1:$env(T2SRC) $env(T2DST)
+expect { -re "(?i)password:" { send "alpine\r" } timeout { exit 1 } }
+expect eof

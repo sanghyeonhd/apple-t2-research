@@ -1,0 +1,42 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo L1; ls /usr/sbin /usr/bin 2>/dev/null | head -60; echo L2; nvram -p | gusr/bin 2>/dev/null | head -60; echo L2; nvram -p | g                         <rep -i -E "snapshot|seal|d -60; echo L2; nvram -p | grep -i -E "snapshot|seal|                         <root" | head -10; echo L3| grep -i -E "snapshot|seal|root" | head -10; echo L3                         <; ls /System/Volumes 2>&1al|root" | head -10; echo L3; ls /System/Volumes 2>&1                         < | head -5
+L1
+/usr/bin:
+MacEFIUtil
+codecctl
+hidutil
+hpmdiagnose
+ltop
+sysdiagnose
+taskinfo
+truncate
+umtool
+vm_stat
+zprint
+
+/usr/sbin:
+ac
+arp
+aslmanager
+bridgeaudiod
+cfprefsd
+distnoted
+filecoordinationd
+gpt
+hdik
+ioreg
+ndp
+netstat
+notifyd
+nvram
+skywalkctl
+sysctl
+syslogd
+taskpolicy
+L2
+L3
+ls: /System/Volumes: No such file or directory
+# exit
+Connection to 127.0.0.1 closed.

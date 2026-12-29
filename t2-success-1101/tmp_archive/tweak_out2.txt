@@ -1,0 +1,23 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo G1; grep -a -o "TweakLoader" /cores/* 2>/dev/null | head -5; echo G2; geakLoader" /cores/* 2>/dev/null | head -5; echo G2; g                         <rep -a -o "JB_TWEAKLOADERv/null | head -5; echo G2; grep -a -o "JB_TWEAKLOADER                         <_PATH" /cores/* 2>/dev/nu; grep -a -o "JB_TWEAKLOADER_PATH" /cores/* 2>/dev/nu                         <ll | head -5; echo G3; lsDER_PATH" /cores/* 2>/dev/null | head -5; echo G3; ls                         < -la /cores/cores /cores//null | head -5; echo G3; ls -la /cores/cores /cores/                         <sbin; echo G4; ls /cores/ ls -la /cores/cores /cores/sbin; echo G4; ls /cores/                         <usr/lib 2>/dev/null | heaes/sbin; echo G4; ls /cores/usr/lib 2>/dev/null | hea                         <d -20
+G1
+G2
+/cores/dyld:JB_TWEAKLOADER_PATH
+G3
+/cores/cores:
+total 8
+drwxr-xr-x  2 root  wheel  102 Jul 22 03:18 .
+drwxr-xr-x  9 root  wheel  544 Dec 27 04:51 ..
+lrw-r--r--  1 root  wheel   13 Jul 22 03:18 ploosh -> /sbin/launchd
+
+/cores/sbin:
+total 8
+drwxr-xr-x  2 root  wheel  102 Jul 22 03:18 .
+drwxr-xr-x  9 root  wheel  544 Dec 27 04:51 ..
+lrw-r--r--  1 root  wheel   10 Jul 22 03:18 launchd -> ../payload
+G4
+dyld
+# exit
+Connection to 127.0.0.1 closed.

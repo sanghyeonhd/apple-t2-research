@@ -1,0 +1,223 @@
+== 0. meta
+#오후
+output: /Users/deniallee/success_verify_20261227_180046.txt
+== 1. macOS / T2
+ProductName:		macOS
+ProductVersion:		15.7.4
+BuildVersion:		24G517
+Controller:
+
+    컨트롤러 정보:
+
+      Model Name: Apple T2 보안 칩
+      Firmware Version: 24P6010
+      Boot UUID: 4FC0240F-8442-4935-B6F7-9AFA9E065DC7
+
+== 2. nvram -p (full)
+StartupManagerManagedPolicy	%00
+HW_BOOT_DATA	%01%00%00%00%07F%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00G%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00H%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00I%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00J%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00K%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00L%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00M%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00D%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00E%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00
+StartupManagerPolicy	%03
+bluetoothExternalDongleFailed	%00
+AppleSecureBootPolicy	%01
+gpu-policy	%01
+bluetoothInternalControllerInfo	%00%00%00%00%00%00%00%00<"%fb?%8c\
+SystemStartupMute	%00
+prev-lang:kbd	ko:252
+BootOrder	8000
+prev-lang-diags:kbd	ko%00
+efi-boot-device-data	%02%01%0c%00%d0A%03%0a%00%00%00%00%01%01%06%00%00%1b%01%01%06%00%00%00%03%16%10%00%01%00%00%00%00%00%00%00%00%00%00%00%04%01*%00%02%00%00%00%06,%01%00%00%00%00%00%10[%12%0e%00%00%00%00E%97%de%e2%88,gC%98%f3%dbm%bb)j%09%02%02%04%03$%00%f7%fct%be|%0b%f3I%91G%01%f4%04.hB%a5u>P%af'%00K%a7teRx%eb%d7C%04%04%9a%00\%001%003%00A%000%004%002%003%00D%00-%005%00B%002%00C%00-%004%005%009%00D%00-%009%00D%009%007%00-%008%005%002%003%00E%008%009%008%007%005%009%003%00\%00S%00y%00s%00t%00e%00m%00\%00L%00i%00b%00r%00a%00r%00y%00\%00C%00o%00r%00e%00S%00e%00r%00v%00i%00c%00e%00s%00\%00b%00o%00o%00t%00.%00e%00f%00i%00%00%00%7f%ff%04%00
+efi-boot-device	<array><dict><key>IOMatch</key><dict><key>IOProviderClass</key><string>IOMedia</string><key>IOPropertyMatch</key><dict><key>UUID</key><string>503E75A5-27AF-4B00-A774-655278EBD743</string></dict></dict><key>BLLastBSDName</key><string>disk3s3</string></dict><dict><key>IOEFIDevicePathType</key><string>MediaFilePath</string><key>Path</key><string>\13A0423D-5B2C-459D-9D97-8523E8987593\System\Library\CoreServices\boot.efi</string></dict></array>%00
+Boot0080	%01%00%00%00%14%01%00%00%02%01%0c%00%d0A%03%0a%00%00%00%00%01%01%06%00%00%1b%01%01%06%00%00%00%03%16%10%00%01%00%00%00%00%00%00%00%00%00%00%00%04%01*%00%02%00%00%00%06,%01%00%00%00%00%00%10[%12%0e%00%00%00%00$%f6@%17%85%cdWN%9b%a4%d77%17%d9/%e5%02%02%04%03$%00%f7%fct%be|%0b%f3I%91G%01%f4%04.hB%a5u>P%af'%00K%a7teRx%eb%d7C%04%04%9a%00\%001%003%00A%000%004%002%003%00D%00-%005%00B%002%00C%00-%004%005%009%00D%00-%009%00D%009%007%00-%008%005%002%003%00E%008%009%008%007%005%009%003%00\%00S%00y%00s%00t%00e%00m%00\%00L%00i%00b%00r%00a%00r%00y%00\%00C%00o%00r%00e%00S%00e%00r%00v%00i%00c%00e%00s%00\%00b%00o%00o%00t%00.%00e%00f%00i%00%00%00%7f%ff%04%00
+backlight-level	%99%00
+== 3. key nvram vars
+StartupManagerPolicy           | <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"
+
+StartupManagerManagedPolicy    | <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"
+
+AppleSecureBootPolicy          | <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"
+
+BootOrder                      | <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"
+
+boot-args                      | 
+SystemStartupMute              | <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"
+
+auto-boot                      | 
+bootdelay                      | 
+target-mode                    | 
+== 4. EFI vars via ioreg (grep)
+    |         "StartupManagerPolicy" = <03>
+    |         "AppleSecureBootPolicy" = <01>
+    |         "BootOrder" = <"8000">
+    |         "efi-boot-device-data" = <02010c00d041030a0000000001010600001b0101060000000316100001000000000000000000000004012a0002000000062c010000000000105b120e000000004597dee2882c674398f3db6dbb296a09020204032400f7fc74be7c0bf349914701f4042e6842a5753e50af27004ba774655278ebd74304049a005c00310033004100300034003200330044002d0035004200320043002d0034003500390044002d0039004400390037002d003800350032003300450038003900380037003500390033005c00530079007300740065006d005c004c006900620072006100720079005c004300
+    |         "efi-boot-device" = <"<array><dict><key>IOMatch</key><dict><key>IOProviderClass</key><string>IOMedia</string><key>IOPropertyMatch</key><dict><key>UUID</key><string>503E75A5-27AF-4B00-A774-655278EBD743</string></dict></dict><key>BLLastBSDName</key><string>disk3s3</string></dict><dict><key>IOEFIDevicePathType</key><string>MediaFilePath</string><key>Path</key><string>\13A0423D-5B2C-459D-9D97-8523E8987593\System\Library\CoreServices\boot.efi</string></dict></array>">
+    |         "Boot0080" = <010000001401000002010c00d041030a0000000001010600001b0101060000000316100001000000000000000000000004012a0002000000062c010000000000105b120e0000000024f6401785cd574e9ba4d73717d92fe5020204032400f7fc74be7c0bf349914701f4042e6842a5753e50af27004ba774655278ebd74304049a005c00310033004100300034003200330044002d0035004200320043002d0034003500390044002d0039004400390037002d003800350032003300450038003900380037003500390033005c00530079007300740065006d005c004c006900620072006100720079005c00
+== 5. Boot0080 details (size / path check)
+--- Boot0080 hex decode (path strings only):
+len 284  has 13A0423D: True  has 503E75A5: False  path-ok: True
+  path: ['\\13A0423D-5B2C-459D-9D97-8523E8987593\\System\\Library\\CoreServices\\boot.efi']
+== 6. efi-boot-device (hex decode)
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>efi-boot-device</key>
+	<data>
+	PGFycmF5PjxkaWN0PjxrZXk+SU9NYXRjaDwva2V5PjxkaWN0PjxrZXk+SU9Qcm92aWRl
+	ckNsYXNzPC9rZXk+PHN0cmluZz5JT01lZGlhPC9zdHJpbmc+PGtleT5JT1Byb3BlcnR5
+	TWF0Y2g8L2tleT48ZGljdD48a2V5PlVVSUQ8L2tleT48c3RyaW5nPjUwM0U3NUE1LTI3
+	QUYtNEIwMC1BNzc0LTY1NTI3OEVCRDc0Mzwvc3RyaW5nPjwvZGljdD48L2RpY3Q+PGtl
+	eT5CTExhc3RCU0ROYW1lPC9rZXk+PHN0cmluZz5kaXNrM3MzPC9zdHJpbmc+PC9kaWN0
+	PjxkaWN0PjxrZXk+SU9FRklEZXZpY2VQYXRoVHlwZTwva2V5PjxzdHJpbmc+TWVkaWFG
+	aWxlUGF0aDwvc3RyaW5nPjxrZXk+UGF0aDwva2V5PjxzdHJpbmc+XDEzQTA0MjNELTVC
+	MkMtNDU5RC05RDk3LTg1MjNFODk4NzU5M1xTeXN0ZW1cTGlicmFyeVxDb3JlU2Vydmlj
+	ZXNcYm9vdC5lZmk8L3N0cmluZz48L2RpY3Q+PC9hcnJheT4A
+	</data>
+</dict>
+</plist>
+== 7. bless --info /
+        2339 => Blessed System File is /System/Volumes/Preboot/13A0423D-5B2C-459D-9D97-8523E8987593/System/Library/CoreServices/boot.efi
+        2332 => Blessed System Folder is /System/Volumes/Preboot/13A0423D-5B2C-459D-9D97-8523E8987593/System/Library/CoreServices
+The blessed volume in this APFS container is /dev/disk1s1, which is not mounted.
+Lookup of blessed APFS snapshot for this volume requires it be mounted.
+== 8. disk / snapshots
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk0
+   1:                        EFI EFI                     314.6 MB   disk0s1
+   2:                 Apple_APFS Container disk1         967.0 GB   disk0s2
+   3:                  Apple_HFS Install macOS Sequoia   33.1 GB    disk0s3
+
+/dev/disk1 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +967.0 GB   disk1
+                                 Physical Store disk0s2
+   1:                APFS Volume Macintosh HD            11.3 GB    disk1s1
+   2:              APFS Snapshot com.apple.os.update-... 11.3 GB    disk1s1s1
+   3:                APFS Volume Macintosh HD - 데이터   319.3 GB   disk1s2
+   4:                APFS Volume Preboot                 5.0 GB     disk1s3
+   5:                APFS Volume Recovery                1.3 GB     disk1s4
+   6:                APFS Volume VM                      20.5 KB    disk1s5
+
+/dev/disk2 (external, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *1.0 TB     disk2
+   1:       Microsoft Basic Data Elements                874.3 GB   disk2s1
+   2:                        EFI EFI                     200.0 MB   disk2s2
+   3:                  Apple_HFS Install macOS Catalina  15.9 GB    disk2s3
+   4:                 Apple_APFS Container disk3         76.0 GB    disk2s4
+   5:                  Apple_HFS Install macOS Sequoia   33.5 GB    disk2s5
+
+/dev/disk3 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +76.0 GB    disk3
+                                 Physical Store disk2s4
+   1:                APFS Volume CatalinaExternal        15.7 GB    disk3s1
+
+/dev/disk4 (disk image):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:                                                   +4.2 MB     disk4
+
+/dev/disk5 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +4.2 MB     disk5
+                                 Physical Store disk4
+   1:                APFS Volume Creedence11M6270.SEC... 692.2 KB   disk5s1
+
+/dev/disk6 (disk image):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:                                                   +6.3 MB     disk6
+
+/dev/disk7 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +6.3 MB     disk7
+                                 Physical Store disk6
+   1:                APFS Volume Creedence11M6692.SEC... 2.4 MB     disk7s1
+
+APFS Containers (4 found)
++-- Container disk1 ED5E619B-6EB5-4712-B5CB-E252BDFCD096
+|   APFS Container Reference:     disk1
+|   |   APFS Volume Disk (Role):   disk1s1 (System)
+|   |   Name:                      Macintosh HD (Case-insensitive)
+|   |   Sealed:                    Yes
+|   |   FileVault:                 No (Encrypted at rest)
+|   |   Snapshot:                  38227E18-213A-4617-AF94-B87C629426B0
+|   |   Snapshot Disk:             disk1s1s1
+|   |   Snapshot Mount Point:      /
+|   |   Snapshot Sealed:           Yes
+|   |   APFS Volume Disk (Role):   disk1s2 (Data)
+|   |   Name:                      Macintosh HD - 데이터 (Case-insensitive)
+|   |   Sealed:                    No
+|   |   FileVault:                 No (Encrypted at rest)
+|   |   APFS Volume Disk (Role):   disk1s3 (Preboot)
+|   |   Name:                      Preboot (Case-insensitive)
+|   |   Sealed:                    No
+|   |   FileVault:                 No
+|   |   APFS Volume Disk (Role):   disk1s4 (Recovery)
+|   |   Name:                      Recovery (Case-insensitive)
+|   |   Sealed:                    No
+|   |   FileVault:                 No
+|       APFS Volume Disk (Role):   disk1s5 (VM)
+|       Name:                      VM (Case-insensitive)
+|       Sealed:                    No
+|       FileVault:                 No
++-- Container disk3 9D5A6959-AB13-430B-9E55-4AF60F09A417
+|   APFS Container Reference:     disk3
+|       APFS Volume Disk (Role):   disk3s1 (No specific role)
+|       Name:                      CatalinaExternal (Case-insensitive)
+|       Sealed:                    No
+|       FileVault:                 No
++-- Container disk5 1A6CB6F0-7399-4DDF-8286-2CD9E323D74A
+|   APFS Container Reference:     disk5
+|       APFS Volume Disk (Role):   disk5s1 (No specific role)
+|       Name:                      Creedence11M6270.SECUREPKITRUSTSTOREASSETS_SECUREPKITRUSTSTORE_Cryptex (Case-sensitive)
+|       Sealed:                    Yes
+|       FileVault:                 No
++-- Container disk7 59701F85-96A8-4AA3-8266-B0DB92A4CEE0
+== 9. security / amfi status (read-only)
+System Integrity Protection status: enabled.
+assessments enabled
+   27   11 0xffffff8001ad5000 0x3aff1    0x3aff1    com.apple.driver.AppleMobileFileIntegrity (1.0.5) 5BDB1C41-62E3-312E-B764-43A05232568B <26 25 23 10 9 8 7 6 3 2 1>
+== 10. activation-related log (last 1h)
+2026-12-27 18:00:37.697 Df dasd[180:8e03] [com.apple.duetactivityscheduler:default] Submitted: 0:com.apple.mobileactivationd.SDCRT.OOB:318338 at priority 30 (Sun Dec 27 18:16:37 2026 - Sun Dec 27 18:17:07 2026)
+2026-12-27 18:00:38.103 Df remoted[146:92d7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Returning service "com.apple.mobileactivationd.bridge" (client="<private>")
+2026-12-27 18:00:38.107 Df kernel[0:aff] tcp connected: [<IPv6-redacted>:49368<-><IPv6-redacted>:49167] interface: en5 (skipped: 0)
+so_gencnt: 19680 t_state: ESTABLISHED process: mobileactivation:436 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 1.625 ms rttvar: 0.625 ms base_rtt: 1 ms error: 0 so_error: 0 svc/tc: 0 flow: 0xa10d642b
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.mobileactivationd:daemon] Failed to perform DCRT OOB: Error Domain=com.apple.MobileActivation.ErrorDomain Code=-6 "Server error: 400 (bad request)" UserIn
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.xpc.activity:Client] xpc_activity_register: com.apple.mobileactivationd.DCRT.OOB, criteria: dictionary
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.xpc.activity:Client] _xpc_activity_register: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), 0
+2026-12-27 18:00:38.141 Df mobileactivationd[436:9319] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), dict
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] xpc_activity_set_criteria, lower half: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), dict
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), dict
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: xpc_set_event com.apple.mobileactivationd.DCRT.OOB, 1
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), setting state now to 1
+2026-12-27 18:00:38.141 Df mobileactivationd[436:935c] [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.mobileactivationd.DCRT.OOB (0x7ff5b492b6a0), 1
+2026-12-27 18:00:38.142 Df UserEventAgent[129:8e07] [com.apple.xpc.activity:Internal] Creating on XPC add event: com.apple.mobileactivationd.DCRT.OOB
+2026-12-27 18:00:38.143 Df UserEventAgent[129:8e07] [com.apple.xpc.activity:Internal] Created: com.apple.mobileactivationd.DCRT.OOB (0x7fab478117c0)
+2026-12-27 18:00:38.143 Df UserEventAgent[129:8e07] [com.apple.duetactivityscheduler:client] SUBMITTING: 0:com.apple.mobileactivationd.DCRT.OOB:05C8B7
+2026-12-27 18:00:38.143 Df UserEventAgent[129:8e07] [com.apple.xpc.activity:Activities] Registered: com.apple.mobileactivationd.DCRT.OOB (0x7fab478117c0)
+2026-12-27 18:00:38.146 Df dasd[180:8e03] [com.apple.duetactivityscheduler:default] Submitted: 0:com.apple.mobileactivationd.DCRT.OOB:05C8B7 at priority 30 (Sun Dec 27 18:16:38 2026 - Sun Dec 27 18:17:08 2026)
+2026-12-27 18:00:59.638 Df UniversalControl[1993:5427] [com.apple.universalcontrol:LINK] CID ECEF0011: P2PDirectLink Activation Complete
+2026-12-27 18:01:01.057 E  kernel[0:8e04] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: mobileactivationd(436) deny(1) file-read-data /Library/Application Support/CrashReporter/DiagnosticMessage
+== 11. mobileactivationd (macOS) status
+system/com.apple.mobileactivationd = {
+	active count = 3
+	path = /System/Library/LaunchDaemons/com.apple.mobileactivationd.plist
+	type = LaunchDaemon
+	state = running
+
+	program = /usr/libexec/mobileactivationd
+	arguments = {
+		/usr/libexec/mobileactivationd
+	}
+
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		MallocSpaceEfficient => 1
+		XPC_SERVICE_NAME => com.apple.mobileactivationd
+	}
+
+-rwxr-xr-x  1 root  wheel  1789456  2  1  2026 /usr/libexec/mobileactivationd
+== done: /Users/deniallee/success_verify_20261227_180046.txt

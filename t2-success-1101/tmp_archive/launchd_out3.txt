@@ -1,0 +1,69 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo S1; grep -ao "[A-Za-z/._-]*LaunchDaemons[A-Za-z/._-]*" /sbin/launchd | a-z/._-]*LaunchDaemons[A-Za-z/._-]*" /sbin/launchd |                          <head -10; echo S2; grep -Za-z/._-]*" /sbin/launchd | head -10; echo S2; grep -                         <ao "/[A-Za-z/._-]*launchd | head -10; echo S2; grep -ao "/[A-Za-z/._-]*launchd                         <[A-Za-z/._-]*" /sbin/launp -ao "/[A-Za-z/._-]*launchd[A-Za-z/._-]*" /sbin/laun                         <chd | sort -u | head -20;chd[A-Za-z/._-]*" /sbin/launchd | sort -u | head -20;                         < echo S3; launchctl printaunchd | sort -u | head -20; echo S3; launchctl print                         < system | head -50
+S1
+LaunchDaemons
+/System/Library/LaunchDaemons/com.apple.jetsamproperties.NonUI.plist
+/AppleInternal/Library/LaunchDaemons/com.apple.jetsamproperties
+/System/Library/LaunchDaemons/com.apple.jetsamproperties
+LaunchDaemons
+/System/Library/DeveloperModeLaunchDaemons/
+/System/Library/LaunchDaemons
+/AppleInternal/Library/LaunchDaemons
+/System/Library/DeveloperModeLaunchDaemons
+S2
+sh: sort: inaccessible or not found
+S3
+system = {
+	type = system
+	handle = 0
+	active count = 112
+	service count = 81
+	active service count = 29
+	maximum allowed shutdown time = 30 s
+	service stats = {
+	}
+	trial factors = {
+		reload count = 1
+		memory = 0/9
+		active config locked = 0
+	}
+		creator = launchd[1]
+	creator euid = 0
+	security context = {
+		uid unset
+	}
+
+	bringup time = 12 ms
+	death port = 0xe03
+	subdomains = {
+		pid/61
+		pid/60
+		pid/34
+		pid/39
+	}
+
+	services = {
+		       0      - 	com.apple.mobile.obliteration
+		       0      - 	com.apple.lskdd
+		      31      - 	com.apple.fseventsd
+		      32      - 	com.apple.corespeechd
+		       0      - 	com.apple.ReportSystemMemory
+		       0      - 	com.apple.CoreAuthentication.daemon
+		       0      - 	dropbear-bridgeos-ncm
+		       0      - 	com.apple.logd_helper
+		       0      - 	com.apple.cache_delete
+		       0      - 	com.apple.instruments.deviceservice
+		       0      0 	lol.nickchan.payload
+		      53      - 	com.apple.dfrd
+		       0      - 	com.apple.deleted_helper
+		       0      - 	com.apple.bridgeOSUpdated
+		       0      - 	com.apple.GSSCred
+		       0      - 	com.apple.FileCoordination
+		       0      - 	com.apple.prngseedd
+		       0      - 	com.apple.mdt
+		       0      - 	com.apple.diskimagesiod
+		       0      - 	com.apple.diagnosticd
+# exit
+Connection to 127.0.0.1 closed.

@@ -1,0 +1,63 @@
+#
+# palera1n: v2.4 
+#
+# ========  Made by  =======
+# Made by: Nick Chan, Ploosh, Khcrysalis, Mineek, staturnz, kok3shidoll, HAHALOSAH 
+# ======== Thanks to =======
+# Thanks to: llsc12, Nebula, Lrdsnow, nikias (libimobiledevice),
+# checkra1n team (Siguza, axi0mx, littlelailo et al.),
+# Procursus Team (Hayden Seay, Cameron Katri, Keto et.al)
+# ==========================
+
+ - [0m[[0;90m12/27/26 14:15:38[0m] [1;36m<Info>[0m: [0;36mWaiting for devices[0m
+ - [0m[[0;90m12/27/26 14:15:38[0m] [1;37m<Verbose>[0m: [0;37mDFU mode device 326770574393382 connected[0m
+ - [0m[[0;90m12/27/26 14:15:38[0m] [1;36m<Info>[0m: [0;36mAbout to execute checkra1n[0m
+#
+# Checkra1n 0.1337.3
+#
+# Proudly written in nano
+# (c) 2019-2023 Kim Jong Cracks
+#
+#========  Made by  =======
+# argp, axi0mx, danyl931, jaywalker, kirb, littlelailo, nitoTV
+# never_released, nullpixel, pimskeks, qwertyoruiop, sbingner, siguza
+#======== Thanks to =======
+# haifisch, jndok, jonseals, xerub, lilstevie, psychotea, sferrini
+# Cellebrite (ih8sn0w, cjori, ronyrus et al.)
+#==========================
+
+[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Starting thread for Apple TV 4K Advanced board[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Waiting for DFU mode devices[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device found[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Checking if device is ready[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Attempting to perform checkm8 on 8012 10[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Setting up the exploit[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m == checkm8 setup stage ==[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Entered initial checkm8 state after 1 steps[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:38[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Stalled input endpoint after 8 steps[0m[60m[1m
+[0m - [0m[[0;90m12/27/26 14:15:39[0m] [1;37m<Verbose>[0m: [0;37mRecovery mode device disconnected[0m
+[0m -[0m[0m [[0m[90m12/27/26 14:15:39[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device disconnected[0m[60m[1m
+[0m - [0m[[0;90m12/27/26 14:15:39[0m] [1;37m<Verbose>[0m: [0;37mDFU mode device 326770574393382 connected[0m
+[0m -[0m[0m [[0m[90m12/27/26 14:15:39[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device found[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:39[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m == checkm8 trigger stage ==[0m[60m[1m
+[0mcollection_remove: WARNING: element 0x600002e8c000 not present in collection 0x104147068 (cap 8)[0m -[0m[0m [[0m[90m12/27/26 14:15:41[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Checkmate![0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:41[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Device should now reconnect in download mode[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:41[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m DFU mode device disconnected[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:46[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Entered download mode[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:46[0m[0m][0m[60m <[0m[0m[1mVerbose[0m[60m>[0m[60m:[0m[0m Download mode device found[0m[60m[1m
+[0m[0m -[0m[0m [[0m[90m12/27/26 14:15:46[0m[0m][0m[96m <[0m[36m[1mInfo[0m[96m>[0m[60m:[0m[36m Booting PongoOS...[0m[60m[1m
+[0m - [0m[[0;90m12/27/26 14:15:48[0m] [1;36m<Info>[0m: [0;36mFound PongoOS USB Device[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mExecuting PongoOS command: 'fuse lock'[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mExecuting PongoOS command: 'sep auto'[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mUploaded 30850 bytes to PongoOS[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mExecuting PongoOS command: 'modload 127808'[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mExecuting PongoOS command: 'palera1n_flags 0x1'[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mUploaded 2097152 bytes to PongoOS[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mExecuting PongoOS command: 'ramdisk'[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mUploaded 3331805 bytes to PongoOS[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mExecuting PongoOS command: 'overlay'[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mExecuting PongoOS command: 'xargs'[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;37m<Verbose>[0m: [0;37mExecuting PongoOS command: 'bootx'[0m
+ - [0m[[0;90m12/27/26 14:15:48[0m] [1;36m<Info>[0m: [0;36mBooting Kernel...[0m
+
+RC 0

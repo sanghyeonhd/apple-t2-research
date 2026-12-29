@@ -1,0 +1,26 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# ls /System/Library | head -20; ls /System/Library/Kernels 2>/dev/null | headad -20; ls /System/Library/Kernels 2>/dev/null | head                         < -5; grep -a -o "com.apply/Kernels 2>/dev/null | head -5; grep -a -o "com.appl                         <e.private[a-zA-Z0-9._-]*sead -5; grep -a -o "com.apple.private[a-zA-Z0-9._-]*s                         <napshot[a-zA-Z0-9._-]*" /pple.private[a-zA-Z0-9._-]*snapshot[a-zA-Z0-9._-]*" /                         <System/Library/Kernels/* ]*snapshot[a-zA-Z0-9._-]*" /System/Library/Kernels/*                          <2>/dev/null | head -5
+AWD
+Accounts
+AppleUSBDevice
+Audio
+Bundles
+CacheDelete
+Caches
+CoreImage
+CoreServices
+DFR
+DeveloperModeLaunchDaemons
+DeviceOMatic
+ExtensionKit
+Extensions
+FDR
+FeatureFlags
+Filesystems
+Frameworks
+HIDPlugins
+LaunchDaemons
+# exit
+Connection to 127.0.0.1 closed.

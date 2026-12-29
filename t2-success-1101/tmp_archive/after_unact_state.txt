@@ -1,0 +1,19 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -p 2222 root@127.0.0.1
+Warning: Permanently added '[127.0.0.1]:2222' (RSA) to the list of known hosts.
+root@127.0.0.1's password: 
+# echo A; xxd -p -c 100 /private/var/containers/Data/System/47584581-603A-4C90private/var/containers/Data/System/47584581-603A-4C90                         <-B4A9-12AD6CA7D44D/Librarta/System/47584581-603A-4C90-B4A9-12AD6CA7D44D/Librar                         <y/internal/data_ark.plistC90-B4A9-12AD6CA7D44D/Library/internal/data_ark.plist                         <; echo B; tail -5 /privatrary/internal/data_ark.plist; echo B; tail -5 /privat                         <e/var/mobile/Library/Logsist; echo B; tail -5 /private/var/mobile/Library/Logs                         </mobileactivationd/mobilevate/var/mobile/Library/Logs/mobileactivationd/mobile                         <activationd.log.0 | cut -ogs/mobileactivationd/mobileactivationd.log.0 | cut -                         <c1-200; echo C; launchctlileactivationd.log.0 | cut -c1-200; echo C; launchctl                         < print-disabled system 2>t -c1-200; echo C; launchctl print-disabled system 2>                         </dev/null | grep -i act
+A
+62706c6973743030d90102030405060708090a0b0c0b0b0b0d0b0e5f10102d41637469766174696f6e53746174655b2d427269636b53746174655d2d4275696c6456657273696f6e5f10152d466163746f727955435254466f7262696464656e5f101e2d
+5072654461776e446174614d6967726174696f6e436f6d706c657465645f101f2d507265537964726f446174614d6967726174696f6e436f6d706c657465645f100f2d50726f6475637456657273696f6e5f101c2d536f66747761726555706461746555
+435254466f7262696464656e5b2d75756964537472696e675b556e6163746976617465640957323450363031305631312e302e315f102432384545433742442d454533312d343743382d393437372d3142324638364244434336310008001b002e003a00
+480060008100a300b500d400e000ec00ed00f500fc0000000000000201000000000000000f00000000000000000000000000000123
+B
+Sun Dec 27 05:20:07 2026 [72] <debug> (0x16b10f000) MA: main: is_prodfused_demoted: false
+Sun Dec 27 05:20:07 2026 [72] <debug> (0x16b10f000) MA: main: soc_generation: H9
+Sun Dec 27 05:20:07 2026 [72] <debug> (0x16b10f000) MA: main: ____________________________________________________________________
+Sun Dec 27 05:20:07 2026 [72] <debug> (0x16b10f000) MA: dealwith_activation: Successfully validated production UCRT.
+Sun Dec 27 05:20:07 2026 [72] <debug> (0x16b10f000) MA: dealwith_activation: Activation State: Activated
+C
+		"com.apple.mobileactivationd" => enabled
+# exit
+Connection to 127.0.0.1 closed.
