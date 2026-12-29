@@ -1,0 +1,90 @@
+macOS 사용자 컨테이너의 열린 경로  ·  2026-12-22T17:42:46.931+09:00
+총 85개  ·  ~는 현재 사용자의 홈 폴더입니다.
+열린 파일이나 폴더, 작업 디렉터리, 매핑 등 참조가 관찰된 최상위 경로입니다.
+이 목록에는 T2 내부 경로가 없습니다. 앱 이름이 드러날 수 있으므로 공유에 유의하세요.
+관찰 유형	최상위 폴더
+번호가 있는 파일 디스크립터 · 작업 디렉터리 · 실행 파일 또는 매핑	~/Library/Containers/com.apple.AMPArtworkAgent
+작업 디렉터리	~/Library/Containers/com.apple.AMPDeviceDiscoveryAgent
+작업 디렉터리	~/Library/Containers/com.apple.AirPlayUIAgent
+작업 디렉터리	~/Library/Containers/com.apple.BKAgentService
+작업 디렉터리	~/Library/Containers/com.apple.Batteries.BatteriesAvocadoWidgetExtension
+작업 디렉터리	~/Library/Containers/com.apple.CloudPhotosConfiguration
+작업 디렉터리	~/Library/Containers/com.apple.FamilyControlsAgent
+작업 디렉터리	~/Library/Containers/com.apple.Home.HomeEnergyWidgets
+작업 디렉터리	~/Library/Containers/com.apple.Home.HomeWidget.Interactive
+작업 디렉터리	~/Library/Containers/com.apple.IOUIAgent
+작업 디렉터리	~/Library/Containers/com.apple.LinkedNotesUIService
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Containers/com.apple.Maps
+작업 디렉터리	~/Library/Containers/com.apple.MobileSMS.MessagesActionExtension
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Containers/com.apple.Notes
+작업 디렉터리	~/Library/Containers/com.apple.OSDUIHelper
+작업 디렉터리	~/Library/Containers/com.apple.PeopleViewService.PeopleWidget-macOS
+작업 디렉터리	~/Library/Containers/com.apple.Photos.PhotosReliveWidget
+작업 디렉터리	~/Library/Containers/com.apple.PressAndHold
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Containers/com.apple.Safari
+작업 디렉터리	~/Library/Containers/com.apple.Safari.SafariLinkExtension
+작업 디렉터리	~/Library/Containers/com.apple.Safari.SafariWidgetExtension
+작업 디렉터리	~/Library/Containers/com.apple.ScreenTimeAgent
+작업 디렉터리	~/Library/Containers/com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension
+작업 디렉터리	~/Library/Containers/com.apple.Siri
+작업 디렉터리	~/Library/Containers/com.apple.SiriNCService
+번호가 있는 파일 디스크립터 · 작업 디렉터리 · 실행 파일 또는 매핑	~/Library/Containers/com.apple.UsageTrackingAgent
+작업 디렉터리	~/Library/Containers/com.apple.amp.devicesui
+작업 디렉터리	~/Library/Containers/com.apple.ax.KonaTTSSupport.KonaSynthesizer
+작업 디렉터리	~/Library/Containers/com.apple.ax.MauiTTSSupport.MauiAUSP
+작업 디렉터리	~/Library/Containers/com.apple.calendar.CalendarIntentsExtension
+작업 디렉터리	~/Library/Containers/com.apple.clock.WorldClockWidget
+작업 디렉터리	~/Library/Containers/com.apple.contacts.donation-agent
+작업 디렉터리	~/Library/Containers/com.apple.diskspaced
+작업 디렉터리	~/Library/Containers/com.apple.findmy.FindMyWidgetItems
+작업 디렉터리	~/Library/Containers/com.apple.findmy.FindMyWidgetPeople
+작업 디렉터리	~/Library/Containers/com.apple.fskit.msdos
+번호가 있는 파일 디스크립터 · 작업 디렉터리 · 실행 파일 또는 매핑	~/Library/Containers/com.apple.geod
+작업 디렉터리	~/Library/Containers/com.apple.iCal.CalendarWidgetExtension
+작업 디렉터리	~/Library/Containers/com.apple.inputmethod.EmojiFunctionRowItem
+작업 디렉터리	~/Library/Containers/com.apple.inputmethod.Korean
+작업 디렉터리	~/Library/Containers/com.apple.mail.SpotlightIndexExtension
+작업 디렉터리 · 실행 파일 또는 매핑	~/Library/Containers/com.apple.mediaanalysisd
+작업 디렉터리	~/Library/Containers/com.apple.notificationcenterui
+작업 디렉터리	~/Library/Containers/com.apple.photoanalysisd
+작업 디렉터리 · 실행 파일 또는 매핑	~/Library/Containers/com.apple.photolibraryd
+작업 디렉터리	~/Library/Containers/com.apple.podcasts.widget
+작업 디렉터리	~/Library/Containers/com.apple.quicklook.QuickLookUIService
+작업 디렉터리	~/Library/Containers/com.apple.reminders.WidgetExtension
+작업 디렉터리	~/Library/Containers/com.apple.routined
+작업 디렉터리	~/Library/Containers/com.apple.shortcuts.ShortcutsWidget
+작업 디렉터리	~/Library/Containers/com.apple.siri.media-indexer
+작업 디렉터리	~/Library/Containers/com.apple.speech.MacinTalkFramework.MacinTalkAUSP
+작업 디렉터리	~/Library/Containers/com.apple.speech.MacinTalkFramework.WardaSynthesizer.x86-64
+작업 디렉터리	~/Library/Containers/com.apple.stocks.widget
+작업 디렉터리	~/Library/Containers/com.apple.texttospeech.SiriAUSP
+작업 디렉터리	~/Library/Containers/com.apple.tips.Widget
+작업 디렉터리	~/Library/Containers/com.apple.tonelibraryd
+작업 디렉터리	~/Library/Containers/com.apple.voicebankingd
+작업 디렉터리	~/Library/Containers/com.apple.wallpaper.agent
+작업 디렉터리	~/Library/Containers/com.apple.wallpaper.extension.video
+작업 디렉터리	~/Library/Containers/com.apple.weather.widget
+번호가 있는 파일 디스크립터	~/Library/Group Containers/2DC432GLL2.com.openai.sky.CUAService
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/UBF8T346G9.OneDriveStandaloneSuite
+번호가 있는 파일 디스크립터	~/Library/Group Containers/UBF8T346G9.ms
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.PegasusConfiguration
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.accessibility.voicebanking
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.appstoreagent
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.chronod
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.energykit
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.notes
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.replicatord
+번호가 있는 파일 디스크립터	~/Library/Group Containers/group.com.apple.siri.referenceResolution
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.storekit
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.swtransparency
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.tipsnext
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.transparency
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Group Containers/group.com.apple.usernoted
+번호가 있는 파일 디스크립터	~/Library/Daemon Containers/0DE4E724-A3CB-4581-94EA-1D6B5A209653
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Daemon Containers/0E9F9FAB-633A-4723-B6C6-464717430972
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Daemon Containers/293CDA4A-5477-49B6-BF5F-EA40D8883F5B
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Daemon Containers/36F7E4F5-4358-413D-B0D3-954A2239C5D9
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Daemon Containers/408A49B2-8548-450C-80A4-288D717809C5
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Daemon Containers/448414D6-9A6C-4B19-AAA4-EE101B0930BC
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Daemon Containers/903AAF57-907D-4B48-B5AF-10EA89ACA894
+번호가 있는 파일 디스크립터 · 실행 파일 또는 매핑	~/Library/Daemon Containers/D7E98DDA-86DB-40BB-A996-CA3A50707368

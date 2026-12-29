@@ -1,0 +1,818 @@
+{
+  "checks": {
+    "EFI/BOOT/BOOTx64.efi": true,
+    "EFI/CLOVER/CLOVERX64.efi": false,
+    "EFI/Microsoft/Boot/bootmgfw.efi": true,
+    "EFI/OC/OpenCore.efi": false,
+    "EFI/OC/config.plist": false,
+    "System/Library/CoreServices/boot.efi": false,
+    "boot.efi": false
+  },
+  "counts": {
+    "bytes": 29106456,
+    "directories": 51,
+    "errors": 0,
+    "files": 148,
+    "skipped": 0
+  },
+  "directories": [
+    "EFI",
+    "EFI/APPLE",
+    "EFI/APPLE/CACHES",
+    "EFI/APPLE/CACHES/CAFEBEEF",
+    "EFI/APPLE/LOG",
+    "EFI/APPLE/UPDATERS",
+    "EFI/APPLE/UPDATERS/MULTIUPDATER",
+    "EFI/Boot",
+    "EFI/Microsoft",
+    "EFI/Microsoft/Boot",
+    "EFI/Microsoft/Boot/Fonts",
+    "EFI/Microsoft/Boot/Resources",
+    "EFI/Microsoft/Boot/Resources/en-US",
+    "EFI/Microsoft/Boot/Resources/ko-KR",
+    "EFI/Microsoft/Boot/bg-BG",
+    "EFI/Microsoft/Boot/cs-CZ",
+    "EFI/Microsoft/Boot/da-DK",
+    "EFI/Microsoft/Boot/de-DE",
+    "EFI/Microsoft/Boot/el-GR",
+    "EFI/Microsoft/Boot/en-GB",
+    "EFI/Microsoft/Boot/en-US",
+    "EFI/Microsoft/Boot/es-ES",
+    "EFI/Microsoft/Boot/es-MX",
+    "EFI/Microsoft/Boot/et-EE",
+    "EFI/Microsoft/Boot/fi-FI",
+    "EFI/Microsoft/Boot/fr-CA",
+    "EFI/Microsoft/Boot/fr-FR",
+    "EFI/Microsoft/Boot/hr-HR",
+    "EFI/Microsoft/Boot/hu-HU",
+    "EFI/Microsoft/Boot/it-IT",
+    "EFI/Microsoft/Boot/ja-JP",
+    "EFI/Microsoft/Boot/ko-KR",
+    "EFI/Microsoft/Boot/lt-LT",
+    "EFI/Microsoft/Boot/lv-LV",
+    "EFI/Microsoft/Boot/nb-NO",
+    "EFI/Microsoft/Boot/nl-NL",
+    "EFI/Microsoft/Boot/pl-PL",
+    "EFI/Microsoft/Boot/pt-BR",
+    "EFI/Microsoft/Boot/pt-PT",
+    "EFI/Microsoft/Boot/qps-ploc",
+    "EFI/Microsoft/Boot/ro-RO",
+    "EFI/Microsoft/Boot/ru-RU",
+    "EFI/Microsoft/Boot/sk-SK",
+    "EFI/Microsoft/Boot/sl-SI",
+    "EFI/Microsoft/Boot/sr-Latn-RS",
+    "EFI/Microsoft/Boot/sv-SE",
+    "EFI/Microsoft/Boot/tr-TR",
+    "EFI/Microsoft/Boot/uk-UA",
+    "EFI/Microsoft/Boot/zh-CN",
+    "EFI/Microsoft/Boot/zh-TW",
+    "EFI/Microsoft/Recovery"
+  ],
+  "disk": "disk0s1",
+  "files": {
+    "EFI/APPLE/UPDATERS/MULTIUPDATER/Mac-937A206F2EE63C01-C0_16.2.0-C1_47.5-R0.bin": {
+      "bytes": 516096,
+      "modified": "2021-11-22T13:19:42+09:00",
+      "sha256": "1dc8f2a7577eca163a82d5401d26ed84f720d1b337f152b8aab12fda0245cf3d"
+    },
+    "EFI/APPLE/UPDATERS/MULTIUPDATER/Mac-937A206F2EE63C01-C0_16.2.0-C1_47.5-R1.bin": {
+      "bytes": 512000,
+      "modified": "2021-11-22T13:19:42+09:00",
+      "sha256": "6529a1077fddc33a92031738b5a3342b51facca14dceed6490c47eb7e0b9e9ce"
+    },
+    "EFI/APPLE/UPDATERS/MULTIUPDATER/MultiUpdater.efi": {
+      "bytes": 102968,
+      "modified": "2021-11-22T13:19:42+09:00",
+      "sha256": "699cd1a833827a701c589ae0655bc9191fa39daff94d011ca5a1b62b0ce8a9f0"
+    },
+    "EFI/APPLE/UPDATERS/MULTIUPDATER/MultiUpdater.efi.j680ap.1468863AEB0026.im4m": {
+      "bytes": 3794,
+      "modified": "2021-11-22T13:19:40+09:00",
+      "sha256": "28d51c0807317e143faea2810dcf35dcbfc6038ef4f4587f56c58bbfe9692a4a"
+    },
+    "EFI/APPLE/UPDATERS/MULTIUPDATER/MultiUpdater.efi.j680ap.im4m": {
+      "bytes": 3744,
+      "modified": "2021-10-19T11:13:26+09:00",
+      "sha256": "fa74d2d907dcb442605132e488987630851764b26ac17e208fc6ad1fb89994e1"
+    },
+    "EFI/APPLE/UPDATERS/MULTIUPDATER/ThorUtil.efi": {
+      "bytes": 223128,
+      "modified": "2021-11-22T13:19:42+09:00",
+      "sha256": "54635eb00255e376445eada891bc73c53a89b198c534837585ed0c99959e9636"
+    },
+    "EFI/APPLE/UPDATERS/MULTIUPDATER/ThorUtil.efi.j680ap.1468863AEB0026.im4m": {
+      "bytes": 3794,
+      "modified": "2021-11-22T13:19:40+09:00",
+      "sha256": "28d51c0807317e143faea2810dcf35dcbfc6038ef4f4587f56c58bbfe9692a4a"
+    },
+    "EFI/APPLE/UPDATERS/MULTIUPDATER/ThorUtil.efi.j680ap.im4m": {
+      "bytes": 3744,
+      "modified": "2021-10-19T11:13:26+09:00",
+      "sha256": "fa74d2d907dcb442605132e488987630851764b26ac17e208fc6ad1fb89994e1"
+    },
+    "EFI/Boot/bootx64.efi": {
+      "bytes": 1587584,
+      "modified": "2023-04-18T17:59:58+09:00",
+      "sha256": "65236666773f0a8e030feec191f1d37654877dfcb6018b3dd6a4217844d1983c"
+    },
+    "EFI/Microsoft/Boot/BCD": {
+      "bytes": 36864,
+      "modified": "2026-12-11T14:20:54+09:00",
+      "sha256": "cbb49b550432a82c922dc5a129eec495f8107ef2716395cd1f63d820628561f6"
+    },
+    "EFI/Microsoft/Boot/BCD.LOG": {
+      "bytes": 65536,
+      "modified": "2023-04-09T15:29:42+09:00",
+      "sha256": "fe84debac245246207797836c6160860a26a35815baafb4b492eb2b37f4f8c68"
+    },
+    "EFI/Microsoft/Boot/BCD.LOG1": {
+      "bytes": 0,
+      "modified": "2023-04-09T15:31:42+09:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "EFI/Microsoft/Boot/BCD.LOG2": {
+      "bytes": 0,
+      "modified": "2023-04-09T15:31:42+09:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "EFI/Microsoft/Boot/BOOTSTAT.DAT": {
+      "bytes": 65536,
+      "modified": "2023-04-26T18:24:24+09:00",
+      "sha256": "277ccfc79f14875c92382bbe634b66b923ec168556f3dec49f028da58d8a87e1"
+    },
+    "EFI/Microsoft/Boot/Fonts/chs_boot.ttf": {
+      "bytes": 3695830,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "233880808169c488cb076cac7d6885596f20d285a217c7914d4ec965dd7f95c1"
+    },
+    "EFI/Microsoft/Boot/Fonts/cht_boot.ttf": {
+      "bytes": 3878309,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "7e03611ee1913e35a644962a7a9654cd1ffaaf3ebc77f7a6d821632d6a9c6730"
+    },
+    "EFI/Microsoft/Boot/Fonts/jpn_boot.ttf": {
+      "bytes": 1985767,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "8c92a353b94647be39d3bc4588d2d58d4251fd7027b224526acf76f94af3ba15"
+    },
+    "EFI/Microsoft/Boot/Fonts/kor_boot.ttf": {
+      "bytes": 2372900,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "b118a84402ae5162e75611a8ff9468f36fbb5c531baa8cb4dfa578739f67f9e8"
+    },
+    "EFI/Microsoft/Boot/Fonts/malgun_boot.ttf": {
+      "bytes": 177888,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "4aee84fcbcea39113214a3684382c6b3b1db18218c6e05222d909ae19615d90f"
+    },
+    "EFI/Microsoft/Boot/Fonts/malgunn_boot.ttf": {
+      "bytes": 175429,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "26076327a91f7dc31a39a53b34a311e59b635f7904c1250d363db49603550c25"
+    },
+    "EFI/Microsoft/Boot/Fonts/meiryo_boot.ttf": {
+      "bytes": 145684,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "19d2002f0524d69b08eef862ef17b9079a7bda5a2a56e15d29a7616af80a10f9"
+    },
+    "EFI/Microsoft/Boot/Fonts/meiryon_boot.ttf": {
+      "bytes": 144017,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "6717fc42ec15a8ab4a8902023a0365ec2c77d0b8b65ca3239dd30741a3362e27"
+    },
+    "EFI/Microsoft/Boot/Fonts/msjh_boot.ttf": {
+      "bytes": 165524,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "714f9cae173e2e67ef64a5d5d1b0809aa5a520d4bc02f577b13ed59bfe8888ec"
+    },
+    "EFI/Microsoft/Boot/Fonts/msjhn_boot.ttf": {
+      "bytes": 163496,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "21770da56b189cd80c79d2b540f3dc96d9fce037eb2398842b60dcd223a14b06"
+    },
+    "EFI/Microsoft/Boot/Fonts/msyh_boot.ttf": {
+      "bytes": 157064,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "2e524eb91551afee40674dc5d3fd53921f85c4f85aa8e4d6b1a4a6ed0644b42b"
+    },
+    "EFI/Microsoft/Boot/Fonts/msyhn_boot.ttf": {
+      "bytes": 155438,
+      "modified": "2019-12-07T18:09:38+09:00",
+      "sha256": "e06dd9eebc722ad9787a85fdf2355e7628e49984911c8b0c95d666f91b49be0e"
+    },
+    "EFI/Microsoft/Boot/Fonts/segmono_boot.ttf": {
+      "bytes": 44760,
+      "modified": "2019-12-07T18:08:50+09:00",
+      "sha256": "e34cfdd9103200a3760b9ec409845f1f79479de10ca2d92b9e03200fd329b4a4"
+    },
+    "EFI/Microsoft/Boot/Fonts/segoe_slboot.ttf": {
+      "bytes": 86077,
+      "modified": "2019-12-07T18:08:50+09:00",
+      "sha256": "3dcf10bd0cfe101c0a0210a0457c2fda9963409fa7ca1679a7b0473d1cab39fa"
+    },
+    "EFI/Microsoft/Boot/Fonts/segoen_slboot.ttf": {
+      "bytes": 85764,
+      "modified": "2019-12-07T18:08:50+09:00",
+      "sha256": "1c15e51d42d6356ca4c606bcd23f4c107d6db17ff8954551b2310f0085e57307"
+    },
+    "EFI/Microsoft/Boot/Fonts/wgl4_boot.ttf": {
+      "bytes": 48992,
+      "modified": "2019-12-07T18:08:50+09:00",
+      "sha256": "148e1453f27e7aa17b1f28befcf36b015bc6f71a529318c9e5cda0cc9dd7282b"
+    },
+    "EFI/Microsoft/Boot/Resources/bootres.dll": {
+      "bytes": 92472,
+      "modified": "2019-12-07T18:08:50+09:00",
+      "sha256": "ca77ab898a5181cfb07a2011583a2f43374f517b3c80d5cd05f033467a562302"
+    },
+    "EFI/Microsoft/Boot/Resources/en-US/bootres.dll.mui": {
+      "bytes": 12816,
+      "modified": "2019-12-07T23:56:42+09:00",
+      "sha256": "320ced3461bcc646a285a5f28d8a2947160c1f2a0a6108f4f7b05bc30c2472f2"
+    },
+    "EFI/Microsoft/Boot/Resources/ko-KR/bootres.dll.mui": {
+      "bytes": 12296,
+      "modified": "2019-12-07T23:56:42+09:00",
+      "sha256": "905470e6a78bbc4627b0833f0b71606006cfd735554c821bf0f51627478964cf"
+    },
+    "EFI/Microsoft/Boot/bg-BG/bootmgfw.efi.mui": {
+      "bytes": 81448,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "c4b4dc0bdbfdcd251b6b5807ebc61e42f17e4ce15848a8e678072dee262ec2b7"
+    },
+    "EFI/Microsoft/Boot/bg-BG/bootmgr.efi.mui": {
+      "bytes": 81424,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "b6d01889e60ef767764031bd4cf19750324ec7e72f4db6b921b2abe3144cf98e"
+    },
+    "EFI/Microsoft/Boot/boot.stl": {
+      "bytes": 4933,
+      "modified": "2022-09-08T12:08:30+09:00",
+      "sha256": "1ae1820ade56c274ec7043545dcc7ef51c2a5b69024d3d5db8ca62faf492c153"
+    },
+    "EFI/Microsoft/Boot/bootmgfw.efi": {
+      "bytes": 1587584,
+      "modified": "2023-04-18T17:59:58+09:00",
+      "sha256": "65236666773f0a8e030feec191f1d37654877dfcb6018b3dd6a4217844d1983c"
+    },
+    "EFI/Microsoft/Boot/bootmgr.efi": {
+      "bytes": 1571152,
+      "modified": "2023-04-18T17:59:58+09:00",
+      "sha256": "449649b0e7c34b8251d6ce9a3c891bb6b4d3b7e6d2f826c7033b81e8fda4fcde"
+    },
+    "EFI/Microsoft/Boot/cs-CZ/bootmgfw.efi.mui": {
+      "bytes": 80184,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "72aa41c94e664b05bf748efaf81ae745a0d92ab3e363f6fa5582c2f4b7cb13df"
+    },
+    "EFI/Microsoft/Boot/cs-CZ/bootmgr.efi.mui": {
+      "bytes": 80400,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "46c789bfeba1dd0b5a63f3ebd43df433cc18383ab9e9cbe0040e2a024e864f58"
+    },
+    "EFI/Microsoft/Boot/cs-CZ/memtest.efi.mui": {
+      "bytes": 45576,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "5ca703d485c4c5bcff062a9a3f738f0f06f1d960dd0d345410dbad675f5958bb"
+    },
+    "EFI/Microsoft/Boot/da-DK/bootmgfw.efi.mui": {
+      "bytes": 79160,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "b530a55e32cb2217ff253d1435659d96dc6b5e5318c85a4fd49daa05ea5f1bad"
+    },
+    "EFI/Microsoft/Boot/da-DK/bootmgr.efi.mui": {
+      "bytes": 79160,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "de87a5df092f1dd72e8669b834ed2c3e0737a89463acd3a9cc606519d37b75af"
+    },
+    "EFI/Microsoft/Boot/da-DK/memtest.efi.mui": {
+      "bytes": 45584,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "aca690763089f419f275ece4ae44d96e4a8519e73ecda9a6951d2fff73b0f3db"
+    },
+    "EFI/Microsoft/Boot/de-DE/bootmgfw.efi.mui": {
+      "bytes": 83256,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "11504cf74cc73af21348259777ac68c597f46671bb8ba98a964ddfb3454c81fe"
+    },
+    "EFI/Microsoft/Boot/de-DE/bootmgr.efi.mui": {
+      "bytes": 83472,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "abcbb0b12213c10e3c2db1ed4444cf28eb034efeb4c7c8907631a4e6856b8e55"
+    },
+    "EFI/Microsoft/Boot/de-DE/memtest.efi.mui": {
+      "bytes": 46120,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "069e47430cd755dad2c9c8d1b2912a1092c0d7fc0cdcecd434bdbedf3a75d921"
+    },
+    "EFI/Microsoft/Boot/el-GR/bootmgfw.efi.mui": {
+      "bytes": 84280,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "7f9c1281ce86b4351bac30559600c1f2191acc7cb56016a3bac1c306da60726b"
+    },
+    "EFI/Microsoft/Boot/el-GR/bootmgr.efi.mui": {
+      "bytes": 84496,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "4bf2f913c83b23d83049349f7fd50da4fd919aec9f0bef1951507f8d41022ea5"
+    },
+    "EFI/Microsoft/Boot/el-GR/memtest.efi.mui": {
+      "bytes": 46600,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "470d401b32bf83f0fe98b58d999ebc0f1ebd937e6162ea5a1e85e2d02b34d754"
+    },
+    "EFI/Microsoft/Boot/en-GB/bootmgfw.efi.mui": {
+      "bytes": 77112,
+      "modified": "2022-09-08T12:08:44+09:00",
+      "sha256": "f2d037e1d277640730f60f99dbf2ecec100c76c497ad64e7ddf8e31efcac0bb1"
+    },
+    "EFI/Microsoft/Boot/en-GB/bootmgr.efi.mui": {
+      "bytes": 77112,
+      "modified": "2022-09-08T12:08:44+09:00",
+      "sha256": "252ea2872544722f918cc959de9b9f4b70a8d8c4c9d457f63c4a96f92d744da4"
+    },
+    "EFI/Microsoft/Boot/en-US/bootmgfw.efi.mui": {
+      "bytes": 77112,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "99533e7f5c906df99bbba5d2e79c26e527c54ff1291ece31220e4be6afec8ff1"
+    },
+    "EFI/Microsoft/Boot/en-US/bootmgr.efi.mui": {
+      "bytes": 77112,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "ead43a596e21415373a67a1637b8c2600c54fd0d5820967628f6c516b7251b42"
+    },
+    "EFI/Microsoft/Boot/en-US/memtest.efi.mui": {
+      "bytes": 45072,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "9ae99a9e2396af8171e3cd138b7f9a2e3e38b76730a063250a7c4dddf8231d8d"
+    },
+    "EFI/Microsoft/Boot/es-ES/bootmgfw.efi.mui": {
+      "bytes": 81208,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "c74116b589f229ed6f30d3b2c12959ac2805d9e2266f05a4540b290f1e2f5423"
+    },
+    "EFI/Microsoft/Boot/es-ES/bootmgr.efi.mui": {
+      "bytes": 81424,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "9da1e98fbc7a7bbefe5e2c4048eb3d7978a9f2bbe1766fde1251eed8ef945ff4"
+    },
+    "EFI/Microsoft/Boot/es-ES/memtest.efi.mui": {
+      "bytes": 45880,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "845fc7f55dab1454acc8100c8254fbaee4fbbf1a8371938d3b2c49753b5efd38"
+    },
+    "EFI/Microsoft/Boot/es-MX/bootmgfw.efi.mui": {
+      "bytes": 81208,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "3c07a953cf6e28be9a28761e1a5e5772ec898abb40f94b4298acc07b4161086c"
+    },
+    "EFI/Microsoft/Boot/es-MX/bootmgr.efi.mui": {
+      "bytes": 81424,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "a5818474606ce5f8fdc98fd1e0c430de1edafe42b786616f5be3d778b36657cf"
+    },
+    "EFI/Microsoft/Boot/et-EE/bootmgfw.efi.mui": {
+      "bytes": 78136,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "b269438571fc0047a285584922634047b8bb4ff95d9e0a07c8e507b985c5f13e"
+    },
+    "EFI/Microsoft/Boot/et-EE/bootmgr.efi.mui": {
+      "bytes": 78136,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "59e1309feab902b5d724c1115d5e067ec57ef77f3cdfd0f3512aeeb013f326ab"
+    },
+    "EFI/Microsoft/Boot/fi-FI/bootmgfw.efi.mui": {
+      "bytes": 80184,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "a5d153a0cdaaecaacc406fd96689e5e7a9ac7b8b32b32bce58711997dbd98992"
+    },
+    "EFI/Microsoft/Boot/fi-FI/bootmgr.efi.mui": {
+      "bytes": 80424,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "0af92ec4d9ed4ee708b72b4d4ca1e8f5f86ea60ddb538a3dc3fbf2b49a00e9b6"
+    },
+    "EFI/Microsoft/Boot/fi-FI/memtest.efi.mui": {
+      "bytes": 45584,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "546422e0f054fcf2ac7a8440526100bd3260edf60bf13ed016fbef6b25dbfd4c"
+    },
+    "EFI/Microsoft/Boot/fr-CA/bootmgfw.efi.mui": {
+      "bytes": 82744,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "50db2d2fe8a2ecd3134a0f4103c9f54685e8123ba3d20f2aa638621040fdc8d2"
+    },
+    "EFI/Microsoft/Boot/fr-CA/bootmgr.efi.mui": {
+      "bytes": 82960,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "6470778d132cbc67f0098c9d81f20710d4541f48fb10697f7ce7efa7cb16a91f"
+    },
+    "EFI/Microsoft/Boot/fr-FR/bootmgfw.efi.mui": {
+      "bytes": 83256,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "b1cc9fc150a7805cc881b3fd34475d93537c05fa6c5fb93bcfd7754eb4fabad4"
+    },
+    "EFI/Microsoft/Boot/fr-FR/bootmgr.efi.mui": {
+      "bytes": 83472,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "a5ff054e6bdf314d6c8136e90ff4aea3ac51571c5d9cba4e60872ca66538cdba"
+    },
+    "EFI/Microsoft/Boot/fr-FR/memtest.efi.mui": {
+      "bytes": 46096,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "810e87a9596fd212c87f66b461910e849f29999b248d2d79dae1bd9ae6275cb3"
+    },
+    "EFI/Microsoft/Boot/hr-HR/bootmgfw.efi.mui": {
+      "bytes": 80184,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "745cc40584098140b4c4158dcbccab9952f0c95deddff1512a0e2b8448b80e5c"
+    },
+    "EFI/Microsoft/Boot/hr-HR/bootmgr.efi.mui": {
+      "bytes": 80400,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "693db4256ef1aa8af0b57564db439b9057dec7cc782f14a3418208a5a76f4ba3"
+    },
+    "EFI/Microsoft/Boot/hu-HU/bootmgfw.efi.mui": {
+      "bytes": 83256,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "bfbc895859550aa9614be3d70d2b332a802b1b7da0bf913a050b4302e1f1d383"
+    },
+    "EFI/Microsoft/Boot/hu-HU/bootmgr.efi.mui": {
+      "bytes": 83472,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "3697b0bb6a2f710ba046aca57c77d51c78ecccc3e75fb8d1654f85a68b4dd7bc"
+    },
+    "EFI/Microsoft/Boot/hu-HU/memtest.efi.mui": {
+      "bytes": 46096,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "584d165656e32c1ce983ba771df74b43d3e6c40a37fe878b8824b27efc4951f8"
+    },
+    "EFI/Microsoft/Boot/it-IT/bootmgfw.efi.mui": {
+      "bytes": 80696,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "1ce1b87f2f253fcc11ca1b2acad87fb9e8e670c135eaa6eacb3664cb69f3bca1"
+    },
+    "EFI/Microsoft/Boot/it-IT/bootmgr.efi.mui": {
+      "bytes": 80936,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "d2c204e9ceda442823e2ead3c07ddfaad387e27242094b974daeced65a2bae52"
+    },
+    "EFI/Microsoft/Boot/it-IT/memtest.efi.mui": {
+      "bytes": 45584,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "752a49f9ad4dd5aa6b1556fb3b3f78385048331bc0b934cd5f61b8f877f4989d"
+    },
+    "EFI/Microsoft/Boot/ja-JP/bootmgfw.efi.mui": {
+      "bytes": 69432,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "7b8db7b6ef9b7cc0ef73736dabbf30c567a4ce4d7a55a42770b96915a82f8d14"
+    },
+    "EFI/Microsoft/Boot/ja-JP/bootmgr.efi.mui": {
+      "bytes": 69664,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "c8e660d5f6aae8b64827d01813e8b97aa42bc9ab65d20c23c5d53b3d8fda0c8c"
+    },
+    "EFI/Microsoft/Boot/ja-JP/memtest.efi.mui": {
+      "bytes": 43016,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "9f59c3699872a9ba2ca8073c8beb176a11486e38c1cca067553163002c6c5e18"
+    },
+    "EFI/Microsoft/Boot/kd_02_10df.dll": {
+      "bytes": 32616,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "a5da8168b4769662cc4992ff2afd4c19f7d7ad8e5a5ee69c87fc11a8a1828d6d"
+    },
+    "EFI/Microsoft/Boot/kd_02_10ec.dll": {
+      "bytes": 380240,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "7a88d31be6e91e5cf80fbe3ed9308e7d242e528fccfc9123b0c28e1dd2da1ce8"
+    },
+    "EFI/Microsoft/Boot/kd_02_1137.dll": {
+      "bytes": 27488,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "2b44fbd1f7e631927b056e88efb1271c0abb0e6a888f1eeace29daa8f3dff785"
+    },
+    "EFI/Microsoft/Boot/kd_02_14e4.dll": {
+      "bytes": 240992,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "1255df88c549137f88d5c447452475b1527a45b940535139e825d42601eb96c9"
+    },
+    "EFI/Microsoft/Boot/kd_02_15b3.dll": {
+      "bytes": 45392,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "8e23dd485a33770e28591c26e53201d427d188422776c334197c996145b660d7"
+    },
+    "EFI/Microsoft/Boot/kd_02_1969.dll": {
+      "bytes": 45408,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "1d597d333745a4ee1c1f5abbee42a8c5f79f02a0b2172225e73978c42c85c5dc"
+    },
+    "EFI/Microsoft/Boot/kd_02_19a2.dll": {
+      "bytes": 32600,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "9dc6b2c62de63d5cf7b6f296346b1bfbe40fc88bbdc3d92640a4ff086557ac8c"
+    },
+    "EFI/Microsoft/Boot/kd_02_1af4.dll": {
+      "bytes": 21344,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "97d7868a9f4b2433a29b2fb7cb1d4aeb4aaab03c1bf2e58d67ca4233d54f804f"
+    },
+    "EFI/Microsoft/Boot/kd_02_8086.dll": {
+      "bytes": 299360,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "b78575c7fe90a2f6bc9198483298900e204f226a4a4054f93d16fda8f82d7222"
+    },
+    "EFI/Microsoft/Boot/kd_07_1415.dll": {
+      "bytes": 19800,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "9f804c860bc99e66204e9563869ae1083117a906f85948d7e765da98036ddabe"
+    },
+    "EFI/Microsoft/Boot/kd_0C_8086.dll": {
+      "bytes": 50000,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "b6a06639d4eb9cc5effa8c313ca831de6c057a370c4736efb65ab2e61f0d9035"
+    },
+    "EFI/Microsoft/Boot/kdnet_uart16550.dll": {
+      "bytes": 18784,
+      "modified": "2022-09-08T12:09:24+09:00",
+      "sha256": "6d77197577b9e2c718bed13eff4223a04046eac9c6156d48e8ce66982258bbf6"
+    },
+    "EFI/Microsoft/Boot/kdstub.dll": {
+      "bytes": 28512,
+      "modified": "2022-09-08T12:08:32+09:00",
+      "sha256": "a3f17d453737135f0b5e7ca636f33a44e2c7990ce136cd79bcc9523e2ca8914b"
+    },
+    "EFI/Microsoft/Boot/ko-KR/bootmgfw.efi.mui": {
+      "bytes": 68920,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "fbfab5eaada2c6d90f76359bc5edb426f50cc22b4270b2cada590a2e721229d8"
+    },
+    "EFI/Microsoft/Boot/ko-KR/bootmgr.efi.mui": {
+      "bytes": 69136,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "854535f6dc3e36b05e9a0bd357c1a7633b3da6faf02bbd03f0434e207e7c6b70"
+    },
+    "EFI/Microsoft/Boot/ko-KR/memtest.efi.mui": {
+      "bytes": 43024,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "6bd5cdc16bc611cc40b30b5bc8ac725f2a75aeb1bf9d0a1b3accd2ffbf79f137"
+    },
+    "EFI/Microsoft/Boot/lt-LT/bootmgfw.efi.mui": {
+      "bytes": 79160,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "6a5a3f861afbe91bec297769ef3c3b62808fd71dabe1750d2ae5dd0b10ee3277"
+    },
+    "EFI/Microsoft/Boot/lt-LT/bootmgr.efi.mui": {
+      "bytes": 79400,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "92d537209a5a9594eef56a20f36e1c1734deb8d615f9b12550300673779b6c0c"
+    },
+    "EFI/Microsoft/Boot/lv-LV/bootmgfw.efi.mui": {
+      "bytes": 79160,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "847748237f9e1abdddacf8fa35a5b5fd6c2c186ba220c20d25ddcec2134392ad"
+    },
+    "EFI/Microsoft/Boot/lv-LV/bootmgr.efi.mui": {
+      "bytes": 79376,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "e59b63de62441a7f93ca69964dcb07e816e56b6523325eb2ef8a616c564210ea"
+    },
+    "EFI/Microsoft/Boot/memtest.efi": {
+      "bytes": 1351536,
+      "modified": "2022-09-08T12:08:30+09:00",
+      "sha256": "21ddad668fd56a84a8ada566b8ec1597dcc245bff0ca34b48ac9eff40831e3db"
+    },
+    "EFI/Microsoft/Boot/nb-NO/bootmgfw.efi.mui": {
+      "bytes": 78648,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "aaab9369ef0b9e50baffeb2daaec4c789c7fba91451559ad2ccae03f4a31ceb9"
+    },
+    "EFI/Microsoft/Boot/nb-NO/bootmgr.efi.mui": {
+      "bytes": 78864,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "03a55dd0ff354b51b768242edf4ef63771601b9ecdcc5e9f691553ad007e6603"
+    },
+    "EFI/Microsoft/Boot/nb-NO/memtest.efi.mui": {
+      "bytes": 45584,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "1cfbd4588fe5a4f4c2a5d485852837e8eed07d72b6fe069a76b224df06ad1fa7"
+    },
+    "EFI/Microsoft/Boot/nl-NL/bootmgfw.efi.mui": {
+      "bytes": 81208,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "eb6b30caf754d4cf9c7571aa80c144666fd0703a13f93b66e2af0f7666108842"
+    },
+    "EFI/Microsoft/Boot/nl-NL/bootmgr.efi.mui": {
+      "bytes": 81424,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "b45ad58eafdca214b3338525fc83a963e03dd4bb414412067b4517abfe523e9c"
+    },
+    "EFI/Microsoft/Boot/nl-NL/memtest.efi.mui": {
+      "bytes": 45368,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "b3a9eacc1b5fae7d30289c8bdf693d19133c488d7ebce1aec3d5359fbb631a85"
+    },
+    "EFI/Microsoft/Boot/pl-PL/bootmgfw.efi.mui": {
+      "bytes": 81720,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "f5261e4e4fac6c19a5aaa02c0aea7a55dcd887f1b533144e2da328e889bb8ef1"
+    },
+    "EFI/Microsoft/Boot/pl-PL/bootmgr.efi.mui": {
+      "bytes": 81720,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "dc71d7039dfc3445a5ebadd0baacfca3d4e39315a4c54dd6bf960a3654f99484"
+    },
+    "EFI/Microsoft/Boot/pl-PL/memtest.efi.mui": {
+      "bytes": 46096,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "1c0f8a86282ae231c2a160a5668a14190c361b9172988db9d787df4bdf79e76b"
+    },
+    "EFI/Microsoft/Boot/pt-BR/bootmgfw.efi.mui": {
+      "bytes": 80184,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "4a75ca78eef7d40718bbb83a51712acceec15973f0793bb4fa6382cc2049b0d1"
+    },
+    "EFI/Microsoft/Boot/pt-BR/bootmgr.efi.mui": {
+      "bytes": 80184,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "38e1c14320a9d31fb57edd019d26737fdb42d5751980629b592226c940c21ece"
+    },
+    "EFI/Microsoft/Boot/pt-BR/memtest.efi.mui": {
+      "bytes": 45584,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "2f6936b8923ac5735c51dae8f187f76301ffcdcc71a9c477d21840a33409190f"
+    },
+    "EFI/Microsoft/Boot/pt-PT/bootmgfw.efi.mui": {
+      "bytes": 80184,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "58b53e5d64bb6165857ccc51581d1691a6018b2e36dfc0ddc878713ee73e9e99"
+    },
+    "EFI/Microsoft/Boot/pt-PT/bootmgr.efi.mui": {
+      "bytes": 80400,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "0cc9bd72fe9ec001ea064abe39d3261e1309c9f3a533204f95813daeb8bdc544"
+    },
+    "EFI/Microsoft/Boot/pt-PT/memtest.efi.mui": {
+      "bytes": 46096,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "6cb8c885bf0968cdc4c279810d3630690d9d0909e78a556e40b33f600df3a0c9"
+    },
+    "EFI/Microsoft/Boot/qps-ploc/memtest.efi.mui": {
+      "bytes": 54072,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "6907b0b17cf2422a20f241b46199de6c44aed0d2ca729d4679c00c2487c389e0"
+    },
+    "EFI/Microsoft/Boot/ro-RO/bootmgfw.efi.mui": {
+      "bytes": 79672,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "c6e023078ef23157067956dbdbdd8a4cbca3087b536f1dcc90aafffa980f0cc1"
+    },
+    "EFI/Microsoft/Boot/ro-RO/bootmgr.efi.mui": {
+      "bytes": 79880,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "72e7abb280d4b0bb23f008d3cc172c0532452806349af3e27d0cc6d589c5ddf1"
+    },
+    "EFI/Microsoft/Boot/ru-RU/bootmgfw.efi.mui": {
+      "bytes": 80696,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "61f54a27f8d74960f00dda293b88bd0a976b433250acfa69595ec15ceefe3cfe"
+    },
+    "EFI/Microsoft/Boot/ru-RU/bootmgr.efi.mui": {
+      "bytes": 80912,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "c06a07d956faeaa9bbd0cfb31ba095b8220f05c6b12d1a107b6358a95debeb87"
+    },
+    "EFI/Microsoft/Boot/ru-RU/memtest.efi.mui": {
+      "bytes": 44856,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "689f5965a472c616a02ac88a98a6c078eee6f32c3fd18728dcdd6d9b1996c56d"
+    },
+    "EFI/Microsoft/Boot/sk-SK/bootmgfw.efi.mui": {
+      "bytes": 80696,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "5551f9bb6addd3b8b1f4807a9bdcaaa27587c14df4163d43382f5435fd10baee"
+    },
+    "EFI/Microsoft/Boot/sk-SK/bootmgr.efi.mui": {
+      "bytes": 80904,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "9940ba6749e75dc167b62c935cc3a8c965ba775cd5ba2746663cc507eab3ce80"
+    },
+    "EFI/Microsoft/Boot/sl-SI/bootmgfw.efi.mui": {
+      "bytes": 79672,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "d8adf5fc4fced000974ddeceaf95b49e08605bd1e31a18e7c560cefc244c7e8b"
+    },
+    "EFI/Microsoft/Boot/sl-SI/bootmgr.efi.mui": {
+      "bytes": 79880,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "e85a560c4e43ef5347d962fc60991fbea928f10a341770ef7d24889aea11f80c"
+    },
+    "EFI/Microsoft/Boot/sr-Latn-RS/bootmgfw.efi.mui": {
+      "bytes": 80696,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "e215d8e8fb5cc0e26a8e27e563ec9534af55bd491ad18c77fd3bb0c3a1eef286"
+    },
+    "EFI/Microsoft/Boot/sr-Latn-RS/bootmgr.efi.mui": {
+      "bytes": 80912,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "4d7461da5f001cd65fffe49a05429c3d81a0dcb5d7e9b4e5d5c3f292710facaa"
+    },
+    "EFI/Microsoft/Boot/sv-SE/bootmgfw.efi.mui": {
+      "bytes": 79672,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "22fc1efb4c7cc2ca906e429d9232215e11d14f7ba1629e301134511253f227cc"
+    },
+    "EFI/Microsoft/Boot/sv-SE/bootmgr.efi.mui": {
+      "bytes": 79888,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "cc3c90dec16e33b7659eb3301a58e12bf918e059619f1ee50465250f67c336d3"
+    },
+    "EFI/Microsoft/Boot/sv-SE/memtest.efi.mui": {
+      "bytes": 45072,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "4bdbb2a73ea4db016385909d0772b542d98a2fffb8a6eb9a11ba123d0e239f4b"
+    },
+    "EFI/Microsoft/Boot/tr-TR/bootmgfw.efi.mui": {
+      "bytes": 79160,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "2c81646dba3e5372f632cb145d81307866bde86aeb3694d76a11977d402bb092"
+    },
+    "EFI/Microsoft/Boot/tr-TR/bootmgr.efi.mui": {
+      "bytes": 79376,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "09fae111cb875d0c8d04005343ce1390341b91a334de3f882434cf48542efb83"
+    },
+    "EFI/Microsoft/Boot/tr-TR/memtest.efi.mui": {
+      "bytes": 45584,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "ee783d464fd8c715ce1d8041ad6fad40bb01d0777058f17b40d034a785066c76"
+    },
+    "EFI/Microsoft/Boot/uk-UA/bootmgfw.efi.mui": {
+      "bytes": 81736,
+      "modified": "2022-09-08T12:08:44+09:00",
+      "sha256": "899ad1e16a3f476f26ca3606ea2de175f726b5bfcee0d3b4a692554ce62f5698"
+    },
+    "EFI/Microsoft/Boot/uk-UA/bootmgr.efi.mui": {
+      "bytes": 81760,
+      "modified": "2022-09-08T12:08:44+09:00",
+      "sha256": "1c5f54414a2eee99235cf2121af0e4d25806a4c2ac80c8379cb1e2c39388885d"
+    },
+    "EFI/Microsoft/Boot/winsipolicy.p7b": {
+      "bytes": 9796,
+      "modified": "2019-12-07T18:08:48+09:00",
+      "sha256": "5a64e02186231b2bab79940dffddfd7a34ebf83c8939c60464512932147d9111"
+    },
+    "EFI/Microsoft/Boot/zh-CN/bootmgfw.efi.mui": {
+      "bytes": 64824,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "6490c1d519256ec29f0eac5e627daa656932366ad7c622f04b6a7d4510000ce5"
+    },
+    "EFI/Microsoft/Boot/zh-CN/bootmgr.efi.mui": {
+      "bytes": 65040,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "ae1748124877f0f9b367e6c142a6b4c321722259d61be5a544227e4bfc39eb14"
+    },
+    "EFI/Microsoft/Boot/zh-CN/memtest.efi.mui": {
+      "bytes": 42512,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "7e044a6d6563766b25ae6852cb00c3cd10d4f105eae1efc168de747cff2b1ab0"
+    },
+    "EFI/Microsoft/Boot/zh-TW/bootmgfw.efi.mui": {
+      "bytes": 65040,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "a2cea01ee82f6b1f204a99d9905ce072fd03adbf40cd13c3b1eb2b6290461dfd"
+    },
+    "EFI/Microsoft/Boot/zh-TW/bootmgr.efi.mui": {
+      "bytes": 64824,
+      "modified": "2019-12-07T18:09:02+09:00",
+      "sha256": "5744055f8ebaf75a7c35d6c06a478a37c01ff5721bc6fe78f514ff109dd68ca1"
+    },
+    "EFI/Microsoft/Boot/zh-TW/memtest.efi.mui": {
+      "bytes": 42512,
+      "modified": "2019-12-07T18:09:04+09:00",
+      "sha256": "388a5d6c66920f9e0dbfaf0e4e4ad01df52aff345b13723446cae83b0e7ad7df"
+    },
+    "EFI/Microsoft/Recovery/BCD": {
+      "bytes": 16384,
+      "modified": "2023-04-09T15:35:22+09:00",
+      "sha256": "083cacf69b5e50d71e7acffa0222830f9a19c1e997f7a4068171d5c6fd55d8cb"
+    },
+    "EFI/Microsoft/Recovery/BCD.LOG": {
+      "bytes": 16384,
+      "modified": "2023-04-09T15:31:44+09:00",
+      "sha256": "c2f1c288ba4b81275f5c6cf98726de006b2f107a040b9fdafcda91a674fe4701"
+    },
+    "EFI/Microsoft/Recovery/BCD.LOG1": {
+      "bytes": 0,
+      "modified": "2023-04-09T15:31:44+09:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "EFI/Microsoft/Recovery/BCD.LOG2": {
+      "bytes": 0,
+      "modified": "2023-04-09T15:31:44+09:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "partitionBytes": 314572800,
+  "readOnly": true,
+  "time": "2026-12-27T16:14:33+09:00",
+  "type": "MS-DOS FAT32"
+}

@@ -1,0 +1,263 @@
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:22:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d7c3000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:28:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d7c3000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:29:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d7c3000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:30:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d7c3000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:32:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d7c3000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:39:Thu Jan  1 00:00:17 1970 [65] <debug> (0x16d84f000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:41:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d813000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:47:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d813000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:48:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d813000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:49:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d813000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:51:Thu Jan  1 00:00:15 1970 [65] <debug> (0x16d813000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:58:Thu Jan  1 00:00:18 1970 [65] <debug> (0x16d813000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:60:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16f4b3000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:66:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16f4b3000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:67:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16f4b3000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:68:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16f4b3000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:70:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16f4b3000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:77:Thu Jan  1 00:00:19 1970 [64] <debug> (0x16f53f000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:79:Thu Jan  1 00:00:21 1970 [64] <debug> (0x16dbab000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:85:Thu Jan  1 00:00:21 1970 [64] <debug> (0x16dbab000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:86:Thu Jan  1 00:00:21 1970 [64] <debug> (0x16dbab000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:87:Thu Jan  1 00:00:21 1970 [64] <debug> (0x16dbab000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:89:Thu Jan  1 00:00:21 1970 [64] <debug> (0x16dbab000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:96:Thu Jan  1 00:00:23 1970 [64] <debug> (0x16dbab000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:98:Thu Jan  1 00:00:16 1970 [65] <debug> (0x16b10f000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:104:Thu Jan  1 00:00:16 1970 [65] <debug> (0x16b10f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:105:Thu Jan  1 00:00:16 1970 [65] <debug> (0x16b10f000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:106:Thu Jan  1 00:00:16 1970 [65] <debug> (0x16b10f000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:108:Thu Jan  1 00:00:16 1970 [65] <debug> (0x16b10f000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:115:Thu Jan  1 00:00:18 1970 [65] <debug> (0x16b10f000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:122:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16b9a7000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:128:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16b9a7000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:129:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16b9a7000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:130:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16b9a7000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:132:Thu Jan  1 00:00:16 1970 [64] <debug> (0x16b9a7000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:139:Thu Jan  1 00:00:19 1970 [64] <debug> (0x16ba33000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:141:Thu Jan  1 00:23:54 1970 [72] <debug> (0x16b57f000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:147:Thu Jan  1 00:23:54 1970 [72] <debug> (0x16b57f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:148:Thu Jan  1 00:23:54 1970 [72] <debug> (0x16b57f000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:149:Thu Jan  1 00:23:54 1970 [72] <debug> (0x16b57f000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:151:Thu Jan  1 00:23:54 1970 [72] <debug> (0x16b57f000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:163:Thu Jan  1 00:23:57 1970 [72] <debug> (0x16b57f000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:165:Thu Jan  1 00:26:19 1970 [111] <debug> (0x16bb23000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:171:Thu Jan  1 00:26:19 1970 [111] <debug> (0x16bb23000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:172:Thu Jan  1 00:26:19 1970 [111] <debug> (0x16bb23000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:173:Thu Jan  1 00:26:19 1970 [111] <debug> (0x16bb23000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:175:Thu Jan  1 00:26:19 1970 [111] <debug> (0x16bb23000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:183:Thu Jan  1 00:26:21 1970 [111] <debug> (0x16bb23000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:185:Thu Jan  1 00:52:16 1970 [101] <debug> (0x16baa7000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:191:Thu Jan  1 00:52:16 1970 [101] <debug> (0x16baa7000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:192:Thu Jan  1 00:52:16 1970 [101] <debug> (0x16baa7000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:193:Thu Jan  1 00:52:16 1970 [101] <debug> (0x16baa7000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:195:Thu Jan  1 00:52:16 1970 [101] <debug> (0x16baa7000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:203:Thu Jan  1 00:52:18 1970 [101] <debug> (0x16bb33000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:205:Thu Jan  1 00:52:54 1970 [122] <debug> (0x16d7ab000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:211:Thu Jan  1 00:52:54 1970 [122] <debug> (0x16d7ab000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:212:Thu Jan  1 00:52:54 1970 [122] <debug> (0x16d7ab000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:213:Thu Jan  1 00:52:54 1970 [122] <debug> (0x16d7ab000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:215:Thu Jan  1 00:52:54 1970 [122] <debug> (0x16d7ab000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:222:Thu Jan  1 00:52:56 1970 [122] <debug> (0x16d7ab000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:224:Thu Jan  1 01:05:56 1970 [164] <debug> (0x16fe13000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:230:Thu Jan  1 01:05:56 1970 [164] <debug> (0x16fe13000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:231:Thu Jan  1 01:05:56 1970 [164] <debug> (0x16fe13000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:232:Thu Jan  1 01:05:56 1970 [164] <debug> (0x16fe13000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:234:Thu Jan  1 01:05:56 1970 [164] <debug> (0x16fe13000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:241:Thu Jan  1 01:05:59 1970 [164] <debug> (0x16fe9f000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:243:Thu Jan  1 01:20:20 1970 [329] <debug> (0x16fb2f000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:249:Thu Jan  1 01:20:20 1970 [329] <debug> (0x16fb2f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:250:Thu Jan  1 01:20:20 1970 [329] <debug> (0x16fb2f000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:251:Thu Jan  1 01:20:20 1970 [329] <debug> (0x16fb2f000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:253:Thu Jan  1 01:20:20 1970 [329] <debug> (0x16fb2f000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:262:Thu Jan  1 01:20:22 1970 [330] <debug> (0x16b20b000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:268:Thu Jan  1 01:20:22 1970 [330] <debug> (0x16b20b000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:269:Thu Jan  1 01:20:22 1970 [330] <debug> (0x16b20b000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:270:Thu Jan  1 01:20:22 1970 [330] <debug> (0x16b20b000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:272:Thu Jan  1 01:20:22 1970 [330] <debug> (0x16b20b000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:279:Thu Jan  1 01:20:25 1970 [330] <debug> (0x16b20b000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:281:Thu Jan  1 01:20:37 1970 [342] <debug> (0x16fc97000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:287:Thu Jan  1 01:20:37 1970 [342] <debug> (0x16fc97000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:288:Thu Jan  1 01:20:37 1970 [342] <debug> (0x16fc97000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:289:Thu Jan  1 01:20:37 1970 [342] <debug> (0x16fc97000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:291:Thu Jan  1 01:20:37 1970 [342] <debug> (0x16fc97000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:298:Thu Jan  1 01:20:40 1970 [342] <debug> (0x16fd23000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:300:Thu Jan  1 01:20:48 1970 [355] <debug> (0x16bbab000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:306:Thu Jan  1 01:20:48 1970 [355] <debug> (0x16bbab000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:307:Thu Jan  1 01:20:48 1970 [355] <debug> (0x16bbab000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:308:Thu Jan  1 01:20:48 1970 [355] <debug> (0x16bbab000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:310:Thu Jan  1 01:20:48 1970 [355] <debug> (0x16bbab000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:316:Thu Jan  1 01:20:48 1970 [355] <debug> (0x16bbab000) MA: dealwith_activation: Successfully validated production UCRT.
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:317:Thu Jan  1 01:20:48 1970 [355] <debug> (0x16bbab000) MA: dealwith_activation: Activation State: Activated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:319:Tue Dec 22 19:48:19 2026 [74] <debug> (0x16bbcf000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:325:Tue Dec 22 19:48:19 2026 [74] <debug> (0x16bbcf000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:326:Tue Dec 22 19:48:19 2026 [74] <debug> (0x16bbcf000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:327:Tue Dec 22 19:48:19 2026 [74] <debug> (0x16bbcf000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:329:Tue Dec 22 19:48:19 2026 [74] <debug> (0x16bbcf000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:337:Tue Dec 22 19:48:22 2026 [74] <debug> (0x16bbcf000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:540:Tue Dec 22 20:09:21 2026 [156] <debug> (0x16b99b000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:546:Tue Dec 22 20:09:21 2026 [156] <debug> (0x16b99b000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:547:Tue Dec 22 20:09:21 2026 [156] <debug> (0x16b99b000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:548:Tue Dec 22 20:09:21 2026 [156] <debug> (0x16b99b000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:550:Tue Dec 22 20:09:21 2026 [156] <debug> (0x16b99b000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:558:Tue Dec 22 20:09:23 2026 [156] <debug> (0x16b99b000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:560:Tue Dec 22 20:11:29 2026 [230] <debug> (0x16b593000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:566:Tue Dec 22 20:11:29 2026 [230] <debug> (0x16b593000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:567:Tue Dec 22 20:11:29 2026 [230] <debug> (0x16b593000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:568:Tue Dec 22 20:11:29 2026 [230] <debug> (0x16b593000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:570:Tue Dec 22 20:11:29 2026 [230] <debug> (0x16b593000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:578:Tue Dec 22 20:11:31 2026 [230] <debug> (0x16b593000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:580:Tue Dec 22 20:12:08 2026 [265] <debug> (0x16f27f000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:586:Tue Dec 22 20:12:08 2026 [265] <debug> (0x16f27f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:587:Tue Dec 22 20:12:08 2026 [265] <debug> (0x16f27f000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:588:Tue Dec 22 20:12:08 2026 [265] <debug> (0x16f27f000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:590:Tue Dec 22 20:12:08 2026 [265] <debug> (0x16f27f000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:596:Tue Dec 22 20:12:08 2026 [265] <debug> (0x16f27f000) MA: dealwith_activation: Successfully validated production UCRT.
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:597:Tue Dec 22 20:12:08 2026 [265] <debug> (0x16f27f000) MA: dealwith_activation: Activation State: Activated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:599:Tue Dec 22 21:00:58 2026 [66] <debug> (0x16b4e7000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:605:Tue Dec 22 21:00:58 2026 [66] <debug> (0x16b4e7000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:606:Tue Dec 22 21:00:58 2026 [66] <debug> (0x16b4e7000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:607:Tue Dec 22 21:00:58 2026 [66] <debug> (0x16b4e7000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:609:Tue Dec 22 21:00:58 2026 [66] <debug> (0x16b4e7000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.4:617:Tue Dec 22 21:01:00 2026 [66] <debug> (0x16b573000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:203:Wed Dec 23 09:39:41 2026 [67] <debug> (0x16d75b000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:209:Wed Dec 23 09:39:41 2026 [67] <debug> (0x16d75b000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:210:Wed Dec 23 09:39:41 2026 [67] <debug> (0x16d75b000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:211:Wed Dec 23 09:39:41 2026 [67] <debug> (0x16d75b000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:213:Wed Dec 23 09:39:41 2026 [67] <debug> (0x16d75b000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:220:Wed Dec 23 09:39:43 2026 [67] <debug> (0x16d7e7000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:222:Wed Dec 23 09:43:28 2026 [135] <debug> (0x16b577000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:228:Wed Dec 23 09:43:28 2026 [135] <debug> (0x16b577000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:229:Wed Dec 23 09:43:28 2026 [135] <debug> (0x16b577000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:230:Wed Dec 23 09:43:28 2026 [135] <debug> (0x16b577000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:232:Wed Dec 23 09:43:28 2026 [135] <debug> (0x16b577000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:240:Wed Dec 23 09:43:30 2026 [135] <debug> (0x16b577000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:242:Wed Dec 23 09:43:39 2026 [147] <debug> (0x16d233000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:248:Wed Dec 23 09:43:39 2026 [147] <debug> (0x16d233000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:249:Wed Dec 23 09:43:39 2026 [147] <debug> (0x16d233000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:250:Wed Dec 23 09:43:39 2026 [147] <debug> (0x16d233000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:252:Wed Dec 23 09:43:39 2026 [147] <debug> (0x16d233000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:260:Wed Dec 23 09:43:41 2026 [147] <debug> (0x16d2bf000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:262:Wed Dec 23 09:44:04 2026 [163] <debug> (0x16dccb000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:268:Wed Dec 23 09:44:04 2026 [163] <debug> (0x16dccb000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:269:Wed Dec 23 09:44:04 2026 [163] <debug> (0x16dccb000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:270:Wed Dec 23 09:44:04 2026 [163] <debug> (0x16dccb000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:272:Wed Dec 23 09:44:04 2026 [163] <debug> (0x16dccb000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:278:Wed Dec 23 09:44:04 2026 [163] <debug> (0x16dccb000) MA: dealwith_activation: Successfully validated production UCRT.
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:279:Wed Dec 23 09:44:04 2026 [163] <debug> (0x16dccb000) MA: dealwith_activation: Activation State: Activated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:281:Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:287:Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:288:Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: product_type: iFPGA_XGSC0
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:289:Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: device_class: iFPGA
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:291:Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: should_hactivate: true
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:299:Wed Dec 23 10:00:13 2026 [103] <debug> (0x16b49b000) MA: dealwith_activation: Hactivation is enabled, short circuiting activation state to Activated.
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:300:Wed Dec 23 10:00:13 2026 [103] <debug> (0x16b49b000) MA: dealwith_activation: Activation State: Activated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:302:Wed Dec 23 10:01:37 2026 [72] <debug> (0x16d68f000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:308:Wed Dec 23 10:01:37 2026 [72] <debug> (0x16d68f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:309:Wed Dec 23 10:01:37 2026 [72] <debug> (0x16d68f000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:310:Wed Dec 23 10:01:37 2026 [72] <debug> (0x16d68f000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:312:Wed Dec 23 10:01:37 2026 [72] <debug> (0x16d68f000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:319:Wed Dec 23 10:01:39 2026 [72] <debug> (0x16d68f000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:321:Wed Dec 23 10:22:07 2026 [177] <debug> (0x16dcab000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:327:Wed Dec 23 10:22:07 2026 [177] <debug> (0x16dcab000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:328:Wed Dec 23 10:22:07 2026 [177] <debug> (0x16dcab000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:329:Wed Dec 23 10:22:07 2026 [177] <debug> (0x16dcab000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:331:Wed Dec 23 10:22:07 2026 [177] <debug> (0x16dcab000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:337:Wed Dec 23 10:22:07 2026 [177] <debug> (0x16dcab000) MA: dealwith_activation: Successfully validated production UCRT.
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:338:Wed Dec 23 10:22:07 2026 [177] <debug> (0x16dcab000) MA: dealwith_activation: Activation State: Activated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:340:Wed Dec 23 10:23:22 2026 [68] <debug> (0x16f823000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:346:Wed Dec 23 10:23:22 2026 [68] <debug> (0x16f823000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:347:Wed Dec 23 10:23:22 2026 [68] <debug> (0x16f823000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:348:Wed Dec 23 10:23:22 2026 [68] <debug> (0x16f823000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:350:Wed Dec 23 10:23:22 2026 [68] <debug> (0x16f823000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:358:Wed Dec 23 10:23:24 2026 [68] <debug> (0x16f823000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:360:Wed Dec 23 10:27:03 2026 [132] <debug> (0x16f18b000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:366:Wed Dec 23 10:27:03 2026 [132] <debug> (0x16f18b000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:367:Wed Dec 23 10:27:03 2026 [132] <debug> (0x16f18b000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:368:Wed Dec 23 10:27:03 2026 [132] <debug> (0x16f18b000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:370:Wed Dec 23 10:27:03 2026 [132] <debug> (0x16f18b000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:378:Wed Dec 23 10:27:05 2026 [132] <debug> (0x16f18b000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:380:Wed Dec 23 10:35:29 2026 [111] <debug> (0x16d6ff000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:386:Wed Dec 23 10:35:29 2026 [111] <debug> (0x16d6ff000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:387:Wed Dec 23 10:35:29 2026 [111] <debug> (0x16d6ff000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:388:Wed Dec 23 10:35:29 2026 [111] <debug> (0x16d6ff000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:390:Wed Dec 23 10:35:29 2026 [111] <debug> (0x16d6ff000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:399:Wed Dec 23 10:39:25 2026 [83] <debug> (0x16dc6f000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:405:Wed Dec 23 10:39:25 2026 [83] <debug> (0x16dc6f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:406:Wed Dec 23 10:39:25 2026 [83] <debug> (0x16dc6f000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:407:Wed Dec 23 10:39:25 2026 [83] <debug> (0x16dc6f000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:409:Wed Dec 23 10:39:25 2026 [83] <debug> (0x16dc6f000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:417:Wed Dec 23 10:39:28 2026 [83] <debug> (0x16dc6f000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:419:Wed Dec 23 10:41:28 2026 [96] <debug> (0x16d04f000) MA: main: build_version: 21P4222
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:425:Wed Dec 23 10:41:28 2026 [96] <debug> (0x16d04f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:426:Wed Dec 23 10:41:28 2026 [96] <debug> (0x16d04f000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:427:Wed Dec 23 10:41:28 2026 [96] <debug> (0x16d04f000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:429:Wed Dec 23 10:41:28 2026 [96] <debug> (0x16d04f000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:435:Wed Dec 23 10:41:28 2026 [96] <debug> (0x16d04f000) MA: dealwith_activation: Successfully validated production UCRT.
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:436:Wed Dec 23 10:41:28 2026 [96] <debug> (0x16d04f000) MA: dealwith_activation: Activation State: Activated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:438:Wed Dec 23 21:44:23 2026 [63] <debug> (0x16f7a7000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:444:Wed Dec 23 21:44:23 2026 [63] <debug> (0x16f7a7000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:445:Wed Dec 23 21:44:23 2026 [63] <debug> (0x16f7a7000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:446:Wed Dec 23 21:44:23 2026 [63] <debug> (0x16f7a7000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:448:Wed Dec 23 21:44:23 2026 [63] <debug> (0x16f7a7000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3:464:Wed Dec 23 21:44:24 2026 [63] <debug> (0x16f7a7000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:4:Wed Dec 23 21:51:44 2026 [86] <debug> (0x16d703000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:10:Wed Dec 23 21:51:44 2026 [86] <debug> (0x16d703000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:11:Wed Dec 23 21:51:44 2026 [86] <debug> (0x16d703000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:12:Wed Dec 23 21:51:44 2026 [86] <debug> (0x16d703000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:14:Wed Dec 23 21:51:44 2026 [86] <debug> (0x16d703000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:24:Wed Dec 23 21:51:46 2026 [86] <debug> (0x16d703000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:26:Wed Dec 23 21:54:50 2026 [246] <debug> (0x16efaf000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:32:Wed Dec 23 21:54:50 2026 [246] <debug> (0x16efaf000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:33:Wed Dec 23 21:54:50 2026 [246] <debug> (0x16efaf000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:34:Wed Dec 23 21:54:50 2026 [246] <debug> (0x16efaf000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:36:Wed Dec 23 21:54:50 2026 [246] <debug> (0x16efaf000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:45:Wed Dec 23 21:54:52 2026 [246] <debug> (0x16efaf000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:47:Wed Dec 23 21:55:01 2026 [255] <debug> (0x16d5a7000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:53:Wed Dec 23 21:55:01 2026 [255] <debug> (0x16d5a7000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:54:Wed Dec 23 21:55:01 2026 [255] <debug> (0x16d5a7000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:55:Wed Dec 23 21:55:01 2026 [255] <debug> (0x16d5a7000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:57:Wed Dec 23 21:55:01 2026 [255] <debug> (0x16d5a7000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:67:Wed Dec 23 21:55:02 2026 [255] <debug> (0x16d5a7000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:69:Wed Dec 23 21:55:19 2026 [403] <debug> (0x16ba73000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:75:Wed Dec 23 21:55:19 2026 [403] <debug> (0x16ba73000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:76:Wed Dec 23 21:55:19 2026 [403] <debug> (0x16ba73000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:77:Wed Dec 23 21:55:19 2026 [403] <debug> (0x16ba73000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:79:Wed Dec 23 21:55:19 2026 [403] <debug> (0x16ba73000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:88:Wed Dec 23 21:55:20 2026 [403] <debug> (0x16ba73000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:90:Wed Dec 23 21:55:29 2026 [414] <debug> (0x16d443000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:96:Wed Dec 23 21:55:29 2026 [414] <debug> (0x16d443000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:97:Wed Dec 23 21:55:29 2026 [414] <debug> (0x16d443000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:98:Wed Dec 23 21:55:29 2026 [414] <debug> (0x16d443000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:100:Wed Dec 23 21:55:29 2026 [414] <debug> (0x16d443000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:110:Wed Dec 23 21:55:30 2026 [414] <debug> (0x16d4cf000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:112:Wed Dec 23 21:56:22 2026 [562] <debug> (0x16dda7000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:118:Wed Dec 23 21:56:22 2026 [562] <debug> (0x16dda7000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:119:Wed Dec 23 21:56:22 2026 [562] <debug> (0x16dda7000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:120:Wed Dec 23 21:56:22 2026 [562] <debug> (0x16dda7000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:122:Wed Dec 23 21:56:22 2026 [562] <debug> (0x16dda7000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:132:Wed Dec 23 21:56:23 2026 [562] <debug> (0x16dda7000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:134:Wed Dec 23 21:56:52 2026 [586] <debug> (0x16cf1b000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:140:Wed Dec 23 21:56:52 2026 [586] <debug> (0x16cf1b000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:141:Wed Dec 23 21:56:52 2026 [586] <debug> (0x16cf1b000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:142:Wed Dec 23 21:56:52 2026 [586] <debug> (0x16cf1b000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:144:Wed Dec 23 21:56:52 2026 [586] <debug> (0x16cf1b000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:153:Wed Dec 23 21:56:53 2026 [586] <debug> (0x16cf1b000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:155:Wed Dec 23 21:57:02 2026 [595] <debug> (0x16af5f000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:161:Wed Dec 23 21:57:02 2026 [595] <debug> (0x16af5f000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:162:Wed Dec 23 21:57:02 2026 [595] <debug> (0x16af5f000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:163:Wed Dec 23 21:57:02 2026 [595] <debug> (0x16af5f000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:165:Wed Dec 23 21:57:02 2026 [595] <debug> (0x16af5f000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:175:Wed Dec 23 21:57:03 2026 [595] <debug> (0x16af5f000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:177:Wed Dec 23 21:57:18 2026 [604] <debug> (0x16cf37000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:183:Wed Dec 23 21:57:18 2026 [604] <debug> (0x16cf37000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:184:Wed Dec 23 21:57:18 2026 [604] <debug> (0x16cf37000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:185:Wed Dec 23 21:57:18 2026 [604] <debug> (0x16cf37000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:187:Wed Dec 23 21:57:18 2026 [604] <debug> (0x16cf37000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:197:Wed Dec 23 21:57:19 2026 [604] <debug> (0x16cfc3000) MA: dealwith_activation: Activation State: Unactivated
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:199:Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: build_version: 24P6010
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:205:Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: hardware_model: J680AP
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:206:Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: product_type: iBridge2,3
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:207:Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: device_class: Bridge
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:209:Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: should_hactivate: false
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:215:Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: dealwith_activation: Successfully validated production UCRT.
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2:216:Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: dealwith_activation: Activation State: Activated

@@ -1,0 +1,113 @@
+{
+  "source_ids": [
+    "INT36-1",
+    "INT36-2",
+    "INT36-3",
+    "INT36-4",
+    "SYS35-5"
+  ],
+  "local_date": "2026-12-22",
+  "macOS": "15.7.4 (24G517)",
+  "program": "/usr/libexec/mobileactivationd",
+  "observed": {
+    "file_sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+    "intel_sha256": "3d62ba456c47cff7bd2b6ff905659042ea6bb05e3ef3c5b56cc6f30f24454235",
+    "apple_signature": true,
+    "architecture": "x86_64",
+    "byte_count": 825664,
+    "code_size": 355149,
+    "checked_function_instructions": {
+      "_copy_ucrt_path": 9,
+      "___copy_ucrt_path_block_invoke": 70,
+      "_copy_ucrt_path.cold.1": 6,
+      "_copyUCRT": 171,
+      "_storeUCRT": 183
+    },
+    "references": {
+      "ucrt.pem": {
+        "code_rip": 0,
+        "rebase": 1,
+        "direct_branches": 0,
+        "absolute_in_text": 0
+      },
+      "NSString": {
+        "code_rip": 0,
+        "rebase": 1,
+        "direct_branches": 0,
+        "absolute_in_text": 0
+      },
+      "UCRT_FILENAME": {
+        "code_rip": 0,
+        "rebase": 0,
+        "direct_branches": 0,
+        "absolute_in_text": 0
+      },
+      "copy_ucrt_path": {
+        "code_rip": 0,
+        "rebase": 0,
+        "direct_branches": 0,
+        "absolute_in_text": 0
+      }
+    },
+    "exported": [
+      "UCRT_FILENAME",
+      "copy_ucrt_path"
+    ],
+    "direct_call_controls": {
+      "copyUCRT": 6,
+      "storeUCRT": 2,
+      "copy_ucrt_path": 0
+    },
+    "literal_count": 1,
+    "filename_constant": "UCRT_FILENAME",
+    "literal": "ucrt.pem",
+    "raw_candidates": 1,
+    "unmatched_comparison_operands": 1,
+    "code_references_to_filename": 0,
+    "path_builder": {
+      "once": true,
+      "recovery_temp_suffix": "com.apple.mobileactivationd/ucrt",
+      "standard_components": "MobileActivation/ucrt",
+      "domain": 8,
+      "directory": 13,
+      "expand_tilde": true,
+      "selectors": [
+        "stringByAppendingPathComponent:",
+        "stringByAppendingPathComponent:",
+        "lastObject"
+      ],
+      "standard_path": "/System/Library/Caches/MobileActivation/ucrt"
+    },
+    "bridge_calls": {
+      "copyUCRT": 1,
+      "storeUCRT": 1
+    },
+    "copy_creates_certificate_from_data": true,
+    "local_file_selectors_checked": [
+      "dataWithContentsOfFile:",
+      "initWithContentsOfFile:",
+      "writeToFile:",
+      "writeToURL:",
+      "dataWithContentsOfURL:",
+      "stringByAppendingPathComponent:",
+      "contentsAtPath:"
+    ],
+    "cache_parent": {
+      "entries": 1,
+      "ucrt_in_name": 0
+    },
+    "cache_lstat": {
+      "/System/Library/Caches/MobileActivation/ucrt": 2,
+      "/System/Library/Caches/MobileActivation/ucrt.pem": 2,
+      "/System/Library/Caches/MobileActivation/ucrt/ucrt.pem": 2
+    }
+  },
+  "limits": {
+    "direct_reference_function": null,
+    "indirect_invocation": null,
+    "local_ucrt_pem_io_path": null,
+    "bridgeOS_actual_absolute_path": null,
+    "runtime_bridge_calls_triggered": false,
+    "device_cert_sha256": null
+  }
+}

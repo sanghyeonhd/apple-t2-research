@@ -1,0 +1,19 @@
+ProductName:		macOS
+ProductVersion:		15.7.4
+BuildVersion:		24G517
+MacBookPro15,1
+   Device Identifier:         disk1s1s1
+   Disk Size:                 466.8 GB (466799996928 Bytes) (exactly 911718744 512-Byte-Units)
+   APFS Physical Store:       disk0s2
+   Device Identifier:         disk0
+   Device / Media Name:       APPLE SSD AP0512M
+   Disk Size:                 500.3 GB (500277792768 Bytes) (exactly 977105064 512-Byte-Units)
+   Device Location:           Internal
+Controller:
+
+    컨트롤러 정보:
+
+      Model Name: Apple T2 보안 칩
+      Firmware Version: 24P6010
+      Boot UUID: 241B85CA-D4F9-46A7-8309-09B4821A0309
+

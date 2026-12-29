@@ -1,0 +1,10 @@
+{
+  "tag": "19-named-files",
+  "cmd": "find /private/var/db /Library/Logs /Library/Preferences /Library/Apple/System/Library/Preferences /private/var/log /Library/Application\\ Support /private/var/root/Library/Lockdown -iname '*data_ark*' -o -iname '*data-ark*' -o -iname '*mobileactivation*' -o -iname '*ucrt*' -o -iname '*activation_record*' -o -iname '*ibridge*' -o -iname '*bridgeos*'",
+  "start": "2026-12-24T20:27:13+09:00",
+  "end": "2026-12-24T20:27:14+09:00",
+  "rc": 1,
+  "timed_out": false,
+  "limit_s": 60,
+  "stdin": "closed"
+}

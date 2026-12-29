@@ -1,0 +1,63 @@
+find: /private/var/db/appinstalld: Operation not permitted
+find: /private/var/db/diskimagesiod: Permission denied
+find: /private/var/db/ExtensibleSSO/Configuration: Operation not permitted
+find: /private/var/db/Spotlight: Operation not permitted
+find: /private/var/db/locationd/Library: Permission denied
+find: /private/var/db/modelmanagerd: Permission denied
+find: /private/var/db/terminus: Permission denied
+find: /private/var/db/sysdiagnose/com.apple.sysdiagnose: Operation not permitted
+find: /private/var/db/DumpPanic: Operation not permitted
+find: /private/var/db/analyticsd: Permission denied
+find: /private/var/db/AppleIntelligencePlatform: Operation not permitted
+find: /private/var/db/rmd: Permission denied
+find: /private/var/db/RemoteManagement: Permission denied
+find: /private/var/db/knowledgegraphd: Permission denied
+find: /private/var/db/coreml: Permission denied
+find: /private/var/db/nsurlsessiond: Permission denied
+find: /private/var/db/softwareupdate/Library: Permission denied
+find: /private/var/db/fpsd: Permission denied
+find: /private/var/db/hidd: Permission denied
+find: /private/var/db/installcoordinationd: Operation not permitted
+find: /private/var/db/Spotlight-V100: Operation not permitted
+find: /private/var/db/geod: Permission denied
+find: /private/var/db/oah: Operation not permitted
+find: /private/var/db/reportmemoryexception: Permission denied
+find: /private/var/db/Sandbox: Permission denied
+find: /private/var/db/lockdown: Operation not permitted
+find: /private/var/db/biome: Permission denied
+find: /private/var/db/KernelExtensionManagement/Staging: Operation not permitted
+find: /private/var/db/datadetectors: Permission denied
+find: /private/var/db/cmiodalassistants: Permission denied
+find: /private/var/db/DifferentialPrivacy: Operation not permitted
+find: /private/var/db/com.apple.xpc.roleaccountd.staging: Permission denied
+find: /private/var/db/dslocal/nodes/Default: Permission denied
+find: /private/var/db/com.apple.findmy.findmybeaconingd: Permission denied
+find: /private/var/db/sudo: Permission denied
+find: /private/var/db/nearbyd: Permission denied
+find: /private/var/db/MobileIdentityService: Operation not permitted
+find: /private/var/db/mmaintenanced: Permission denied
+find: /private/var/db/dhcpclient: Permission denied
+find: /private/var/db/timed: Permission denied
+find: /private/var/db/applepay: Permission denied
+find: /private/var/db/fud: Permission denied
+find: /private/var/db/darwindaemon: Permission denied
+find: /private/var/db/audiomxd/Library: Permission denied
+find: /private/var/db/securityagent: Permission denied
+find: /private/var/db/accessoryupdater: Permission denied
+find: /private/var/db/searchparty: Operation not permitted
+find: /private/var/db/CoreDuet/Knowledge: Operation not permitted
+find: /private/var/db/CoreDuet/Caches: Permission denied
+find: /private/var/db/ConfigurationProfiles/Store: Operation not permitted
+find: /private/var/db/fseventsd: Permission denied
+find: /private/var/db/caches/opendirectory: Permission denied
+find: /Library/Application Support/Apple/ParentalControls/Users: Permission denied
+find: /Library/Application Support/Apple/AssetCache/Data: Permission denied
+find: /Library/Application Support/Apple/Remote Desktop/Task Server: Permission denied
+find: /Library/Application Support/Apple/Remote Desktop/Client: Permission denied
+find: /Library/Application Support/ApplePushService: Permission denied
+find: /Library/Application Support/Google/GoogleUpdater/157.0.8089.0: Permission denied
+find: /Library/Application Support/Google/GoogleUpdater/crx_cache: Permission denied
+find: /Library/Application Support/Google/GoogleUpdater/160.0.8193.0/Crashpad: Permission denied
+find: /Library/Application Support/TeamViewer: Permission denied
+find: /Library/Application Support/Fortinet/FortiClient/data/update: Permission denied
+find: /private/var/root/Library/Lockdown: Permission denied

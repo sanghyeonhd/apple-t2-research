@@ -1,0 +1,49 @@
+{
+  "volume": "disk12s1",
+  "data": "disk12s2",
+  "TDM": true,
+  "baseSealLabel": "Broken",
+  "snapshotSealedMount": true,
+  "snapshotReadOnly": true,
+  "snapshotSelected": true,
+  "sourceSnapshotNameMatches": true,
+  "matchedGroup": true,
+  "bootEFIBlessed": true,
+  "recoveryImageBytes": 1329497084,
+  "dataHomePresent": true,
+  "fileVault": {
+    "Data": false,
+    "System": false,
+    "Preboot": false,
+    "Recovery": false
+  },
+  "migrating": false,
+  "version": {
+    "source": [
+      "15.7.4",
+      "24G517"
+    ],
+    "targetSnapshot": [
+      "15.7.4",
+      "24G517"
+    ],
+    "targetPreboot": [
+      "15.7.4",
+      "24G517"
+    ]
+  },
+  "match": {
+    "preboot usr/standalone/OS.dmg.root_hash": true,
+    "preboot System/Library/CoreServices/boot.efi": true,
+    "preboot boot/System/Library/KernelCollections/BootKernelExtensions.kc": true,
+    "preboot System/Library/CoreServices/SystemVersion.plist": true,
+    "system System/Library/CoreServices/boot.efi": true,
+    "system System/Library/Kernels/kernel": true,
+    "system System/Library/CoreServices/SystemVersion.plist": true,
+    "system usr/lib/dyld": true,
+    "system bin/launchctl": true,
+    "system System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow": true,
+    "system System/Library/CoreServices/Finder.app/Contents/MacOS/Finder": true
+  },
+  "time": "2026-12-23T01:47:40+09:00"
+}

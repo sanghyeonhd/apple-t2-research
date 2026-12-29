@@ -1,0 +1,10 @@
+{
+  "tag": "18-system-lock",
+  "cmd": "system_profiler SPHardwareDataType | grep -iE '활성화|잠금|Activation Lock|System Firmware|시스템 펌웨어|OS Loader'",
+  "start": "2026-12-24T20:27:12+09:00",
+  "end": "2026-12-24T20:27:13+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

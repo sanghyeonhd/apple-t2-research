@@ -1,0 +1,14 @@
+{
+  "product": "142-82567",
+  "version": "15.8.5",
+  "build": "24H350",
+  "catalog": "https://swscan.apple.com/content/catalogs/others/index-15-14-13-12-10.16-10.15-10.14-10.13-10.12-10.11-10.10-10.9-mountainlion-lion-snowleopard-leopard.merged-1.sucatalog",
+  "distribution": "https://swdist.apple.com/content/downloads/22/47/142-82567-A_VLNBW2YORC/8j0gj24j4tvu2yj5flu5uw1989rs4i4yjc/142-82567.English.dist",
+  "package": "https://swcdn.apple.com/content/downloads/22/47/142-82567-A_VLNBW2YORC/8j0gj24j4tvu2yj5flu5uw1989rs4i4yjc/InstallAssistant.pkg",
+  "bytes": 15653327810,
+  "apple_catalog_sha1": "46cf10e6c3962c2a2fad3458d58fb3bc4192b7c0",
+  "supported_boards_checked": [
+    "Mac-E1008331FDC96864",
+    "Mac-A61BADE1FDAD7B05"
+  ]
+}

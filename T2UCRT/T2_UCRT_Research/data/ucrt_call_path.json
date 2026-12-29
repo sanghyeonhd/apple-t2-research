@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-22",
+  "machine": {
+    "model": "MacBookPro15,1",
+    "cpu": "x86_64",
+    "controller": "Apple T2",
+    "os": "macOS 15.7.4",
+    "build": "24G517"
+  },
+  "source_ids": [
+    "A",
+    "AI",
+    "AR",
+    "ATT",
+    "FLOW13-1",
+    "SIL",
+    "POLICY12-1",
+    "PROG24-4",
+    "PROG24-5",
+    "CALL25-1",
+    "CALL25-2",
+    "CALL25-3",
+    "CALL25-4"
+  ],
+  "program": "/usr/libexec/mobileactivationd",
+  "static_check": {
+    "file_sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+    "arch": "x86_64",
+    "apple_signature": true,
+    "tools": [
+      "otool",
+      "llvm-objdump"
+    ],
+    "counts": {
+      "CTEvaluateUcrt": {
+        "definition": 1,
+        "direct_calls": 0,
+        "direct_jumps": 0
+      },
+      "CTEvaluateUcrtTestRoot": {
+        "definition": 1,
+        "direct_calls": 1,
+        "direct_jumps": 0
+      },
+      "evaluateUCRTTrust": {
+        "definition": 1,
+        "direct_calls": 1,
+        "direct_jumps": 0
+      },
+      "evaluateUCRTTrustWithCerts": {
+        "definition": 1,
+        "direct_calls": 0,
+        "direct_jumps": 0
+      }
+    },
+    "selected_calls_in_code_order": {
+      "CTEvaluateUcrt": [],
+      "CTEvaluateUcrtTestRoot": [],
+      "evaluateUCRTTrust": [
+        "CTEvaluateUcrtTestRoot"
+      ],
+      "evaluateUCRTTrustWithCerts": [
+        "SecCertificateCopyData",
+        "appendData",
+        "SecCertificateCopyData",
+        "appendData",
+        "SecCertificateCopyData",
+        "appendData",
+        "evaluateUCRTTrust"
+      ]
+    }
+  },
+  "static_flow": {
+    "status": "CONFIRMED",
+    "source": "상위 함수가 받은 인증서 객체 3개",
+    "schema": "인증서에서 복사한 DER 세 개를 순서대로 같은 데이터에 추가",
+    "direct_callers_of_assembly_function": 0,
+    "counts_cross_checked_by_target": true,
+    "actual_certificate_names_in_inputs": "UNKNOWN",
+    "limits": "이름과 직접 분기 목적지를 대조했다. 간접 호출, 외부 호출, 컴파일러 인라인, 별도 구성요소 및 실제 실행 여부는 확정하지 않는다."
+  },
+  "local_runtime": {
+    "observed_direct_caller": "UNKNOWN",
+    "call_executed": "UNKNOWN",
+    "mobileactivationd_log": {
+      "process": "mobileactivationd",
+      "window": "30d",
+      "matches": 12,
+      "keywords": {
+        "CTEvaluateUcrtTestRoot": 0,
+        "CTEvaluateUcrt": 0,
+        "evaluateUCRTTrustWithCerts": 0,
+        "evaluateUCRTTrust": 0,
+        "UniqueDeviceCertificate": 0,
+        "FDRDC-UCRT-SUBCA": 0,
+        "SEP Root CA": 0,
+        "Failed to verify UCRT.": 0,
+        "Failed to verify/store UCRT": 0,
+        "UCRT reissue requested by": 7,
+        "UCRT": 12
+      },
+      "clock_warn": true,
+      "errors": 0,
+      "exit": 0
+    },
+    "direct_diagnostic_report_matches": {
+      "system": 0,
+      "user": 0
+    },
+    "note": "기간 전체 보존 여부는 불명확하다. 시각 변경 경고가 있었다. 원문은 남기지 않았다."
+  },
+  "source_status": {
+    "local_t2_leaf": "UNKNOWN",
+    "local_t2_intermediate": "UNKNOWN",
+    "intermediate_is_FDRDC_UCRT_SUBCA": "UNKNOWN",
+    "used_same_path_as_reissue": "UNKNOWN",
+    "source_before_assembly": "UNKNOWN"
+  },
+  "sample": {
+    "origin": "기존 iPhone 7과 공개 CA 연구용 사본",
+    "result": {
+      "sequence": [
+        "A",
+        "AI",
+        "AR"
+      ],
+      "bytes": 1848,
+      "lengths": [
+        805,
+        539,
+        504
+      ],
+      "sha256": "323af00982df6dcddd82bf09662d2021e5d1e5474f987df9d5bd7c41da708366"
+    },
+    "independent_der_hash_match": true,
+    "device_input": false
+  },
+  "scope": {
+    "live_process_attached": false,
+    "requested_activation": false,
+    "private_keys_accessed": false,
+    "activation_records_accessed": false,
+    "settings_changed": false
+  }
+}

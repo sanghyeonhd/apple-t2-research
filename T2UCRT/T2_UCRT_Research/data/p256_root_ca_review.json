@@ -1,0 +1,346 @@
+{
+  "question": "현재 Mac의 P-256 비압축 공개키가 65바이트인 세 루트 CA의 신원 및 UCRT 발급 체인 관련성",
+  "date": "2026-12-22",
+  "mac": {
+    "model": "MacBookPro15,1",
+    "macos": "15.7.4",
+    "build": "24G517",
+    "t2_confirmed": true,
+    "nonroot": true
+  },
+  "result": {
+    "identity": "CONFIRMED",
+    "same_as_policy_sep_root": false,
+    "signs_reference_intermediates": false,
+    "part_of_either_observed_chain": false,
+    "actual_local_t2_chain": "UNKNOWN",
+    "scope": "Apple의 공개 UCRT 기본 정책과 확보한 iPhone 7·Apple 테스트 체인을 대조했다. 이 Mac에서 발급받은 UCRT를 직접 확인한 결과는 아니다."
+  },
+  "identity": [
+    {
+      "name": "Amazon Root CA 3",
+      "apple_source_id": "ROOT21-4",
+      "matching_apple_list_serial_and_sha256_kr": true,
+      "matching_apple_list_serial_and_sha256_en": true,
+      "identical_to_apple_der": true
+    },
+    {
+      "name": "GlobalSign ECC Root CA - R4",
+      "apple_source_id": "ROOT21-5",
+      "matching_apple_list_serial_and_sha256_kr": true,
+      "matching_apple_list_serial_and_sha256_en": true,
+      "identical_to_apple_der": true
+    },
+    {
+      "name": "Trustwave Global ECC P256 Certification Authority",
+      "apple_source_id": "ROOT21-6",
+      "matching_apple_list_serial_and_sha256_kr": true,
+      "matching_apple_list_serial_and_sha256_en": true,
+      "identical_to_apple_der": true
+    }
+  ],
+  "policy_sources": [
+    {
+      "id": "POL",
+      "sha256": "0bf1331ed6f076a3711f5c0e067eba02604d3fdcdbe576881027e82bc1771b45",
+      "constant_line": 4194,
+      "pin_sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+      "pin_matches_sep_der": true,
+      "uses_pin_in_ucrt": true,
+      "matches_prior_file": true
+    },
+    {
+      "id": "POLICY12-2",
+      "sha256": "8712a6292144227877f0293db591d99449dddaa5b397e2c7094a7b2ec96324df",
+      "constant_line": 4169,
+      "pin_sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+      "pin_matches_sep_der": true,
+      "uses_pin_in_ucrt": true,
+      "matches_prior_file": true
+    },
+    {
+      "id": "POLICY12-5",
+      "sha256": "3271673ddc182dcdca4bfd79eea1685b1a7a2a2b61cfb662b03b9437cb234fa0",
+      "constant_line": 3669,
+      "pin_sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+      "pin_matches_sep_der": true,
+      "uses_pin_in_ucrt": true,
+      "matches_prior_file": true
+    }
+  ],
+  "reference_ids": {
+    "A": "iPhone 7 UCRT 표본",
+    "AI": "FDRDC-UCRT-SUBCA",
+    "AR": "SEP Root CA",
+    "B": "Apple 회귀 테스트 말단",
+    "BI": "Apple 테스트 중간 CA",
+    "BR": "Apple 테스트 루트 CA"
+  },
+  "observations": {
+    "pin": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+    "inventory": {
+      "count": 154,
+      "prime256v1": 3,
+      "sep_root_der": 0,
+      "sep_root_public_key": 0,
+      "verifying_ai": 0,
+      "verifying_bi": 0
+    },
+    "control": [
+      {
+        "child": "A",
+        "issuer": "AI",
+        "signature_valid": true
+      },
+      {
+        "child": "AI",
+        "issuer": "AR",
+        "signature_valid": true
+      },
+      {
+        "child": "AR",
+        "issuer": "AR",
+        "signature_valid": true
+      },
+      {
+        "child": "B",
+        "issuer": "BI",
+        "signature_valid": true
+      },
+      {
+        "child": "BI",
+        "issuer": "BR",
+        "signature_valid": true
+      },
+      {
+        "child": "BR",
+        "issuer": "BR",
+        "signature_valid": true
+      }
+    ],
+    "reference": {
+      "AI": {
+        "subject": "ST=California\nO=Apple Inc.\nCN=FDRDC-UCRT-SUBCA",
+        "issuer": "CN=SEP Root CA\nO=Apple Inc.\nST=California",
+        "sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+        "spki_sha256": "58afbbbce492cd5e3a9b11bcc5198b9bb55005a1c700cbdfafc03fba455ff43b",
+        "curve": "prime256v1"
+      },
+      "AR": {
+        "subject": "CN=SEP Root CA\nO=Apple Inc.\nST=California",
+        "issuer": "CN=SEP Root CA\nO=Apple Inc.\nST=California",
+        "sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+        "spki_sha256": "5b698e1234f24400a4205c6435d11bc3aa79d42c7e4f5d9af8a0092cef2ecf37",
+        "curve": "secp384r1"
+      },
+      "BI": {
+        "subject": "ST=California\nO=Apple\\, Inc.\nCN=ucrt test secp256r1 Intermediate Certificate",
+        "issuer": "ST=California\nO=Apple\\, Inc.\nCN=ucrt test secp256r1 Root Certificate Authority",
+        "sha256": "a6124752d8dc222cc0f15c240c2b3a73d34e82decd0a08d6aada478f6130e652",
+        "spki_sha256": "37eff9e43e8325e2fafaf0fdb255940e46b32dbd320970672ad7fd6dce6493c0",
+        "curve": "prime256v1"
+      },
+      "BR": {
+        "subject": "ST=California\nO=Apple\\, Inc.\nCN=ucrt test secp256r1 Root Certificate Authority",
+        "issuer": "ST=California\nO=Apple\\, Inc.\nCN=ucrt test secp256r1 Root Certificate Authority",
+        "sha256": "3963d5c0164f43a6a9b860dbcd8c8eb3713a97e7f36e3abea4b2816478ed4749",
+        "spki_sha256": "ad211511192893288a71f0fd0c2291b9e956c688d25d997ce06b945b5803312d",
+        "curve": "prime256v1"
+      }
+    },
+    "roots": [
+      {
+        "name": "Amazon Root CA 3",
+        "subject": "C=US\nO=Amazon\nCN=Amazon Root CA 3",
+        "issuer": "C=US\nO=Amazon\nCN=Amazon Root CA 3",
+        "serial": "066C9FD5749736663F3B0B9AD9E89E7603F24A",
+        "valid_from_utc": "2015-05-26T00:00:00.000Z",
+        "valid_to_utc": "2040-05-26T00:00:00.000Z",
+        "sha256": "18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4",
+        "spki_sha256": "36abc32656acfc645c61b71613c4bf21c787f5cabbee48348d58597803d7abc9",
+        "der_bytes": 442,
+        "curve": "P-256",
+        "point_bytes": 65,
+        "spki_bytes": 91,
+        "signature_algorithm": "ecdsa-with-SHA256",
+        "key_usage": "Digital Signature, Certificate Sign, CRL Sign",
+        "subject_key_identifier": "abb6dbd7069e37ac3086079170c79cc419b178c0",
+        "ca": true,
+        "self_signed": true,
+        "matches_sep_pin": false,
+        "comparisons": {
+          "A": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "AI": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "AR": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "B": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "BI": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "BR": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          }
+        }
+      },
+      {
+        "name": "GlobalSign ECC Root CA - R4",
+        "subject": "OU=GlobalSign ECC Root CA - R4\nO=GlobalSign\nCN=GlobalSign",
+        "issuer": "OU=GlobalSign ECC Root CA - R4\nO=GlobalSign\nCN=GlobalSign",
+        "serial": "0203E57EF53F93FDA50921B2A6",
+        "valid_from_utc": "2012-11-13T00:00:00.000Z",
+        "valid_to_utc": "2038-01-19T03:14:07.000Z",
+        "sha256": "b085d70b964f191a73e4af0d54ae7a0e07aafdaf9b71dd0862138ab7325a24a2",
+        "spki_sha256": "08b3a6335fce5ef48f8f0e543986c07fd18a3b1226129f61864bbd5bdd1f1cc9",
+        "der_bytes": 480,
+        "curve": "P-256",
+        "point_bytes": 65,
+        "spki_bytes": 91,
+        "signature_algorithm": "ecdsa-with-SHA256",
+        "key_usage": "Digital Signature, Certificate Sign, CRL Sign",
+        "subject_key_identifier": "54b07bad45b8e2407ffb0a6efbbe33c93ca384d5",
+        "ca": true,
+        "self_signed": true,
+        "matches_sep_pin": false,
+        "comparisons": {
+          "A": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "AI": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "AR": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "B": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "BI": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "BR": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          }
+        }
+      },
+      {
+        "name": "Trustwave Global ECC P256 Certification Authority",
+        "subject": "C=US\nST=Illinois\nL=Chicago\nO=Trustwave Holdings\\, Inc.\nCN=Trustwave Global ECC P256 Certification Authority",
+        "issuer": "C=US\nST=Illinois\nL=Chicago\nO=Trustwave Holdings\\, Inc.\nCN=Trustwave Global ECC P256 Certification Authority",
+        "serial": "0D6A5F083F285C3E5195DF5D",
+        "valid_from_utc": "2017-08-23T19:35:10.000Z",
+        "valid_to_utc": "2042-08-23T19:35:10.000Z",
+        "sha256": "945bbc825ea554f489d1fd51a73ddf2ea624ac7019a05205225c22a78ccfa8b4",
+        "spki_sha256": "497128fc90656b87290482b223efb72240fe9c421e79938de5f8110cb0be9056",
+        "der_bytes": 612,
+        "curve": "P-256",
+        "point_bytes": 65,
+        "spki_bytes": 91,
+        "signature_algorithm": "ecdsa-with-SHA256",
+        "key_usage": "Certificate Sign, CRL Sign",
+        "subject_key_identifier": "a34106ac906dd14aeb75a54a1099b3b1a18b4af7",
+        "ca": true,
+        "self_signed": true,
+        "matches_sep_pin": false,
+        "comparisons": {
+          "A": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "AI": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "AR": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "B": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "BI": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          },
+          "BR": {
+            "certificate_equal": false,
+            "public_key_equal": false,
+            "issuer_dn_matches": false,
+            "signature_valid": false
+          }
+        }
+      }
+    ]
+  },
+  "method": "시스템 루트 공개 인증서만 조회했다. DER와 공개키 정보(SPKI)를 비교하고 각 후보의 공개키로 기존 체인의 각 인증서 서명을 검사했다. 기존 발급 체인과 자체 서명으로 검증 절차를 확인했다. 이 검사는 현재 유효성이나 폐지 상태, 서버 승인 판정과 별개다.",
+  "source_ids": [
+    "ROOT21-1",
+    "ROOT21-2",
+    "ROOT21-3",
+    "ROOT21-4",
+    "ROOT21-5",
+    "ROOT21-6",
+    "A",
+    "AI",
+    "AR",
+    "B",
+    "BI",
+    "BR",
+    "POLICY12-5",
+    "POL",
+    "ROOT21-7"
+  ]
+}

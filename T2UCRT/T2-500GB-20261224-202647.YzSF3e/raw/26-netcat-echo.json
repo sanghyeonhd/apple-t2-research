@@ -1,0 +1,10 @@
+{
+  "tag": "26-netcat-echo",
+  "cmd": "/usr/libexec/remotectl netcat E0E57F47-36BA-4435-9046-96E9213A90FD com.apple.internal.xpc.remote.echo",
+  "start": "2026-12-24T20:28:05+09:00",
+  "end": "2026-12-24T20:28:05+09:00",
+  "rc": 65,
+  "timed_out": false,
+  "limit_s": 4,
+  "stdin": "0 bytes"
+}

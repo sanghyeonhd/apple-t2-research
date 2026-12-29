@@ -1,0 +1,9 @@
+{
+  "tag": "28-netcat-diagnosis",
+  "cmd": "/usr/libexec/remotectl netcat E0E57F47-36BA-4435-9046-96E9213A90FD com.apple.sysdiagnose.remote",
+  "start": "2026-12-24T20:28:06+09:00",
+  "stdin": "empty pipe; no bytes sent",
+  "end": "2026-12-24T20:28:07+09:00",
+  "rc": 69,
+  "stop": "exited"
+}

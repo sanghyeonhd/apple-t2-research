@@ -1,0 +1,220 @@
+{
+  "question": "Keybag의 비대칭 클래스 공개키와 현재 Intel T2의 UIK 대응 공개키가 같은가?",
+  "conclusion": {
+    "role": "공식 문서에서 서로 다른 역할로 설명한다. Keybag의 비대칭 클래스 공개키를 UIK로 식별할 근거가 없다.",
+    "local_class_public_key": "UNKNOWN",
+    "local_uik_public_key": "UNKNOWN",
+    "local_key_equality": "UNKNOWN",
+    "equal": null,
+    "direct_key_comparison_performed": false,
+    "accessed_keybag": false
+  },
+  "evidence": [
+    {
+      "status": "DOCUMENTED",
+      "result": "Keybag의 비대칭 공개키는 보호 클래스와 연관된다. 클래스 B는 Curve25519 기반 파일 보호의 사례다.",
+      "source_ids": [
+        "BAG18-1",
+        "BAG18-2",
+        "FLASH17-1",
+        "ROLE19-4",
+        "ROLE19-5"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "UIK는 하드웨어 증명 서명에 사용되며 Apple이 대응하는 UCRT를 찾는다.",
+      "source_ids": [
+        "ATT"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "Intel 기반 Mac의 볼륨 암호화와 파일 보호 속성은 구별된다.",
+      "source_ids": [
+        "ROLE19-1",
+        "ROLE19-2",
+        "ROLE19-3"
+      ]
+    },
+    {
+      "status": "CONFIRMED",
+      "result": "두 공개 API로 지원 여부를 대조했다. 세 경로의 볼륨 파일 보호 속성 지원 결과는 모두 false였다.",
+      "source_ids": []
+    },
+    {
+      "status": "CONFIRMED",
+      "result": "기존 비교 표본 A와 B가 모두 P-256이며 두 SPKI의 SHA-256 지문이 서로 다름을 OpenSSL로 재확인했다. 이들은 현재 Mac의 키가 아니다.",
+      "source_ids": []
+    },
+    {
+      "status": "UNKNOWN",
+      "result": "실제 이 Mac에서 역할이 확인된 두 공개키가 없어 값이나 지문의 일치 여부를 판단하지 못했다.",
+      "source_ids": []
+    }
+  ],
+  "system": {
+    "timestamp": "2026-12-22T15:48:43+09:00",
+    "model": "MacBookPro15,1",
+    "arch": "x86_64",
+    "os": "15.7.4",
+    "build": "24G517",
+    "nonroot": true,
+    "type_count": 51,
+    "matching_types": [],
+    "system_profiler": {
+      "SPHardwareDataType": {
+        "fields": 17,
+        "matches": [
+          "activation_lock_status"
+        ]
+      },
+      "SPiBridgeDataType": {
+        "fields": 4,
+        "matches": [],
+        "is_t2": true
+      },
+      "SPDiagnosticsDataType": {
+        "fields": 3,
+        "matches": []
+      },
+      "SPNVMeDataType": {
+        "fields": 23,
+        "matches": []
+      },
+      "SPStorageDataType": {
+        "fields": 17,
+        "matches": []
+      }
+    },
+    "pattern": "(?i)key[\\s_-]*bag|class[\\s_-]*(?:b[\\s_-]*)?key|asymmetric[\\s_-]*class|user[\\s_-]*identity|ucrt|uik|public[\\s_-]*key|activation|certificate|fingerprint"
+  },
+  "volume_check": {
+    "core_foundation": [
+      {
+        "scope": "boot_root",
+        "kCFURLVolumeSupportsFileProtectionKey": false,
+        "kCFURLVolumeIsLocalKey": true,
+        "kCFURLVolumeIsInternalKey": true,
+        "kCFURLVolumeSupportsPersistentIDsKey": true,
+        "kCFURLIsRegularFileKey": false
+      },
+      {
+        "scope": "project_directory",
+        "kCFURLVolumeSupportsFileProtectionKey": false,
+        "kCFURLVolumeIsLocalKey": true,
+        "kCFURLVolumeIsInternalKey": true,
+        "kCFURLVolumeSupportsPersistentIDsKey": true,
+        "kCFURLIsRegularFileKey": false
+      },
+      {
+        "scope": "project_readme",
+        "kCFURLVolumeSupportsFileProtectionKey": false,
+        "kCFURLVolumeIsLocalKey": true,
+        "kCFURLVolumeIsInternalKey": true,
+        "kCFURLVolumeSupportsPersistentIDsKey": true,
+        "kCFURLIsRegularFileKey": true
+      }
+    ],
+    "foundation": [
+      {
+        "NSURLIsRegularFileKey": false,
+        "NSURLVolumeIsInternalKey": true,
+        "NSURLVolumeIsLocalKey": true,
+        "NSURLVolumeSupportsFileProtectionKey": false,
+        "NSURLVolumeSupportsPersistentIDsKey": true,
+        "scope": "boot_root"
+      },
+      {
+        "NSURLIsRegularFileKey": false,
+        "NSURLVolumeIsInternalKey": true,
+        "NSURLVolumeIsLocalKey": true,
+        "NSURLVolumeSupportsFileProtectionKey": false,
+        "NSURLVolumeSupportsPersistentIDsKey": true,
+        "scope": "project_directory"
+      },
+      {
+        "NSURLIsRegularFileKey": true,
+        "NSURLVolumeIsInternalKey": true,
+        "NSURLVolumeIsLocalKey": true,
+        "NSURLVolumeSupportsFileProtectionKey": false,
+        "NSURLVolumeSupportsPersistentIDsKey": true,
+        "scope": "project_readme"
+      }
+    ],
+    "all_fields_agree": true,
+    "notes": "시동 루트, 연구 폴더와 README 경로를 확인했다. 경로 수는 고유 볼륨 수가 아니다. 결과는 파일 보호 속성 지원 여부이며 FileVault 활성 상태나 Keybag의 존재 여부를 뜻하지 않는다."
+  },
+  "sdk": {
+    "results": [
+      {
+        "sdk": "Command Line Tools",
+        "sdk_version": "15.5",
+        "files": 9103,
+        "read_errors": 0,
+        "hits": [
+          [
+            "System/Library/Frameworks/Security.framework/Versions/A/Headers/SecKey.h",
+            [
+              "CLASS_PUBLIC_KEY"
+            ]
+          ],
+          [
+            "System/Library/Frameworks/Security.framework/Versions/A/Headers/cssmtype.h",
+            [
+              "CLASS_PUBLIC_KEY"
+            ]
+          ]
+        ],
+        "control_SecCertificateCopyData": 1
+      },
+      {
+        "sdk": "Xcode",
+        "sdk_version": "26.2",
+        "files": 10372,
+        "read_errors": 0,
+        "hits": [
+          [
+            "usr/include/c++/v1/__math/traits.h",
+            [
+              "UCRT"
+            ]
+          ],
+          [
+            "System/Library/Frameworks/Security.framework/Versions/A/Headers/SecKey.h",
+            [
+              "CLASS_PUBLIC_KEY"
+            ]
+          ],
+          [
+            "System/Library/Frameworks/Security.framework/Versions/A/Headers/cssmtype.h",
+            [
+              "CLASS_PUBLIC_KEY"
+            ]
+          ]
+        ],
+        "control_SecCertificateCopyData": 1
+      }
+    ],
+    "pattern": "(?i)(?:asymmetric[\\s_-]*class[\\s_-]*(?:public[\\s_-]*)?key|(?:protection[\\s_-]*)?class[\\s_-]*(?:b[\\s_-]*)?public[\\s_-]*key|key[\\s_-]*bag[\\s_-]*(?:class[\\s_-]*)?public[\\s_-]*key|\\buik\\b|uik[\\s_-]*pub(?:lic[\\s_-]*key)?|user[\\s_-]*identity[\\s_-]*(?:public[\\s_-]*)?key|\\bucrt\\b|unique[\\s_-]*device[\\s_-]*cert(?:ificate)?)",
+    "scope": "두 macOS SDK의 공개 헤더 및 모듈 선언에서 후보 명칭을 검색했다. SecKey.h 및 cssmtype.h의 CSSM_KEYCLASS_PUBLIC_KEY는 일반 키 종류를 구별하는 상수다. traits.h의 UCRT는 Windows 런타임 주석이다."
+  },
+  "controls": {
+    "samples": [
+      {
+        "id": "A",
+        "curve": "P-256",
+        "bytes_spki": 91,
+        "spki_sha256": "1896b4534c26edd396d4588aafbb99b968cb4168a4774b805d3b5be61f1c5e8f"
+      },
+      {
+        "id": "B",
+        "curve": "P-256",
+        "bytes_spki": 91,
+        "spki_sha256": "64928f744865740a8deba2d84b025c1f2475ffd7fe25e99f0760635ddfff3386"
+      }
+    ],
+    "spki_match": false
+  },
+  "limits": "Keybag과 보호 저장소, 개인키, 활성화 레코드에 접근하지 않았다. 기기 인증·증명 요청이나 새 키 생성을 하지 않았다. 앱과 기기의 비공개 구현 및 키의 실재는 판정하지 않았다."
+}

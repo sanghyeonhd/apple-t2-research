@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-22",
+  "source_ids": [
+    "BOS29-3",
+    "BOS29-4",
+    "ID32-1",
+    "ID32-2",
+    "ID32-3",
+    "CONT31-1",
+    "PATH30-1",
+    "DIR33-1",
+    "CALL25-2"
+  ],
+  "release_evidence": {
+    "23P3120": {
+      "build": "23P3120",
+      "sha384_matches": true,
+      "program_sha256": "b5fee9f64831eb2019d88fc11d95b36bbbeb30aadd8677cb2fa86510ae38c009",
+      "signing_identifier": "com.apple.mobileactivationd",
+      "systemData_class": 12,
+      "separate_UUID_calls": true,
+      "distinct_UUID_and_path_arguments": true,
+      "distinct_named_parameters": true,
+      "existing_container_path_identifier": true,
+      "existing_identity_uuid": true,
+      "metadata_uuid_and_directory_id_distinct_sources": true,
+      "reads_components_from_existing_url": true,
+      "same_path_id_and_root_component_input": true,
+      "root_uses_directory_component": true,
+      "code_signing_name_branch_present": true,
+      "random_path_class_rule_reference": true,
+      "named_exception_branch_present": true,
+      "metadata": {
+        "metadata_read": true
+      },
+      "class12_random_path_supported": true,
+      "plist_json_scan": {
+        "folder": "System/Library",
+        "files": 578,
+        "errors": 0,
+        "literal_files": 18,
+        "exact_value_files": 18,
+        "in_container_manager_configuration": 0,
+        "other_than_launch_and_jetsam": 0
+      },
+      "image_sha384": "b60c993a38c4072d2c90ca586cc11f99dea0370b3897710c98643dfa5c83ce889246fbc752b0fbeee6467719cdea7f6b"
+    },
+    "24P6005": {
+      "build": "24P6005",
+      "sha384_matches": true,
+      "program_sha256": "26a218e981dc9dee789ac1167bc608c38f8a9264158e7701aeff538cd13aae72",
+      "signing_identifier": "com.apple.mobileactivationd",
+      "systemData_class": 12,
+      "separate_UUID_calls": true,
+      "distinct_UUID_and_path_arguments": true,
+      "distinct_named_parameters": true,
+      "existing_container_path_identifier": true,
+      "existing_identity_uuid": true,
+      "metadata_uuid_and_directory_id_distinct_sources": true,
+      "reads_components_from_existing_url": true,
+      "same_path_id_and_root_component_input": true,
+      "root_uses_directory_component": true,
+      "code_signing_name_branch_present": true,
+      "random_path_class_rule_reference": true,
+      "named_exception_branch_present": true,
+      "metadata": {
+        "metadata_read": true
+      },
+      "class12_random_path_supported": true,
+      "plist_json_scan": {
+        "folder": "System/Library",
+        "files": 594,
+        "errors": 0,
+        "literal_files": 18,
+        "exact_value_files": 18,
+        "in_container_manager_configuration": 0,
+        "other_than_launch_and_jetsam": 0
+      },
+      "image_sha384": "b33b639c9a05c6765bdf1117146abc7b801384901eb752966612c65d3c004379fa38c1d3a705dc362818519a0f1cd19e"
+    }
+  },
+  "host_public": {
+    "hw_model": "MacBookPro15,1",
+    "system_version": "15.7.4",
+    "builds": [
+      "23P3120",
+      "24P6005"
+    ],
+    "has_Apple_T2": true,
+    "hardware_fields_with_ucrt_markers": 0,
+    "exact_public_ioreg_properties": {
+      "UCRT": false,
+      "ucrt": false,
+      "UCRTCertificate": false,
+      "UniqueDeviceCertificate": false,
+      "UCRTData": false,
+      "UCRTPEM": false,
+      "UCRTDER": false,
+      "UCRTSHA256": false,
+      "UCRT-SHA256": false,
+      "ucrt-sha256": false,
+      "UCRTFingerprint": false,
+      "UCRTCertificateSHA256": false,
+      "UniqueDeviceCertificateSHA256": false,
+      "UCRTDigest": false,
+      "UCRTHash": false,
+      "model": true
+    },
+    "spotlight": {
+      "ucrt.pem": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.der": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.cer": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.crt": {
+        "hits": 0,
+        "outside_project": 0
+      }
+    },
+    "public_certificate_check": {
+      "control": {
+        "iPhone7": {
+          "verified": true,
+          "embedded": true,
+          "named": true
+        },
+        "apple_test": {
+          "verified": false,
+          "embedded": true,
+          "named": true
+        }
+      },
+      "checked": {
+        "login": {
+          "total": 33,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        },
+        "system": {
+          "total": 24,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        },
+        "roots": {
+          "total": 154,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        }
+      },
+      "distinct": 209
+    },
+    "macOS_executable": {
+      "apple_signature": true,
+      "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+      "system_container_entitlement": false,
+      "label": "com.apple.mobileactivationd",
+      "fixed_container_or_home": false
+    },
+    "macOS_mounted_bridgeOS_by_volume_name": 0,
+    "public_diagnostics": {
+      "directly_named_activation_reports": 0,
+      "proxied_build": "23P3120",
+      "has_ucrt_or_container_path_field": false
+    },
+    "log": {
+      "process": "mobileactivationd",
+      "requested": "30d",
+      "counts": {
+        "ucrt_events": 12,
+        "sha256_labels": 0,
+        "hex_32_bytes": 0,
+        "pem_markers": 0,
+        "filename": 0,
+        "absolute_ucrt_suffix": 0,
+        "container_ref": 0
+      },
+      "clock_warn": true,
+      "exit": 0,
+      "errors": 0
+    },
+    "host_container_logs": [
+      {
+        "process": "containermanagerd",
+        "window": "1d",
+        "clock_warn": true,
+        "exit": 0,
+        "counts": {
+          "program": 0,
+          "filename": 0,
+          "absolute_suffix": 0,
+          "bridgeOS_and_program": 0
+        },
+        "errors": 0
+      },
+      {
+        "process": "containermanagerd_system",
+        "window": "1d",
+        "clock_warn": true,
+        "exit": 0,
+        "counts": {
+          "program": 0,
+          "filename": 0,
+          "absolute_suffix": 0,
+          "bridgeOS_and_program": 0
+        },
+        "errors": 0
+      }
+    ]
+  },
+  "findings": {
+    "signing_id": "com.apple.mobileactivationd",
+    "identifier_purpose": "일반 자기 조회에 쓰이는 논리 식별자",
+    "separate_directory_and_identity_arguments": "CONFIRMED",
+    "systemData_supports_random_names": "CONFIRMED",
+    "standard_new_container": "별도 생성한 UUID 문자열을 경로 식별자로 쓰는 기본 경로",
+    "likely_for_mobileactivationd": "INFERRED",
+    "metadata_UUID_equals_directory_on_this_device": "UNKNOWN",
+    "directory_on_this_device": null,
+    "absolute_path_on_this_device": null,
+    "leaf_der": null,
+    "leaf_der_sha256": null,
+    "runtime_status": "UNKNOWN"
+  },
+  "notes": [
+    "두 배포본의 시스템 라이브러리에서 새 경로 결정과 기존 메타데이터 해석 양쪽을 대조했다.",
+    "별도 인수라는 사실로 모든 상황에서 실제 값이 다르다고 판정할 수 없다. 기존 경로 재사용 및 이름 지정 경로가 존재한다.",
+    "구성 파일 검색은 각 배포본 System/Library의 일반 plist·JSON 파일에 한정했다. 다른 형식의 설정이나 실행 중의 예외 매핑을 배제하지 않는다.",
+    "호스트 측 기존 로그는 시계 조정 경고가 있었다."
+  ],
+  "limits": {
+    "live_requests_sent": false,
+    "protected_data_access": false,
+    "raw_user_logs_retained": false,
+    "firmware_update_performed": false,
+    "user_files_removed": false,
+    "temporary_images_removed": true
+  }
+}

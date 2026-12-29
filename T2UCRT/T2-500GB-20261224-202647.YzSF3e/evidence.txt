@@ -1,0 +1,53 @@
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.2
+  198  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: ____________________ Mobile Activation Startup _____________________
+  199  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: build_version: 24P6010
+  200  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: internal_build: false
+  205  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: hardware_model: J680AP
+  206  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: product_type: iBridge2,3
+  207  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: device_class: Bridge
+  209  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: main: should_hactivate: false
+  215  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: dealwith_activation: Successfully validated production UCRT.
+  216  Wed Dec 23 21:59:43 2026 [939] <debug> (0x16d357000) MA: dealwith_activation: Activation State: Activated
+
+raw/52-archive-checks.out
+    5  bridgeOS	taskinfo.txt	5818	process: "mobileactivationd" [939]
+    7  bridgeOS	ps.txt	31	root            0     -   939     1     4004   0.0  0.0   0  0        0      0 -        ??  ?s    9:59PM   0:00.00 /usr/libexec/mobileactivationd
+   14  BootSessionUUID all 3 identical: True
+   15  BuildVersion all 3 identical: True
+   16  OSVersion all 3 identical: True
+   17  ProductType all 3 identical: True
+   18  HWModel all 3 identical: True
+   19  UniqueDeviceID all 3 identical: True
+   20  Bridge stack snapshot 2026-12-24 11:26:24.00 +0000 Bridge OS 11.0.1 (24P6010)
+   21  stack process mobileactivationd 939 line 5783
+
+raw/25-activation-details.out
+   30  2026-12-24 19:48:11.614 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] bridgeOS available: true
+   31  2026-12-24 19:48:11.615 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] Build Version: 24P6010
+   71  2026-12-24 19:48:11.663 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] Activation State: Activated
+
+raw/58-host-archive-status.out
+  160  2026-12-24 19:48:11.614 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] bridgeOS available: true
+  161  2026-12-24 19:48:11.615 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] Build Version: 24P6010
+  162  2026-12-24 19:48:11.663 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] Activation State: Activated
+
+raw/18-system-lock.out
+    3        Activation Lock Status: Disabled
+
+raw/23-local-lock-flag.out
+    1  fm-activation-locked	NO
+
+raw/34-remotectl-log.out
+   18  2026-12-24 20:28:05.513 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Unable to find service with name com.apple.internal.xpc.remote.echo (client="<private>")
+   43  2026-12-24 20:28:05.584 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] service_handler: Client lacks privilege to interact with service with name com.apple.mobileactivationd.bridge (client="<private>")
+   58  2026-12-24 20:28:06.596 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] service_handler: Client lacks privilege to interact with service with name com.apple.sysdiagnose.remote (client="<private>")
+   73  2026-12-24 20:28:07.891 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] service_handler: Client lacks privilege to interact with service with name com.apple.mobileactivationd.bridge (client="<private>")
+
+raw/sysdiagnose/bridgeOS/mobileactivationd.log.3
+  281  Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: build_version: 21P4222
+  288  Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: product_type: iFPGA_XGSC0
+  289  Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: device_class: iFPGA
+  291  Wed Dec 23 10:00:10 2026 [103] <debug> (0x16b40f000) MA: main: should_hactivate: true
+  299  Wed Dec 23 10:00:13 2026 [103] <debug> (0x16b49b000) MA: dealwith_activation: Hactivation is enabled, short circuiting activation state to Activated.
+  300  Wed Dec 23 10:00:13 2026 [103] <debug> (0x16b49b000) MA: dealwith_activation: Activation State: Activated
+

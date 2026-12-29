@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-22",
+  "device_ucrt": "UNKNOWN",
+  "device_uik_public_key": "UNKNOWN",
+  "machine": {
+    "model": "MacBookPro15,1",
+    "firmware": "2094.80.5.0.0 (iBridge: 23.16.13120.0.0,0)",
+    "controller": [
+      {
+        "model": "Apple T2 보안 칩",
+        "build": "23P3120"
+      },
+      {
+        "model": "Apple T2 보안 칩",
+        "build": "24P6005"
+      }
+    ],
+    "distinct_controller_boot_metadata": true,
+    "firmware_version_fields": {},
+    "usb_internal_brand_builds": [],
+    "public_property_search": {
+      "UCRT": false,
+      "ucrt": false,
+      "UniqueDeviceCertificate": false,
+      "UniqueDeviceCert": false,
+      "UIKPub": false,
+      "UIKPublicKey": false,
+      "UserIdentityPublicKey": false,
+      "UserIdentityCertificate": false
+    }
+  },
+  "active_bridgeOS": "UNKNOWN",
+  "usb_limit": "SPUSBDataType에서 일부 장치 정보 조회 오류가 발생해 활성 버전 판정에 사용하지 않았다.",
+  "spotlight": {
+    "results_outside_project": 9,
+    "search_ok": 3,
+    "folder_count": 3,
+    "unindexed_top_level_candidates": 0
+  },
+  "local_reference_certificates": {
+    "file_count": 9,
+    "unique": [
+      {
+        "files": [
+          "FDR-DC-SSL-ROOT.der",
+          "FDR-DC-SSL-ROOT.pem"
+        ],
+        "der_bytes": 1462,
+        "sha256": "47f5ca26d3da9d829f57882ce2dadb45d2c0a865079f6321d172fab8f7532f32",
+        "project_match": null,
+        "ca": true,
+        "hardware_oid": false,
+        "issued_by_ucrt_subca": false,
+        "subject_t8012": false,
+        "subject_ucrt_leaf": false
+      },
+      {
+        "files": [
+          "FDRDC-UCRT-SUBCA.der",
+          "FDRDC-UCRT-SUBCA.pem"
+        ],
+        "der_bytes": 539,
+        "sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+        "project_match": "FDRDC-UCRT-SUBCA.der",
+        "ca": true,
+        "hardware_oid": false,
+        "issued_by_ucrt_subca": false,
+        "subject_t8012": false,
+        "subject_ucrt_leaf": false
+      },
+      {
+        "files": [
+          "SEP Root CA.der",
+          "SEP Root CA.pem"
+        ],
+        "der_bytes": 504,
+        "sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+        "project_match": "SEP-Root-CA.der",
+        "ca": true,
+        "hardware_oid": false,
+        "issued_by_ucrt_subca": false,
+        "subject_t8012": false,
+        "subject_ucrt_leaf": false
+      },
+      {
+        "files": [
+          "T8012-TssLive-ManifestKey-RevA-DataCenter.der"
+        ],
+        "der_bytes": 1710,
+        "sha256": "a1d50c838b5786d327ac3b5b6efd89191039c71c6c78c8eabea47c9853912b52",
+        "project_match": "T8012-TssLive-ManifestKey-RevA-DataCenter.der",
+        "ca": false,
+        "hardware_oid": false,
+        "issued_by_ucrt_subca": false,
+        "subject_t8012": true,
+        "subject_ucrt_leaf": false
+      },
+      {
+        "files": [
+          "TEST UCRT ATTESTATION ROOT CA.der",
+          "TEST UCRT ATTESTATION ROOT CA.pem"
+        ],
+        "der_bytes": 540,
+        "sha256": "7ab128577c7e62e913f8e3fb2772cd56370c35543252fc82cf8df687362eef05",
+        "project_match": null,
+        "ca": true,
+        "hardware_oid": false,
+        "issued_by_ucrt_subca": false,
+        "subject_t8012": false,
+        "subject_ucrt_leaf": false
+      }
+    ],
+    "apple_knowledge_commit": "d4ae0dd9cc167c485ba8c7a6a255763dd00f6e7c",
+    "public_der_candidates": 216,
+    "matched_and_parsed": 216,
+    "distinct_der": 215,
+    "metadata_matches": {
+      "T8012-TssLive-ManifestKey-RevA-DataCenter.der": {
+        "der_bytes": 1710,
+        "sha256": "a1d50c838b5786d327ac3b5b6efd89191039c71c6c78c8eabea47c9853912b52",
+        "project_match": "T8012-TssLive-ManifestKey-RevA-DataCenter.der",
+        "ca": false,
+        "hardware_oid": false,
+        "issued_by_ucrt_subca": false,
+        "subject_t8012": true,
+        "subject_ucrt_leaf": false
+      }
+    },
+    "der_oid_crosscheck": {
+      "1.2.840.113635.100.10.1": [],
+      "1.2.840.113635.100.10.2": [],
+      "1.2.840.113635.100.8.7": [
+        "Basic Attestation User Sub CA2.der"
+      ],
+      "1.2.840.113635.100.6.44": [
+        "FDRDC-UCRT-SUBCA.der"
+      ]
+    }
+  },
+  "apple_test_certificates": {
+    "base": "https://github.com/apple-oss-distributions/Security/tree/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/shared_regressions/si-20-sectrust-policies-data/",
+    "files": [
+      {
+        "name": "DCAttestationRootG1.cer",
+        "sha256": "366dcab29bd229cf78a982c677037a52e2f91bf59c56c8776d5a74b9eb8f1bfd",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "baa_scrt_leaf.cer",
+        "sha256": "7b8806bd2ecc337a58bb27e3220316f72cc3501a25ded5982b341a387015bd61",
+        "ca": false,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "baa_system_root.cer",
+        "sha256": "10d3c867f0aefb2431a0a97a8818bd64f7f90ffe1194484fca97f0f29eca0047",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "baa_system_subca1.cer",
+        "sha256": "dae798f146a9ff8d3741c79bcbfed54762dcb607a1d216cc4412f66f4bb0b72d",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "baa_ucrt_leaf.cer",
+        "sha256": "b39c22db3f16e0e68ec3d8693dc1e90973b6f7bd4a72e3bd142e8145c40d3c9d",
+        "ca": false,
+        "hardware_oid": true,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "baa_user_root.cer",
+        "sha256": "03751c80fcbe5819d170d267ce1ad6d094407c91d873d7a6562de3666d3594c6",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "baa_user_subca1.cer",
+        "sha256": "cc816cfb3a7ae0271bd9c05461d437a2457b53ee2bc8f492e8c4f7dcbaf05d1a",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "dc_attestation_leaf.cer",
+        "sha256": "5e4f24460722be7c97d2d944bc8206eb10202dcaeef116ea388a358b63d7e53e",
+        "ca": false,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "device_activation.cer",
+        "sha256": "08387ea2a27959d825ca0ca3e350b7a242b2549df64f6e79253788c936eb0c11",
+        "ca": false,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "device_cert.cer",
+        "sha256": "c0d851faef404750a694e89f5b79d69cc66c4478fcbdc29df97a643026de36ca",
+        "ca": false,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "factory_device_cert.cer",
+        "sha256": "6aa14ca6d257223252bc5b2aad2b026c08c552e6955643d70bbd1d7a5d371c23",
+        "ca": false,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "fake_baa_expired_root.cer",
+        "sha256": "36a0a077dcb384da0f32152eada4ec1f29926b6d5a3b5c251501912aeef1b112",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "fake_baa_expired_subca.cer",
+        "sha256": "86888588a8a758f479d643c1457e7c744b72271112da9071767b30ca4eeb6688",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "fake_baa_valid_leaf.cer",
+        "sha256": "cac4521d9c1ebb27c6cb8d104a65c458782260070419f796040d4b698933261e",
+        "ca": false,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "ucrt.cer",
+        "sha256": "47d4b645179c8faabb52fa7f93d90bc592892ef501e76a7c53d21f89f1697322",
+        "ca": false,
+        "hardware_oid": true,
+        "chip": "0x7000",
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "ucrtTestIntermediate.cer",
+        "sha256": "a6124752d8dc222cc0f15c240c2b3a73d34e82decd0a08d6aada478f6130e652",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      },
+      {
+        "name": "ucrtTestRootCA.cer",
+        "sha256": "3963d5c0164f43a6a9b860dbcd8c8eb3713a97e7f36e3abea4b2816478ed4749",
+        "ca": true,
+        "hardware_oid": false,
+        "chip": null,
+        "issuer_fdrdc": false,
+        "subject_mentions_t8012": false
+      }
+    ]
+  },
+  "offline_trust": {
+    "api": "SecTrustEvaluateWithError",
+    "policy": "Basic X.509",
+    "network_fetch_allowed": false,
+    "revocation_network_allowed": false,
+    "repeated_identical": true,
+    "tests": [
+      {
+        "sample": "A",
+        "as_of": "2026-12-22",
+        "anchor": "default",
+        "passed": false,
+        "osstatus": -67843,
+        "path_length": 3
+      },
+      {
+        "sample": "A",
+        "as_of": "2026-12-22",
+        "anchor": "sample",
+        "passed": false,
+        "osstatus": -67818,
+        "path_length": 3
+      },
+      {
+        "sample": "A",
+        "as_of": "2018-11-29T00:00:00Z",
+        "anchor": "default",
+        "passed": false,
+        "osstatus": -67843,
+        "path_length": 3
+      },
+      {
+        "sample": "A",
+        "as_of": "2018-11-29T00:00:00Z",
+        "anchor": "sample",
+        "passed": true,
+        "osstatus": 0,
+        "path_length": 3
+      },
+      {
+        "sample": "B",
+        "as_of": "2026-12-22",
+        "anchor": "default",
+        "passed": false,
+        "osstatus": -67843,
+        "path_length": 3
+      },
+      {
+        "sample": "B",
+        "as_of": "2026-12-22",
+        "anchor": "sample",
+        "passed": false,
+        "osstatus": -67818,
+        "path_length": 3
+      },
+      {
+        "sample": "B",
+        "as_of": "2018-11-29T00:00:00Z",
+        "anchor": "default",
+        "passed": false,
+        "osstatus": -67843,
+        "path_length": 3
+      },
+      {
+        "sample": "B",
+        "as_of": "2018-11-29T00:00:00Z",
+        "anchor": "sample",
+        "passed": true,
+        "osstatus": 0,
+        "path_length": 3
+      }
+    ]
+  },
+  "paper_comparison": {
+    "scope": "대학 웹 색인과 저자 공개본 일부만 대조",
+    "pages": [
+      4,
+      6,
+      7
+    ],
+    "full_comparison": "UNKNOWN"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "supportedModels": {
+    "snapshot": {
+      "MacBookPro16,1": true,
+      "MacBookPro16,4": true
+    },
+    "preboot": {
+      "MacBookPro16,1": true,
+      "MacBookPro16,4": true
+    }
+  },
+  "accountCheck": {
+    "source": {
+      "matchingHomeName": true,
+      "firstSetupMarkerPresent": true,
+      "homeDirectories": [
+        "Desktop",
+        "Documents",
+        "Downloads",
+        "Music",
+        "Movies",
+        "Pictures",
+        "Public",
+        "Library"
+      ],
+      "localUserRecordMetadata": "not accessible (13)"
+    },
+    "target": {
+      "matchingHomeName": true,
+      "firstSetupMarkerPresent": true,
+      "homeDirectories": [
+        "Desktop",
+        "Documents",
+        "Downloads",
+        "Music",
+        "Movies",
+        "Pictures",
+        "Public",
+        "Library"
+      ],
+      "localUserRecordMetadata": "not accessible (13)"
+    }
+  },
+  "installationMedia": {
+    "disk9s3": {
+      "size": 15865782272,
+      "installer": "Install macOS Catalina",
+      "bootEFI": true,
+      "marker": true
+    },
+    "disk9s5": {
+      "size": 33495932928,
+      "installer": "Install macOS Sequoia",
+      "bootEFI": true,
+      "marker": true,
+      "imageBytes": 15653327810
+    },
+    "disk11s3": {
+      "size": 33106747392,
+      "installer": "Install macOS Sequoia",
+      "bootEFI": true,
+      "marker": true,
+      "imageBytes": 15653327810
+    }
+  },
+  "bootSource": {
+    "baseSealLabel": "Broken",
+    "rootReadonly": true,
+    "mountedSnapshotSealed": true
+  },
+  "bootTarget": {
+    "baseSealLabel": "Broken",
+    "targetVolumeUse": {
+      "Data": 376184922112,
+      "System": 11261009920,
+      "Preboot": 4984602624,
+      "Recovery": 1330528256
+    },
+    "separateFromHostGroup": true
+  },
+  "time": "2026-12-23T01:55:01+09:00"
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "58-host-archive-status",
+  "cmd": "/usr/bin/log show --archive .analysis/host/system_logs.logarchive --info --debug --style compact --timezone Asia/Seoul --predicate '(process == \"mobileactivationd\" OR process == \"findmydeviced\") AND (eventMessage CONTAINS[c] \"activation state\" OR eventMessage CONTAINS[c] \"data_ark\" OR eventMessage CONTAINS[c] \"BrickState\" OR eventMessage CONTAINS[c] \"hactivation\" OR eventMessage CONTAINS[c] \"uuidString\" OR eventMessage CONTAINS[c] \"UCRT\" OR eventMessage CONTAINS[c] \"activationlock\" OR eventMessage CONTAINS[c] \"Build Version:\" OR eventMessage CONTAINS[c] \"bridgeOS available\")'",
+  "start": "2026-12-24T20:31:56+09:00",
+  "end": "2026-12-24T20:32:08+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 390,
+  "stdin": "closed"
+}

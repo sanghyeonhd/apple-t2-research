@@ -1,0 +1,5 @@
+QuickLook   544 deniallee  txt       REG                1,6        923 1152921500312433558 /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/Resources/Localizable.loctable
+ViewBridg   583 deniallee  txt       REG                1,6     101856 1152921500312433608 /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+siriinfer   736 deniallee  txt       REG                1,6     202224 1152921500312034283 /System/Library/Assistant/Suggestions/InferenceBridge/SiriSuggestionsInferenceBridge.bundle/Contents/MacOS/SiriSuggestionsInferenceBridge
+geodMachS   996 deniallee  txt       REG                1,6     172496 1152921500312280819 /System/Library/PrivateFrameworks/GeoServices.framework/geodMachServiceBridge
+assistant  7661 deniallee  txt       REG                1,6     176672 1152921500312034296 /System/Library/Assistant/Suggestions/SKEBridge/SiriSuggestionsSKEBridge.bundle/Contents/MacOS/SiriSuggestionsSKEBridge

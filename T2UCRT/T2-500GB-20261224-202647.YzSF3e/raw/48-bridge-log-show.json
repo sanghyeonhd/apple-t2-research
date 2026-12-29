@@ -1,0 +1,10 @@
+{
+  "tag": "48-bridge-log-show",
+  "cmd": "/usr/bin/log show --archive .analysis/system_logs.logarchive --info --debug --timezone UTC --style compact --predicate 'process == \"mobileactivationd\" OR subsystem BEGINSWITH[c] \"com.apple.mobileactivation\" OR eventMessage CONTAINS[c] \"data_ark\" OR eventMessage CONTAINS[c] \"BrickState\" OR eventMessage CONTAINS[c] \"hactivationEnabled\" OR eventMessage CONTAINS[c] \"UCRT\" OR eventMessage CONTAINS[c] \"activation state\" OR eventMessage CONTAINS[c] \"activationlock\"'",
+  "start": "2026-12-24T20:29:39+09:00",
+  "end": "2026-12-24T20:30:48+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 300,
+  "stdin": "closed"
+}

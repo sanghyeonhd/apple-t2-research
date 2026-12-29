@@ -1,0 +1,10 @@
+{
+  "tag": "47-collect-bridge",
+  "cmd": "/usr/local/bin/python3 extract.py bridge",
+  "start": "2026-12-24T20:29:38+09:00",
+  "end": "2026-12-24T20:29:39+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 120,
+  "stdin": "closed"
+}

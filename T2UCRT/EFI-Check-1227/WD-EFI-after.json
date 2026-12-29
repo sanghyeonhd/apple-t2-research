@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "directories": 1,
+    "files": 0,
+    "bytes": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "directories": [
+    "EFI"
+  ],
+  "files": {},
+  "checks": {
+    "EFI/OC/OpenCore.efi": false,
+    "EFI/OC/config.plist": false,
+    "EFI/BOOT/BOOTx64.efi": false,
+    "EFI/CLOVER/CLOVERX64.efi": false,
+    "EFI/Microsoft/Boot/bootmgfw.efi": false,
+    "System/Library/CoreServices/boot.efi": false,
+    "boot.efi": false
+  },
+  "readOnly": true,
+  "time": "2026-12-27T16:23:37+09:00",
+  "disk": "disk2s2",
+  "partitionBytes": 199229440
+}

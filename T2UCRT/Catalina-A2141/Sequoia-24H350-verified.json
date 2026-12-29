@@ -1,0 +1,12 @@
+{
+  "path": "/Volumes/CatalinaExternal/Sequoia-15.8.5-24H350/InstallAssistant.pkg",
+  "size": 15653327810,
+  "version": "15.8.5",
+  "build": "24H350",
+  "file_sha256": "545eaf52ee93ba09f5a6be082736d8f92ee6cd65062fd7a471e1e4434125e4ad",
+  "XAR_compressed_toc_sha1": "46cf10e6c3962c2a2fad3458d58fb3bc4192b7c0",
+  "apple_chunk_sha256_matches": 1493,
+  "apple_chunk_mismatches": 0,
+  "signature": "signed Apple Software",
+  "checked": "2026-12-23T00:35:22+09:00"
+}

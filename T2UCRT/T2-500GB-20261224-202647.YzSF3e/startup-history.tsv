@@ -1,0 +1,44 @@
+log	line	log_time	pid	build_version	product_type	device_class	hardware_model	should_hactivate	production_UCRT_validated_line	Hactivation_message_line	activation_state	state_line
+mobileactivationd.log.4	21	Thu Jan  1 00:00:15 1970	65	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	39
+mobileactivationd.log.4	40	Thu Jan  1 00:00:15 1970	65	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	58
+mobileactivationd.log.4	59	Thu Jan  1 00:00:16 1970	64	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	77
+mobileactivationd.log.4	78	Thu Jan  1 00:00:21 1970	64	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	96
+mobileactivationd.log.4	97	Thu Jan  1 00:00:16 1970	65	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	115
+mobileactivationd.log.4	121	Thu Jan  1 00:00:16 1970	64	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	139
+mobileactivationd.log.4	140	Thu Jan  1 00:23:54 1970	72	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	163
+mobileactivationd.log.4	164	Thu Jan  1 00:26:19 1970	111	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	183
+mobileactivationd.log.4	184	Thu Jan  1 00:52:16 1970	101	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	203
+mobileactivationd.log.4	204	Thu Jan  1 00:52:54 1970	122	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	222
+mobileactivationd.log.4	223	Thu Jan  1 01:05:56 1970	164	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	241
+mobileactivationd.log.4	242	Thu Jan  1 01:20:20 1970	329	21P4222	iBridge2,3	Bridge	J680AP	false				
+mobileactivationd.log.4	261	Thu Jan  1 01:20:22 1970	330	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	279
+mobileactivationd.log.4	280	Thu Jan  1 01:20:37 1970	342	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	298
+mobileactivationd.log.4	299	Thu Jan  1 01:20:48 1970	355	21P4222	iBridge2,3	Bridge	J680AP	false	316		Activated	317
+mobileactivationd.log.4	318	Tue Dec 22 19:48:19 2026	74	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	337
+mobileactivationd.log.4	539	Tue Dec 22 20:09:21 2026	156	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	558
+mobileactivationd.log.4	559	Tue Dec 22 20:11:29 2026	230	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	578
+mobileactivationd.log.4	579	Tue Dec 22 20:12:08 2026	265	21P4222	iBridge2,3	Bridge	J680AP	false	596		Activated	597
+mobileactivationd.log.4	598	Tue Dec 22 21:00:58 2026	66	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	617
+mobileactivationd.log.3	202	Wed Dec 23 09:39:41 2026	67	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	220
+mobileactivationd.log.3	221	Wed Dec 23 09:43:28 2026	135	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	240
+mobileactivationd.log.3	241	Wed Dec 23 09:43:39 2026	147	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	260
+mobileactivationd.log.3	261	Wed Dec 23 09:44:04 2026	163	21P4222	iBridge2,3	Bridge	J680AP	false	278		Activated	279
+mobileactivationd.log.3	280	Wed Dec 23 10:00:10 2026	103	21P4222	iFPGA_XGSC0	iFPGA	J680AP	true		299	Activated	300
+mobileactivationd.log.3	301	Wed Dec 23 10:01:37 2026	72	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	319
+mobileactivationd.log.3	320	Wed Dec 23 10:22:07 2026	177	21P4222	iBridge2,3	Bridge	J680AP	false	337		Activated	338
+mobileactivationd.log.3	339	Wed Dec 23 10:23:22 2026	68	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	358
+mobileactivationd.log.3	359	Wed Dec 23 10:27:03 2026	132	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	378
+mobileactivationd.log.3	379	Wed Dec 23 10:35:29 2026	111	21P4222	iBridge2,3	Bridge	J680AP	false				
+mobileactivationd.log.3	398	Wed Dec 23 10:39:25 2026	83	21P4222	iBridge2,3	Bridge	J680AP	false			Unactivated	417
+mobileactivationd.log.3	418	Wed Dec 23 10:41:28 2026	96	21P4222	iBridge2,3	Bridge	J680AP	false	435		Activated	436
+mobileactivationd.log.3	437	Wed Dec 23 21:44:23 2026	63	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	464
+mobileactivationd.log.2	3	Wed Dec 23 21:51:44 2026	86	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	24
+mobileactivationd.log.2	25	Wed Dec 23 21:54:50 2026	246	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	45
+mobileactivationd.log.2	46	Wed Dec 23 21:55:01 2026	255	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	67
+mobileactivationd.log.2	68	Wed Dec 23 21:55:19 2026	403	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	88
+mobileactivationd.log.2	89	Wed Dec 23 21:55:29 2026	414	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	110
+mobileactivationd.log.2	111	Wed Dec 23 21:56:22 2026	562	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	132
+mobileactivationd.log.2	133	Wed Dec 23 21:56:52 2026	586	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	153
+mobileactivationd.log.2	154	Wed Dec 23 21:57:02 2026	595	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	175
+mobileactivationd.log.2	176	Wed Dec 23 21:57:18 2026	604	24P6010	iBridge2,3	Bridge	J680AP	false			Unactivated	197
+mobileactivationd.log.2	198	Wed Dec 23 21:59:43 2026	939	24P6010	iBridge2,3	Bridge	J680AP	false	215		Activated	216

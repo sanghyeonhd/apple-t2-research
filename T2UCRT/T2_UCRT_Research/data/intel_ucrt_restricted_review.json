@@ -1,0 +1,246 @@
+{
+  "source_ids": [
+    "REF37-6",
+    "REF37-5",
+    "INT36-1",
+    "AUD38-1",
+    "AUD38-2"
+  ],
+  "macOS": "15.7.4 (24G517)",
+  "architecture": "x86_64",
+  "auth_prompt_start": "2026-12-22T18:11:01.897408+09:00",
+  "finish": "2026-12-22T18:11:12.587675+09:00",
+  "scope": {
+    "prior_file_errors": 8,
+    "prior_directory_errors": 1,
+    "regular_files_only": true,
+    "symlinks_followed": false,
+    "application_data_read": false,
+    "activation_request": false,
+    "criteria": [
+      "UCRT_FILENAME",
+      "copy_ucrt_path",
+      "ucrt.pem",
+      "MobileActivation/ucrt"
+    ],
+    "encodings": [
+      "ASCII",
+      "UTF-16LE"
+    ],
+    "symbol_check": "LC_SYMTAB exact matches, defined vs undefined",
+    "method": "macOS 관리자 인증을 거친 정적 검사. 서명 확인 후 Intel 코드의 이름을 계수했다. 검사 대상의 프로그램 기능을 호출하지 않았다."
+  },
+  "result": {
+    "control": {
+      "apple_signature": 1,
+      "file": "/usr/libexec/mobileactivationd",
+      "intel": [
+        {
+          "exact_symbols": {
+            "defined": 2,
+            "undefined": 0
+          },
+          "intel_bytes": 825664,
+          "markers": {
+            "MobileActivation/ucrt": 1,
+            "UCRT_FILENAME": 1,
+            "copy_ucrt_path": 5,
+            "ucrt.pem": 1
+          },
+          "structural_control": 1,
+          "symbol_strings": {
+            "UCRT_FILENAME": 1,
+            "copy_ucrt_path": 5
+          }
+        }
+      ],
+      "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+      "status": "OK"
+    },
+    "effective_root": 1,
+    "files": [
+      {
+        "apple_signature": 1,
+        "file": "/usr/bin/sudo",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 692608,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "e498aa9b98b395429325557df3fe0d3be6416f802f3ddc4c773dacd6b69e49f5",
+        "status": "OK"
+      },
+      {
+        "apple_signature": 1,
+        "file": "/usr/sbin/cupsd",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 452816,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "1c5c44ee4338ae0f92fca76a6c2473ed82c85552d09760af0a3b99cc8928a996",
+        "status": "OK"
+      },
+      {
+        "apple_signature": 1,
+        "file": "/usr/sbin/visudo",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 288448,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "e2a7fd038dd7da97f184667f1652c585dbaf47b2bd348c51223ec5940655ee9f",
+        "status": "OK"
+      },
+      {
+        "apple_signature": 1,
+        "file": "/usr/libexec/security_authtrampoline",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 28080,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "bdf3b185e13979012f2cd60374d65a9ca4dc86096855fd08f79adb9380d2a7a5",
+        "status": "OK"
+      },
+      {
+        "apple_signature": 1,
+        "file": "/usr/libexec/cups/backend/lpd",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 57008,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "0f561a403ed98c677db23f84b4748ffd50d8509102fb2656557110e2258e4586",
+        "status": "OK"
+      },
+      {
+        "apple_signature": 1,
+        "file": "/usr/libexec/cups/backend/ipp",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 93008,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "4cca414beb85df1c6e21076ceba5d22f6b4c3914d0cfc12968067ca6a1138567",
+        "status": "OK"
+      },
+      {
+        "apple_signature": 1,
+        "file": "/usr/libexec/cups/backend/smb",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 44192,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "8eaf9eb31a4a808f659d1a93140f64d1074bbbf6b0a1b3c1fe80cb9059c19ddc",
+        "status": "OK"
+      },
+      {
+        "apple_signature": 1,
+        "file": "/usr/libexec/cups/backend/dnssd",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 38336,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "2be974405235f93a8a33267ee18b25974b9bcbb0948b55ef5396d87681b27a35",
+        "status": "OK"
+      },
+      {
+        "apple_signature": 1,
+        "file": "/usr/sbin/authserver/tools/weakpass",
+        "intel": [
+          {
+            "exact_symbols": {
+              "defined": 0,
+              "undefined": 0
+            },
+            "intel_bytes": 33920,
+            "markers": {},
+            "structural_control": 1,
+            "symbol_strings": {}
+          }
+        ],
+        "sha256": "bc9c64f53fbc1aa6848c50ccdf5568fe7c622e68f0eb1253e84945736c7b9913",
+        "status": "OK"
+      }
+    ],
+    "folder": {
+      "candidates": 1,
+      "entries": 2,
+      "errors": 0,
+      "listed": 1,
+      "other": 0,
+      "root": "/usr/sbin/authserver",
+      "subdirs": 1,
+      "symlinks": 0
+    }
+  },
+  "summary": {
+    "scanned": 9,
+    "errors": 0,
+    "new_hits": 0,
+    "bytes_intel": 1728416,
+    "prior_count": 3405,
+    "combined_count": 3414,
+    "remaining_prior_errors": 0,
+    "indirect_caller": null
+  }
+}

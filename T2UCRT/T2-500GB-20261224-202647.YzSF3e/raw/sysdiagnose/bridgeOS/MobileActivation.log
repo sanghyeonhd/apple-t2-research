@@ -1,0 +1,40 @@
+
+APPLYING DEFAULT FILTERS:
+/private/var/mobile/Library/Logs/mobileactivationd/ucrt_oob_request.txt, File not found
+/private/var/mobile/Library/Logs/mobileactivationd/ucrt_oob_response.txt, File not found
+/private/var/mobile/Library/Logs/mobileactivationd/collection_oob_request.txt, File not found
+/private/var/mobile/Library/Logs/mobileactivationd/collection_oob_response.txt, File not found
+/private/var/mobile/Library/Logs/mobileactivationd/ucrt_oob_su_request.txt, Added to Candidate logs
+/private/var/mobile/Library/Logs/mobileactivationd/ucrt_oob_su_response.txt, Added to Candidate logs
+
+APPLYING DEFAULT FILTERS:
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.0, Added to Candidate logs
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.1, Added to Candidate logs
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.4, Added to Candidate logs
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.3, Added to Candidate logs
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.2, Added to Candidate logs
+
+APPLYING DEFAULT FILTERS:
+SDUnitLogGlob with glob '/private/var/mobile/Library/Logs/mobileactivationd/*baa_request.txt': found no matches
+
+APPLYING DEFAULT FILTERS:
+SDUnitLogGlob with glob '/private/var/mobile/Library/Logs/mobileactivationd/*baa_response.txt': found no matches
+
+APPLYING DEFAULT FILTERS:
+SDUnitLogGlob with glob '/private/var/mobile/Library/Logs/mobileactivationd/*baa_su_request.txt': found no matches
+
+APPLYING DEFAULT FILTERS:
+SDUnitLogGlob with glob '/private/var/mobile/Library/Logs/mobileactivationd/*baa_su_response.txt': found no matches
+
+
+ENFORCING SIZE LIMIT OF 5 MB ON FILTERED CANDIDATES:
+
+/private/var/mobile/Library/Logs/mobileactivationd/ucrt_oob_su_response.txt, Added (405 bytes)
+/private/var/mobile/Library/Logs/mobileactivationd/ucrt_oob_su_request.txt, Added (12650 bytes)
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.0, Added (7729 bytes)
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.1, Added (65709 bytes)
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.2, Added (71185 bytes)
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.3, Added (71354 bytes)
+/private/var/mobile/Library/Logs/mobileactivationd/mobileactivationd.log.4, Added (71971 bytes)
+
+** DONE Enforcing size limit **

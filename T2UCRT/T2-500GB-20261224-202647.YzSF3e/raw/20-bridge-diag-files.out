@@ -1,0 +1,27 @@
+/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge:
+total 472
+drwxrwx---    7 root  _analyticsusers     224 Dec 24 20:26 .
+drwxrwx---  108 root  _analyticsusers    3456 Dec 24 20:27 ..
+-rw-------    1 root  wheel              8499 Dec 24 11:13 Analytics-2026-12-23-223556.ips.ca.synced
+-rw-------    1 root  wheel              2500 Dec 24 11:13 Analytics-2026-12-24-012054.ips.ca.synced
+drwxrwx---   15 root  _analyticsusers     480 Dec 24 07:24 Retired
+-rw-r--r--    1 root  wheel               847 Dec 24 07:24 deviceMetadata.proxy
+-rw-------    1 root  wheel            218119 Dec 24 20:26 stacks-2026-12-24-112624.ips
+
+/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge/Retired:
+total 136
+drwxrwx---  15 root  _analyticsusers    480 Dec 24 07:24 .
+drwxrwx---   7 root  _analyticsusers    224 Dec 24 20:26 ..
+-rw-------   1 root  wheel             1110 Dec 23 05:18 Analytics-2026-12-22-201856.ips.ca.synced
+-rw-------   1 root  wheel             1395 Dec 23 05:18 Analytics-2026-12-23-212050.ips.ca.synced
+-rw-------   1 root  wheel              466 Dec 23 05:18 ResetCounter-2026-12-23-110123.ips
+-rw-------   1 root  wheel              466 Dec 23 05:18 ResetCounter-2026-12-23-110205.ips
+-rw-------   1 root  wheel              478 Dec 23 05:18 ResetCounter-2026-12-23-110305.ips
+-rw-------   1 root  wheel              466 Dec 23 05:18 ResetCounter-2026-12-23-122639.ips
+-rw-------   1 root  wheel              478 Dec 23 05:18 ResetCounter-2026-12-23-122707.ips
+-rw-------   1 root  wheel             2720 Dec 23 05:18 eligibilityd-2026-12-23-110123.000.ips
+-rw-------   1 root  wheel             2752 Dec 23 05:18 eligibilityd-2026-12-23-110132.ips
+-rw-------   1 root  wheel             2752 Dec 23 05:18 eligibilityd-2026-12-23-110142.ips
+-rw-------   1 root  wheel             2720 Dec 23 05:18 eligibilityd-2026-12-23-110205.000.ips
+-rw-------   1 root  wheel             5830 Dec 23 05:18 eligibilityd-2026-12-23-110305.000.ips
+-rw-------   1 root  wheel            12448 Dec 23 05:18 mobileactivationd-2026-12-23-215751.ips

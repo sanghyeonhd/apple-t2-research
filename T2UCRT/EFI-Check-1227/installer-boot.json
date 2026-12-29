@@ -1,0 +1,18 @@
+{
+  "Catalina": {
+    "bootEFISize": 621112,
+    "bootEFISHA256": "800a8c46ea2d2bc89ae197781ad6350a61eaca346f1363fa03865114d5e5449c",
+    "installMedia": true,
+    "bootEFIBlessed": true,
+    "EFI_OC_present": false,
+    "time": "2026-12-27T16:18:02+09:00"
+  },
+  "Sequoia": {
+    "bootEFISize": 723512,
+    "bootEFISHA256": "0ba809f181fac0e7bd6dd00e11890c0a33f163cc22393063ba1089a870395243",
+    "installMedia": true,
+    "bootEFIBlessed": true,
+    "EFI_OC_present": false,
+    "time": "2026-12-27T16:18:02+09:00"
+  }
+}

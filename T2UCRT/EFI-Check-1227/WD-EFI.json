@@ -1,0 +1,409 @@
+{
+  "checks": {
+    "EFI/BOOT/BOOTx64.efi": true,
+    "EFI/CLOVER/CLOVERX64.efi": false,
+    "EFI/Microsoft/Boot/bootmgfw.efi": false,
+    "EFI/OC/OpenCore.efi": true,
+    "EFI/OC/config.plist": true,
+    "System/Library/CoreServices/boot.efi": false,
+    "boot.efi": false
+  },
+  "counts": {
+    "bytes": 6018320,
+    "directories": 12,
+    "errors": 0,
+    "files": 74,
+    "skipped": 0
+  },
+  "directories": [
+    "EFI",
+    "EFI/BOOT",
+    "EFI/OC",
+    "EFI/OC/ACPI",
+    "EFI/OC/Drivers",
+    "EFI/OC/Kexts",
+    "EFI/OC/Resources",
+    "EFI/OC/Resources/Audio",
+    "EFI/OC/Resources/Font",
+    "EFI/OC/Resources/Image",
+    "EFI/OC/Resources/Label",
+    "EFI/OC/Tools"
+  ],
+  "disk": "disk2s2",
+  "files": {
+    "EFI/BOOT/.contentFlavour": {
+      "bytes": 8,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+    },
+    "EFI/BOOT/.contentVisibility": {
+      "bytes": 8,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+    },
+    "EFI/BOOT/BOOTx64.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "d0163dfbe5d2ea46aececd7d7349acfa5b75dfed2993e8489816f3dda71914c8"
+    },
+    "EFI/OC/.contentFlavour": {
+      "bytes": 8,
+      "modified": "2026-12-25T18:12:50+09:00",
+      "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+    },
+    "EFI/OC/.contentVisibility": {
+      "bytes": 8,
+      "modified": "2026-12-25T18:12:50+09:00",
+      "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+    },
+    "EFI/OC/Drivers/ArpDxe.efi": {
+      "bytes": 36864,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "ca1838d89cbdd6cb79cf3f69ba41a76ac3327739650fa38c12c1f9d521b067fc"
+    },
+    "EFI/OC/Drivers/AudioDxe.efi": {
+      "bytes": 143360,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "bda19da04ac380cde3e1a2c0e09a3edef21fde876cb2018f1214c0a0efc53418"
+    },
+    "EFI/OC/Drivers/BiosVideo.efi": {
+      "bytes": 32768,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "3dcae45c0dc8f4e597162e8500d70d4a140c1c99b763681997c4673bce0e30f6"
+    },
+    "EFI/OC/Drivers/CrScreenshotDxe.efi": {
+      "bytes": 77824,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "01450a9a68262d0551b2476839f85092edaa4c415c96881200fabb5520ff1974"
+    },
+    "EFI/OC/Drivers/Dhcp4Dxe.efi": {
+      "bytes": 53248,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "6e3bb9416cb6be105f6298b7b212a0bc4a1b90c7ec662123a012b107937f0e13"
+    },
+    "EFI/OC/Drivers/Dhcp6Dxe.efi": {
+      "bytes": 53248,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "5cc81a9c481f8f2441b16b699f08e3e910e877ffd752fbbded88b88d684abba0"
+    },
+    "EFI/OC/Drivers/DnsDxe.efi": {
+      "bytes": 57344,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "cc999fc6cb3008dea946b97e6265deded8ad59c63b68cde720f33a4479523023"
+    },
+    "EFI/OC/Drivers/DpcDxe.efi": {
+      "bytes": 20480,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "f088f58c242dcebda94f1baa30d75b4da35017a024c6d4ec38bfb7b16b8575d3"
+    },
+    "EFI/OC/Drivers/Ext4Dxe.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "6b2f208afc89098800e285bf1d83c556ff5568d97e2c75161ef357456842797d"
+    },
+    "EFI/OC/Drivers/FirmwareSettingsEntry.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "fdffe35d4109995be8a29437c869457c3219e08672f4a8201ece94f19bedb521"
+    },
+    "EFI/OC/Drivers/Hash2DxeCrypto.efi": {
+      "bytes": 32768,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "684519095b651c359795627e22adb0027d864dec53b26adcee9b00f946d68744"
+    },
+    "EFI/OC/Drivers/HiiDatabase.efi": {
+      "bytes": 102400,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "726d50e558bf5f024c92df7a9405304a7b65eda20c9ff51459167a893337a234"
+    },
+    "EFI/OC/Drivers/HttpBootDxe.efi": {
+      "bytes": 73728,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "88ecf4329b9d557688123b40e18423d82fb1bdb6ffc225eecd333d0d356520ee"
+    },
+    "EFI/OC/Drivers/HttpDxe.efi": {
+      "bytes": 61440,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "46688dc7409691b134fceb0c1b466baea92b74feee028f72fdef224e23f2d857"
+    },
+    "EFI/OC/Drivers/HttpUtilitiesDxe.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "9d8884f65f172b9e6c84a7167a6faa6f22d536b73a996a58fc765b8ce7f3206f"
+    },
+    "EFI/OC/Drivers/Ip4Dxe.efi": {
+      "bytes": 77824,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "e8ec79499a27ff2c7a5a2c08ec75b4d5324c4a2a54a6e4d69b8db1f83d645589"
+    },
+    "EFI/OC/Drivers/Ip6Dxe.efi": {
+      "bytes": 102400,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "45bec84125d7a8837037845c3c031a6ba3e6dbc79571e90cb4fdf0247f9fea37"
+    },
+    "EFI/OC/Drivers/MnpDxe.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "3a5a69b752ee92efd6d14b5fe04f22d97d2d6b3d00383255c723e22c467357a1"
+    },
+    "EFI/OC/Drivers/Mtftp4Dxe.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "4ff849c6e784892a2f6f809c1b3437e5607a564cc30827987c6b88de4061d8d2"
+    },
+    "EFI/OC/Drivers/Mtftp6Dxe.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "2e8a91c6398845a41b03d10a25994dbb2614c3b6401f4baacf37b1240534fdbb"
+    },
+    "EFI/OC/Drivers/NvmExpressDxe.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "64e3caa5671f802ae8c12177df5c6588641e9e47d520ec6796f0bf3cf85eda9c"
+    },
+    "EFI/OC/Drivers/OpenCanopy.efi": {
+      "bytes": 114688,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "a92af4a7f6bbafb30abe0605a02d8746cafd7aa3006cf5fbc0b0ee9e795da879"
+    },
+    "EFI/OC/Drivers/OpenHfsPlus.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "ebc5d139ecfae078dcd618e72e7b2e229de5d60cca3d5edfef995e2f43b7ed31"
+    },
+    "EFI/OC/Drivers/OpenLegacyBoot.efi": {
+      "bytes": 65536,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "2f411065e2fee6b5c8ebe461df59fbe65b02ec5905c4fd93a9a1963edf3c9cda"
+    },
+    "EFI/OC/Drivers/OpenLinuxBoot.efi": {
+      "bytes": 69632,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "41427ae9f78dbd53dcfbf9021d77f4675092c5774bffd533a46928d73ddf3adb"
+    },
+    "EFI/OC/Drivers/OpenNetworkBoot.efi": {
+      "bytes": 61440,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "383f496ce74477b7d835734d94b25ba7248b57bd0193e7351cb96b899de18d15"
+    },
+    "EFI/OC/Drivers/OpenNtfsDxe.efi": {
+      "bytes": 36864,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "463bf0b24d58f21d3a9d594a7a4fa68310e1b59e376de0bb5b2dcfb1948d1734"
+    },
+    "EFI/OC/Drivers/OpenPartitionDxe.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "6aaeb09f548395a51456a713479fc4913f21ce51751bf931e9a849d9a79ef791"
+    },
+    "EFI/OC/Drivers/OpenRuntime.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "c67be56660047237360df5eb7f080a2b13129d68e829bee9ad0230e45d516be8"
+    },
+    "EFI/OC/Drivers/OpenUsbKbDxe.efi": {
+      "bytes": 32768,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "62aba2c97b0a422304e71fb59bb0013e9198fe07acd40b725abc7894a4fe7262"
+    },
+    "EFI/OC/Drivers/OpenVariableRuntimeDxe.efi": {
+      "bytes": 61440,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "b0d1858044d96326b373e895fe44d1ca0b1ffb219683b81cb1c5b0161c5e6290"
+    },
+    "EFI/OC/Drivers/Ps2KeyboardDxe.efi": {
+      "bytes": 32768,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "1eb1aff3b18553be02403ff47d1588a215a73d27d9f0552cba68db9fb1441a32"
+    },
+    "EFI/OC/Drivers/Ps2MouseDxe.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "a45f7eba44e12a2cb3bad1f3920237d2a06f4b4abdaa0d46168bfe260879db4e"
+    },
+    "EFI/OC/Drivers/RamDiskDxe.efi": {
+      "bytes": 49152,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "cb6136fb7d79ff206e88c9c9aee53a40e74153ca7cbfa7f9bad593d7439e9105"
+    },
+    "EFI/OC/Drivers/ResetNvramEntry.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "3c34cd3a6cdfbbaf9c548c59058e9537dbd527f8e9b82261153386e49329879d"
+    },
+    "EFI/OC/Drivers/RngDxe.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "d8156a7a71159b164b6ba4c45a8e9952bf3c165d9b53571957047d6a6b3ecd18"
+    },
+    "EFI/OC/Drivers/SnpDxe.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "d3cb60841656a5b471add5e39ed3fb26da9444b750ff96213b0ccadbb6bc1b13"
+    },
+    "EFI/OC/Drivers/TcpDxe.efi": {
+      "bytes": 69632,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "26b1515e8c6aea922cce45d404ec25fd9f24771b642ca0c9e37899a98dc97bff"
+    },
+    "EFI/OC/Drivers/TlsDxe.efi": {
+      "bytes": 1122304,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "3a93ec75abad33f17aa1d757f7670ead21da12271576a0ee8ced14f1190015dc"
+    },
+    "EFI/OC/Drivers/ToggleSipEntry.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "536bab9ce9fc92c95ea774a48871317fa2adb9ea35f81f183765a5e895818f7a"
+    },
+    "EFI/OC/Drivers/Udp4Dxe.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "2b46afef6683158471599042c5ec59016ec3ad9bfe067ff5dcae661c9563ab6c"
+    },
+    "EFI/OC/Drivers/Udp6Dxe.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "dcfa72997940da22aef969df8ceded74224e2460622ce99ad0302330cdff17f2"
+    },
+    "EFI/OC/Drivers/UefiPxeBcDxe.efi": {
+      "bytes": 73728,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "40f934e962b7a0177a132221d3c4b6c6145e233cf6d055c0d1d263992a83322d"
+    },
+    "EFI/OC/Drivers/UsbMouseDxe.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "e063522f895dd227bdc85d42f24a9ba0e9517d6457d7ecad37bc5f9ba44d103d"
+    },
+    "EFI/OC/Drivers/Virtio10.efi": {
+      "bytes": 32768,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "4e43df0cfa29f1d6f51859bdf14d40bf460ef178697e991e4d167ff6871bea5d"
+    },
+    "EFI/OC/Drivers/VirtioBlkDxe.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "2d787eeb38d170ea682dfea6c79134043457a8a8f0e85f78b4b543a69a3d342c"
+    },
+    "EFI/OC/Drivers/VirtioGpuDxe.efi": {
+      "bytes": 32768,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "136c5d1733886c7fbc183e7dc7d183292769b3c9728d1c2538902b1c77a21202"
+    },
+    "EFI/OC/Drivers/VirtioNetDxe.efi": {
+      "bytes": 28672,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "374306d368eaa3b80891bb510b607ea021f84249c22dda9d52af89206cc980cd"
+    },
+    "EFI/OC/Drivers/VirtioPciDeviceDxe.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:46+09:00",
+      "sha256": "5299bc517bd20e510c7298520e09ce04a0a296e904cd636147ce736f9bfce200"
+    },
+    "EFI/OC/Drivers/VirtioScsiDxe.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "75c44e8ac0f1dc1152a7ed8a387cee065ee1650c6c27846150dc29a99e042c12"
+    },
+    "EFI/OC/Drivers/VirtioSerialDxe.efi": {
+      "bytes": 45056,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "b9f610ac6e3dd8d6ab6eb4e8447e32de6834c057cbc7b7c159309ec4a398d3f8"
+    },
+    "EFI/OC/Drivers/XhciDxe.efi": {
+      "bytes": 49152,
+      "modified": "2026-12-25T18:12:48+09:00",
+      "sha256": "09dcd72825c01be3ad524d81bb0cf7b6913dfd6942f73f453038547a1756a178"
+    },
+    "EFI/OC/OpenCore.efi": {
+      "bytes": 626688,
+      "modified": "2026-12-25T18:12:50+09:00",
+      "sha256": "9ef21f9d846a992c030fa5858736a6d9efa70a3b4ad88b8d747338bb457b14d4"
+    },
+    "EFI/OC/Tools/BootKicker.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "6bdd8fcc6dec26144e85f223abda608c70d3f8896ace1059fe3c44917238373d"
+    },
+    "EFI/OC/Tools/ChipTune.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "6f126267c459124c22dcb5d2c42cd3c30703f606a784c5323e43aafdc5fd3f6b"
+    },
+    "EFI/OC/Tools/CleanNvram.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "2d1a18b99d3c3effaa83457cfa5ccfdf3cdf205b2b989db7a2daefd2218869b6"
+    },
+    "EFI/OC/Tools/ControlMsrE2.efi": {
+      "bytes": 36864,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "2758dbb3f101548f91a50268f59033f1804e6c01d628a1dde3475f8f9941d6f5"
+    },
+    "EFI/OC/Tools/CsrUtil.efi": {
+      "bytes": 28672,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "34f0a75e01ecffe1b1e25171b0a40543044380915d44a49a5eda331260c50f02"
+    },
+    "EFI/OC/Tools/FontTester.efi": {
+      "bytes": 20480,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "159fef165cb2ff6a3afbebcf00c1589a3e737a6b9e09f83622b73c97f713b61f"
+    },
+    "EFI/OC/Tools/GopStop.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "7ebe2af896b7209ed5338d82fad7236f04f8afbf4d68287a7efea4a992654108"
+    },
+    "EFI/OC/Tools/KeyTester.efi": {
+      "bytes": 16384,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "3baac2c8923a8f268fe23ef4acbab29ec5119fdd2e76c333bcd8854b823f67f3"
+    },
+    "EFI/OC/Tools/ListPartitions.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "c42d4691a5b0cba3999a0516cd299537cd1808778c63a1dc713380fa21e5e7ce"
+    },
+    "EFI/OC/Tools/MmapDump.efi": {
+      "bytes": 49152,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "c2c9c6c81c841cc074fc66cbd6cc29ba6682419e37c54bedde5127e51f97dead"
+    },
+    "EFI/OC/Tools/OpenControl.efi": {
+      "bytes": 28672,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "4038ee3d771fffcafa2a742da5d57dc2c4cbaf3fa8add69f38d964f7d8161d12"
+    },
+    "EFI/OC/Tools/OpenShell.efi": {
+      "bytes": 1183744,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "15c3b2a0cffecf8865525daa1b590d2605a6c8e093f93019608e750d37db3791"
+    },
+    "EFI/OC/Tools/ResetSystem.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "a6dd3ca034b57ede087d69f888301e3a2c7cd03043bc3cbf5607e2b0195c7af3"
+    },
+    "EFI/OC/Tools/RtcRw.efi": {
+      "bytes": 40960,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "42c45d54c19e3693f6dcdd49b2c4350e6e58ba1c701fdb991a3b22003c39b78b"
+    },
+    "EFI/OC/Tools/TpmInfo.efi": {
+      "bytes": 24576,
+      "modified": "2026-12-25T18:12:44+09:00",
+      "sha256": "364d36f8fa0c322a92ca840f9d29d1f10adb67b3bf2251df321c38a75d7b57a6"
+    },
+    "EFI/OC/config.plist": {
+      "bytes": 58608,
+      "modified": "2026-12-25T18:22:26+09:00",
+      "sha256": "d1a1ecac40b8ad8e7eebc6f7452a14243d7c812a9da59617af40f7df4fa13989"
+    }
+  },
+  "partitionBytes": 199229440,
+  "readOnly": true,
+  "time": "2026-12-27T16:14:32+09:00",
+  "type": "MS-DOS FAT16"
+}

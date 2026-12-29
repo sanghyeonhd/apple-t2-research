@@ -1,0 +1,2091 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Seoul",
+  "library": [
+    {
+      "filename": "iPhone7-UCRT.pem",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-f560250430388191994e6a09ee0d8f3a_93061b397ee081918a4afe9e02dcb657&account_id=personal",
+      "library_id": "libfile_fde3_f-f560250430388191994e6a09ee0d8f3a_93061b397ee081918a4afe9e02dcb657",
+      "library_entry": "CONFIRMED",
+      "acquired": true,
+      "path": "references/originals/iPhone7-UCRT.pem",
+      "expected_bytes": 1147,
+      "expected_sha256": "a362838511a8a2e3f39343249d0da43633cd8e6b4723d6ac4c62a7242bb0ca0c",
+      "actual_bytes": 1147,
+      "actual_sha256": "a362838511a8a2e3f39343249d0da43633cd8e6b4723d6ac4c62a7242bb0ca0c",
+      "integrity": "CONFIRMED",
+      "match": true,
+      "reason": "원본 바이트와 기준 일치"
+    },
+    {
+      "filename": "iPhone7-UCRT-decoded.json",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-5a5737c966bc819194f8a75266047075_93061b397ee081918a4afe9e02dcb657&account_id=personal",
+      "library_id": "libfile_fde3_f-5a5737c966bc819194f8a75266047075_93061b397ee081918a4afe9e02dcb657",
+      "library_entry": "CONFIRMED",
+      "acquired": false,
+      "path": null,
+      "expected_bytes": 12666,
+      "expected_sha256": "6745e6a61cd8b054d1cd855cf7e5b86b2ce85670edb023b1b5bf717cae3951e3",
+      "actual_bytes": null,
+      "actual_sha256": null,
+      "integrity": "UNKNOWN",
+      "match": null,
+      "reason": "미리보기 확인 · Chrome 다운로드 기록에서 실패(차단됨)"
+    },
+    {
+      "filename": "iPhone7-UCRT-decoded.html",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-85e1d8109bc0819192819da71a028c16_93061b397ee081918a4afe9e02dcb657&account_id=personal",
+      "library_id": "libfile_fde3_f-85e1d8109bc0819192819da71a028c16_93061b397ee081918a4afe9e02dcb657",
+      "library_entry": "CONFIRMED",
+      "acquired": false,
+      "path": null,
+      "expected_bytes": 15732,
+      "expected_sha256": "afd0adb0d12f21ac366e6534f5489a46f6dd3a7a1edd1eb36f0c78309cf60c81",
+      "actual_bytes": null,
+      "actual_sha256": null,
+      "integrity": "UNKNOWN",
+      "match": null,
+      "reason": "미리보기 확인 · Chrome 다운로드 기록에서 실패(차단됨)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "CHAT",
+      "title": "기존 ChatGPT 연구 대화",
+      "url": "https://chatgpt.com/c/6b29fa96-2af8-83ec-a66d-30f7453ca416",
+      "use": "관련 대화와 이전 분석·캡처 설명·후속 요청을 직접 확인. 개인 계정 필요",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "A",
+      "title": "Library · iPhone 7 PEM",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-f560250430388191994e6a09ee0d8f3a_93061b397ee081918a4afe9e02dcb657&account_id=personal",
+      "use": "개인 계정 원본. DER 분석 기준",
+      "status": "CONFIRMED",
+      "bytes": 1147,
+      "sha256": "a362838511a8a2e3f39343249d0da43633cd8e6b4723d6ac4c62a7242bb0ca0c",
+      "path": "references/originals/iPhone7-UCRT.pem"
+    },
+    {
+      "id": "HIST",
+      "title": "이전 대화에 기록된 GitHub 출처",
+      "url": "https://github.com/emtee40/pegasus_spyware_detection_utils_ios_aos/blob/b5f2e057d5a589d22dbabe4cf119646c970ccada/iOS_Legacy_Data_Analysis/_iPhone9,1_12.1_Wed-Nov-28-2018-12_11_42-CST/DiagnosticLogs/sysdiagnose/sysdiagnose_2018.11.28_12-10-54-0600_iPhone_OS_iPhone_16B92/logs/MobileActivation/ucrt_oob_response.txt#L16-L34",
+      "use": "iPhone9,1 및 원본 경로에 대한 전사 기록. 활성화 관련 로그는 수집하지 않음",
+      "status": "RECONSTRUCTED"
+    },
+    {
+      "id": "B",
+      "title": "Apple Security · ucrt.cer",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/shared_regressions/si-20-sectrust-policies-data/ucrt.cer",
+      "use": "UniqueDeviceCert 검사용 말단",
+      "status": "CONFIRMED",
+      "bytes": 839,
+      "sha256": "47d4b645179c8faabb52fa7f93d90bc592892ef501e76a7c53d21f89f1697322",
+      "path": "references/public/ucrt.cer"
+    },
+    {
+      "id": "BI",
+      "title": "Apple Security · ucrtTestIntermediate.cer",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/shared_regressions/si-20-sectrust-policies-data/ucrtTestIntermediate.cer",
+      "use": "테스트 중간 CA",
+      "status": "CONFIRMED",
+      "bytes": 499,
+      "sha256": "a6124752d8dc222cc0f15c240c2b3a73d34e82decd0a08d6aada478f6130e652",
+      "path": "references/public/ucrtTestIntermediate.cer"
+    },
+    {
+      "id": "BR",
+      "title": "Apple Security · ucrtTestRootCA.cer",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/shared_regressions/si-20-sectrust-policies-data/ucrtTestRootCA.cer",
+      "use": "테스트 루트 CA",
+      "status": "CONFIRMED",
+      "bytes": 551,
+      "sha256": "3963d5c0164f43a6a9b860dbcd8c8eb3713a97e7f36e3abea4b2816478ed4749",
+      "path": "references/public/ucrtTestRootCA.cer"
+    },
+    {
+      "id": "AI",
+      "title": "FDRDC-UCRT-SUBCA.der",
+      "url": "https://github.com/hack-different/apple-knowledge/blob/d4ae0dd9cc167c485ba8c7a6a255763dd00f6e7c/_data/certificates/apple/FDRDC-UCRT-SUBCA.der",
+      "use": "기기 인증서 중간 CA · 연구용 DER는 공개 아카이브에서 획득. 28번 조사에서 설치 프로그램의 PEM과 동일성 확인",
+      "status": "CONFIRMED",
+      "bytes": 539,
+      "sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+      "path": "references/public/FDRDC-UCRT-SUBCA.der"
+    },
+    {
+      "id": "AR",
+      "title": "SEP Root CA.der",
+      "url": "https://github.com/hack-different/apple-knowledge/blob/d4ae0dd9cc167c485ba8c7a6a255763dd00f6e7c/_data/certificates/apple/SEP%20Root%20CA.der",
+      "use": "SEP 루트 CA · 연구용 DER는 공개 아카이브에서 획득. 28번 조사에서 설치 프로그램의 PEM과 동일성 확인",
+      "status": "CONFIRMED",
+      "bytes": 504,
+      "sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+      "path": "references/public/SEP-Root-CA.der"
+    },
+    {
+      "id": "SB",
+      "title": "T8012-TssLive-ManifestKey-RevA-DataCenter.der",
+      "url": "https://github.com/hack-different/apple-knowledge/blob/d4ae0dd9cc167c485ba8c7a6a255763dd00f6e7c/_data/certificates/apple/T8012-TssLive-ManifestKey-RevA-DataCenter.der",
+      "use": "보안 시동용 매니페스트 서명 말단 · 공개 PKI 아카이브에서 획득, 이 Mac에서 찾은 인증서가 아님",
+      "status": "CONFIRMED",
+      "bytes": 1710,
+      "sha256": "a1d50c838b5786d327ac3b5b6efd89191039c71c6c78c8eabea47c9853912b52",
+      "path": "references/public/T8012-TssLive-ManifestKey-RevA-DataCenter.der"
+    },
+    {
+      "id": "POL",
+      "title": "Apple Security · SecPolicy.c 4190–4237행",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/sec/Security/SecPolicy.c#L4190-L4237",
+      "use": "SEP 루트 지문, 경로 길이, 중간 및 말단 OID, EC 최소 키 크기",
+      "status": "DOCUMENTED",
+      "bytes": 236469,
+      "sha256": "0bf1331ed6f076a3711f5c0e067eba02604d3fdcdbe576881027e82bc1771b45",
+      "path": null
+    },
+    {
+      "id": "FIX",
+      "title": "Apple Security · UniqueDeviceCert 테스트",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist#L2059-L2105",
+      "use": "Leaf·Intermediates·Anchors와 양성 테스트의 루트 해시",
+      "status": "DOCUMENTED",
+      "bytes": 147411,
+      "sha256": "644629f5fa051f9fbcf4b5288b28872454c26fed5b8409ca78a8cafb3ff8cb17",
+      "path": null
+    },
+    {
+      "id": "BAA",
+      "title": "Apple Security · BAA 별도 표본",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/shared_regressions/si-20-sectrust-policies-data/baa_ucrt_leaf.cer",
+      "use": "Basic Attestation User Sub CA1 발급. 하드웨어 OID를 공유하는 별도 증명서",
+      "status": "CONFIRMED",
+      "bytes": 1033,
+      "sha256": "b39c22db3f16e0e68ec3d8693dc1e90973b6f7bd4a72e3bd142e8145c40d3c9d",
+      "path": null
+    },
+    {
+      "id": "BAATEST",
+      "title": "Apple Security · BAA_UCRT 테스트",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist#L3329-L3351",
+      "use": "별도 정책과 발급 체인의 근거",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ATT",
+      "title": "Apple · 증명 프로세스 보안",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec97eb9e2f2/web",
+      "use": "UIK 서명, 공개키와 ucrt의 대응 및 scrt 조회 관계",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "MAC",
+      "title": "Apple · Apple T2 보안 칩이 탑재된 Mac",
+      "url": "https://support.apple.com/ko-kr/103265",
+      "use": "대상 모델과 시스템 정보 확인 기준",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "MODEL",
+      "title": "Apple · MacBook Pro 모델 식별하기",
+      "url": "https://support.apple.com/ko-kr/108052",
+      "use": "2018년 및 2019년의 모델 식별자 중복",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "SPEC",
+      "title": "Apple · MacBook Pro 15형 2019 제품 사양",
+      "url": "https://support.apple.com/ko-kr/111941",
+      "use": "CPU·내장 디스플레이·그래픽 사양 교차 확인",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "SIL",
+      "title": "Apple · LocalPolicy 서명 키 생성 및 관리",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec1f90fbad1/web",
+      "use": "Apple Silicon의 UIK와 UCRT, 정책 제약, OIK와 OIC 구별",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "BOOT",
+      "title": "Apple · Intel 기반 Mac의 시동 프로세스",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec5d0fab7c6/web",
+      "use": "T2의 보안 시동과 인증서 역할 구분",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "PAPER",
+      "title": "D. J. Leith · 저자 공개 PDF",
+      "url": "https://github.com/doug-leith/poor-privacy-practices-of-the-apple-app-store/blob/471bb35f87502bdb5abb4e21eca19114460a4581/iphone_identifiers.pdf",
+      "use": "2026-10-17 기술 보고서. 4·6·7쪽을 렌더링하고 텍스트와 대조",
+      "status": "CONFIRMED",
+      "bytes": 579356,
+      "sha256": "9600cc9fae40c96d315beb9069fcd40e18ab3077f3e1577e0d38576dfed22cf6",
+      "path": null
+    },
+    {
+      "id": "TCD",
+      "title": "Trinity College Dublin · 대학 서버 판본",
+      "url": "https://www.scss.tcd.ie/doug.leith/pubs/iphone_identifiers.pdf",
+      "use": "웹 도구 접근 실패 및 로컬 HTTPS 연결 시간 초과. 저자 GitHub 판본 사용",
+      "status": "UNKNOWN"
+    },
+    {
+      "id": "PKI",
+      "title": "apple-knowledge · PKI 사전",
+      "url": "https://github.com/hack-different/apple-knowledge/blob/d4ae0dd9cc167c485ba8c7a6a255763dd00f6e7c/_data/pki.yaml",
+      "use": "비공식 OID 명칭 대조. 자료형은 실제 DER 우선",
+      "status": "CONFIRMED",
+      "bytes": 16046,
+      "sha256": "f73252e5608cb2b6a8d12a811966d1db6bb4d4d358f7d1defafeba9ef0d86cae",
+      "path": null
+    },
+    {
+      "id": "W1",
+      "title": "The Apple Wiki · Activation keys and certificates",
+      "url": "https://theapplewiki.com/wiki/Activation_keys_and_certificates",
+      "use": "보조 자료 · UIK와 UCRT 용어",
+      "status": "INFERRED"
+    },
+    {
+      "id": "W2",
+      "title": "The Apple Wiki · Basic Attestation Authority",
+      "url": "https://theapplewiki.com/wiki/Basic_Attestation_Authority",
+      "use": "보조 자료 · BAA와 UCRT의 역할 구분",
+      "status": "INFERRED"
+    },
+    {
+      "id": "W3",
+      "title": "The Apple Wiki · T2",
+      "url": "https://theapplewiki.com/wiki/T2",
+      "use": "보조 자료 · T2와 T8012 명칭 대응",
+      "status": "INFERRED"
+    },
+    {
+      "id": "M1",
+      "title": "Rick Mark-Penwell · M 시리즈 연구 초안",
+      "url": "https://rickmark.me/blog/apple-m-series-trust-assumptions/",
+      "use": "과거 대화의 참고 자료. 특정 UCRT 발급기관 확정 근거에서 제외",
+      "status": "INFERRED"
+    },
+    {
+      "id": "23P3120",
+      "title": "IPSW Downloads · 23P3120",
+      "url": "https://ipsw.me/download/iBridge2%2C3/23P3120/",
+      "use": "공개 빌드 목록의 bridgeOS 10.3 대응만 참고. 이 Mac의 실행 버전 판단에는 미사용",
+      "status": "INFERRED"
+    },
+    {
+      "id": "24P6005",
+      "title": "IPSW Downloads · 24P6005",
+      "url": "https://ipsw.me/install/iBridge2%2C3/24P6005/",
+      "use": "공개 빌드 목록의 bridgeOS 11.0 대응만 참고. 이 Mac의 실행 버전 판단에는 미사용",
+      "status": "INFERRED"
+    },
+    {
+      "id": "5280",
+      "title": "IETF · RFC 5280",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280",
+      "use": "X.509 구조 및 필수 확장 처리",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "5480",
+      "title": "IETF · RFC 5480",
+      "url": "https://www.rfc-editor.org/rfc/rfc5480",
+      "use": "ECC 공개키 및 비압축 점 표현",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "5758",
+      "title": "IETF · RFC 5758",
+      "url": "https://www.rfc-editor.org/rfc/rfc5758",
+      "use": "ECDSA SHA-2 알고리즘 식별자",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "LOCAL",
+      "title": "로컬 macOS 시스템 정보 및 공개 키체인",
+      "url": null,
+      "use": "일반 사용자로 uname, sw_vers, sysctl, system_profiler 및 security find-certificate 실시. 식별값 제외",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "SYSINFO",
+      "title": "Apple · 시스템 정보 사용 설명서",
+      "url": "https://support.apple.com/guide/system-information/welcome/mac",
+      "use": "Mac 하드웨어 및 시스템 보고서의 용도",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "IOREG",
+      "title": "Apple · IOKit · I/O Registry",
+      "url": "https://developer.apple.com/library/archive/documentation/DeviceDrivers/Conceptual/IOKitFundamentals/TheRegistry/TheRegistry.html",
+      "use": "공개 장치 속성의 계층 구조. 키 이름은 조사 가설이며 Apple 지정 UCRT 속성이 아님",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ENCLAVE",
+      "title": "Apple · CryptoKit · SecureEnclave.isAvailable",
+      "url": "https://developer.apple.com/documentation/cryptokit/secureenclave/isavailable",
+      "use": "Secure Enclave 접근 지원 여부를 나타내는 불리언",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "APPATTEST",
+      "title": "Apple · DeviceCheck · DCAppAttestService.isSupported",
+      "url": "https://developer.apple.com/documentation/devicecheck/dcappattestservice/issupported",
+      "use": "Mac에서의 App Attest 지원 여부",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CERTKEY",
+      "title": "Apple · Security · SecCertificateCopyKey",
+      "url": "https://developer.apple.com/documentation/security/seccertificatecopykey%28_%3A%29",
+      "use": "호출자가 제공한 인증서에서 공개키를 반환",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CERTVAL",
+      "title": "Apple · Security · Certificate OIDs",
+      "url": "https://developer.apple.com/documentation/security/certificate-oids",
+      "use": "SecCertificateCopyValues의 속성 사전",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "KEYFORMAT",
+      "title": "Apple · Security · SecKeyCopyExternalRepresentation",
+      "url": "https://developer.apple.com/documentation/security/seckeycopyexternalrepresentation%28_%3A_%3A%29",
+      "use": "공개 EC 점의 X9.63 표현",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "MANAGED",
+      "title": "Apple · Apple 기기용 관리형 기기 증명",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec8a37b4cb2/web",
+      "use": "Mac의 지원 조건은 Apple Silicon",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "MDMINFO",
+      "title": "Apple · Device Information · 하드웨어 지원표",
+      "url": "https://developer.apple.com/documentation/devicemanagement/device-information-command",
+      "use": "Intel은 DeviceInformation 증명 미지원. 지원하지 않는 기기는 두 증명 항목을 무시함",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "MDMCHAIN",
+      "title": "Apple · DeviceInformationResponse · QueryResponses",
+      "url": "https://developer.apple.com/documentation/devicemanagement/deviceinformationresponse/queryresponses-data.dictionary",
+      "use": "지원 기기가 반환하는 기기 속성 증명 체인의 종류",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "MDMCERT",
+      "title": "Apple · Certificate List",
+      "url": "https://developer.apple.com/documentation/devicemanagement/certificate-list-command",
+      "use": "관리 서버가 요청하는 설치 인증서 목록과 반환 범위",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ACME",
+      "title": "Apple · 관리형 기기 증명 배포",
+      "url": "https://support.apple.com/ko-kr/guide/deployment/dep54e5ac1fd/web",
+      "use": "기기 정보 증명과 ACME 증명의 용도",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "SSO",
+      "title": "Apple · AuthenticationServices · Platform SSO 키 유형",
+      "url": "https://developer.apple.com/documentation/authenticationservices/asauthorizationproviderextensionkeytype",
+      "use": "플랫폼 통합 인증용 키의 범위",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "MATTER",
+      "title": "Apple · Matter · MTRDeviceAttestationInfo",
+      "url": "https://developer.apple.com/documentation/matter/mtrdeviceattestationinfo",
+      "use": "Matter 기기 증명 관련 자료형",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CONFIG",
+      "title": "Apple · Apple Configurator · 기기 정보 보기",
+      "url": "https://support.apple.com/en-gb/guide/apple-configurator-mac/cad24f188539/mac",
+      "use": "연결 기기 정보 표시 범위",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "LOCAL-API",
+      "title": "이 Mac의 공개 API 및 SDK 검증",
+      "url": null,
+      "status": "CONFIRMED",
+      "use": "기능 지원 여부와 두 공개 표본의 측정 코드. 하드웨어 필드·SDK 검색은 별도 집계",
+      "path": "references/check_official_interfaces.swift",
+      "bytes": 3808,
+      "sha256": "81bda010049b201a0260c38f411e1ffaef28488209db58b4525fcc914ed6f11d"
+    },
+    {
+      "id": "DESKTOP-PKI",
+      "title": "로컬 공개 인증서와 대조한 apple-knowledge",
+      "url": "https://github.com/hack-different/apple-knowledge/tree/d4ae0dd9cc167c485ba8c7a6a255763dd00f6e7c/_data/certificates/apple",
+      "use": "로컬 공개 인증서 216개 파일의 Git 객체와 인증서 메타데이터를 대조했다.",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "FIX17",
+      "title": "Apple Security · 정책 테스트 인증서",
+      "url": "https://github.com/apple-oss-distributions/Security/tree/db15acbe6a7f257a859ad9a3bb86097bfe0679d9/OSX/shared_regressions/si-20-sectrust-policies-data/",
+      "use": "UCRT·BAA·기기 인증 관련 파일명으로 선별한 인증서 17개",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "OFFNET",
+      "title": "Apple · 폐지 확인의 네트워크 차단",
+      "url": "https://developer.apple.com/documentation/security/ksecrevocationnetworkaccessdisabled",
+      "use": "캐시만 이용하는 폐지 정책",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "OFFTRUST",
+      "title": "Apple · SecTrustEvaluateWithError",
+      "url": "https://developer.apple.com/documentation/security/sectrustevaluatewitherror%28_%3A_%3A%29",
+      "use": "검사용 신뢰 객체의 평가 결과",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ANCHOR",
+      "title": "Apple · 검사 객체의 루트 지정",
+      "url": "https://developer.apple.com/documentation/security/sectrustsetanchorcertificates%28_%3A_%3A%29",
+      "use": "해당 평가에서 사용할 루트 지정",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "TCD-INDEX",
+      "title": "Trinity College Dublin · 대학 공개본 검색 색인",
+      "url": "https://www.scss.tcd.ie/doug.leith/pubs/iphone_identifiers.pdf#page=4",
+      "use": "11월 2일 표지와 4·6·7쪽의 일부 서술 대조. PDF 전체 미확보",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "FW-PAIR",
+      "title": "The Eclectic Light Company · Intel T2 펌웨어",
+      "url": "https://eclecticlight.co/2026/03/24/what-has-changed-in-macos-tahoe-26-4/",
+      "use": "시스템 펌웨어와 iBridge 숫자 조합 교차 대조. 활성 빌드 판정 근거로는 불충분",
+      "status": "INFERRED"
+    },
+    {
+      "id": "LOCAL-11",
+      "title": "로컬 SecTrust 오프라인 대조 코드",
+      "url": null,
+      "path": "references/check_offline_trust.m",
+      "bytes": 3454,
+      "sha256": "087938fd2905b62e1d04f5a19ff333c26bb47e82ea24761fa0e3c9603bcf3c09",
+      "use": "두 표본, 현재와 과거 두 시점 및 두 루트 조건",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "POLICY12-1",
+      "title": "Apple · xnu-11417.140.69 · CTEvaluate.h",
+      "url": "https://github.com/apple-oss-distributions/xnu/blob/43a90889846e00bfb5cf1d255cdc0a701a1e05a4/EXTERNAL_HEADERS/CoreTrust/CTEvaluate.h#L162-L171",
+      "use": "공개 소스에 수록된 UCRT 검증 정책 또는 입출력 정의 확인",
+      "status": "DOCUMENTED",
+      "bytes": 40205,
+      "sha256": "79669911df30af818225ffde305cf8cbf94298f94db62cecd3679492f8edcd8c",
+      "path": null
+    },
+    {
+      "id": "POLICY12-2",
+      "title": "Apple · Security-61439.140.12 · SecPolicy.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/sec/Security/SecPolicy.c#L4174-L4214",
+      "use": "공개 소스에 수록된 UCRT 검증 정책 또는 입출력 정의 확인",
+      "status": "DOCUMENTED",
+      "bytes": 232561,
+      "sha256": "8712a6292144227877f0293db591d99449dddaa5b397e2c7094a7b2ec96324df",
+      "path": null
+    },
+    {
+      "id": "POLICY12-3",
+      "title": "Apple · Security-61439.140.12 · SecPolicyPriv.h",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/headers/SecPolicyPriv.h#L1544-L1562",
+      "use": "공개 소스에 수록된 UCRT 검증 정책 또는 입출력 정의 확인",
+      "status": "DOCUMENTED",
+      "bytes": 136742,
+      "sha256": "d7185cc85688e39379daf98009c3bf00bf613236ffad906450bbbb42ffbf3bf4",
+      "path": null
+    },
+    {
+      "id": "POLICY12-4",
+      "title": "Apple · Security-61439.140.12 · PinningPolicyTrustTest.plist",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist#L2035-L2052",
+      "use": "공개 소스에 수록된 UCRT 검증 정책 또는 입출력 정의 확인",
+      "status": "DOCUMENTED",
+      "bytes": 132555,
+      "sha256": "2d1ef3f0409c89065a4f21d125f3ec20e74781d2e8ce757599b93bb86203042a",
+      "path": null
+    },
+    {
+      "id": "POLICY12-5",
+      "title": "Apple · Security-59306.11.20 · SecPolicy.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/5366a77746f485a8846aeabf7e8b64d3a25cebfd/OSX/sec/Security/SecPolicy.c#L3674-L3714",
+      "use": "공개 소스에 수록된 UCRT 검증 정책 또는 입출력 정의 확인",
+      "status": "DOCUMENTED",
+      "bytes": 167970,
+      "sha256": "3271673ddc182dcdca4bfd79eea1685b1a7a2a2b61cfb662b03b9437cb234fa0",
+      "path": null
+    },
+    {
+      "id": "POLICY12-6",
+      "title": "Apple · Security-59306.11.20 · PinningPolicyTrustTest.plist",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/5366a77746f485a8846aeabf7e8b64d3a25cebfd/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist#L1852-L1869",
+      "use": "공개 소스에 수록된 UCRT 검증 정책 또는 입출력 정의 확인",
+      "status": "DOCUMENTED",
+      "bytes": 96778,
+      "sha256": "eabd71aa57b7462d4fe5c9bf4ed88bd0c27939a420f9744da6f4cbba52e8ae26",
+      "path": null
+    },
+    {
+      "id": "FLOW13-1",
+      "title": "Apple · 활성화 잠금 보안 · T2 칩이 탑재된 Mac에서의 추가 동작",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec0f8dfd030/web",
+      "use": "T2 펌웨어의 인증서 확인, UEFI의 상태 조회와 복구용 OS의 활성화 인증서 요청",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FLOW13-2",
+      "title": "Apple · Security-61439.140.12 · PolicyTests.m",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/tests/TrustTests/EvaluationTests/PolicyTests.m#L71-L107",
+      "use": "Apple 테스트 번들의 정책 목록을 읽는 코드",
+      "status": "DOCUMENTED",
+      "sha256": "36cdcf99df6ef818d38e4a2b40de374a91be30411e65064fe3394629d821ea34",
+      "bytes": 84205,
+      "path": null
+    },
+    {
+      "id": "FLOW13-3",
+      "title": "Apple · Security-61439.140.12 · TrustEvaluationTestHelpers.m",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/tests/TrustTests/TrustEvaluationTestHelpers.m#L198-L216",
+      "use": "테스트 인증서 파일을 읽는 코드와 SecTrust 검증 절차",
+      "status": "DOCUMENTED",
+      "sha256": "5916ec0aac75baa367607e0c45b37361bfae041913f24457b6681cf837fcd415",
+      "bytes": 28772,
+      "path": null
+    },
+    {
+      "id": "FLOW13-4",
+      "title": "Apple · Security-61439.140.12 · SecPolicy.list",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/sec/Security/SecPolicy.list#L80-L92",
+      "use": "UCRT와 BAA-UCRT 정책 구분",
+      "status": "DOCUMENTED",
+      "bytes": 15005,
+      "sha256": "840dbbe2fc56ea649221bd0c4610edba6f4956ad9df8df1907fa358ebf0d376b",
+      "path": null
+    },
+    {
+      "id": "FLOW13-5",
+      "title": "Apple · Security-61439.140.12 · PinningPolicyTrustTest.plist",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist#L2032-L2079",
+      "use": "UniqueDeviceCert 두 테스트의 입력 파일과 테스트 루트 지문",
+      "status": "DOCUMENTED",
+      "bytes": 132555,
+      "sha256": "2d1ef3f0409c89065a4f21d125f3ec20e74781d2e8ce757599b93bb86203042a",
+      "path": null
+    },
+    {
+      "id": "FLOW13-6",
+      "title": "Apple · Security-61439.140.12 · ucrt.cer",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/ucrt.cer",
+      "use": "Apple 테스트 파일과 로컬 비교 표본 B의 SHA-256 대조",
+      "status": "CONFIRMED",
+      "bytes": 839,
+      "sha256": "47d4b645179c8faabb52fa7f93d90bc592892ef501e76a7c53d21f89f1697322",
+      "path": "references/public/ucrt.cer"
+    },
+    {
+      "id": "FLOW13-7",
+      "title": "Apple · Security-61439.140.12 · ucrtTestIntermediate.cer",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/ucrtTestIntermediate.cer",
+      "use": "Apple 테스트 파일과 로컬 비교 표본 B의 SHA-256 대조",
+      "status": "CONFIRMED",
+      "bytes": 499,
+      "sha256": "a6124752d8dc222cc0f15c240c2b3a73d34e82decd0a08d6aada478f6130e652",
+      "path": "references/public/ucrtTestIntermediate.cer"
+    },
+    {
+      "id": "FLOW13-8",
+      "title": "Apple · Security-61439.140.12 · ucrtTestRootCA.cer",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/ucrtTestRootCA.cer",
+      "use": "Apple 테스트 파일과 로컬 비교 표본 B의 SHA-256 대조",
+      "status": "CONFIRMED",
+      "bytes": 551,
+      "sha256": "3963d5c0164f43a6a9b860dbcd8c8eb3713a97e7f36e3abea4b2816478ed4749",
+      "path": "references/public/ucrtTestRootCA.cer"
+    },
+    {
+      "id": "T2ID14-1",
+      "title": "Apple · Activation Lock security · T2",
+      "url": "https://support.apple.com/en-gb/guide/security/sec0f8dfd030/web",
+      "use": "T2와 Apple Silicon의 활성화 인증서 관련 영문 단락 구분",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "T2ID14-2",
+      "title": "Apple · LocalPolicy signing-key creation and management",
+      "url": "https://support.apple.com/en-gb/guide/security/sec1f90fbad1/web",
+      "use": "Apple Silicon의 Activation Lock/ucrt 원문 확인",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "T2ID14-3",
+      "title": "Apple · Security-61439.140.12 · SecPolicy.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/sec/Security/SecPolicy.c#L2048-L2081",
+      "use": "iPhoneActivation에 지정된 발급자 및 이름 조건 확인",
+      "status": "DOCUMENTED",
+      "bytes": 232561,
+      "sha256": "8712a6292144227877f0293db591d99449dddaa5b397e2c7094a7b2ec96324df",
+      "path": null
+    },
+    {
+      "id": "T2ID14-4",
+      "title": "Apple · Security-61439.140.12 · iPhoneActivation 테스트 구성",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist#L2081-L2100",
+      "use": "비교용 테스트 말단과 정책 번호의 대응 확인",
+      "status": "DOCUMENTED",
+      "bytes": 132555,
+      "sha256": "2d1ef3f0409c89065a4f21d125f3ec20e74781d2e8ce757599b93bb86203042a",
+      "path": null
+    },
+    {
+      "id": "T2ID14-5",
+      "title": "Apple · Security-61439.140.12 · BAA_UCRT 테스트 구성",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist#L3303-L3324",
+      "use": "비교용 테스트 말단과 정책 번호의 대응 확인",
+      "status": "DOCUMENTED",
+      "bytes": 132555,
+      "sha256": "2d1ef3f0409c89065a4f21d125f3ec20e74781d2e8ce757599b93bb86203042a",
+      "path": null
+    },
+    {
+      "id": "T2ID14-6",
+      "title": "Apple · Security-61439.140.12 · device_activation.cer",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/device_activation.cer",
+      "use": "공개 회귀 테스트 인증서의 키 종류와 확장 비교",
+      "status": "CONFIRMED",
+      "sha256": "08387ea2a27959d825ca0ca3e350b7a242b2549df64f6e79253788c936eb0c11",
+      "bytes": 875,
+      "path": null
+    },
+    {
+      "id": "T2ID14-7",
+      "title": "Apple · Security-61439.140.12 · baa_ucrt_leaf.cer",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/baa_ucrt_leaf.cer",
+      "use": "공개 회귀 테스트 인증서의 키 종류와 확장 비교",
+      "status": "CONFIRMED",
+      "sha256": "b39c22db3f16e0e68ec3d8693dc1e90973b6f7bd4a72e3bd142e8145c40d3c9d",
+      "bytes": 1033,
+      "path": null
+    },
+    {
+      "id": "T2ID14-8",
+      "title": "Apple · Security-59306.11.20 공개 소스",
+      "url": "https://github.com/apple-oss-distributions/Security/tree/5366a77746f485a8846aeabf7e8b64d3a25cebfd",
+      "status": "CONFIRMED",
+      "use": "활성화 인증서와 UCRT·UIK 관련 명칭의 사용 문맥 대조"
+    },
+    {
+      "id": "T2ID14-9",
+      "title": "Apple · Security-61439.140.12 공개 소스",
+      "url": "https://github.com/apple-oss-distributions/Security/tree/69137e520532e175818418ad240a16f56684e8ad",
+      "status": "CONFIRMED",
+      "use": "활성화 인증서와 UCRT·UIK 관련 명칭의 사용 문맥 대조"
+    },
+    {
+      "id": "T2ID14-10",
+      "title": "Apple · xnu-11417.140.69 공개 소스",
+      "url": "https://github.com/apple-oss-distributions/xnu/tree/43a90889846e00bfb5cf1d255cdc0a701a1e05a4",
+      "status": "CONFIRMED",
+      "use": "활성화 인증서와 UCRT·UIK 관련 명칭의 사용 문맥 대조"
+    },
+    {
+      "id": "STORE15-1",
+      "title": "Apple · Secure Enclave",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec59b0b31ff/web",
+      "use": "T2 비휘발성 보안 저장 장치의 종류 및 접근 범위",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "STORE15-2",
+      "title": "Apple · The Secure Enclave",
+      "url": "https://support.apple.com/en-gb/guide/security/sec59b0b31ff/web",
+      "use": "영문 기능 표의 T2 보안 저장 장치가 EEPROM인지 대조",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "STORE15-3",
+      "title": "Apple · Mac용 키체인 접근을 사용하여 인증서 정보 얻기",
+      "url": "https://support.apple.com/ko-kr/guide/keychain-access/kyca15178/mac",
+      "use": "키체인의 인증서 항목을 확인하는 공식 기능",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "STORE15-4",
+      "title": "Apple · Security-61439.140.12 · security.1",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/SecurityTool/macOS/security.1#L846-L888",
+      "use": "find-certificate의 PEM 출력과 SHA-256 출력 형식",
+      "status": "DOCUMENTED",
+      "bytes": 48660,
+      "sha256": "989fb8951c7155c55b6de03ffe54a1dcfe94f6fb241f9c69b1edbe35f32a68c5",
+      "path": null
+    },
+    {
+      "id": "STORE15-5",
+      "title": "Apple · Security-61439.140.12 · keychain_find.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/SecurityTool/macOS/keychain_find.c#L736-L804",
+      "use": "키체인 인증서 객체에서 지문과 PEM을 출력하는 코드",
+      "status": "DOCUMENTED",
+      "bytes": 59979,
+      "sha256": "d2c7f006e9bba0585de241e579441662488d4397bafd9587b22df7e0c90216e9",
+      "path": null
+    },
+    {
+      "id": "EEP16-1",
+      "title": "Apple · Apple T2 보안 칩 보안 인증",
+      "url": "https://support.apple.com/ko-kr/guide/certifications/apc3225ccbd21/web",
+      "use": "T2의 보안 키 저장소 모듈에 대해 Apple이 연결한 NIST 문서 식별",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "EEP16-2",
+      "title": "Apple · Apple Silicon Mac의 LocalPolicy 파일 내용",
+      "url": "https://support.apple.com/ko-kr/guide/security/secc745a0845/web",
+      "use": "Apple Silicon LocalPolicy의 lpnh가 LPN의 SHA-384임을 확인",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "EEP16-3",
+      "title": "Apple · Apple 진단을 사용하여 Mac 테스트하기",
+      "url": "https://support.apple.com/ko-kr/102550",
+      "use": "재시동이 필요한 하드웨어 진단의 목적과 결과 형식 확인",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "EEP16-4",
+      "title": "Apple · NIST CMVP 4756 · 보안 키 저장소 모듈 보안 정책",
+      "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4756.pdf",
+      "use": "T2 적용 환경과 비휘발성 플래시 관련 설명을 대조하고 활성화 인증서 및 지문 관련 문구를 확인",
+      "status": "DOCUMENTED",
+      "bytes": 2687589,
+      "sha256": "6e4b35874305656f4a86d764fcb95bd044322bfa545132fa2d8a37df08ecf26f",
+      "path": null
+    },
+    {
+      "id": "EEP16-5",
+      "title": "Apple · NIST CMVP 5025 · 보안 키 저장소 모듈 보안 정책",
+      "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5025.pdf",
+      "use": "Apple의 T2 인증 목록에서 연결된 비교 문서. 추출한 본문에 T2 명칭이 없어 T2 직접 근거에서 제외",
+      "status": "DOCUMENTED",
+      "bytes": 717730,
+      "sha256": "f6e76ace8094bd6d66469225c39d6c053d8fe7daca4108ef6f8c5a87783decc6",
+      "path": null
+    },
+    {
+      "id": "EEP16-6",
+      "title": "Apple · NIST CMVP 5303 · 보안 키 저장소 모듈 보안 정책",
+      "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5303.pdf",
+      "use": "T2 적용 환경과 비휘발성 플래시 관련 설명을 대조하고 활성화 인증서 및 지문 관련 문구를 확인",
+      "status": "DOCUMENTED",
+      "bytes": 652501,
+      "sha256": "993aa4e5d84862d48baf5bf7ea1bdd53280a1d25d01322256aaaea3bb8fc733c",
+      "path": null
+    },
+    {
+      "id": "EEP16-7",
+      "title": "Apple · NIST CMVP 5307 · 보안 키 저장소 모듈 보안 정책",
+      "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5307.pdf",
+      "use": "T2 적용 환경과 비휘발성 플래시 관련 설명을 대조하고 활성화 인증서 및 지문 관련 문구를 확인",
+      "status": "DOCUMENTED",
+      "bytes": 629063,
+      "sha256": "d1640ca53c4b3cd2355d48fbd95854d053ffd2ed6af9e6e9e2f7480b8ecb9ba4",
+      "path": null
+    },
+    {
+      "id": "FLASH17-1",
+      "title": "Apple · 데이터 보호 클래스",
+      "url": "https://support.apple.com/ko-kr/guide/security/secb010e978a/web",
+      "use": "클래스 D 키와 삭제할 수 있는 저장 장치에 관한 설명 및 macOS 적용 범위",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FLASH17-2",
+      "title": "Apple · 삭제할 수 있는 저장 장치",
+      "url": "https://support.apple.com/ko-kr/guide/security/aside/sec0183122de/1/web/1",
+      "use": "Apple이 Effaceable Storage를 NAND의 전용 영역으로 정의함을 확인",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FLASH17-3",
+      "title": "Apple · Apple T2 Security Chip Security Overview · 2018년 10월",
+      "url": "https://www.apple.com/ca/mac/docs/Apple_T2_Security_Chip_Overview.pdf",
+      "use": "5·6·15쪽의 내부 저장 장치, 미디어 키, NAND 영역 설명 대조",
+      "status": "DOCUMENTED",
+      "bytes": 522505,
+      "sha256": "62cc3706361291e753e5147ca477e2fe373e1830225aedb6b8c3175d03eb812c",
+      "path": null
+    },
+    {
+      "id": "BAG18-1",
+      "title": "Apple · 데이터 보호용 Keybag",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec6483d5760/web",
+      "use": "사용자 키 모음과 기기 키 모음의 용도 구분",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "BAG18-2",
+      "title": "Apple · 용어집 · keybag",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec93292bfa6/web",
+      "use": "헤더와 클래스 키 목록의 구성 및 공개키의 용도",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "BAG18-3",
+      "title": "Apple · 키체인 데이터 보호",
+      "url": "https://support.apple.com/ko-kr/guide/security/secb0694df1a/web",
+      "use": "키체인 항목과 보호 클래스의 관계 및 macOS 적용 범위",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "BAG18-4",
+      "title": "IETF · RFC 7292 §4.2",
+      "url": "https://www.rfc-editor.org/rfc/rfc7292#section-4.2",
+      "use": "PKCS #12의 keyBag과 certBag 용어 구분",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ROLE19-1",
+      "title": "Apple · 암호화 및 데이터 보호 개요",
+      "url": "https://support.apple.com/ko-kr/guide/security/sece3bee0835/web",
+      "use": "Intel Mac의 FileVault와 Apple Silicon의 데이터 보호 지원 범위",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ROLE19-2",
+      "title": "Apple · macOS에서 FileVault를 사용한 볼륨 암호화",
+      "url": "https://support.apple.com/ko-kr/guide/security/sec4c6dc1b6e/web",
+      "use": "T2 Mac의 내장 볼륨 암호화 및 FileVault와 파일 보호 속성의 구분",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ROLE19-3",
+      "title": "Apple Developer · volumeSupportsFileProtectionKey",
+      "url": "https://developer.apple.com/documentation/foundation/urlresourcekey/volumesupportsfileprotectionkey",
+      "use": "볼륨의 파일 보호 속성 지원 여부를 나타내는 공개 읽기 전용 값",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ROLE19-4",
+      "title": "Apple Developer · completeUnlessOpen",
+      "url": "https://developer.apple.com/documentation/foundation/fileprotectiontype/completeunlessopen",
+      "use": "클래스 B의 파일 보호 속성 의미",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ROLE19-5",
+      "title": "Apple · Data Protection classes",
+      "url": "https://support.apple.com/en-gb/guide/security/secb010e978a/web",
+      "use": "비대칭 클래스 B 보호에 쓰이는 공개키와 파일별 임시 공개키의 역할 구분",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "ROLE19-6",
+      "title": "이 Mac의 볼륨 속성 확인 코드",
+      "url": null,
+      "status": "CONFIRMED",
+      "use": "프로젝트 디렉터리에서 Foundation을 사용해 파일 보호 지원 여부와 대조 속성을 확인한 코드",
+      "path": "references/check_volume_capability.m",
+      "bytes": 1548,
+      "sha256": "e3c0f92a5a9563c54a49a5546646b3c9f36b343438c211d15e7d84cc8549db3a"
+    },
+    {
+      "id": "CURVE20-1",
+      "title": "Apple · Security-61439.140.12 · SecPolicyServer.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/trustd/SecPolicyServer.c#L1691-L1698",
+      "use": "정책의 최소 키 크기 검사 호출 확인",
+      "status": "DOCUMENTED",
+      "bytes": 155454,
+      "sha256": "e5acb2f985ff3e9cc45fa5715bc776e373540d5ac4725eb66bc98fe21ad01546",
+      "path": null
+    },
+    {
+      "id": "CURVE20-2",
+      "title": "Apple · Security-61439.140.12 · SecCertificate.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/sec/Security/SecCertificate.c#L5844-L5872",
+      "use": "허용 알고리즘과 최소 크기 비교 연산 확인",
+      "status": "DOCUMENTED",
+      "bytes": 288150,
+      "sha256": "5e3ca150313435aa76e6fa4c85af185845a563830afeb59f70e712399c78828d",
+      "path": null
+    },
+    {
+      "id": "CURVE20-3",
+      "title": "Apple Developer · Protecting keys with the Secure Enclave",
+      "url": "https://developer.apple.com/documentation/security/protecting-keys-with-the-secure-enclave",
+      "use": "앱이 생성하는 Secure Enclave 키의 지원 조건과 시스템 UIK 발급 규칙 구별",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CURVE20-4",
+      "title": "X.509 곡선 및 비압축 점 대조",
+      "url": null,
+      "status": "CONFIRMED",
+      "use": "저장된 인증서 두 장과 공개 키체인 세 곳의 EC 공개키 형식 및 CA 여부 대조",
+      "path": "references/check_public_curve.mjs",
+      "bytes": 3994,
+      "sha256": "5db45dd2a9d8befc7d14b4dd238a8ee28432c1da9894474c4c97dfcb775c1069"
+    },
+    {
+      "id": "CURVE20-5",
+      "title": "Apple Security API 공개키 확인",
+      "url": null,
+      "status": "CONFIRMED",
+      "use": "저장된 인증서 두 장과 공개 키체인 세 곳의 EC 공개키 형식 및 CA 여부 대조",
+      "path": "references/verify_public_curve.m",
+      "bytes": 1995,
+      "sha256": "04d8a33c2fc2555fc6bef5117a18115f754f63fe217642426dfcdf9292f10317"
+    },
+    {
+      "id": "CURVE20-6",
+      "title": "macOS 및 OpenSSL 교차 검사",
+      "url": null,
+      "status": "CONFIRMED",
+      "use": "저장된 인증서 두 장과 공개 키체인 세 곳의 EC 공개키 형식 및 CA 여부 대조",
+      "path": "references/check_public_curve_macos.py",
+      "bytes": 2126,
+      "sha256": "6a4e0077034ad37425b1e90b4ee9ff3c78bda1e017cc6c8bae5795cad7849752"
+    },
+    {
+      "id": "ROOT21-1",
+      "title": "Apple · macOS 15 제공 루트 인증서 목록",
+      "url": "https://support.apple.com/ko-kr/121672",
+      "status": "DOCUMENTED",
+      "use": "세 루트의 SHA-256, 인증서 이름과 일련번호 대조"
+    },
+    {
+      "id": "ROOT21-2",
+      "title": "Apple · macOS 15 root certificates",
+      "url": "https://support.apple.com/en-us/121672",
+      "status": "DOCUMENTED",
+      "use": "세 루트의 지문과 Trustwave 만료 시각을 로컬 DER과 대조"
+    },
+    {
+      "id": "ROOT21-3",
+      "title": "Apple · Security-61439.140.12 · SEP 루트 지문과 UCRT 정책",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/sec/Security/SecPolicy.c#L4165-L4214",
+      "status": "DOCUMENTED",
+      "use": "SEPRootCA_SHA256 상수와 UCRT 정책의 기본 앵커, 중간 인증서와 말단 조건 확인",
+      "bytes": 232561,
+      "sha256": "8712a6292144227877f0293db591d99449dddaa5b397e2c7094a7b2ec96324df",
+      "path": null
+    },
+    {
+      "id": "ROOT21-4",
+      "title": "Apple security_certificates · Amazon Root CA 3",
+      "url": "https://github.com/apple-oss-distributions/security_certificates/blob/686038f6795fcc88f51b86f98f8286dadf678fc1/certificates/roots/18CE6CFE7BF14E60B2E347B8DFE868CB31D02EBB3ADA271569F50343B46DB3A4.cer",
+      "status": "CONFIRMED",
+      "use": "공개 저장소 인증서와 현재 Mac의 루트 DER 전체가 동일함을 확인",
+      "bytes": 442,
+      "sha256": "18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4",
+      "path": null
+    },
+    {
+      "id": "ROOT21-5",
+      "title": "Apple security_certificates · GlobalSign ECC Root CA - R4",
+      "url": "https://github.com/apple-oss-distributions/security_certificates/blob/686038f6795fcc88f51b86f98f8286dadf678fc1/certificates/roots/B085D70B964F191A73E4AF0D54AE7A0E07AAFDAF9B71DD0862138AB7325A24A2.cer",
+      "status": "CONFIRMED",
+      "use": "공개 저장소 인증서와 현재 Mac의 루트 DER 전체가 동일함을 확인",
+      "bytes": 480,
+      "sha256": "b085d70b964f191a73e4af0d54ae7a0e07aafdaf9b71dd0862138ab7325a24a2",
+      "path": null
+    },
+    {
+      "id": "ROOT21-6",
+      "title": "Apple security_certificates · Trustwave Global ECC P256 Certification Authority",
+      "url": "https://github.com/apple-oss-distributions/security_certificates/blob/686038f6795fcc88f51b86f98f8286dadf678fc1/certificates/roots/945BBC825EA554F489D1FD51A73DDF2EA624AC7019A05205225C22A78CCFA8B4.cer",
+      "status": "CONFIRMED",
+      "use": "공개 저장소 인증서와 현재 Mac의 루트 DER 전체가 동일함을 확인",
+      "bytes": 612,
+      "sha256": "945bbc825ea554f489d1fd51a73ddf2ea624ac7019a05205225c22a78ccfa8b4",
+      "path": null
+    },
+    {
+      "id": "ROOT21-7",
+      "title": "세 루트 CA의 지문·UCRT 서명 비교 코드",
+      "url": null,
+      "status": "CONFIRMED",
+      "use": "시스템 루트와 발급 체인 비교 및 기존 두 체인의 서명 대조 검사",
+      "path": "references/check_three_ca.mjs",
+      "bytes": 4882,
+      "sha256": "71a2d2e774586b92492b79a0e7332720a5b943c13e7bac889500e9d32327d07c"
+    },
+    {
+      "id": "LOC22-1",
+      "title": "Apple Security · OTATrustUtilities.m",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/trustd/OTATrustUtilities.m#L90-L108",
+      "use": "TrustStore 기본 번들 경로 확인",
+      "bytes": 123327,
+      "sha256": "faa506cdb09bf6bf6b842d2e5f11fafb642b77bad66b20b2ef74bb98e9f21135",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "LOC22-2",
+      "title": "Apple Security · SecPolicyCheckAnchorSHA256",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/trustd/SecPolicyServer.c#L725-L737",
+      "use": "마지막 인증서의 SHA-256과 정책 비교 확인",
+      "bytes": 155454,
+      "sha256": "e5acb2f985ff3e9cc45fa5715bc776e373540d5ac4725eb66bc98fe21ad01546",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "LOC22-3",
+      "title": "Apple Security · SecTrust 공개 API",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/headers/SecTrust.h#L826-L836",
+      "use": "기본 루트 목록과 평가 결과 체인, 네트워크 조회 설정 확인",
+      "bytes": 42826,
+      "sha256": "09e9c256ae33fcece584b976fe629ed5ae5ea05c59d0617c0c88047f99f2a677",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "LOC22-4",
+      "title": "Apple dyld · dyld_cache_format.h",
+      "url": "https://github.com/apple-oss-distributions/dyld/blob/main/include/mach-o/dyld_cache_format.h#L122-L130",
+      "use": "공개 배포 파일 매핑 형식 및 설치본 .map 대조",
+      "bytes": 30457,
+      "sha256": "dd6f7d9ffc5cb318988c16dbecf958d04b0c65cd9ee1892a838e374f76fd182c",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "LOC22-5",
+      "title": "Apple security_certificates · 고정 커밋 압축본",
+      "url": "https://codeload.github.com/apple-oss-distributions/security_certificates/tar.gz/686038f6795fcc88f51b86f98f8286dadf678fc1",
+      "use": "공개 원문 693개 파일 대조",
+      "bytes": 13661942,
+      "sha256": "be449bdec497e35e3cdd818405e3093a38296321732e9da33358a71381774b69",
+      "path": null,
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "LOC22-6",
+      "title": "Apple Security · 고정 커밋 압축본",
+      "url": "https://codeload.github.com/apple-oss-distributions/Security/tar.gz/69137e520532e175818418ad240a16f56684e8ad",
+      "use": "공개 원문 15,585개 파일 대조",
+      "bytes": 30217085,
+      "sha256": "341292aba0693ac08005250617d927acbe7503e9851dcee54c928f3d5b18e0ff",
+      "path": null,
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "LOC22-7",
+      "title": "macOS 공개 CA 조회 코드",
+      "url": null,
+      "use": "인증서와 SHA-256 대조 및 시스템 기본 앵커 확인",
+      "bytes": 8678,
+      "sha256": "00cb35a4d718e2995075936a8bfa40046512b4fff40fc39179db2f26cf4c6116",
+      "path": "references/check_ca_locations.py",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "LOC22-8",
+      "title": "SecTrust 오프라인 평가 코드",
+      "url": null,
+      "use": "체인 일부를 생략한 경우의 반환 인증서와 신뢰 결과 비교",
+      "bytes": 4545,
+      "sha256": "ad8e10497c30163b38647c1cd603d0a4e931e361204d26fd2ca4ef775f1f98b4",
+      "path": "references/check_ca_completion.m",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "SRC23-1",
+      "title": "Apple Security · SecTrustServer.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/trustd/SecTrustServer.c#L218-L286",
+      "use": "입력·키체인·CA Issuers 및 신뢰 기준 목록을 구성하는 조건 확인",
+      "status": "DOCUMENTED",
+      "bytes": 69872,
+      "sha256": "88acebce442667db8adc484d7ee56f30b2116473a2fe4e0262fdaa622a527ee5",
+      "path": null
+    },
+    {
+      "id": "SRC23-2",
+      "title": "Apple Security · SecCertificateSource.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/trustd/SecCertificateSource.c#L809-L821",
+      "use": "발급자 이름을 이용해 메모리에서 상위 인증서 검색",
+      "status": "DOCUMENTED",
+      "bytes": 43580,
+      "sha256": "e397da0165793bf276781430d59583ea76f3f18a4f68597fc3ff0b7b3b4e9116",
+      "path": null
+    },
+    {
+      "id": "SRC23-3",
+      "title": "Apple Security · SecCAIssuerRequest.m",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/trustd/SecCAIssuerRequest.m#L215-L267",
+      "use": "caIssuers URL이 있을 때만 캐시 및 다운로드 경로 사용",
+      "status": "DOCUMENTED",
+      "bytes": 11601,
+      "sha256": "62980f9219b5aacd10e66b579c35308372e9463b6d283f640f98e7c1e0bb492d",
+      "path": null
+    },
+    {
+      "id": "SRC23-4",
+      "title": "Apple Security · SecAppleAnchor.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/utilities/SecAppleAnchor.c#L590-L606",
+      "use": "Apple 내장 루트 5장의 소스 DER와 이 Mac의 조회 결과 대조",
+      "status": "DOCUMENTED",
+      "bytes": 38760,
+      "sha256": "c4b20ffd6f7fff91f0cb2e7cc31ea5e13c2824bfb051b4bfd266074edf1959c6",
+      "path": null
+    },
+    {
+      "id": "SRC23-5",
+      "title": "Apple Security · SecTrust.c",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/sec/Security/SecTrust.c#L1808-L1819",
+      "use": "검사 객체가 입력 인증서, 지정 루트, 검색 설정을 trustd 평가에 별도로 제공",
+      "status": "DOCUMENTED",
+      "bytes": 134685,
+      "sha256": "062abe96f0b044bd63cfcd6f918e4f95eb1c60f247845c39d2be2c3b5935f46d",
+      "path": null
+    },
+    {
+      "id": "SRC23-6",
+      "title": "Apple Security · SecTrustPriv.h",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/headers/SecTrustPriv.h#L353-L364",
+      "use": "검사 객체에 한정된 키체인 검색 설정과 조회 SPI 선언",
+      "status": "DOCUMENTED",
+      "bytes": 34446,
+      "sha256": "6e8d4023b7e4b98717047382786c5fb033194af2bb3e63ccf6e0b524646e0ec7",
+      "path": null
+    },
+    {
+      "id": "SRC23-7",
+      "title": "Apple Security · SecTrust.cpp",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/libsecurity_keychain/lib/SecTrust.cpp#L85-L94",
+      "use": "이전 SecTrustSetKeychains 함수의 동작 확인",
+      "status": "DOCUMENTED",
+      "bytes": 27522,
+      "sha256": "4a24369a730f71cfec3578e558df7b4edd5ebfa651ab909ac1955f5e4b74322d",
+      "path": null
+    },
+    {
+      "id": "SRC23-8",
+      "title": "Apple Security · SecTrust.h",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/headers/SecTrust.h#L738-L753",
+      "use": "SecTrustSetKeychains의 적용 범위 및 지원 종료 설명",
+      "status": "DOCUMENTED",
+      "bytes": 42826,
+      "sha256": "09e9c256ae33fcece584b976fe629ed5ae5ea05c59d0617c0c88047f99f2a677",
+      "path": null
+    },
+    {
+      "id": "SRC23-9",
+      "title": "Apple WWDR G3 중간 인증서",
+      "url": "https://www.apple.com/certificateauthority/AppleWWDRCAG3.cer",
+      "use": "기본 X.509 정책에서 루트 자동 보충 여부와 발급자 서명 대조",
+      "status": "CONFIRMED",
+      "bytes": 1109,
+      "sha256": "dcf21878c77f4198e4b4614f03d696d89c66c66008d4244e1b99161aac91601f",
+      "path": "references/public/AppleWWDRCAG3.cer"
+    },
+    {
+      "id": "SRC23-10",
+      "title": "SecTrust 입력·루트·키체인 조건 검사",
+      "path": "references/check_ca_sources.m",
+      "use": "기존 체인에서 인증서 생략, 두 시점과 검색 조건 비교 및 Apple 내장 루트 지문 확인",
+      "status": "CONFIRMED",
+      "bytes": 8015,
+      "sha256": "06e5ad7198e8fcda94aceb76567e4bf219e131959a51a244d1277ab28c7aa9de",
+      "url": null
+    },
+    {
+      "id": "SRC23-11",
+      "title": "인증서 출처 오프라인 재검증",
+      "path": "references/verify_ca_sources.py",
+      "use": "평가와 결과 대조, DER 지문 및 발급자 주소 확장 확인",
+      "status": "CONFIRMED",
+      "bytes": 2853,
+      "sha256": "6a05ab719adc70b1fe5e9de8d78d14e5380e9e373774be3191c7bcf521e51fa0",
+      "url": null
+    },
+    {
+      "id": "PROG24-1",
+      "title": "Apple · Mac의 활성화 잠금",
+      "url": "https://support.apple.com/ko-kr/102541",
+      "use": "나의 Mac 찾기와 활성화 잠금의 관계 및 T2 적용 범위",
+      "bytes": 110651,
+      "sha256": "8b1acf2563c125735f10e9aca9f689e2c3e6f60059871d2bd6292593d9791c22",
+      "status": "DOCUMENTED",
+      "path": null
+    },
+    {
+      "id": "PROG24-2",
+      "title": "macOS · findmydeviced(8)",
+      "url": null,
+      "use": "현재 설치된 나의 Mac 찾기 시스템 서비스의 역할",
+      "bytes": 335,
+      "sha256": "45dde02da05acbf243d2159d9c812a6ae41d5390c02896252bbc1c53e124d449",
+      "status": "DOCUMENTED",
+      "path": null,
+      "system_path": "/usr/share/man/man8/findmydeviced.8"
+    },
+    {
+      "id": "PROG24-3",
+      "title": "macOS · trustd(8)",
+      "url": null,
+      "use": "시스템의 일반 신뢰 평가 서비스 역할",
+      "bytes": 534,
+      "sha256": "41f24789beb73a7efb61eb18f3c8c9a619bc6b33f69b70e7e5bb1861a8caf1a5",
+      "status": "DOCUMENTED",
+      "path": null,
+      "system_path": "/usr/share/man/man8/trustd.8"
+    },
+    {
+      "id": "PROG24-4",
+      "title": "현재 Mac에 설치된 Apple 프로그램 세 개의 검증 코드",
+      "url": null,
+      "use": "Apple 코드 서명과 Intel 구성요소에 있는 알려진 인증서 검증 이름 대조",
+      "status": "CONFIRMED",
+      "path": "references/check_ucrt_programs.py",
+      "bytes": 2048,
+      "sha256": "a257ac3360d19fe2ee2ee97663a5bc0feafb7608e30fddb4ec78582469f524ec"
+    },
+    {
+      "id": "PROG24-5",
+      "title": "기존 연구용 CA 공개키 대조 코드",
+      "url": null,
+      "use": "두 공개 CA와 동일한 SPKI 및 원문 비교, 공개키 일치와 중간 CA의 발급 서명 검증",
+      "status": "CONFIRMED",
+      "path": "references/check_ucrt_public_ca.mjs",
+      "bytes": 3297,
+      "sha256": "f4bebd4da924e9fdf6a1c904f822c38096d55cb2357430c93ce8a45a5d2a7a2a"
+    },
+    {
+      "id": "CALL25-1",
+      "title": "Apple XNU · 두 UCRT 검증 함수의 입력 계약",
+      "url": "https://github.com/apple-oss-distributions/xnu/blob/43a90889846e00bfb5cf1d255cdc0a701a1e05a4/EXTERNAL_HEADERS/CoreTrust/CTEvaluate.h#L162-L185",
+      "use": "말단 우선 DER 입력, 두 함수 이름과 루트 관련 설명 확인",
+      "bytes": 40205,
+      "sha256": "79669911df30af818225ffde305cf8cbf94298f94db62cecd3679492f8edcd8c",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CALL25-2",
+      "title": "Apple Security · SecCertificateCopyData",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/headers/SecCertificate.h#L80-L87",
+      "use": "기존 X.509 객체에서 DER 표현을 반환함을 확인",
+      "bytes": 35877,
+      "sha256": "d0cf8a0df9b1d76751148416cfa29e1822d327bce16603f16738ffd5a0d0a231",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CALL25-3",
+      "title": "설치본의 직접 호출 및 DER 관련 함수 집계",
+      "url": null,
+      "use": "Apple 서명 확인, x86_64에서 직접 호출 개수와 선택한 API의 순서 비교",
+      "bytes": 2609,
+      "sha256": "fd482e6db774e738933efb89e18d7cd988c812f9177f0ecaac22945a2e073712",
+      "path": "references/check_ucrt_calls.py",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "CALL25-4",
+      "title": "오프라인 표본 DER 연결 검사",
+      "url": null,
+      "use": "기존 iPhone 7 연구 표본에서 인증서 3장의 길이 및 연결한 바이트의 지문 대조",
+      "bytes": 2687,
+      "sha256": "7475af36101ffdbfe5d00ba05a4d8c717a5f0414efe35fac0f3f578732344ead",
+      "path": "references/check_ucrt_der_inputs.m",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "IND26-1",
+      "title": "Apple XNU · 고정 버전 소스 압축본",
+      "url": "https://codeload.github.com/apple-oss-distributions/xnu/tar.gz/43a90889846e00bfb5cf1d255cdc0a701a1e05a4",
+      "use": "5,502개 일반 파일에서 UCRT 상위 함수 이름 검색",
+      "bytes": 16390858,
+      "sha256": "a4d8d9de9a12f59f83e52ce00f72ec7a8486b4270489468463f42ee2cf0ca97a",
+      "path": null,
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "IND26-2",
+      "title": "Apple · 개발자용 동적 라이브러리 사용 설명",
+      "url": "https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/DynamicLibraries/100-Articles/DynamicLibraryUsageGuidelines.html",
+      "use": "심볼 노출과 이름 조회 및 사용의 구분",
+      "bytes": 73158,
+      "sha256": "7df22a8aac4db6efc45bc2c8923bc0e27acafda38de94b3091f577d8772ff629",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "IND26-3",
+      "title": "Apple Security · SecCertificateCreateWithData",
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/headers/SecCertificate.h#L67-L87",
+      "use": "DER 원문으로 X.509 인증서 객체 생성과 DER 반환 API 대조",
+      "bytes": 35877,
+      "sha256": "d0cf8a0df9b1d76751148416cfa29e1822d327bce16603f16738ffd5a0d0a231",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "IND26-4",
+      "title": "Apple Developer · XPC",
+      "url": "https://developer.apple.com/documentation/xpc",
+      "use": "XPC는 프로세스 간 통신 수단",
+      "bytes": 18078,
+      "sha256": "e5be72bcffeeeaa5bf4b07c3beaccc6eb81805b5936b22151af2aa6238709444",
+      "path": null,
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "IND26-5",
+      "title": "로컬 Apple 프로그램·공유 캐시의 대상 이름 확인 코드",
+      "url": null,
+      "use": "프로그램 Apple 서명과 함수명, dyld 메타데이터 이름 참조를 재확인",
+      "bytes": 2541,
+      "sha256": "a42aa466337e1c3a3973c5270313a4ccea22bbd0d80c801a8524307706b5f501",
+      "path": "references/check_ucrt_name_sources.py",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "BR27-1",
+      "title": "macOS · remoted(8)",
+      "url": null,
+      "use": "이 Mac에서 원격 기기와 서비스의 검색을 맡는 데몬의 역할 확인",
+      "bytes": 261,
+      "sha256": "342c0ce2371d2c2f83f4df398b35087da7d7e18ee29b7b02cd0071b225a8eda6",
+      "status": "DOCUMENTED",
+      "path": null,
+      "system_path": "/usr/share/man/man8/remoted.8"
+    },
+    {
+      "id": "BR27-2",
+      "title": "설치 파일과 브리지 이름 대조 코드",
+      "url": null,
+      "use": "설치 파일 서명, 서비스 이름·OID 문자열 및 기존 직접 호출 집계 재확인",
+      "status": "CONFIRMED",
+      "path": "references/check_bridge_metadata.py",
+      "bytes": 1658,
+      "sha256": "7a49bc0d9a839861cc448ab02352f2c2488e63e342fbe0bb45d1fd62bfedf242"
+    },
+    {
+      "id": "SRC28-1",
+      "title": "현재 Mac의 Apple 서명 mobileactivationd",
+      "use": "Intel과 ARM용 코드의 인증서 입력 및 두 CA의 내장 원문 대조",
+      "status": "CONFIRMED",
+      "url": null,
+      "path": null,
+      "system_path": "/usr/libexec/mobileactivationd",
+      "bytes": 1789456,
+      "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d"
+    },
+    {
+      "id": "SRC28-2",
+      "title": "설치 파일의 공개 CA와 호출 관계 재검사",
+      "use": "서명·공개 PEM·DER·직접 호출 수를 대조한다. 실행 중인 프로세스에는 접근하지 않는다.",
+      "status": "CONFIRMED",
+      "url": null,
+      "path": "references/check_ucrt_pem_sources.py",
+      "bytes": 5487,
+      "sha256": "63a7b33f554859a999064c49fcfa9a39342db650f86ac2f65c7f32d1fe078fd4"
+    },
+    {
+      "id": "SRC28-3",
+      "title": "Apple · Building a universal macOS binary",
+      "use": "동일한 파일에 서로 다른 아키텍처의 macOS 코드가 존재할 수 있는 이유",
+      "status": "DOCUMENTED",
+      "url": "https://developer.apple.com/documentation/apple-silicon/building-a-universal-macos-binary/",
+      "path": null
+    },
+    {
+      "id": "SRC28-4",
+      "title": "RFC 7468 §5.1 · Textual Encoding of Certificates",
+      "use": "CERTIFICATE 블록을 디코딩한 뒤 X.509 원문을 대조",
+      "status": "DOCUMENTED",
+      "url": "https://www.rfc-editor.org/rfc/rfc7468.html#section-5.1",
+      "path": null
+    },
+    {
+      "id": "SRC28-5",
+      "title": "Apple · SecCertificateCopyKey",
+      "use": "세 번째 인증서에서 공개키를 얻는 API의 역할",
+      "status": "DOCUMENTED",
+      "url": "https://developer.apple.com/documentation/security/seccertificatecopykey(_:)",
+      "path": null
+    },
+    {
+      "id": "BOS29-1",
+      "title": "공개 bridgeOS 파일 검사 코드",
+      "use": "Apple 배포본에서 확인한 프로그램의 해시와 두 CA, 인증서 검사 함수의 직접 호출 수 대조",
+      "status": "CONFIRMED",
+      "path": "references/check_bridgeos_public_ca.py",
+      "url": null,
+      "bytes": 3291,
+      "sha256": "a334fc4ae589c88036a45c68956107ff8b333593d39a493eb7a1b2e3e1847a94"
+    },
+    {
+      "id": "BOS29-2",
+      "title": "Apple · 신뢰 캐시",
+      "use": "실행 코드 해시와 신뢰 캐시의 역할 참고",
+      "status": "DOCUMENTED",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/guide/security/sec7d38fbf97/web"
+    },
+    {
+      "id": "BOS29-3",
+      "title": "Apple · bridgeOS 10.3 (23P3120)",
+      "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/082-56467/962D072B-EDAB-46EC-9DB9-92019A5C59FA/iBridge2,1,iBridge2,10,iBridge2,12,iBridge2,14,iBridge2,15,iBridge2,16,iBridge2,19,iBridge2,20,iBridge2,21,iBridge2,22,iBridge2,3,iBridge2,4,iBridge2,5,iBridge2,6,iBridge2,7,iBridge2,8_10.3_23P3120_Restore.ipsw",
+      "path": null,
+      "status": "CONFIRMED",
+      "use": "Apple CDN 복원 패키지에서 필요한 항목만 받음. SHA-384와 크기는 내부 OS 이미지 기준",
+      "os_image_sha384": "b60c993a38c4072d2c90ca586cc11f99dea0370b3897710c98643dfa5c83ce889246fbc752b0fbeee6467719cdea7f6b",
+      "os_image_bytes": 176928902
+    },
+    {
+      "id": "BOS29-4",
+      "title": "Apple · bridgeOS 11.0 (24P6005)",
+      "url": "https://updates.cdn-apple.com/2026FallFCS/fullrestores/140-55161/E2CF296A-8792-4933-8B38-F810EB1D9EAD/iBridge2,1,iBridge2,10,iBridge2,12,iBridge2,14,iBridge2,15,iBridge2,16,iBridge2,19,iBridge2,20,iBridge2,21,iBridge2,22,iBridge2,3,iBridge2,4,iBridge2,5,iBridge2,6,iBridge2,7,iBridge2,8_11.0_24P6005_Restore.ipsw",
+      "path": null,
+      "status": "CONFIRMED",
+      "use": "Apple CDN 복원 패키지에서 필요한 항목만 받음. SHA-384와 크기는 내부 OS 이미지 기준",
+      "os_image_sha384": "b33b639c9a05c6765bdf1117146abc7b801384901eb752966612c65d3c004379fa38c1d3a705dc362818519a0f1cd19e",
+      "os_image_bytes": 179525029
+    },
+    {
+      "id": "PATH30-1",
+      "title": "현재 Mac의 공개 인증서와 UCRT 발급자 서명·OID 대조",
+      "use": "공개 표본 두 장을 대조군으로 사용하고 각 키체인에서 후보 수만 집계",
+      "status": "CONFIRMED",
+      "path": "references/check_public_ucrt_match.mjs",
+      "url": null,
+      "bytes": 2388,
+      "sha256": "9e0ce6cfae87131dc4032b6028499e49679034bd48115dd99e10a7b98b67f22b"
+    },
+    {
+      "id": "CONT31-1",
+      "title": "현재 Mac의 공개 컨트롤러·인증서·로그 집계",
+      "use": "Mac에서 공개적으로 확인 가능한 정보의 재검사",
+      "status": "CONFIRMED",
+      "url": null,
+      "path": "references/check_container_public_view.py",
+      "sha256": "fc5ee422038b4e49cccb63cfecd286ab193d2728b2c4c6edccd2b5087316b4f9",
+      "bytes": 4778
+    },
+    {
+      "id": "CONT31-2",
+      "title": "Apple · containermanagerd(8)",
+      "use": "macOS 컨테이너 관리자의 역할을 확인. bridgeOS 저장 위치를 추정하는 자료로 사용하지 않았다.",
+      "status": "DOCUMENTED",
+      "url": null,
+      "path": null,
+      "sha256": "44db0d56443d8dd29d1f435e2d0a8a0735109f841dde522ab7fa953c31bdd29f",
+      "bytes": 1079,
+      "system_path": "/usr/share/man/man8/containermanagerd.8"
+    },
+    {
+      "id": "CONT31-3",
+      "title": "Apple · containermanagerd_system(8)",
+      "use": "macOS의 시스템 컨테이너 관리 역할 확인",
+      "status": "DOCUMENTED",
+      "url": null,
+      "path": null,
+      "sha256": "075b6f4ead1f20c052ae6d4814d539985ae60b3f6aedce09361bb5ac90b4c286",
+      "bytes": 907,
+      "system_path": "/usr/share/man/man8/containermanagerd_system.8"
+    },
+    {
+      "id": "CONT31-4",
+      "title": "Apple · Changes To App Containers In iOS 8",
+      "status": "DOCUMENTED",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2406/_index.html",
+      "path": null,
+      "use": "일반 앱의 컨테이너 경로 배경 자료. bridgeOS 시스템 컨테이너의 UUID나 실제 상위 경로를 확정하는 근거에서 제외했다."
+    },
+    {
+      "id": "CONT31-5",
+      "title": "Apple · dispatch_once_t",
+      "url": "https://developer.apple.com/documentation/dispatch/dispatch_once_t",
+      "status": "DOCUMENTED",
+      "path": null,
+      "use": "프로세스 실행 중 한 번만 초기화하는 방식 확인"
+    },
+    {
+      "id": "ID32-1",
+      "title": "Apple Developer · TN3127 Inside Code Signing Requirements",
+      "url": "https://developer.apple.com/documentation/technotes/tn3127-inside-code-signing-requirements/",
+      "path": null,
+      "status": "DOCUMENTED",
+      "use": "코드 서명 식별자의 의미 및 번들 식별자와의 구분"
+    },
+    {
+      "id": "ID32-2",
+      "title": "Apple bridgeOS 23P3120 · Container.Class.systemData.plist",
+      "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/082-56467/962D072B-EDAB-46EC-9DB9-92019A5C59FA/iBridge2,1,iBridge2,10,iBridge2,12,iBridge2,14,iBridge2,15,iBridge2,16,iBridge2,19,iBridge2,20,iBridge2,21,iBridge2,22,iBridge2,3,iBridge2,4,iBridge2,5,iBridge2,6,iBridge2,7,iBridge2,8_10.3_23P3120_Restore.ipsw",
+      "path": null,
+      "member": "System/Library/PrivateFrameworks/ContainerManagerCommon.framework/Container.Class.systemData.plist",
+      "member_sha256": "8c905bfb8071e3684b0d3bd7ca40c3a6172415adaa0478fed890d05551a917b9",
+      "status": "CONFIRMED",
+      "use": "Apple 배포 OS 안의 시스템 데이터 클래스 설정과 ContainerManagerCommon을 대조했다. 해시는 내부 클래스 설정 파일에 적용된다."
+    },
+    {
+      "id": "ID32-3",
+      "title": "Apple bridgeOS 24P6005 · Container.Class.systemData.plist",
+      "url": "https://updates.cdn-apple.com/2026FallFCS/fullrestores/140-55161/E2CF296A-8792-4933-8B38-F810EB1D9EAD/iBridge2,1,iBridge2,10,iBridge2,12,iBridge2,14,iBridge2,15,iBridge2,16,iBridge2,19,iBridge2,20,iBridge2,21,iBridge2,22,iBridge2,3,iBridge2,4,iBridge2,5,iBridge2,6,iBridge2,7,iBridge2,8_11.0_24P6005_Restore.ipsw",
+      "path": null,
+      "member": "System/Library/PrivateFrameworks/ContainerManagerCommon.framework/Container.Class.systemData.plist",
+      "member_sha256": "8c905bfb8071e3684b0d3bd7ca40c3a6172415adaa0478fed890d05551a917b9",
+      "status": "CONFIRMED",
+      "use": "Apple 배포 OS 안의 시스템 데이터 클래스 설정과 ContainerManagerCommon을 대조했다. 해시는 내부 클래스 설정 파일에 적용된다."
+    },
+    {
+      "id": "DIR33-1",
+      "title": "Apple Foundation · NSUUID UUID",
+      "url": "https://developer.apple.com/documentation/foundation/nsuuid/uuid",
+      "path": null,
+      "status": "DOCUMENTED",
+      "use": "새 UUID를 생성하는 클래스 메서드의 의미. bridgeOS에서 어느 이름을 선택했는지는 배포 코드와 분리해 판단했다."
+    },
+    {
+      "id": "CENS34-1",
+      "title": "현재 Mac · 사용자 컨테이너 목록과 열린 경로의 교차 집계",
+      "use": "최상위 폴더, 열린 경로, 실행 앱을 교차 확인한다. 개별 폴더명은 선택한 경우에만 로컬 파일로 따로 기록한다.",
+      "path": "references/check_visible_containers.py",
+      "url": null,
+      "status": "CONFIRMED",
+      "sha256": "8ebe030a849a1e6def8d308706eff43329d78bba545cf62d238312349ed5a307",
+      "bytes": 11883
+    },
+    {
+      "id": "CENS34-2",
+      "title": "macOS · lsof(8)",
+      "use": "열린 파일·작업 디렉터리 등 각 참조의 구분과 조사 범위",
+      "path": null,
+      "url": null,
+      "status": "DOCUMENTED",
+      "sha256": "b3e81bbde414e488160ead258804afbb09438c49b3aaba2e59f185314cc8ac1e",
+      "bytes": 121953,
+      "system_path": "/usr/share/man/man8/lsof.8"
+    },
+    {
+      "id": "CENS34-3",
+      "title": "Apple · Accessing files from the macOS App Sandbox",
+      "use": "사용자 앱 컨테이너 생성 시점과 그룹 컨테이너의 용도",
+      "path": null,
+      "url": "https://developer.apple.com/documentation/security/accessing-files-from-the-macos-app-sandbox",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "CENS34-4",
+      "title": "Apple · NSWorkspace.runningApplications",
+      "use": "실행 중인 앱 식별자를 확인하는 보조 자료",
+      "path": null,
+      "url": "https://developer.apple.com/documentation/appkit/nsworkspace/runningapplications",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "SYS35-1",
+      "title": "Apple XNU · getattrlist(2)",
+      "use": "ATTR_DIR_ENTRYCOUNT의 정의와 합성 항목 제외 규칙",
+      "path": null,
+      "url": "https://github.com/apple-oss-distributions/xnu/blob/main/bsd/man/man2/getattrlist.2",
+      "status": "DOCUMENTED",
+      "system_path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/share/man/man2/getattrlist.2",
+      "bytes": 63574,
+      "sha256": "96e2816873d4d5ac84dab38ffe6da5dc24bcdaaa3adf3bfbe91332c75b5a6532"
+    },
+    {
+      "id": "SYS35-2",
+      "title": "Apple Developer Forums · On File System Permissions",
+      "use": "EPERM과 EACCES의 차이, 관리자 권한과 강제 접근 제어의 관계",
+      "path": null,
+      "url": "https://developer.apple.com/forums/thread/678819",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "SYS35-3",
+      "title": "macOS SDK · sys/attr.h",
+      "use": "getattrlist 반환 속성 비트와 디렉터리 항목 수 상수",
+      "path": null,
+      "url": null,
+      "status": "DOCUMENTED",
+      "system_path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/attr.h",
+      "bytes": 27138,
+      "sha256": "46202d465dfbdc520943b30bb1fb718a4f7efc3ae37868801485a6ca6604c003"
+    },
+    {
+      "id": "SYS35-4",
+      "title": "현재 Mac · 폴더 자체의 항목 수 대조 검사",
+      "use": "일반 사용자 권한에서 목록을 읽지 않고 반환된 속성 비트를 검사하고 같은 볼륨에서 대조한다.",
+      "path": "references/check_system_dir_count.py",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 2919,
+      "sha256": "6553c664404c4d8869ebc1a5d3601be2af231594dadc8014f1c6fe603d8c4e30"
+    },
+    {
+      "id": "SYS35-5",
+      "title": "현재 Mac · macOS mobileactivationd",
+      "use": "Apple 서명과 아키텍처별 ucrt.pem 문자열을 확인했다.",
+      "path": null,
+      "url": null,
+      "status": "CONFIRMED",
+      "system_path": "/usr/libexec/mobileactivationd",
+      "bytes": 1789456,
+      "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d"
+    },
+    {
+      "id": "SYS35-6",
+      "title": "현재 Mac · macOS mobileactivationd의 launchd 설정",
+      "use": "프로그램 이름과 고정 컨테이너 경로 설정 유무를 대조했다.",
+      "path": null,
+      "url": null,
+      "status": "CONFIRMED",
+      "system_path": "/System/Library/LaunchDaemons/com.apple.mobileactivationd.plist",
+      "bytes": 1125,
+      "sha256": "041b26c87c3a564784551457397fd037f74007548562b870305ce8819ebbb3b8"
+    },
+    {
+      "id": "SYS35-7",
+      "title": "현재 Mac · 관리자 인증 후 조사 결과",
+      "use": "일반 권한과 관리자 권한에서 디렉터리 목록 조회 결과 및 해당 프로세스의 열린 경로를 집계했다.",
+      "path": null,
+      "url": null,
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "INT36-1",
+      "title": "현재 Mac · Intel mobileactivationd의 파일명 참조와 경로 검사",
+      "use": "서명 및 Intel 코드의 문자열 상수, 경로 조합, 호출 관계와 현재 위치의 항목 유무를 대조했다.",
+      "path": "references/check_intel_ucrt_filename.py",
+      "url": null,
+      "status": "CONFIRMED",
+      "sha256": "ece343b11be072b382786b9b55c7a2c0634eee9a4a5f4f6ef0164bb21f6beb30",
+      "bytes": 10755
+    },
+    {
+      "id": "INT36-2",
+      "title": "Apple Foundation · NSSearchPathForDirectoriesInDomains",
+      "use": "경로 후보 반환 방식과 SDK의 캐시 디렉터리 및 시스템 도메인 값",
+      "path": null,
+      "url": "https://developer.apple.com/documentation/foundation/nssearchpathfordirectoriesindomains%28_%3A_%3A_%3A%29",
+      "status": "DOCUMENTED",
+      "sha256": "2aee919fc4fad808318316edae73cafb856cb6bde8d0eaff248ef75ce28b4072",
+      "bytes": 6587,
+      "system_path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPathUtilities.h"
+    },
+    {
+      "id": "INT36-3",
+      "title": "Apple Foundation · NSTemporaryDirectory",
+      "use": "복구 분기의 임시 폴더는 실행 중인 사용자 환경에 따라 결정된다.",
+      "path": null,
+      "url": "https://developer.apple.com/documentation/foundation/nstemporarydirectory%28%29",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "INT36-4",
+      "title": "Apple Foundation · NSString.stringByAppendingPathComponent",
+      "use": "경로를 조합하는 메서드의 의미",
+      "path": null,
+      "url": "https://developer.apple.com/documentation/foundation/nsstring/appendingpathcomponent%28_%3A%29",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "REF37-1",
+      "title": "Intel용 mobileactivationd · 심벌과 간접 참조 검사",
+      "url": null,
+      "path": "references/check_intel_ucrt_indirect.py",
+      "use": "두 이름을 직접 불러오지 않고 설치 프로그램의 심벌 표, 로더 보정 항목, 이름 조회 인자, 호출 관계를 확인했다.",
+      "status": "CONFIRMED",
+      "bytes": 6469,
+      "sha256": "bf725cb71db9f9e3ec15501d7e1e9c247b75e0c24058b1425b4cc5b4caf4836b"
+    },
+    {
+      "id": "REF37-2",
+      "title": "현재 Mac · 시스템 실행 파일과 Intel 캐시에서 네 가지 이름 대조",
+      "url": null,
+      "path": "references/check_intel_ucrt_consumers.py",
+      "use": "Apple 시스템 영역의 지정된 실행 파일과 공유 캐시를 읽어 대상 문자열과 양성 대조군을 계수했다.",
+      "status": "CONFIRMED",
+      "bytes": 4441,
+      "sha256": "8fc079299801da19bb218a7388fc24e734ac5788a398d0746394f6de9f988629"
+    },
+    {
+      "id": "REF37-3",
+      "title": "Apple · Overview of Dynamic Libraries",
+      "url": "https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/DynamicLibraries/100-Articles/OverviewOfDynamicLibraries.html",
+      "path": null,
+      "use": "dlsym을 사용한 이름 조회와 심벌을 내보내는 단계의 구분",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "REF37-4",
+      "title": "Apple · Dynamic Library Design Guidelines",
+      "url": "https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/DynamicLibraries/100-Articles/DynamicLibraryDesignGuidelines.html",
+      "path": null,
+      "use": "런타임에 불러온 코드가 심벌의 이름으로 주소를 얻는 과정",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "REF37-5",
+      "title": "현재 Mac · macOS mobileactivationd와 직접 연결된 라이브러리 검사 결과",
+      "url": null,
+      "path": "data/intel_ucrt_indirect.json",
+      "use": "프로그램의 Intel 부분과 18개 라이브러리의 가져오기 목록 집계",
+      "status": "CONFIRMED",
+      "bytes": 5552,
+      "sha256": "391441a077e5faebb750b32856602457d20b5600feafec2c3e3d3c27795bbcf5"
+    },
+    {
+      "id": "REF37-6",
+      "title": "현재 Mac · Intel 프로그램과 공유 캐시의 이름 대조 결과",
+      "url": null,
+      "path": "data/intel_ucrt_consumer_inventory.json",
+      "use": "읽을 수 있는 대상과 접근 오류를 구분한 집계",
+      "status": "CONFIRMED",
+      "bytes": 3415,
+      "sha256": "201110db130a365302576ebd66892607c68b4483e402fce5648ed638098bd6a2"
+    },
+    {
+      "id": "AUD38-1",
+      "title": "현재 Mac · 관리자 권한으로 확인한 9건의 측정 결과",
+      "url": null,
+      "path": "data/intel_ucrt_restricted_review.json",
+      "status": "CONFIRMED",
+      "use": "Apple 서명, Intel 부분의 크기, 네 이름의 출현 수와 두 심벌의 정의 및 외부 참조 여부를 확인했다.",
+      "bytes": 6489,
+      "sha256": "428209fa7b01b914373ee0e439b50f66004422c44815958a13f5c9edbc879024"
+    },
+    {
+      "id": "AUD38-2",
+      "title": "관리자 검사 집계와 기존 대조 자료 검증",
+      "url": null,
+      "path": "references/verify_intel_ucrt_restricted.py",
+      "status": "CONFIRMED",
+      "use": "추가 권한 없이 저장된 집계, 이전 조사 건수 및 mobileactivationd 양성 대조 결과를 교차 검증한다.",
+      "bytes": 3031,
+      "sha256": "999fae94063a72d596d70832a24264a269e6a17747d71375b335a8a859d90229"
+    },
+    {
+      "id": "LIVE39-1",
+      "title": "현재 Mac · mobileactivationd 관찰과 기존 로그의 집계",
+      "url": null,
+      "path": "data/intel_ucrt_runtime.json",
+      "use": "권한, 측정 시각, 대조군 및 대상 함수와 파일명에 관한 통계. 원문 로그 및 스택은 저장하지 않았다.",
+      "status": "CONFIRMED",
+      "bytes": 7130,
+      "sha256": "533bfa1b6124ddefb10c09c722b3ceee33017defa1a9c9f5532be6b7af64627b"
+    },
+    {
+      "id": "LIVE39-2",
+      "title": "현재 Mac · 기존 로그의 코드 위치 대조",
+      "url": null,
+      "path": "references/check_intel_ucrt_log_positions.py",
+      "use": "프로그램 빌드가 일치할 때만 기록 위치를 설치본의 함수 영역과 비교한다.",
+      "status": "CONFIRMED",
+      "bytes": 4494,
+      "sha256": "51bb56790dc8512b2695661c1a9c01ecaf417983c10dff1e8e0443d8a011a75c"
+    },
+    {
+      "id": "LIVE39-3",
+      "title": "macOS · sample(1)",
+      "url": null,
+      "path": null,
+      "use": "대상 프로세스의 호출 스택을 주기적으로 수집하는 방식과 누락 가능성",
+      "status": "DOCUMENTED",
+      "system_path": "/usr/share/man/man1/sample.1",
+      "bytes": 3905,
+      "sha256": "fdd0929543a726027215630b471e1fe4d551e7c8cdd8d3cbba4e0c6ea8195853"
+    },
+    {
+      "id": "LIVE39-4",
+      "title": "macOS · fs_usage(1)",
+      "url": null,
+      "path": null,
+      "use": "프로세스를 한정한 파일 시스템 활동 관찰 범위와 경로 표시 제한",
+      "status": "DOCUMENTED",
+      "system_path": "/usr/share/man/man1/fs_usage.1",
+      "bytes": 5174,
+      "sha256": "516b37f33b209156bb6ebffef63aa8f14c7c5b5c21535e09340ebb499dc8f97a"
+    },
+    {
+      "id": "LIVE39-5",
+      "title": "macOS · log(1)",
+      "url": null,
+      "path": null,
+      "use": "실시간 스트림과 저장된 이벤트의 구분",
+      "status": "DOCUMENTED",
+      "system_path": "/usr/share/man/man1/log.1",
+      "bytes": 21013,
+      "sha256": "d89cb620dbcab9e849161d2f3c63c4be62c5bd8240bba851d395a09fc7504c08"
+    },
+    {
+      "id": "LIVE39-6",
+      "title": "Apple · Examining File-System Usage",
+      "url": "https://developer.apple.com/library/archive/documentation/Performance/Conceptual/FileSystem/Articles/FileSystemCalls.html",
+      "path": null,
+      "use": "파일 시스템 활동으로 접근 패턴을 확인하는 방식",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "LIVE39-7",
+      "title": "Apple · Analyzing CPU profiles with call tree views",
+      "url": "https://developer.apple.com/documentation/xcode/analyzing-cpu-profiles-with-call-tree-views",
+      "path": null,
+      "use": "스택 표본과 함수별 집계의 의미",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FMM40-1",
+      "title": "현재 Mac · 나의 Mac 찾기 오류 및 복구 볼륨 검사",
+      "use": "프로세스별 수치, 관찰 시각, 파일 시스템 검사, 복구 이미지와 정리 결과. 원문 로그와 기기 식별자는 저장하지 않았다.",
+      "path": "data/find_my_recovery_check.json",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 8866,
+      "sha256": "2494a95f5df9520bc2ade7334a1dbd1b1a2d50edacd5ecdd7fbacd4987e0e7a5"
+    },
+    {
+      "id": "FMM40-2",
+      "title": "Apple · Mac의 활성화 잠금",
+      "use": "Intel T2의 요구 조건과 설정 확인",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/102541",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FMM40-3",
+      "title": "Apple · T2 칩이 탑재된 Mac의 시동 보안 유틸리티",
+      "use": "시동 보안 설정의 기본값과 확인 위치",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/102522",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FMM40-4",
+      "title": "Apple · 디스크 유틸리티로 Mac 저장 장치 복구",
+      "use": "파일 시스템 검사와 복구 범위",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/102611",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FMM40-5",
+      "title": "Apple · DFU 모드",
+      "use": "기기 Boot ROM이 USB 복구를 기다리는 상태",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/guide/security/aside/sec412a6257c/1/web/1",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FMM40-6",
+      "title": "Apple · Mac 펌웨어 되살리기 및 복원",
+      "use": "DFU 절차 및 복원 시 데이터 삭제",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/108900",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FMM40-7",
+      "title": "RFC 9110 §15.5.4",
+      "use": "HTTP 403 의미와 원인 판단 한계",
+      "path": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.4",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "FMM40-8",
+      "title": "Apple · 활성화 잠금 보안",
+      "use": "Intel T2 펌웨어와 활성화 인증서 역할",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/guide/security/sec0f8dfd030/web",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "DISK41-1",
+      "title": "현재 Mac · 복구 디스크 조회 로그와 재발급 시간 비교",
+      "use": "설정 확장 프로그램의 디스크 조회, 샌드박스 거부, UCRT 관련 시각 및 APFS 매핑. 기기 및 계정 식별자 제외.",
+      "path": "data/find_my_disk_lookup.json",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 8357,
+      "sha256": "2c786bffb3e33d10cb0e8656afc690c44f292aacf94b1bf6b8158852e9f0409f"
+    },
+    {
+      "id": "DISK41-2",
+      "title": "현재 Mac · 설정 확장 프로그램의 디스크 조회 경과 검증",
+      "use": "기존 통합 로그를 동일 부팅 세션에서 순서대로 대조한다. 원문은 출력하지 않는다. 로그 보존 기간 내에만 재현할 수 있다.",
+      "path": "references/check_find_my_disk_lookup.py",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 8553,
+      "sha256": "663e647835f6d7f3d721ab0b586fb6036a6e96974e6bb5a952497a7bf95aa7f3"
+    },
+    {
+      "id": "DISK41-3",
+      "title": "Apple · 샌드박스 접근 거부 진단",
+      "use": "샌드박스 위반의 로그 진단 근거",
+      "path": null,
+      "url": "https://developer.apple.com/documentation/security/discovering-and-diagnosing-app-sandbox-violations?language=objc",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "DISK41-4",
+      "title": "IETF · RFC 9110 15.5.4",
+      "use": "HTTP 403 의미",
+      "path": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.4",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "DISK41-5",
+      "title": "Apple · 나의 Mac 찾기 설정",
+      "use": "Apple 계정 iCloud 화면에서의 공식 설정 경로",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/102648",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "DISK41-6",
+      "title": "현재 Mac · Apple 계정과 인터넷 계정의 로컬 검사 비교",
+      "use": "두 설정 프로세스의 로컬 사전 검사 결과 및 403 전후 순서. 최종 활성화 잠금 상태는 판정하지 않는다.",
+      "path": "data/find_my_settings_comparison.json",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 5762,
+      "sha256": "7aba24266f07af2a87a8b7359d149ce825f0bc3d379116989421307b66c893b1"
+    },
+    {
+      "id": "DISK41-7",
+      "title": "현재 Mac · 30분 구간의 설정 프로세스 비교 코드",
+      "use": "두 설정 프로세스의 로컬 사전 검사 결과 및 403 전후 순서. 최종 활성화 잠금 상태는 판정하지 않는다.",
+      "path": "references/compare_find_my_settings.py",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 3099,
+      "sha256": "31d498f76284cfa4c199dbcb16b93940e0c757265abc74c261d03f8bd5044859"
+    },
+    {
+      "id": "REG42-1",
+      "title": "현재 Mac · 디스크 관리 서비스 권한, 기기 등록 응답 및 활성화 잠금 표시",
+      "use": "2026년 12월 22일 설정 프로그램별 검사와 등록 요청에 대한 세 차례 응답, 시스템 정보의 상태를 기록했다.",
+      "path": "data/find_my_registration.json",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 2979,
+      "sha256": "6edab80667e47bfbb04e88d2c96d0fc4aa6b0a278fa00c8baee6eb382524d16b"
+    },
+    {
+      "id": "REG42-2",
+      "title": "현재 Mac · 서명 및 등록 검사 코드",
+      "use": "기존 통합 로그 및 현재 디스크 정보와 코드 서명을 검사한다. 원문 로그와 식별자는 출력하지 않는다.",
+      "path": "references/check_find_my_registration.py",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 7042,
+      "sha256": "7fcfce2c89a245822caa6d72df2d9d0102a493022b18e22a5a22e140a4ebac65"
+    },
+    {
+      "id": "REG42-3",
+      "title": "Apple · Mac의 Apple 계정 기기 설정",
+      "use": "계정에 연결된 기기 목록",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/guide/mac-help/mchl78de875c/15.0/mac/15.0",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "REG42-4",
+      "title": "Apple · Touch ID 보안",
+      "use": "지문 표현 및 처리",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/105095",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "REG42-5",
+      "title": "Apple · Secure Enclave 키 보호",
+      "use": "개인키 원문을 내보내지 않는 설계",
+      "path": null,
+      "url": "https://developer.apple.com/documentation/security/protecting-keys-with-the-secure-enclave",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "REG42-6",
+      "title": "OpenSSL · X.509 지문",
+      "use": "인증서의 DER 해시",
+      "path": null,
+      "url": "https://docs.openssl.org/master/man1/openssl-x509/",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "REG42-7",
+      "title": "Apple · 지원 문의",
+      "use": "계정 및 기기 문제 정식 지원 경로",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/contact",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "RETRY43-1",
+      "title": "현재 Mac · 등록 응답과 AuthKit 기록, UCRT 요청 순서",
+      "use": "개별 네트워크 수신과 등록 응답, 재시도 예약을 구분한 관찰값",
+      "path": "data/find_my_registration_retry.json",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 11063,
+      "sha256": "8f9bf78b06093b9623ac1091f078858c440c693d9d8f7b397e7ab4d9fb28a868"
+    },
+    {
+      "id": "RETRY43-2",
+      "title": "현재 Mac · 등록 재시도 시각 대조 코드",
+      "use": "기존 통합 로그와 시스템 정보에서 상태 및 시각만 요약한다. 로그 보존 기간 내에만 재현 가능하다.",
+      "path": "references/check_find_my_retry.py",
+      "url": null,
+      "status": "CONFIRMED",
+      "bytes": 7406,
+      "sha256": "f8e1645a0d39dfc9ca9c8f89834bffe0ef65da654a3f8289e39863a9eb5807cc"
+    },
+    {
+      "id": "RETRY43-3",
+      "title": "IANA · HTTP 상태 코드 등록부",
+      "use": "432~450의 미할당 상태",
+      "path": null,
+      "url": "https://www.iana.org/assignments/http-status-codes/",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "RETRY43-4",
+      "title": "RFC 9110 제15절",
+      "use": "미등록 HTTP 상태 코드의 분류와 해석 한계",
+      "path": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "RETRY43-5",
+      "title": "Apple · Intel Mac의 안전 모드",
+      "use": "Intel Mac 안전 모드 진단 방법",
+      "path": null,
+      "url": "https://support.apple.com/ko-kr/guide/mac-help/mh21245/15.0/mac/15.0",
+      "status": "DOCUMENTED"
+    },
+    {
+      "id": "RETRY43-6",
+      "title": "사용자 사례 · 나의 Mac 찾기 등록 433과 AuthKit 메시지",
+      "use": "다른 모델에서 보고한 단일 사례다. Apple 공식 원인 또는 해결책으로 간주하지 않았다.",
+      "path": null,
+      "url": "https://www.reddit.com/r/applehelp/comments/1xsncu6/macbook_air_not_appearing_in_find_my_from_iphone/",
+      "status": "UNKNOWN"
+    }
+  ],
+  "note": "status는 기재한 사용 범위에 적용한다. path가 null이면 원본을 폴더에 보관하지 않았다. 해시는 보관 여부와 별개로 검토 당시 파일에서 계산했다."
+}

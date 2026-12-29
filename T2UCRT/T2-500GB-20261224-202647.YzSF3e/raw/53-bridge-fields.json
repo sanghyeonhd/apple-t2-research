@@ -1,0 +1,10 @@
+{
+  "tag": "53-bridge-fields",
+  "cmd": "grep -anEi 'MA: main: (build_version|should_hactivate|product_type|hardware_model|device_class):|MA: dealwith_activation: (Successfully validated .*UCRT|Activation State:|Hactivation is enabled)' raw/sysdiagnose/bridgeOS/mobileactivationd.log.{4,3,2,1,0}",
+  "start": "2026-12-24T20:31:28+09:00",
+  "end": "2026-12-24T20:31:28+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

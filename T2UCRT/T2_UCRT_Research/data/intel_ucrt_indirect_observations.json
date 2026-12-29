@@ -1,0 +1,77 @@
+{
+  "source_ids": [
+    "REF37-1",
+    "REF37-2",
+    "REF37-3",
+    "REF37-4",
+    "REF37-5",
+    "REF37-6",
+    "INT36-1",
+    "SYS35-7",
+    "BOS29-3",
+    "BOS29-4",
+    "PATH30-1"
+  ],
+  "local_date": "2026-12-22",
+  "arch": "x86_64",
+  "host_version": "15.7.4 (24G517)",
+  "log": {
+    "time": "2026-12-22T18:05:54+09:00",
+    "process": "mobileactivationd",
+    "days_requested": 30,
+    "exit_code": 0,
+    "clock_warning": true,
+    "parse_errors": 0,
+    "matching_events": 12,
+    "markers": {
+      "ucrt_filename": 0,
+      "copy_ucrt_path": 0,
+      "ucrt.pem": 0,
+      "mobileactivation/ucrt": 0,
+      "/library/activation_records/": 0,
+      "copyucrt": 1,
+      "storeucrt": 0,
+      "bridge": 0,
+      "<private>": 0
+    }
+  },
+  "narrow_log": {
+    "exit": 0,
+    "classification": [
+      {
+        "exact_tags": [
+          "copyUCRTVersionInfoWithCompletionBlock"
+        ],
+        "daemon_sender": true,
+        "daemon_process": true,
+        "marker_words": [
+          "missing"
+        ],
+        "function_prefix": false,
+        "known_substrings": [
+          "copyUCRT",
+          "copyUCRTVersionInfoWithCompletionBlock"
+        ],
+        "message_type": "Default"
+      }
+    ]
+  },
+  "access_review": {
+    "no_read_access_files": 8,
+    "directory_access_denied": 1,
+    "unscanned_root": "/System/Library/SystemExtensions"
+  },
+  "scope": {
+    "bridge_request": false,
+    "attached_to_process": false,
+    "activation_data_read": false,
+    "scope": "Apple system binaries, dyld cache, existing macOS logs and public cache path metadata"
+  },
+  "findings": {
+    "known_filename_indirect_consumer": null,
+    "known_path_builder_caller": null,
+    "host_pem_location": null,
+    "device_absolute_location": null,
+    "relative_in_bridgeOS": "Library/activation_records/ucrt.pem"
+  }
+}

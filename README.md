@@ -66,3 +66,15 @@ cd checkm9
   HoolockLinux docs 의 Pongo.bin. 각 라이선스 파일을 참고하세요.
 - `reports/` 의 로그에는 테스트 기기의 ECID/serial 이 들어 있습니다. 사적인 데이터입니다.
 - 시뮬레이션 확률은 Bayesian prior 기반 추정치이며 측정된 성공률이 아닙니다.
+
+
+## T2UCRT 기록 (2026-12-22 ~ 12-29)
+
+`T2UCRT/` — T2 UCRT / activation 연구와 Sequoia·Tahoe 설치/복구 시도의 원문 기록 일체.
+
+- `T2_UCRT_Research/` — UCRT 조사 보고서·데이터·참고자료 (reports/, data/, references/)
+- `Catalina-A2141/` — Catalina A2141(16") 쪽 Sequoia 설치/USB 작업
+- `Sequoia-TDM-500GB/` · `Sequoia-TDM-1TB-1227/` — Target Disk Mode 전송 기록
+- `EFI-Check-1227/` · `WD-FAT32-1227/` — EFI/외장 FAT32 점검 기록
+- `T2-500GB-20261224-202647.YzSF3e/` (+ .zip) — 500GB 볼륨 레코드
+- `DeepSeek/` — 관련 프롬프트·증거

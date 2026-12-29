@@ -1,0 +1,10 @@
+{
+  "tag": "01-host",
+  "cmd": "sw_vers; sysctl -n hw.model; diskutil info / | grep -E 'Device Identifier|APFS Physical Store|Disk Size'; diskutil info disk0 | grep -E 'Device Identifier|Device / Media Name|Disk Size|Device Location'; system_profiler SPiBridgeDataType",
+  "start": "2026-12-24T20:26:48+09:00",
+  "end": "2026-12-24T20:26:48+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

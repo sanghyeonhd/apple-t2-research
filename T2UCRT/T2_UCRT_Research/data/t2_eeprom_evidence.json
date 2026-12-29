@@ -1,0 +1,237 @@
+{
+  "question": "현재 Mac의 T2 Secure Enclave에 연결된 EEPROM이 시동 전 활성화 인증서 원문 또는 그 SHA-256을 저장하는가?",
+  "target": {
+    "eeprom_as_t2_secure_storage": "DOCUMENTED",
+    "activation_certificate_in_eeprom": "UNKNOWN",
+    "certificate_sha256_in_eeprom": "UNKNOWN",
+    "user_read_only_interface": "공개 조회 경로 미확인",
+    "eeprom_direct_read_performed": false,
+    "certificate_der": null,
+    "certificate_sha256": null
+  },
+  "evidence": [
+    {
+      "status": "DOCUMENTED",
+      "result": "Apple 표에서 T2의 보안 저장 장치는 EEPROM이며 Secure Enclave만 직접 접근할 수 있다. Apple은 이 비휘발성 보안 저장 장치의 엔트로피를 설명한다.",
+      "source_ids": [
+        "STORE15-1",
+        "STORE15-2"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "T2 시동 문서에는 활성화 인증서 유효성 확인 절차가 있으나 해당 인증서의 물리적 저장 위치는 명시되지 않았다.",
+      "source_ids": [
+        "FLOW13-1"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "Apple이 T2에 연결한 보안 키 저장소 검증 문서의 비휘발성 플래시 항목은 키 보관을 설명한다. EEPROM의 전체 데이터 목록은 제시하지 않는다.",
+      "source_ids": [
+        "EEP16-1",
+        "EEP16-4",
+        "EEP16-6",
+        "EEP16-7"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "Apple Silicon의 LocalPolicy lpnh는 LPN의 SHA-384다. 해당 정보를 근거로 T2 인증서 SHA-256을 추정할 수 없다.",
+      "source_ids": [
+        "EEP16-2"
+      ]
+    },
+    {
+      "status": "CONFIRMED",
+      "result": "이 Mac의 시스템 정보와 공개 SDK에서 저장 여부를 확인할 항목을 찾지 못했다.",
+      "source_ids": []
+    },
+    {
+      "status": "UNKNOWN",
+      "result": "활성화 인증서 원문 또는 지문이 실제로 EEPROM에 있는지는 아무 쪽으로도 판정하지 않았다.",
+      "source_ids": []
+    }
+  ],
+  "system_info": {
+    "time": "2026-12-22T15:36:03+09:00",
+    "model": "MacBookPro15,1",
+    "arch": "x86_64",
+    "macos": "15.7.4",
+    "build": "24G517",
+    "nonroot": true,
+    "type_count": 51,
+    "specialized_type_matches": [],
+    "full": {
+      "SPHardwareDataType": {
+        "entries": 1,
+        "unique_field_names": 17,
+        "matching_field_names": [
+          "activation_lock_status"
+        ]
+      },
+      "SPiBridgeDataType": {
+        "entries": 2,
+        "unique_field_names": 4,
+        "matching_field_names": [],
+        "t2_confirmed": true
+      },
+      "SPDiagnosticsDataType": {
+        "entries": 1,
+        "unique_field_names": 3,
+        "matching_field_names": [],
+        "diagnostic_fields": [
+          "_name",
+          "spdiags_last_run_key",
+          "spdiags_result_key"
+        ]
+      }
+    }
+  },
+  "sdk": {
+    "results": [
+      {
+        "sdk": "Command Line Tools",
+        "sdk_version": "15.5",
+        "files": 9103,
+        "read_errors": 0,
+        "hits": [],
+        "control_SecCertificateCopyData": 1
+      },
+      {
+        "sdk": "Xcode",
+        "sdk_version": "26.2",
+        "files": 10372,
+        "read_errors": 0,
+        "hits": [],
+        "control_SecCertificateCopyData": 1
+      }
+    ],
+    "scope": "macOS SDK 두 버전의 usr/include와 System/Library/Frameworks 내 공개 헤더 및 모듈 파일에서 명칭을 검색했다. 기호명 변형이나 간접 인터페이스를 모두 배제하지 않는다.",
+    "pattern": "(?i)(?:eeprom|secure[\\s_-]*non[\\s_-]*volatile[\\s_-]*storage|secure[\\s_-]*storage[\\s_-]*component|secure[\\s_-]*enclave[\\s_-]*storage|activation[\\s_-]*(?:lock[\\s_-]*)?cert(?:ificate)?|(?:UCRT|ActivationLock)[\\s_-]*(?:sha[\\s_-]*256|digest|fingerprint))",
+    "control": "SecCertificateCopyData는 양쪽의 공개 선언에서 확인한 일반 인증서 API다."
+  },
+  "document_review": {
+    "scope": "Apple의 T2 인증 목록에 연결된 NIST 공개 PDF 4건에서 텍스트를 추출하고 PDF 페이지별로 대소문자 구분 없이 검색했다. 5303 문서의 7쪽과 9쪽은 페이지 영상도 확인했다. 그림 속 문자, 다른 표현, 비공개 구현은 이 검색에 포함되지 않는다.",
+    "documents": [
+      {
+        "number": 4756,
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4756.pdf",
+        "bytes": 2687589,
+        "sha256": "6e4b35874305656f4a86d764fcb95bd044322bfa545132fa2d8a37df08ecf26f",
+        "pages": 34,
+        "pages_with_terms": {
+          "T2": [
+            7,
+            8
+          ],
+          "EEPROM": [],
+          "Activation": [],
+          "UCRT": [],
+          "UIK": [],
+          "User Identity Certificate": [],
+          "Fingerprint": [],
+          "nonvolatile_flash": [
+            6
+          ],
+          "sha256": [
+            21,
+            26,
+            28,
+            30
+          ]
+        },
+        "source_id": "EEP16-4",
+        "names_T2_in_extracted_text": true
+      },
+      {
+        "number": 5025,
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5025.pdf",
+        "bytes": 717730,
+        "sha256": "f6e76ace8094bd6d66469225c39d6c053d8fe7daca4108ef6f8c5a87783decc6",
+        "pages": 60,
+        "pages_with_terms": {
+          "T2": [],
+          "EEPROM": [],
+          "Activation": [],
+          "UCRT": [],
+          "UIK": [],
+          "User Identity Certificate": [],
+          "Fingerprint": [],
+          "nonvolatile_flash": [
+            9
+          ],
+          "sha256": [
+            21,
+            22,
+            40,
+            49,
+            52
+          ]
+        },
+        "source_id": "EEP16-5",
+        "names_T2_in_extracted_text": false
+      },
+      {
+        "number": 5303,
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5303.pdf",
+        "bytes": 652501,
+        "sha256": "993aa4e5d84862d48baf5bf7ea1bdd53280a1d25d01322256aaaea3bb8fc733c",
+        "pages": 45,
+        "pages_with_terms": {
+          "T2": [
+            5,
+            9
+          ],
+          "EEPROM": [],
+          "Activation": [],
+          "UCRT": [],
+          "UIK": [],
+          "User Identity Certificate": [],
+          "Fingerprint": [],
+          "nonvolatile_flash": [
+            7
+          ],
+          "sha256": [
+            16,
+            30,
+            39
+          ]
+        },
+        "source_id": "EEP16-6",
+        "names_T2_in_extracted_text": true
+      },
+      {
+        "number": 5307,
+        "url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5307.pdf",
+        "bytes": 629063,
+        "sha256": "d1640ca53c4b3cd2355d48fbd95854d053ffd2ed6af9e6e9e2f7480b8ecb9ba4",
+        "pages": 44,
+        "pages_with_terms": {
+          "T2": [
+            8,
+            9
+          ],
+          "EEPROM": [],
+          "Activation": [],
+          "UCRT": [],
+          "UIK": [],
+          "User Identity Certificate": [],
+          "Fingerprint": [],
+          "nonvolatile_flash": [
+            6
+          ],
+          "sha256": [
+            15,
+            29,
+            38
+          ]
+        },
+        "source_id": "EEP16-7",
+        "names_T2_in_extracted_text": true
+      }
+    ],
+    "limitations": "과거 검증 문서의 대상 환경은 현재 Mac의 설치 빌드와 일치한다고 볼 수 없다. 보안 키 저장소의 검증 범위와 전체 펌웨어의 동작을 구별했다."
+  },
+  "limits": "기존 시스템 정보의 진단 항목을 조회했다. Apple 진단을 새로 실행하지 않았다. EEPROM이나 보호 저장소, 개인키, 활성화 레코드, 토큰에 접근하지 않았다. 기기 식별정보를 저장하거나 전송하지 않았다."
+}

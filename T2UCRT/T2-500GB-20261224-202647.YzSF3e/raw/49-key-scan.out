@@ -1,0 +1,190 @@
+=== bridgeOS
+HIT logs/olddsc/DSCSYM-234640D6-2149-36B4-ACBE-6E4FE694C2BF {'mobileactivation': 2}
+HIT logs/MobileActivation/ucrt_oob_su_request.txt {'ucrt': 1, 'mobileactivation': 1}
+HIT logs/MobileActivation/mobileactivationd.log.0 {'activationstate': 7, 'activationlockstate': 3, 'ucrt': 4, 'mobileactivation': 47}
+HIT logs/MobileActivation/mobileactivationd.log.1 {'activationstate': 37, 'activationlockstate': 3, 'ucrt': 27, 'mobileactivation': 160}
+HIT logs/MobileActivation/mobileactivationd.log.2 {'should_hactivate': 10, 'activationstate': 28, 'activationlockstate': 14, 'ucrt': 36, 'mobileactivation': 138, 'ibridge': 10}
+HIT logs/MobileActivation/mobileactivationd.log.3 {'hactivation': 1, 'should_hactivate': 13, 'activationstate': 9, 'ucrt': 27, 'mobileactivation': 47, 'ibridge': 12}
+HIT logs/MobileActivation/mobileactivationd.log.4 {'should_hactivate': 20, 'activationstate': 9, 'ucrt': 24, 'mobileactivation': 57, 'ibridge': 20}
+HIT logs/UserManagement/usermanagerd.log.0 {'bridgeos': 15}
+HIT logs/OTAUpdateLogs/restore_perform.txt {'ucrt': 2}
+HIT jetsam_priority.csv {'mobileactivation': 1, 'bridgeos': 1}
+HIT ioreg/IOUSB.txt {'ibridge': 2}
+HIT ioreg/IOACPIPlane.txt {'ibridge': 2}
+HIT ioreg/IOPower.txt {'ibridge': 5}
+HIT ioreg/IOService.txt {'ibridge': 24, 'mobileactivation': 1, 'bridgeos': 7}
+HIT ioreg/IOFireWire.txt {'ibridge': 2}
+HIT ioreg/IOPort.txt {'ibridge': 2}
+HIT ioreg/IODeviceTree.txt {'bridgeos': 1, 'ibridge': 9}
+HIT sysdiagnose.log {'ucrt': 2, 'mobileactivation': 7}
+HIT mount.txt {'bridgeos': 1}
+PROCESS taskinfo.txt process: "mobileactivationd" [939]
+PROCESS taskinfo.txt coalition (type 0 RESOURCE) ID: 77 (com.apple.mobileactivationd)
+PROCESS taskinfo.txt coalition (type 1 JETSAM) ID: 78 (com.apple.mobileactivationd)
+HIT taskinfo.txt {'mobileactivation': 3, 'bridgeos': 48}
+HIT disks.txt {'bridgeos': 1}
+HIT summaries/MobileActivation.log {'ucrt': 6, 'mobileactivation': 32}
+PROCESS jetsam_priority.txt    17    0 (Idle)         4     7664KB          7792KB    N     Y     -           78  939  mobileactivationd                                                             27s            40943s          0.07%       0
+HIT jetsam_priority.txt {'mobileactivation': 1, 'bridgeos': 1}
+PROCESS ps.txt root            0     -   939     1     4004   0.0  0.0   0  0        0      0 -        ??  ?s    9:59PM   0:00.00 /usr/libexec/mobileactivationd
+HIT ps.txt {'mobileactivation': 1, 'bridgeos': 1}
+HIT remotectl_dumpstate.txt {'mobileactivation': 2, 'bridgeos': 2, 'ibridge': 4}
+HIT summaries/diagnostic_summary.log {'ucrt': 2, 'mobileactivation': 13}
+TOTAL bridgeOS {'files': 150, 'skipped_nested_and_logarchive': 88} {'data_ark': 0, 'data-ark': 0, 'dataark': 0, 'brickstate': 0, 'brick_state': 0, 'isbricked': 0, 'hactivationenabled': 0, 'hactivation': 1, 'should_hactivate': 43, 'uuidstring': 0, 'activationstate': 90, 'activation_state': 0, 'activationlockstate': 20, 'ucrttype': 0, 'ucrt': 131, 'mobileactivation': 513, 'bridgeos': 78, 'ibridge': 92}
+=== macOS
+HIT logs/systemstats/db/8971CE80-C9DB-4853-8011-3E4CC1E79FD9.coalitions.XXXXXX.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/8971CE80-C9DB-4853-8011-3E4CC1E79FD9.coalitions.Kyhlsi.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/8971CE80-C9DB-4853-8011-3E4CC1E79FD9.coalitions_private.WlOSVB.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/8971CE80-C9DB-4853-8011-3E4CC1E79FD9.coalitions.8gsFXb.stats {'mobileactivation': 1, 'bridgeos': 3}
+HIT logs/systemstats/db/756CF30D-D8C1-4DF9-B566-F3CE8F2BCC65.coalitions_private.XXXXXX.stats {'bridgeos': 2}
+HIT logs/systemstats/db/756CF30D-D8C1-4DF9-B566-F3CE8F2BCC65.coalitions.XXXXXX.stats {'bridgeos': 1}
+HIT logs/systemstats/db/859CC1C1-5E5D-42CD-BBE3-D1EF011E849A.coalitions_private.XXXXXX.stats {'bridgeos': 2}
+HIT logs/systemstats/db/859CC1C1-5E5D-42CD-BBE3-D1EF011E849A.coalitions.XXXXXX.stats {'bridgeos': 1}
+HIT logs/systemstats/db/FCE9DC17-CF7A-4424-8F82-C8B1D4E5BB8F.coalitions_private.XXXXXX.stats {'bridgeos': 2}
+HIT logs/systemstats/db/FCE9DC17-CF7A-4424-8F82-C8B1D4E5BB8F.coalitions.XXXXXX.stats {'bridgeos': 1}
+HIT logs/systemstats/db/95250CE8-C56F-4369-968C-8B41D68A245F.coalitions_private.XXXXXX.stats {'bridgeos': 2}
+HIT logs/systemstats/db/95250CE8-C56F-4369-968C-8B41D68A245F.coalitions.XXXXXX.stats {'bridgeos': 1}
+HIT logs/systemstats/db/03E7F0A3-092F-414D-A413-978F5A79D484.coalitions.XXXXXX.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/03E7F0A3-092F-414D-A413-978F5A79D484.coalitions.sJRedq.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/03E7F0A3-092F-414D-A413-978F5A79D484.coalitions_private.jVHlOF.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/03E7F0A3-092F-414D-A413-978F5A79D484.coalitions.OTjUvi.stats {'mobileactivation': 1, 'bridgeos': 1}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.XXXXXX.stats {'mobileactivation': 1, 'bridgeos': 1}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.5ga0Z3.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.dknGIk.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.Cqbnz2.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.0ZkcUD.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.MyDWFI.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.nHLwP6.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.3kNcAl.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.OqsQ96.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.f3l94U.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.CQ242K.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.T2bQyE.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.MnGeDU.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.ADGPpD.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.K1upDp.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.bBfmPd.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.w7si8w.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.OSzGLG.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.SRcaOs.stats {'mobileactivation': 4, 'bridgeos': 4}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.b4vOZl.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.FUL8Kz.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.YpSf3j.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.3AzDCM.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.1XBg4w.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.ifWc5g.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.RlGjHG.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.sfYafu.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.5LQzRx.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.OGaGMv.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.sRF96x.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.NXIs0z.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.cLV9nF.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.KgFG7H.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.xUfBNm.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.dsIzVq.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.YHPg5f.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.DdQdjH.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.TuEb96.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.CecfvD.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.BxupT5.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.5p67Gf.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.nwxfzD.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.5ZE5Lz.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.eOxG9T.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.zr7PaG.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.aM9aMD.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.71Brax.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.h0Bb7H.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.DAQBtt.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.OPkw4D.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.tDUTVh.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.0TIMO0.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.xQYBqP.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.Ji6fcR.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.5cWZCc.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.83vdYU.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.nGzU9o.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.xpy1Rr.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.Q6ZQjg.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions_private.siTNxh.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/095FEC93-C03A-43AF-B8FA-A6CA7FE96AB3.coalitions.Nn3OgE.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/CBEBE143-D4EA-48BB-85B5-3AC4ABAC2932.coalitions.XXXXXX.stats {'mobileactivation': 1, 'bridgeos': 1}
+HIT logs/systemstats/db/CBEBE143-D4EA-48BB-85B5-3AC4ABAC2932.coalitions_private.XXXXXX.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/CBEBE143-D4EA-48BB-85B5-3AC4ABAC2932.coalitions.aNmk78.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.XXXXXX.stats {'mobileactivation': 1, 'bridgeos': 1}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.TPNOtg.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.S1Py6h.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.KmoT9J.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.5sxJtd.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.CA2u5u.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.Codwxc.stats {'mobileactivation': 3, 'bridgeos': 3}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.74R971.stats {'mobileactivation': 4, 'bridgeos': 4}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions.q9cgll.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT logs/systemstats/db/18391394-08DA-4FC1-9390-80952C8B5A02.coalitions_private.bzzyko.stats {'mobileactivation': 2, 'bridgeos': 2}
+HIT mddiagnose.mdsdiagnostic/importer_diag.log {'ucrt': 20}
+HIT mddiagnose.mdsdiagnostic/store_diag.log {'uuidstring': 3}
+HIT logs/launchd/launchd.log {'ibridge': 88}
+HIT logs/launchd/launchd.log.1 {'mobileactivation': 14, 'bridgeos': 13, 'ibridge': 116}
+HIT logs/launchd/launchd.log.2 {'mobileactivation': 3, 'bridgeos': 23}
+HIT logs/olddsc/DSCSYM-1683DC0D-F489-30B4-8C36-B366A8D8C3F4 {'mobileactivation': 2, 'bridgeos': 8, 'ibridge': 2}
+HIT RunningBoard/RunningBoard_state.log {'mobileactivation': 6, 'bridgeos': 5}
+HIT network-info/skywalk.txt {'mobileactivation': 1}
+HIT network-info/NetworkInterfaces.plist {'ibridge': 6}
+HIT logs/powerlogs/powerlog_2026-12-24_20-27_D91F06CB.PLSQL {'mobileactivation': 188, 'ibridge': 107, 'ucrt': 6, 'bridgeos': 3}
+HIT spindump.txt {'bridgeos': 2, 'mobileactivation': 6, 'ucrt': 2}
+HIT logs/install.log {'bridgeos': 1034, 'ibridge': 18, 'mobileactivation': 6}
+HIT SystemConfiguration/NetworkInterfaces.plist {'ibridge': 6}
+HIT logs/fsck/fsck_apfs.log {'bridgeos': 151}
+HIT crashes_and_spins/Autoupdate_2026-12-24-070907_Denialui-MacBookPro-2.diag {'ibridge': 2}
+HIT crashes_and_spins/shutdown_stall_2026-12-24-112813_Denialui-MacBookPro-2.shutdownStall {'ucrt': 2}
+HIT crashes_and_spins/bsdtar_2026-12-24-070943_Denialui-MacBookPro-2.diag {'ibridge': 2}
+HIT crashes_and_spins/fileproviderd_2026-12-24-070404_Denialui-MacBookPro-2.diag {'ibridge': 2}
+HIT crashes_and_spins/shutdown_stall_2026-12-24-072636_Denialui-MacBookPro-2.shutdownStall {'ucrt': 2}
+HIT crashes_and_spins/ProxiedDevice-Bridge/stacks-2026-12-24-112624.ips {'mobileactivation': 1, 'bridgeos': 1, 'ibridge': 1}
+HIT launchctl-print-system.txt {'mobileactivation': 2, 'bridgeos': 2}
+HIT efi-dump-logs.txt {'bridgeos': 8}
+HIT jetsam_priority.csv {'mobileactivation': 1}
+HIT ioreg/IOPort.txt {'ibridge': 2}
+HIT ioreg/IOUSB.txt {'ibridge': 8}
+HIT ioreg/IOPower.txt {'ibridge': 61}
+HIT ioreg/IOService.txt {'ibridge': 63, 'mobileactivation': 1}
+HIT ioreg/IODeviceTree.txt {'ibridge': 3}
+HIT ioreg/IOFireWire.txt {'ibridge': 2}
+HIT ioreg/IOReg.xml {'ibridge': 47, 'mobileactivation': 1}
+HIT ioreg/IOACPIPlane.txt {'ibridge': 2}
+HIT launchctl-print-gui-501.txt {'ibridge': 2}
+HIT taskSummary.csv {'ibridge': 1}
+HIT sysdiagnose.log {'mobileactivation': 5, 'ibridge': 2}
+HIT taskinfo.txt {'bridgeos': 1, 'mobileactivation': 2}
+HIT launchctl-print-user-501.txt {'ibridge': 2}
+HIT SystemProfiler/SPiBridgeDataType.spx {'ibridge': 36}
+HIT SystemProfiler/SPHardwareDataType.spx {'ibridge': 1}
+HIT kmutil-diagnose.txt {'ibridge': 4}
+HIT summaries/MobileActivation.log {'mobileactivation': 3}
+HIT launchctl-dumpstate.txt {'activation_state': 2, 'mobileactivation': 21, 'bridgeos': 15, 'ibridge': 6}
+HIT jetsam_priority.txt {'mobileactivation': 1}
+HIT top.txt {'mobileactivation': 9}
+HIT ps.txt {'mobileactivation': 1, 'bridgeos': 1}
+HIT remotectl_dumpstate.txt {'mobileactivation': 1, 'bridgeos': 1, 'ibridge': 4}
+HIT ps_thread.txt {'mobileactivation': 1, 'bridgeos': 1}
+HIT pluginkit-501.txt {'mobileactivation': 10}
+HIT powermetrics.txt {'mobileactivation': 4, 'bridgeos': 1}
+HIT security-sysdiagnose.txt {'mobileactivation': 317}
+HIT crashes_and_spins/enumerated_CrashReporter.txt {'mobileactivation': 1}
+HIT summaries/diagnostic_summary.log {'mobileactivation': 1, 'ibridge': 1}
+TOTAL macOS {'files': 1565, 'skipped_nested_and_logarchive': 1148} {'data_ark': 0, 'data-ark': 0, 'dataark': 0, 'brickstate': 0, 'brick_state': 0, 'isbricked': 0, 'hactivationenabled': 0, 'hactivation': 0, 'should_hactivate': 0, 'uuidstring': 3, 'activationstate': 0, 'activation_state': 2, 'activationlockstate': 0, 'ucrttype': 0, 'ucrt': 32, 'mobileactivation': 831, 'bridgeos': 1506, 'ibridge': 597}
+=== embedded request plists directly inside MobileActivation logs, selected fields only
+REQUEST mobileactivationd.log.1 L18 {"BuildVersion": "24P6010", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "11.0.1", "ActivationLockIntended": 1}
+REQUEST mobileactivationd.log.1 L276 {"BuildVersion": "24P6010", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "11.0.1", "ActivationLockIntended": 1}
+REQUEST mobileactivationd.log.1 L494 {"BuildVersion": "24P6010", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "11.0.1", "ActivationLockIntended": 1}
+REQUEST mobileactivationd.log.2 L306 {"BuildVersion": "24P6010", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "11.0.1", "ActivationLockIntended": 1}
+REQUEST mobileactivationd.log.2 L531 {"BuildVersion": "24P6010", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "11.0.1", "ActivationLockIntended": 1}
+REQUEST mobileactivationd.log.3 L15 {"BuildVersion": "21P4222", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "8.4", "ActivationLockIntended": 0}
+REQUEST mobileactivationd.log.3 L477 {"BuildVersion": "24P6010", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "11.0.1", "ActivationLockIntended": 0}
+REQUEST mobileactivationd.log.3 L684 {"BuildVersion": "24P6010", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "11.0.1", "ActivationLockIntended": 0}
+REQUEST mobileactivationd.log.4 L350 {"BuildVersion": "21P4222", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "8.4", "ActivationLockIntended": 0}
+REQUEST mobileactivationd.log.4 L630 {"BuildVersion": "21P4222", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "8.4", "ActivationLockIntended": 0}
+REQUEST ucrt_oob_su_request.txt L14 {"BuildVersion": "21P4222", "DeviceClass": "Bridge", "ProductType": "iBridge2,3", "ProductVersion": "8.4"}
+=== saved response metadata
+['HTTP Status Code: 403 (forbidden)', 'Date: Sun, 05 May 2024 09:54:17 GMT', 'Content-Length: 0']

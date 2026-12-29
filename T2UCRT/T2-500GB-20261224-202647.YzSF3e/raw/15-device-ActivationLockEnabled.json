@@ -1,0 +1,10 @@
+{
+  "tag": "15-device-ActivationLockEnabled",
+  "cmd": "/usr/libexec/remotectl get-property E0E57F47-36BA-4435-9046-96E9213A90FD ActivationLockEnabled",
+  "start": "2026-12-24T20:27:11+09:00",
+  "end": "2026-12-24T20:27:11+09:00",
+  "rc": 66,
+  "timed_out": false,
+  "limit_s": 6,
+  "stdin": "closed"
+}

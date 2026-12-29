@@ -1,0 +1,10 @@
+{
+  "tag": "37-remotectl-man",
+  "cmd": "man remotectl | col -bx",
+  "start": "2026-12-24T20:28:56+09:00",
+  "end": "2026-12-24T20:28:57+09:00",
+  "rc": 1,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

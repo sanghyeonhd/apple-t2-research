@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-22",
+  "source_ids": [
+    "A",
+    "B",
+    "AI",
+    "ATT",
+    "CALL25-2",
+    "SRC28-4",
+    "BOS29-3",
+    "BOS29-4",
+    "PATH30-1"
+  ],
+  "path": {
+    "namespace": "bridgeOS mobileactivationd system container",
+    "container_relative": "Library/activation_records/ucrt.pem",
+    "relative_status": "CONFIRMED",
+    "absolute_on_device": null,
+    "absolute_status": "UNKNOWN"
+  },
+  "certificate": {
+    "device_leaf_DER": null,
+    "device_leaf_DER_sha256": null,
+    "status": "UNKNOWN",
+    "fingerprint_scope": "첫 번째 인증서를 DER로 변환한 값에 대한 SHA-256"
+  },
+  "bridgeOS_images": {
+    "23P3120": {
+      "build": "23P3120",
+      "program_sha256": "b5fee9f64831eb2019d88fc11d95b36bbbeb30aadd8677cb2fa86510ae38c009",
+      "os_image_sha384": "b60c993a38c4072d2c90ca586cc11f99dea0370b3897710c98643dfa5c83ce889246fbc752b0fbeee6467719cdea7f6b",
+      "manifest_digest_matches": true,
+      "deployment_image_read_only": true,
+      "OS_image_filename_hits": 0,
+      "directory_listing_errors": 0,
+      "system_container_entitlement": true,
+      "base": "bridgeOS mobileactivationd system container",
+      "base_resolved_at_runtime": true,
+      "relative_directory": "Library/activation_records",
+      "filename": "ucrt.pem",
+      "path_symbol_matches_both": true,
+      "helper_call_count": {
+        "read": 1,
+        "store": 3
+      },
+      "tools": [
+        "otool",
+        "llvm-objdump"
+      ],
+      "first_certificate_index": 0
+    },
+    "24P6005": {
+      "build": "24P6005",
+      "program_sha256": "26a218e981dc9dee789ac1167bc608c38f8a9264158e7701aeff538cd13aae72",
+      "os_image_sha384": "b33b639c9a05c6765bdf1117146abc7b801384901eb752966612c65d3c004379fa38c1d3a705dc362818519a0f1cd19e",
+      "manifest_digest_matches": true,
+      "deployment_image_read_only": true,
+      "OS_image_filename_hits": 0,
+      "directory_listing_errors": 0,
+      "system_container_entitlement": true,
+      "base": "bridgeOS mobileactivationd system container",
+      "base_resolved_at_runtime": true,
+      "relative_directory": "Library/activation_records",
+      "filename": "ucrt.pem",
+      "path_symbol_matches_both": true,
+      "helper_call_count": {
+        "read": 1,
+        "store": 3
+      },
+      "tools": [
+        "otool",
+        "llvm-objdump"
+      ],
+      "first_certificate_index": 0
+    }
+  },
+  "macOS_public_checks": {
+    "hw_model": "MacBookPro15,1",
+    "system_version": "15.7.4",
+    "builds": [
+      "23P3120",
+      "24P6005"
+    ],
+    "has_Apple_T2": true,
+    "hardware_fields_with_ucrt_markers": 0,
+    "exact_public_ioreg_properties": {
+      "UCRT": false,
+      "ucrt": false,
+      "UCRTCertificate": false,
+      "UniqueDeviceCertificate": false,
+      "UCRTData": false,
+      "UCRTPEM": false,
+      "UCRTDER": false,
+      "UCRTSHA256": false,
+      "UCRT-SHA256": false,
+      "ucrt-sha256": false,
+      "UCRTFingerprint": false,
+      "UCRTCertificateSHA256": false,
+      "UniqueDeviceCertificateSHA256": false,
+      "UCRTDigest": false,
+      "UCRTHash": false,
+      "model": true
+    },
+    "spotlight": {
+      "ucrt.pem": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.der": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.cer": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.crt": {
+        "hits": 0,
+        "outside_project": 0
+      }
+    },
+    "public_certificate_check": {
+      "control": {
+        "iPhone7": {
+          "verified": true,
+          "embedded": true,
+          "named": true
+        },
+        "apple_test": {
+          "verified": false,
+          "embedded": true,
+          "named": true
+        }
+      },
+      "checked": {
+        "login": {
+          "total": 33,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        },
+        "system": {
+          "total": 24,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        },
+        "roots": {
+          "total": 154,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        }
+      },
+      "distinct": 209
+    },
+    "existing_log": {
+      "process": "mobileactivationd",
+      "requested": "30d",
+      "counts": {
+        "ucrt_events": 12,
+        "sha256_labels": 0,
+        "hex_32_bytes": 0,
+        "pem_markers": 0,
+        "filename": 0
+      },
+      "clock_warn": true,
+      "exit": 0,
+      "errors": 0
+    },
+    "spotlight_limit": "인덱스 기반의 이름 검색이다. 작업 폴더에 있는 대조용 ucrt.cer도 검색되지 않아 파일 부재의 근거로 쓰지 않았다.",
+    "spotlight_control_known_file_exists": true
+  },
+  "limitations": [
+    "시스템 컨테이너의 절대경로는 실제 T2에서 확인하지 않았다.",
+    "배포 OS 이미지에는 기기별 상태가 포함된다는 보장이 없다.",
+    "로그 조회에서 시계 조정 경고가 있었다.",
+    "키체인 검사 코드는 이름·발급자 서명·OID를 대조하며 기기 신뢰 평가를 수행하지 않는다."
+  ],
+  "read_only": {
+    "runtime_T2_storage_access": false,
+    "activation_records_read": false,
+    "raw_logs_saved": false,
+    "live_requests_to_bridge": false,
+    "private_keys_accessed": false,
+    "user_files_removed": false
+  }
+}

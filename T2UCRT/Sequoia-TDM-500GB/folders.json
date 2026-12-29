@@ -1,0 +1,58 @@
+{
+  "topLevelOnly": true,
+  "nonHidden": true,
+  "summary": {
+    "Desktop": {
+      "source": 99,
+      "target": 99,
+      "sameNameAndType": 99,
+      "sizeDifference": 0
+    },
+    "Documents": {
+      "source": 11,
+      "target": 11,
+      "sameNameAndType": 11,
+      "sizeDifference": 0
+    },
+    "Downloads": {
+      "source": 354,
+      "target": 354,
+      "sameNameAndType": 354,
+      "sizeDifference": 0
+    },
+    "Music": {
+      "source": 2,
+      "target": 2,
+      "sameNameAndType": 2,
+      "sizeDifference": 0
+    },
+    "Movies": {
+      "source": 2,
+      "target": 2,
+      "sameNameAndType": 2,
+      "sizeDifference": 0
+    },
+    "Pictures": {
+      "source": 4,
+      "target": 4,
+      "sameNameAndType": 4,
+      "sizeDifference": 0
+    },
+    "Public": {
+      "source": 1,
+      "target": 1,
+      "sameNameAndType": 1,
+      "sizeDifference": 0
+    },
+    "Applications": {
+      "source": 83,
+      "target": 83,
+      "sameNameAndType": 83,
+      "sizeDifference": 0
+    }
+  },
+  "hostBase": "Broken",
+  "hostFileVault": false,
+  "mediaPartitionBytes": 33028960256,
+  "systemContainerBytes": 466799996928
+}

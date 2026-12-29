@@ -1,0 +1,6 @@
+{
+  "efiBytes": 199999488,
+  "unchangedNeighbors": true,
+  "fsck": true,
+  "method": "diskutil fill"
+}

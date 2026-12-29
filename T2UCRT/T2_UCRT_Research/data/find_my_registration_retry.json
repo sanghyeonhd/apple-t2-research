@@ -1,0 +1,430 @@
+{
+  "start": "2026-12-22 18:20:15",
+  "end_exclusive": "2026-12-22 18:56:00",
+  "timezone": "Asia/Seoul",
+  "single_boot": true,
+  "ordered_by": "machTimestamp",
+  "split": "18:42:18",
+  "before": {
+    "register_response": 0,
+    "unregister_response": 1,
+    "request_ucrt_change": 1,
+    "ucrt_reissue_request": 1,
+    "ucrt_server_error": 2,
+    "authkit_reprovision_not_allowed_non_gs": 0,
+    "ucrt_state_read_without_error": 0
+  },
+  "after": {
+    "register_response": 4,
+    "unregister_response": 0,
+    "request_ucrt_change": 0,
+    "ucrt_reissue_request": 0,
+    "ucrt_server_error": 0,
+    "authkit_reprovision_not_allowed_non_gs": 4,
+    "ucrt_state_read_without_error": 8
+  },
+  "registration_attempts": [
+    {
+      "received": "18:42:27.799084",
+      "authkit_non_gs": "18:42:27.811450",
+      "response_to_authkit_ms": 12.366,
+      "summary": "18:42:27.849693",
+      "client_response_time": "18:42:27.849831",
+      "status": 433,
+      "next_retry": "18:43:27"
+    },
+    {
+      "received": "18:43:28.712679",
+      "authkit_non_gs": "18:43:28.749476",
+      "response_to_authkit_ms": 36.797,
+      "summary": "18:43:28.754485",
+      "client_response_time": "18:43:28.754729",
+      "status": 433,
+      "next_retry": "18:46:28"
+    },
+    {
+      "received": "18:46:29.898372",
+      "authkit_non_gs": "18:46:29.903532",
+      "response_to_authkit_ms": 5.16,
+      "summary": "18:46:29.908085",
+      "client_response_time": "18:46:29.908230",
+      "status": 433,
+      "next_retry": "18:55:29"
+    },
+    {
+      "received": "18:55:30.748616",
+      "authkit_non_gs": "18:55:30.753626",
+      "response_to_authkit_ms": 5.01,
+      "summary": "18:55:30.759992",
+      "client_response_time": "18:55:30.760254",
+      "status": 433,
+      "next_retry": "19:22:30"
+    }
+  ],
+  "observations": [
+    {
+      "time": "18:21:33.784632",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_received",
+      "status": 200
+    },
+    {
+      "time": "18:21:33.789652",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_summary",
+      "status": 200
+    },
+    {
+      "time": "18:21:33.789800",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "unregister_response",
+      "status": 200,
+      "error_null": true
+    },
+    {
+      "time": "18:21:33.790039",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "unregister_no_retry"
+    },
+    {
+      "time": "18:21:33.823442",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "request_ucrt_change"
+    },
+    {
+      "time": "18:21:33.824262",
+      "source": "mobileactivationd",
+      "process": "mobileactivationd",
+      "event": "ucrt_reissue_request"
+    },
+    {
+      "time": "18:21:36.953864",
+      "source": "CFNetwork",
+      "process": "mobileactivationd",
+      "event": "network_received",
+      "status": 403
+    },
+    {
+      "time": "18:21:36.954136",
+      "source": "CFNetwork",
+      "process": "mobileactivationd",
+      "event": "network_summary",
+      "status": 403
+    },
+    {
+      "time": "18:21:36.984498",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_server_error",
+      "status": 403,
+      "requested_lock": null
+    },
+    {
+      "time": "18:21:36.984584",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_server_error",
+      "status": 403,
+      "requested_lock": "false"
+    },
+    {
+      "time": "18:42:26.300078",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_send"
+    },
+    {
+      "time": "18:42:27.799084",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_received",
+      "status": 433
+    },
+    {
+      "time": "18:42:27.811450",
+      "source": "AuthKit",
+      "process": "findmydeviced",
+      "event": "authkit_reprovision_not_allowed_non_gs"
+    },
+    {
+      "time": "18:42:27.811487",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "authentication_declines_continuation"
+    },
+    {
+      "time": "18:42:27.849693",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_summary",
+      "status": 433
+    },
+    {
+      "time": "18:42:27.849831",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_response",
+      "status": 433,
+      "error_null": true
+    },
+    {
+      "time": "18:42:27.849995",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_retry_scheduled",
+      "scheduled_for": "18:43:27"
+    },
+    {
+      "time": "18:42:35.346562",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_state_read_without_error"
+    },
+    {
+      "time": "18:42:35.346566",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "activation_locked_callback",
+      "value": 0
+    },
+    {
+      "time": "18:42:59.829573",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_state_read_without_error"
+    },
+    {
+      "time": "18:42:59.829577",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "activation_locked_callback",
+      "value": 0
+    },
+    {
+      "time": "18:43:27.850135",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "daemon_retry_now"
+    },
+    {
+      "time": "18:43:28.712679",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_received",
+      "status": 433
+    },
+    {
+      "time": "18:43:28.749476",
+      "source": "AuthKit",
+      "process": "findmydeviced",
+      "event": "authkit_reprovision_not_allowed_non_gs"
+    },
+    {
+      "time": "18:43:28.749533",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "authentication_declines_continuation"
+    },
+    {
+      "time": "18:43:28.754485",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_summary",
+      "status": 433
+    },
+    {
+      "time": "18:43:28.754729",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_response",
+      "status": 433,
+      "error_null": true
+    },
+    {
+      "time": "18:43:28.755033",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_retry_scheduled",
+      "scheduled_for": "18:46:28"
+    },
+    {
+      "time": "18:43:45.558767",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_state_read_without_error"
+    },
+    {
+      "time": "18:43:45.558771",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "activation_locked_callback",
+      "value": 0
+    },
+    {
+      "time": "18:44:37.544601",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_state_read_without_error"
+    },
+    {
+      "time": "18:44:37.544604",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "activation_locked_callback",
+      "value": 0
+    },
+    {
+      "time": "18:46:28.755140",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "daemon_retry_now"
+    },
+    {
+      "time": "18:46:29.898372",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_received",
+      "status": 433
+    },
+    {
+      "time": "18:46:29.903532",
+      "source": "AuthKit",
+      "process": "findmydeviced",
+      "event": "authkit_reprovision_not_allowed_non_gs"
+    },
+    {
+      "time": "18:46:29.903566",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "authentication_declines_continuation"
+    },
+    {
+      "time": "18:46:29.908085",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_summary",
+      "status": 433
+    },
+    {
+      "time": "18:46:29.908230",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_response",
+      "status": 433,
+      "error_null": true
+    },
+    {
+      "time": "18:46:29.908355",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_retry_scheduled",
+      "scheduled_for": "18:55:29"
+    },
+    {
+      "time": "18:46:44.254761",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_state_read_without_error"
+    },
+    {
+      "time": "18:46:44.254765",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "activation_locked_callback",
+      "value": 0
+    },
+    {
+      "time": "18:47:28.274400",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_state_read_without_error"
+    },
+    {
+      "time": "18:47:28.274403",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "activation_locked_callback",
+      "value": 0
+    },
+    {
+      "time": "18:49:41.019043",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_state_read_without_error"
+    },
+    {
+      "time": "18:49:41.019046",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "activation_locked_callback",
+      "value": 0
+    },
+    {
+      "time": "18:52:21.951615",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "ucrt_state_read_without_error"
+    },
+    {
+      "time": "18:52:21.951618",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "activation_locked_callback",
+      "value": 0
+    },
+    {
+      "time": "18:55:29.909168",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "daemon_retry_now"
+    },
+    {
+      "time": "18:55:30.748616",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_received",
+      "status": 433
+    },
+    {
+      "time": "18:55:30.753626",
+      "source": "AuthKit",
+      "process": "findmydeviced",
+      "event": "authkit_reprovision_not_allowed_non_gs"
+    },
+    {
+      "time": "18:55:30.753768",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "authentication_declines_continuation"
+    },
+    {
+      "time": "18:55:30.759992",
+      "source": "CFNetwork",
+      "process": "findmydeviced",
+      "event": "network_summary",
+      "status": 433
+    },
+    {
+      "time": "18:55:30.760254",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_response",
+      "status": 433,
+      "error_null": true
+    },
+    {
+      "time": "18:55:30.760508",
+      "source": "findmydeviced",
+      "process": "findmydeviced",
+      "event": "register_retry_scheduled",
+      "scheduled_for": "19:22:30"
+    }
+  ],
+  "activation_lock_status": "activation_lock_disabled",
+  "last_check": "2026-12-22T18:56:04+09:00"
+}

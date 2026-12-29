@@ -1,0 +1,12 @@
+{
+  "finished": "2026-12-27T16:23:38+09:00",
+  "backupFiles": 74,
+  "backupHashesRechecked": true,
+  "removedFiles": 74,
+  "partitionCount": 5,
+  "layoutAndIdentifiersUnchanged": true,
+  "installersBlessedAndBootHashesUnchanged": true,
+  "installerFileSizesTimesAndInodesUnchanged": true,
+  "WD_EFI_unmounted": true,
+  "firmwareOrStartupChanges": false
+}

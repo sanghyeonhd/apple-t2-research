@@ -1,0 +1,56 @@
+{
+  "start": "2026-12-27T16:33:14+09:00",
+  "bootEFI": {
+    "Catalina": "800a8c46ea2d2bc89ae197781ad6350a61eaca346f1363fa03865114d5e5449c",
+    "Sequoia": "0ba809f181fac0e7bd6dd00e11890c0a33f163cc22393063ba1089a870395243"
+  },
+  "results": {
+    "Catalina/SharedSupport/AppleDiagnostics.chunklist": {
+      "sha256": "470373d2525a694c09dff216aaf54babd85d7aac4434699fc1274ef117aa572a",
+      "bytes": 328,
+      "matches": true
+    },
+    "Catalina/SharedSupport/InstallInfo.plist": {
+      "sha256": "33aa3b3c2710f57298f4e0f352e2f434044bf25e58bce25342dfc08dfea956cd",
+      "bytes": 1386,
+      "matches": true
+    },
+    "Catalina/SharedSupport/BaseSystem.chunklist": {
+      "sha256": "969357a605fcff62c40cdfda872771268a0ded2483bc4a279baae0254386da09",
+      "bytes": 2020,
+      "matches": true
+    },
+    "Catalina/Info.plist": {
+      "sha256": "744df37c6107d4ef13fcb0a938ff801f6eff222aa387d1f67451f334b8c950b7",
+      "bytes": 2520,
+      "matches": true
+    },
+    "Catalina/Resources/createinstallmedia": {
+      "sha256": "db9d5b4300b03820b84cc92b53ef17622173401d01fa1c892fc6a1433b9dea27",
+      "bytes": 101168,
+      "matches": true
+    },
+    "Catalina/SharedSupport/AppleDiagnostics.dmg": {
+      "sha256": "7b322e1b3b617bd3b290ab9b7702e8c61dc162c9c900209e236fe92e5785c0db",
+      "bytes": 3147529,
+      "matches": true
+    },
+    "Catalina/SharedSupport/BaseSystem.dmg": {
+      "sha256": "cff7d84d1df07ad67c9f13ae7e735492a2ae6ba9b05b18831068e877b565b081",
+      "bytes": 498625205,
+      "matches": true
+    },
+    "Catalina/SharedSupport/InstallESD.dmg": {
+      "sha256": "0805a61eebfaa6fbf20b1a70c56b8baeddb83ebdf1ca70320c6f13e3cd412c96",
+      "bytes": 7737578258,
+      "matches": true
+    },
+    "Sequoia/SharedSupport/SharedSupport.dmg": {
+      "sha256": "545eaf52ee93ba09f5a6be082736d8f92ee6cd65062fd7a471e1e4434125e4ad",
+      "bytes": 15653327810,
+      "matches": true
+    }
+  },
+  "end": "2026-12-27T16:37:00+09:00",
+  "allMatch": true
+}

@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Seoul",
+  "machine": {
+    "model": "MacBookPro15,1",
+    "cpu": "x86_64",
+    "controller": "Apple T2",
+    "os": "macOS 15.7.4",
+    "build": "24G517"
+  },
+  "source_ids": [
+    "A",
+    "AI",
+    "AR",
+    "ATT",
+    "SIL",
+    "FLOW13-1",
+    "FLOW13-4",
+    "POLICY12-1",
+    "ROOT21-3",
+    "PROG24-1",
+    "PROG24-2",
+    "PROG24-3",
+    "PROG24-4",
+    "PROG24-5"
+  ],
+  "roles": {
+    "reissue_requester": {
+      "status": "CONFIRMED",
+      "program": "findmydeviced",
+      "events": 7
+    },
+    "receiver": {
+      "status": "CONFIRMED",
+      "program": "mobileactivationd"
+    },
+    "local_verification_candidate": {
+      "status": "INFERRED",
+      "program": "mobileactivationd"
+    },
+    "CTEvaluateUcrt_executed": "UNKNOWN",
+    "CTEvaluateUcrt_direct_caller": "UNKNOWN",
+    "device_ucrt_first_source": "UNKNOWN",
+    "device_intermediate_first_source": "UNKNOWN",
+    "device_root_der_first_source": "UNKNOWN",
+    "same_as_boot_certificate": "UNKNOWN",
+    "actual_device_uik": "UNKNOWN"
+  },
+  "programs": {
+    "mobileactivationd": {
+      "label": "com.apple.mobileactivationd",
+      "program": "/usr/libexec/mobileactivationd",
+      "identifier": "com.apple.mobileactivationd",
+      "apple_signature": true,
+      "architectures": [
+        "x86_64",
+        "arm64e"
+      ],
+      "file_sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+      "definitions": [
+        "CTEvaluateUcrt",
+        "CTEvaluateUcrtTestRoot"
+      ],
+      "imports": [
+        "SecTrustCreateWithCertificates",
+        "SecTrustEvaluate",
+        "SecTrustSetAnchorCertificates"
+      ],
+      "markers": [
+        "UniqueDeviceCertificate",
+        "1.2.840.113635.100.10.1",
+        "Failed to verify UCRT.",
+        "UCRT reissue requested by",
+        "Failed to copy UCRT.",
+        "Failed to store UCRT."
+      ]
+    },
+    "findmydeviced": {
+      "label": "com.apple.icloud.findmydeviced",
+      "program": "/usr/libexec/findmydeviced",
+      "identifier": "com.apple.icloud.findmydeviced",
+      "apple_signature": true,
+      "architectures": [
+        "x86_64",
+        "arm64e"
+      ],
+      "file_sha256": "822af8e535c55f6bf9c8157b92792d03974406a8280cb1f2efb7097804a5f687",
+      "definitions": [],
+      "imports": [],
+      "markers": []
+    },
+    "trustd": {
+      "label": "com.apple.trustd",
+      "program": "/usr/libexec/trustd",
+      "identifier": "com.apple.trustd",
+      "apple_signature": true,
+      "architectures": [
+        "x86_64",
+        "arm64e"
+      ],
+      "file_sha256": "480549152a44788b23c52daf2e5a8c66012d8349e71218e6cf40dbdaeeae2128",
+      "definitions": [],
+      "imports": [],
+      "markers": []
+    }
+  },
+  "checks": {
+    "AR": "SEP Root CA",
+    "AI": "FDRDC-UCRT-SUBCA",
+    "scope": "앱 내 기존 공개키와 동일한 SPKI 전체의 일치, 기준 DER 및 DER 지문 일치, 같은 공개키를 포함하는 연속 DER X.509의 확인",
+    "public_ca": {
+      "file_sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+      "architectures": {
+        "x86_64": {
+          "AR": {
+            "subject_public_key_info_bytes": 120,
+            "spki_sha256": "5b698e1234f24400a4205c6435d11bc3aa79d42c7e4f5d9af8a0092cef2ecf37",
+            "curve": "secp384r1",
+            "same_certificate_der": false,
+            "same_certificate_sha256": false,
+            "matching_public_keys": [
+              {
+                "sha256": "5b698e1234f24400a4205c6435d11bc3aa79d42c7e4f5d9af8a0092cef2ecf37",
+                "equal": true,
+                "verifies_child": true
+              }
+            ],
+            "matching_x509_containers": 0
+          },
+          "AI": {
+            "subject_public_key_info_bytes": 91,
+            "spki_sha256": "58afbbbce492cd5e3a9b11bcc5198b9bb55005a1c700cbdfafc03fba455ff43b",
+            "curve": "prime256v1",
+            "same_certificate_der": false,
+            "same_certificate_sha256": false,
+            "matching_public_keys": [],
+            "matching_x509_containers": 0
+          }
+        },
+        "arm64": {
+          "AR": {
+            "subject_public_key_info_bytes": 120,
+            "spki_sha256": "5b698e1234f24400a4205c6435d11bc3aa79d42c7e4f5d9af8a0092cef2ecf37",
+            "curve": "secp384r1",
+            "same_certificate_der": false,
+            "same_certificate_sha256": false,
+            "matching_public_keys": [
+              {
+                "sha256": "5b698e1234f24400a4205c6435d11bc3aa79d42c7e4f5d9af8a0092cef2ecf37",
+                "equal": true,
+                "verifies_child": true
+              }
+            ],
+            "matching_x509_containers": 0
+          },
+          "AI": {
+            "subject_public_key_info_bytes": 91,
+            "spki_sha256": "58afbbbce492cd5e3a9b11bcc5198b9bb55005a1c700cbdfafc03fba455ff43b",
+            "curve": "prime256v1",
+            "same_certificate_der": false,
+            "same_certificate_sha256": false,
+            "matching_public_keys": [],
+            "matching_x509_containers": 0
+          }
+        }
+      }
+    }
+  },
+  "logs": {
+    "scope": "보존되어 일반 사용자에게 표시된 이벤트. 요청한 기간 전체가 보존됐는지 확인할 수 없다. 시계 조정 경고가 발생했다. 원문 및 식별값은 보관하지 않았다.",
+    "event_scope": "두 프로그램 각각 30일 범위 지정, 키워드별 중복 집계 가능. 시간 분류는 화면에 표시된 현지 시각이며 14시 이전과 14시부터 16시 16분, 그 이후를 구분했다.",
+    "found": [
+      {
+        "program": "mobileactivationd",
+        "count": 12,
+        "window": "30d",
+        "exit": 0,
+        "clock_warning": true,
+        "days": {
+          "2026-12-18": 2,
+          "2026-12-21": 2,
+          "2026-12-22": 8
+        },
+        "requests": [
+          [
+            "reissue",
+            "findmydeviced",
+            7
+          ],
+          [
+            "dep enrollment state",
+            "not retained",
+            1
+          ],
+          [
+            "version info",
+            "not retained",
+            1
+          ]
+        ],
+        "explicit_evaluation_name_hits": 0,
+        "explicit_intermediate_name_hits": 0,
+        "explicit_root_name_hits": 0,
+        "parse_errors": 0,
+        "displayed_before_14_local": 12,
+        "displayed_during_prior_research": 0
+      },
+      {
+        "program": "findmydeviced",
+        "count": 43,
+        "window": "30d",
+        "exit": 0,
+        "clock_warning": true,
+        "days": {
+          "2026-12-22": 43
+        },
+        "requests": [],
+        "explicit_evaluation_name_hits": 0,
+        "explicit_intermediate_name_hits": 0,
+        "explicit_root_name_hits": 0,
+        "parse_errors": 0,
+        "displayed_before_14_local": 7,
+        "displayed_during_prior_research": 36
+      }
+    ],
+    "trustd": [
+      {
+        "program": "trustd",
+        "window": "1d",
+        "exit": 0,
+        "clock_warning": true,
+        "matches": 0,
+        "parse_errors": 0
+      },
+      {
+        "program": "trustd",
+        "window": "30m",
+        "exit": 0,
+        "clock_warning": true,
+        "matches": 0,
+        "parse_errors": 0
+      }
+    ],
+    "query_terms": [
+      "UCRT",
+      "UniqueDeviceCertificate",
+      "UniqueDeviceIdentifierCertificate",
+      "SEP Root CA",
+      "1.2.840.113635.100.1.72",
+      "1.2.840.113635.100.6.44"
+    ],
+    "uncounted": "광범위한 통계와 복수 프로세스 검색은 중단하고, 완료된 프로그램별 집계만 사용했다."
+  },
+  "device_changes": false,
+  "triggered_reissue": false,
+  "certificate_request_sent": false,
+  "private_keys_read": false,
+  "activation_records_read": false,
+  "raw_logs_saved": false
+}

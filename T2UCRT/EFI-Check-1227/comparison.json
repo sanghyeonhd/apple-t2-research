@@ -1,0 +1,77 @@
+{
+  "inspected": "2026-12-27T16:17:39+09:00",
+  "WDPartitions": {
+    "disk2s1": {
+      "type": "Microsoft Basic Data",
+      "bytes": 874339364864,
+      "offset": 1048576,
+      "volume": "Elements",
+      "beforeSequoiaBytes": 874339364864,
+      "beforeSequoiaOffset": 1048576,
+      "beforeSequoiaIDsMatch": true
+    },
+    "disk2s2": {
+      "type": "EFI",
+      "bytes": 199229440,
+      "offset": 874340417536,
+      "volume": "EFI",
+      "beforeSequoiaBytes": 199999488,
+      "beforeSequoiaOffset": 874340417536,
+      "beforeSequoiaIDsMatch": false
+    },
+    "disk2s3": {
+      "type": "Apple_HFS",
+      "bytes": 15865782272,
+      "offset": 874540417024,
+      "volume": "Install macOS Catalina",
+      "beforeSequoiaBytes": 15865782272,
+      "beforeSequoiaOffset": 874540417024,
+      "beforeSequoiaIDsMatch": true,
+      "Dec23IDsMatch": true,
+      "Dec27IDsMatch": true
+    },
+    "disk2s4": {
+      "type": "Apple_APFS",
+      "bytes": 75999997952,
+      "offset": 890540417024,
+      "volume": "",
+      "beforeSequoiaBytes": 109630148608,
+      "beforeSequoiaOffset": 890540417024,
+      "beforeSequoiaIDsMatch": true
+    },
+    "disk2s5": {
+      "type": "Apple_HFS",
+      "bytes": 33495932928,
+      "offset": 966540414976,
+      "volume": "Install macOS Sequoia",
+      "Dec23IDsMatch": true,
+      "Dec27IDsMatch": true
+    },
+    "disk3s1": {
+      "type": "41504653-0000-11AA-AA11-00306543ECAC",
+      "bytes": 75999997952,
+      "offset": null,
+      "volume": "CatalinaExternal",
+      "beforeSequoiaBytes": 109630148608,
+      "beforeSequoiaOffset": null,
+      "beforeSequoiaIDsMatch": true,
+      "Dec23IDsMatch": true,
+      "Dec27IDsMatch": true
+    }
+  },
+  "commonEFIPaths": [
+    "efi/boot/bootx64.efi"
+  ],
+  "identicalSHA256Count": 0,
+  "earlierMatchCount": 11,
+  "latestMatchCount": 11,
+  "sameBootChecks": true,
+  "sameVersions": true,
+  "latestRootItems": {
+    "source": 568,
+    "target": 568,
+    "sameNameAndType": 568,
+    "sizeDifference": 0
+  },
+  "sequoiaImageReferenceMatchesDec23": true
+}

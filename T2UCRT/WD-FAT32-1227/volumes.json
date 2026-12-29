@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-27T16:33:35+09:00",
+  "matchesFirstLayout": {
+    "type": true,
+    "name": true,
+    "format": true,
+    "offset": true,
+    "bytes": true
+  },
+  "volumes": {
+    "disk2s1": {
+      "volumeName": "Elements",
+      "isMounted": true,
+      "readOnly": true,
+      "rootListReadable": true
+    },
+    "disk2s3": {
+      "volumeName": "Install macOS Catalina",
+      "isMounted": true,
+      "readOnly": false,
+      "rootListReadable": true
+    },
+    "disk2s5": {
+      "volumeName": "Install macOS Sequoia",
+      "isMounted": true,
+      "readOnly": false,
+      "rootListReadable": true
+    },
+    "disk3s1": {
+      "volumeName": "CatalinaExternal",
+      "isMounted": true,
+      "readOnly": false,
+      "rootListReadable": true
+    }
+  }
+}

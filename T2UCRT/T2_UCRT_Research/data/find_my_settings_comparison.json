@@ -1,0 +1,225 @@
+{
+  "start": "2026-12-22 18:00:00",
+  "end": "2026-12-22 18:30:00",
+  "zone": "Asia/Seoul",
+  "order": "machTimestamp",
+  "one_boot": true,
+  "http_403": "18:21:36.953864",
+  "processes": {
+    "AppleIDSettings": {
+      "counts": {
+        "eligible": 11,
+        "after_http_403": 2
+      },
+      "checks": [
+        {
+          "time": "18:13:21.375990",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:13:21.521406",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:13:21.540025",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:32.591315",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:32.631478",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.890496",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.966438",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:34.068808",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:34.188597",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": false
+        },
+        {
+          "time": "18:27:37.004524",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": true
+        },
+        {
+          "time": "18:27:37.027820",
+          "supported": true,
+          "decision": "eligible",
+          "after_http_403": true
+        }
+      ]
+    },
+    "InternetAccountsSettingsExtension": {
+      "counts": {
+        "recovery_null_minus69812": 22,
+        "no_recovery": 22
+      },
+      "checks": [
+        {
+          "time": "18:20:15.330192",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:20:15.576130",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:12.787636",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:32.181248",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:32.196504",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:32.209120",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:32.909664",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:32.922128",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.202343",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.224787",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.234270",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.851207",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.872732",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.883765",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.913581",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:33.930186",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:34.559604",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:34.574094",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:34.589726",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:34.600774",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:34.720340",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        },
+        {
+          "time": "18:21:34.731559",
+          "supported": false,
+          "decision": "no_recovery",
+          "after_http_403": false
+        }
+      ]
+    }
+  },
+  "scope": "Local eligibility checks only, not final status"
+}

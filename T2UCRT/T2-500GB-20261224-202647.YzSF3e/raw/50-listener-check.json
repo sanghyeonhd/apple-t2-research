@@ -1,0 +1,10 @@
+{
+  "tag": "50-listener-check",
+  "cmd": "/usr/sbin/lsof -nP -iTCP:23456 -sTCP:LISTEN",
+  "start": "2026-12-24T20:31:24+09:00",
+  "end": "2026-12-24T20:31:24+09:00",
+  "rc": 1,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

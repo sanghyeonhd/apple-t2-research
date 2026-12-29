@@ -1,0 +1,318 @@
+{
+  "scope": {
+    "date": "2026-12-22",
+    "start": "18:20:43",
+    "end": "18:23:09",
+    "timezone": "Asia/Seoul",
+    "one_boot": true,
+    "ordering": "machTimestamp",
+    "display_time": "local wall time",
+    "settings_process": "InternetAccountsSettingsExtension"
+  },
+  "markers": {
+    "capability_check": 20,
+    "open_dm_connection": 20,
+    "xpc_begin_error": 20,
+    "xpc_init_error": 20,
+    "recovery_null": 20,
+    "fmm_disk_error": 20,
+    "capability_false": 20,
+    "recovery_warning": 20,
+    "ui_reason_2": 15
+  },
+  "complete_same_thread_sequences": 20,
+  "sandbox": {
+    "service": "com.apple.storagekitd.dm",
+    "kernel_direct": 9,
+    "kernel_duplicates_reported": 11,
+    "launchd_159": 9,
+    "sequences_with_both_direct_records": 7
+  },
+  "ucrt": {
+    "reissue": [
+      "18:21:33.824262"
+    ],
+    "http_403": [
+      "18:21:36.953864"
+    ],
+    "client_error_minus5_server_403": [
+      "18:21:36.984498",
+      "18:21:36.984584"
+    ],
+    "failed_request_flag_false": true,
+    "warnings_before_first_reissue": 9,
+    "warnings_before_http_403": 20,
+    "reason_for_403": "UNKNOWN",
+    "final_activation_lock_state": "UNKNOWN"
+  },
+  "sequences": [
+    {
+      "check": "18:21:12.776259",
+      "connection": "18:21:12.777746",
+      "kernel_deny": [
+        "18:21:12.777990"
+      ],
+      "launchd_159": [
+        "18:21:12.778013"
+      ],
+      "xpc_failure": "18:21:12.786973",
+      "null_recovery": "18:21:12.787036",
+      "warning": "18:21:12.787636",
+      "null_to_warning_ms": 0.6
+    },
+    {
+      "check": "18:21:32.169422",
+      "connection": "18:21:32.172270",
+      "kernel_deny": [
+        "18:21:32.172523"
+      ],
+      "launchd_159": [
+        "18:21:32.172553"
+      ],
+      "xpc_failure": "18:21:32.180798",
+      "null_recovery": "18:21:32.180837",
+      "warning": "18:21:32.181248",
+      "null_to_warning_ms": 0.411
+    },
+    {
+      "check": "18:21:32.184636",
+      "connection": "18:21:32.187187",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:32.195439",
+      "null_recovery": "18:21:32.195532",
+      "warning": "18:21:32.196504",
+      "null_to_warning_ms": 0.972
+    },
+    {
+      "check": "18:21:32.199272",
+      "connection": "18:21:32.200880",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:32.208819",
+      "null_recovery": "18:21:32.208849",
+      "warning": "18:21:32.209120",
+      "null_to_warning_ms": 0.271
+    },
+    {
+      "check": "18:21:32.898443",
+      "connection": "18:21:32.900396",
+      "kernel_deny": [
+        "18:21:32.900595"
+      ],
+      "launchd_159": [
+        "18:21:32.900649"
+      ],
+      "xpc_failure": "18:21:32.908107",
+      "null_recovery": "18:21:32.908205",
+      "warning": "18:21:32.909664",
+      "null_to_warning_ms": 1.459
+    },
+    {
+      "check": "18:21:32.914192",
+      "connection": "18:21:32.915554",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:32.921774",
+      "null_recovery": "18:21:32.921810",
+      "warning": "18:21:32.922128",
+      "null_to_warning_ms": 0.318
+    },
+    {
+      "check": "18:21:33.193326",
+      "connection": "18:21:33.195473",
+      "kernel_deny": [
+        "18:21:33.195958"
+      ],
+      "launchd_159": [
+        "18:21:33.196050"
+      ],
+      "xpc_failure": "18:21:33.202037",
+      "null_recovery": "18:21:33.202069",
+      "warning": "18:21:33.202343",
+      "null_to_warning_ms": 0.274
+    },
+    {
+      "check": "18:21:33.219110",
+      "connection": "18:21:33.220143",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:33.224524",
+      "null_recovery": "18:21:33.224553",
+      "warning": "18:21:33.224787",
+      "null_to_warning_ms": 0.234
+    },
+    {
+      "check": "18:21:33.227226",
+      "connection": "18:21:33.228411",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:33.233921",
+      "null_recovery": "18:21:33.233963",
+      "warning": "18:21:33.234270",
+      "null_to_warning_ms": 0.307
+    },
+    {
+      "check": "18:21:33.839925",
+      "connection": "18:21:33.841603",
+      "kernel_deny": [],
+      "launchd_159": [
+        "18:21:33.841763"
+      ],
+      "xpc_failure": "18:21:33.850770",
+      "null_recovery": "18:21:33.850846",
+      "warning": "18:21:33.851207",
+      "null_to_warning_ms": 0.361
+    },
+    {
+      "check": "18:21:33.857399",
+      "connection": "18:21:33.859306",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:33.871353",
+      "null_recovery": "18:21:33.871737",
+      "warning": "18:21:33.872732",
+      "null_to_warning_ms": 0.995
+    },
+    {
+      "check": "18:21:33.873945",
+      "connection": "18:21:33.875547",
+      "kernel_deny": [
+        "18:21:33.875701"
+      ],
+      "launchd_159": [],
+      "xpc_failure": "18:21:33.883291",
+      "null_recovery": "18:21:33.883356",
+      "warning": "18:21:33.883765",
+      "null_to_warning_ms": 0.409
+    },
+    {
+      "check": "18:21:33.893795",
+      "connection": "18:21:33.897610",
+      "kernel_deny": [
+        "18:21:33.899305"
+      ],
+      "launchd_159": [],
+      "xpc_failure": "18:21:33.909614",
+      "null_recovery": "18:21:33.911413",
+      "warning": "18:21:33.913581",
+      "null_to_warning_ms": 2.168
+    },
+    {
+      "check": "18:21:33.915299",
+      "connection": "18:21:33.918911",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:33.928948",
+      "null_recovery": "18:21:33.929024",
+      "warning": "18:21:33.930186",
+      "null_to_warning_ms": 1.162
+    },
+    {
+      "check": "18:21:34.550714",
+      "connection": "18:21:34.552293",
+      "kernel_deny": [
+        "18:21:34.552449"
+      ],
+      "launchd_159": [
+        "18:21:34.552469"
+      ],
+      "xpc_failure": "18:21:34.559143",
+      "null_recovery": "18:21:34.559187",
+      "warning": "18:21:34.559604",
+      "null_to_warning_ms": 0.417
+    },
+    {
+      "check": "18:21:34.561454",
+      "connection": "18:21:34.563800",
+      "kernel_deny": [
+        "18:21:34.564153"
+      ],
+      "launchd_159": [
+        "18:21:34.564196"
+      ],
+      "xpc_failure": "18:21:34.573712",
+      "null_recovery": "18:21:34.573758",
+      "warning": "18:21:34.574094",
+      "null_to_warning_ms": 0.336
+    },
+    {
+      "check": "18:21:34.577085",
+      "connection": "18:21:34.578586",
+      "kernel_deny": [],
+      "launchd_159": [
+        "18:21:34.578774"
+      ],
+      "xpc_failure": "18:21:34.588582",
+      "null_recovery": "18:21:34.588628",
+      "warning": "18:21:34.589726",
+      "null_to_warning_ms": 1.098
+    },
+    {
+      "check": "18:21:34.591099",
+      "connection": "18:21:34.592575",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:34.600078",
+      "null_recovery": "18:21:34.600142",
+      "warning": "18:21:34.600774",
+      "null_to_warning_ms": 0.632
+    },
+    {
+      "check": "18:21:34.707901",
+      "connection": "18:21:34.709261",
+      "kernel_deny": [
+        "18:21:34.709388"
+      ],
+      "launchd_159": [
+        "18:21:34.709414"
+      ],
+      "xpc_failure": "18:21:34.719959",
+      "null_recovery": "18:21:34.720006",
+      "warning": "18:21:34.720340",
+      "null_to_warning_ms": 0.334
+    },
+    {
+      "check": "18:21:34.721516",
+      "connection": "18:21:34.723008",
+      "kernel_deny": [],
+      "launchd_159": [],
+      "xpc_failure": "18:21:34.731134",
+      "null_recovery": "18:21:34.731188",
+      "warning": "18:21:34.731559",
+      "null_to_warning_ms": 0.371
+    }
+  ],
+  "disk": {
+    "checked_at": "2026-12-22T18:35:14+09:00",
+    "devices": [
+      {
+        "DeviceIdentifier": "disk1s7s1",
+        "BooterDeviceIdentifier": "disk1s2",
+        "RecoveryDeviceIdentifier": "disk1s3",
+        "Internal": true
+      },
+      {
+        "DeviceIdentifier": "disk1s7",
+        "BooterDeviceIdentifier": "disk1s2",
+        "RecoveryDeviceIdentifier": "disk1s3",
+        "Internal": true
+      },
+      {
+        "DeviceIdentifier": "disk1s5",
+        "BooterDeviceIdentifier": "disk1s2",
+        "RecoveryDeviceIdentifier": "disk1s3",
+        "Internal": true
+      }
+    ],
+    "same_recovery": true,
+    "recovery_mounted": false
+  },
+  "settings_apple_signature_verified": true,
+  "settings_app_sandbox": true,
+  "source_ids": [
+    "DISK41-1",
+    "DISK41-2",
+    "FMM40-1"
+  ]
+}

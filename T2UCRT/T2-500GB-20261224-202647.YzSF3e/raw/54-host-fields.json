@@ -1,0 +1,10 @@
+{
+  "tag": "54-host-fields",
+  "cmd": "grep -nEi 'mobileactivationd:daemon.*(Activation State:|Build Version:|bridgeOS available:)|Could not get UCRT with activationLock|Client lacks privilege to interact|Unable to find service with name' raw/10-activation-log.out raw/34-remotectl-log.out",
+  "start": "2026-12-24T20:31:28+09:00",
+  "end": "2026-12-24T20:31:28+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

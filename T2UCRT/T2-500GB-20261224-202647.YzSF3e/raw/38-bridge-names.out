@@ -1,0 +1,23 @@
+49:		com.apple.mobile.storage_mounter_proxy.bridge
+50:		com.apple.osanalytics.logTransfer
+51:		com.apple.osanalytics.logRelay
+54:		com.apple.corecaptured.remoteservice
+55:		com.apple.sysdiagnose.remote.trusted
+57:		com.apple.sysdiagnose.remote
+58:		com.apple.mobile.storage_mounter_proxy.bridge.macOS
+134:		com.apple.recoverylogd.bridge
+141:		com.apple.sysdiagnose.remote
+174:					0: com.apple.dt.profile
+205:		com.apple.corecaptured.remoteservice
+215:		com.apple.osanalytics.logTransfer
+235:		com.apple.mobile.storage_mounter_proxy.bridge
+242:		com.apple.sysdiagnose.remote.trusted
+254:		com.apple.mobileactivationd.bridge
+280:		com.apple.mobile.storage_mounter_proxy.bridge.macOS
+289:		com.apple.osanalytics.logTransfer
+290:		com.apple.sysdiagnose.remote
+294:		com.apple.mobile.storage_mounter_proxy.bridge
+295:		com.apple.sysdiagnose.remote.trusted
+297:		com.apple.corecaptured.remoteservice
+298:		com.apple.mobile.storage_mounter_proxy.bridge.macOS
+300:		com.apple.osanalytics.logRelay

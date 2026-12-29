@@ -1,0 +1,10 @@
+{
+  "tag": "23-local-lock-flag",
+  "cmd": "/usr/sbin/nvram fm-activation-locked",
+  "start": "2026-12-24T20:27:45+09:00",
+  "end": "2026-12-24T20:27:45+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

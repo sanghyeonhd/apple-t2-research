@@ -1,0 +1,303 @@
+{
+  "source_ids": [
+    "LIVE39-1",
+    "LIVE39-2",
+    "LIVE39-3",
+    "LIVE39-4",
+    "LIVE39-5",
+    "LIVE39-6",
+    "LIVE39-7",
+    "CENS34-2",
+    "INT36-1",
+    "REF37-1",
+    "PATH30-1"
+  ],
+  "system": {
+    "hardware": "MacBookPro15,1",
+    "macOS": "15.7.4 (24G517)",
+    "chip": "Apple T2",
+    "target": "/usr/libexec/mobileactivationd",
+    "arch": "x86_64"
+  },
+  "clock": "Asia/Seoul",
+  "admin_started": "2026-12-22T18:14:53.372203+09:00",
+  "admin_completed": "2026-12-22T18:16:28.074461+09:00",
+  "native_tools": {
+    "begin": 1797930896,
+    "control_exit": 0,
+    "end": 1797930988,
+    "first": {
+      "cpu": "0:01.53",
+      "stable": 1,
+      "state": "Ss"
+    },
+    "fs": {
+      "attempts": {},
+      "control": 18,
+      "daemon": 0,
+      "elapsed": 91.45,
+      "exit": 0,
+      "extensionless": 0,
+      "lost": 0,
+      "other_lines": 1,
+      "pem": 0,
+      "signal": 0,
+      "start": 1797930896,
+      "trace_errors": 0
+    },
+    "last": {
+      "cpu": "0:01.53",
+      "stable": 1,
+      "state": "Ss"
+    },
+    "matched_paths": [],
+    "open_checks": [
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930896,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930899,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930930,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930935,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930940,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930945,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930950,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930956,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930961,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930966,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930971,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930976,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930981,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930986,
+        "visible": 1
+      },
+      {
+        "exit": 0,
+        "extensionless": 0,
+        "paths": 16,
+        "pem": 0,
+        "stable": 1,
+        "t": 1797930988,
+        "visible": 1
+      }
+    ],
+    "root": 1,
+    "sample": {
+      "exit": 0,
+      "first_thread_samples": 1475,
+      "graph": 1,
+      "idle_frames": 12,
+      "lines": 40,
+      "matched_lines": {
+        "UCRT_FILENAME": 0,
+        "bridge_call_and_response": 0,
+        "copyUCRT": 0,
+        "copyUCRTVersionInformation": 0,
+        "copy_ucrt_path": 0,
+        "dlsym": 0,
+        "storeUCRT": 0
+      },
+      "permission_error": 0,
+      "seconds": 30.98,
+      "start": 1797930899
+    }
+  },
+  "history": {
+    "date": "2026-12-22T18:15:52+09:00",
+    "file_sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+    "requested_days": 30,
+    "exit": 0,
+    "clock_warning": true,
+    "counts": {
+      "events": 1511,
+      "same_image_events": 1511,
+      "with_frames": 1511,
+      "mapped_sender": 109,
+      "related": 12,
+      "mapped_related": 12,
+      "related_single_frame": 12,
+      "related_frame_agrees": 12,
+      "multiple_frames": 6,
+      "current_boot_and_pid": 1455
+    },
+    "related_sender_functions": {
+      "-[MobileActivationMacOSDaemon issueUCRT:withCompletionBlock:]": 7,
+      "_createAndLogError": 3,
+      "-[MobileActivationMacOSDaemon getUCRTDEPEnrollmentStateWithCompletionBlock:]": 1,
+      "-[MobileActivationMacOSDaemon copyUCRTVersionInfoWithCompletionBlock:]": 1
+    },
+    "current_boot_pid_related": {
+      "-[MobileActivationMacOSDaemon issueUCRT:withCompletionBlock:]": 2,
+      "_createAndLogError": 3,
+      "-[MobileActivationMacOSDaemon getUCRTDEPEnrollmentStateWithCompletionBlock:]": 1,
+      "-[MobileActivationMacOSDaemon copyUCRTVersionInfoWithCompletionBlock:]": 1
+    },
+    "named_event_counts": {
+      "___copy_ucrt_path_block_invoke": 0,
+      "_bridge_call_and_response": 0,
+      "_copyUCRT": 0,
+      "_copyUCRTVersionInformation": 0,
+      "_copy_ucrt_path": 0,
+      "_copy_ucrt_path.cold.1": 0,
+      "_storeUCRT": 0
+    },
+    "markers": {
+      "UCRT_FILENAME": 0,
+      "copy_ucrt_path": 0,
+      "ucrt.pem": 0,
+      "MobileActivation/ucrt": 0,
+      "/Library/activation_records/": 0
+    },
+    "same_pid_after": true
+  },
+  "parameters": {
+    "sample_seconds": 30,
+    "sample_interval_ms": 20,
+    "fs_usage_requested_seconds": 90,
+    "fs_control_event_count_expected": 18,
+    "fs_control": "stat of public fs_usage(1) manpage by a separate short-lived process",
+    "log_stream_seconds": 210,
+    "log_stream_level": "info",
+    "level": "No new activation, issuance, storage or bridge requests initiated",
+    "privacy": "Aggregate only. Stack reports, file lists, raw log entries and hardware identifiers not retained."
+  },
+  "findings": {
+    "runtime_helper_observed_in_sample": false,
+    "filename_symbol_dynamic_use": null,
+    "other_call_times": null,
+    "device_absolute_path": null,
+    "leaf_der_sha256": null,
+    "relative_in_bridgeOS": "Library/activation_records/ucrt.pem"
+  },
+  "log_stream": {
+    "start": "2026-12-22T18:13:39+09:00",
+    "events": 0,
+    "events_with_backtrace": 0,
+    "related_events": 0,
+    "markers": {
+      "UCRT_FILENAME": 0,
+      "copy_ucrt_path": 0,
+      "ucrt.pem": 0,
+      "MobileActivation/ucrt": 0,
+      "/Library/activation_records/": 0,
+      "copyUCRT": 0,
+      "storeUCRT": 0,
+      "copyUCRTVersionInfoWithCompletionBlock": 0,
+      "copyUCRTVersionInformation": 0,
+      "UCRT": 0
+    },
+    "non_json": 1,
+    "end": "2026-12-22T18:17:09+09:00",
+    "elapsed": 210.02,
+    "exit": 0,
+    "clock_warn": false,
+    "err_lines": 0
+  }
+}

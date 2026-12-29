@@ -1,0 +1,104 @@
+{
+  "checked": "2026-12-27T16:27:54+09:00",
+  "device": "WD Elements 2620 USB",
+  "baselineTime": "2026-12-22T01:08:52+09:00",
+  "original": {
+    "disk2s1": {
+      "type": "Microsoft Basic Data",
+      "offset": 1048576,
+      "bytes": 874339364864,
+      "format": "NTFS",
+      "name": "Elements",
+      "bootable": true
+    },
+    "disk2s2": {
+      "type": "EFI",
+      "offset": 874340417536,
+      "bytes": 199999488,
+      "format": "MS-DOS FAT32",
+      "name": "EFI",
+      "bootable": false
+    },
+    "disk2s3": {
+      "type": "Apple_HFS",
+      "offset": 874540417024,
+      "bytes": 15865782272,
+      "format": "Journaled HFS+",
+      "name": "Install macOS Catalina",
+      "bootable": true
+    },
+    "disk2s4": {
+      "type": "Apple_APFS",
+      "offset": 890540417024,
+      "bytes": 109630148608,
+      "format": "",
+      "name": "Not applicable (no file system)",
+      "bootable": true
+    }
+  },
+  "current": {
+    "disk2s1": {
+      "type": "Microsoft Basic Data",
+      "offset": 1048576,
+      "bytes": 874339364864,
+      "format": "NTFS",
+      "name": "Elements",
+      "mounted": true,
+      "sameIdPairAsDec23": true
+    },
+    "disk2s2": {
+      "type": "EFI",
+      "offset": 874340417536,
+      "bytes": 199229440,
+      "format": "MS-DOS FAT16",
+      "name": "EFI",
+      "mounted": false,
+      "sameIdPairAsDec23": false
+    },
+    "disk2s3": {
+      "type": "Apple_HFS",
+      "offset": 874540417024,
+      "bytes": 15865782272,
+      "format": "Journaled HFS+",
+      "name": "Install macOS Catalina",
+      "mounted": true,
+      "sameIdPairAsDec23": true
+    },
+    "disk2s4": {
+      "type": "Apple_APFS",
+      "offset": 890540417024,
+      "bytes": 75999997952,
+      "format": "",
+      "name": "",
+      "mounted": false,
+      "sameIdPairAsDec23": true
+    },
+    "disk2s5": {
+      "type": "Apple_HFS",
+      "offset": 966540414976,
+      "bytes": 33495932928,
+      "format": "Journaled HFS+",
+      "name": "Install macOS Sequoia",
+      "mounted": true
+    }
+  },
+  "EFI_size_delta_bytes": -770048,
+  "gapAfterEFIBytes": 770048,
+  "installVolumes": {
+    "Catalina": {
+      "bootSHA256": "800a8c46ea2d2bc89ae197781ad6350a61eaca346f1363fa03865114d5e5449c",
+      "sameAsEarlierToday": true,
+      "bootFileBlessed": true,
+      "installerMarker": true,
+      "exactDigestSeenOnDec22": true
+    },
+    "Sequoia": {
+      "bootSHA256": "0ba809f181fac0e7bd6dd00e11890c0a33f163cc22393063ba1089a870395243",
+      "sameAsEarlierToday": true,
+      "bootFileBlessed": true,
+      "installerMarker": true
+    }
+  },
+  "lastReadOnlyFileInventory": "2026-12-27T16:23:37+09:00",
+  "lastInventoryFileCount": 0
+}

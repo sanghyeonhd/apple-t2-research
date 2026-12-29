@@ -1,0 +1,198 @@
+{
+  "question": "Intel Mac의 T2 UIK도 기존 iPhone 7 UCRT의 공개키와 같은 P-256 비압축 65바이트인가?",
+  "target": {
+    "inference": "INFERRED",
+    "hypothesis": "기존 공개 표본과 Apple의 최소 크기 조건을 고려하면 P-256 비압축 65바이트는 가능한 형식이다. T2 전용 규격이나 이 기기의 실측 결과로 확정할 수 없다.",
+    "curve_status": "UNKNOWN",
+    "uncompressed_length_status": "UNKNOWN",
+    "encoding_used_by_device": "UNKNOWN",
+    "curve": null,
+    "device_public_point_bytes": null,
+    "device_spki": null
+  },
+  "evidence": [
+    {
+      "status": "DOCUMENTED",
+      "result": "Apple은 UIK 공개키에 대응하는 UCRT 조회 관계를 설명한다.",
+      "source_ids": [
+        "ATT"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "Security의 UCRT 키 크기 검사는 EC 256비트 이상이라는 하한을 둔다. 이 검사가 특정 곡선 하나를 지정하지는 않는다.",
+      "source_ids": [
+        "POLICY12-2",
+        "POLICY12-3",
+        "CURVE20-1",
+        "CURVE20-2"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "P-256의 비압축 점은 접두 바이트와 좌표 2개를 합쳐 65바이트다.",
+      "source_ids": [
+        "5480",
+        "KEYFORMAT"
+      ]
+    },
+    {
+      "status": "CONFIRMED",
+      "result": "기존 두 표본에서 원본 SPKI, 공개키 형식 및 길이를 확인했다. 이 Mac의 공개 키체인에서 같은 형식인 세 건은 모두 CA다.",
+      "source_ids": [
+        "CURVE20-4",
+        "CURVE20-5",
+        "CURVE20-6"
+      ]
+    },
+    {
+      "status": "UNKNOWN",
+      "result": "현재 T2에서 발급 주체와 용도가 검증된 UIK 공개키를 확인하지 못했다.",
+      "source_ids": []
+    }
+  ],
+  "mac": {
+    "model": "MacBookPro15,1",
+    "macOS": "15.7.4",
+    "build": "24G517",
+    "t2_confirmed": true,
+    "mode": "일반 사용자. 세 키체인의 공개 인증서만 검사했다. 비공개 키와 인증 토큰, 활성화 레코드 및 보호 저장소를 조회하지 않았다."
+  },
+  "node": {
+    "samples": {
+      "A": {
+        "curve": "prime256v1",
+        "uncompressedBytes": 65,
+        "prefix": "04",
+        "coordinateBytes": 32,
+        "spkiBytes": 91,
+        "exactDER": true,
+        "matchedSplitCoordinates": true,
+        "spkiSHA256": "1896b4534c26edd396d4588aafbb99b968cb4168a4774b805d3b5be61f1c5e8f"
+      },
+      "B": {
+        "curve": "prime256v1",
+        "uncompressedBytes": 65,
+        "prefix": "04",
+        "coordinateBytes": 32,
+        "spkiBytes": 91,
+        "exactDER": true,
+        "matchedSplitCoordinates": true,
+        "spkiSHA256": "64928f744865740a8deba2d84b025c1f2475ffd7fe25e99f0760635ddfff3386"
+      }
+    },
+    "perStore": {
+      "login": {
+        "certificates": 33,
+        "p256": 0,
+        "p256Uncompressed65": 0,
+        "p256CA": 0,
+        "p256NonCA": 0,
+        "distinctSPKIs65": 0,
+        "nameOrOID": 0,
+        "shapeAndNameOrOID": 0,
+        "sameAsSampleKey": 0
+      },
+      "system": {
+        "certificates": 24,
+        "p256": 0,
+        "p256Uncompressed65": 0,
+        "p256CA": 0,
+        "p256NonCA": 0,
+        "distinctSPKIs65": 0,
+        "nameOrOID": 0,
+        "shapeAndNameOrOID": 0,
+        "sameAsSampleKey": 0
+      },
+      "roots": {
+        "certificates": 154,
+        "p256": 3,
+        "p256Uncompressed65": 3,
+        "p256CA": 3,
+        "p256NonCA": 0,
+        "distinctSPKIs65": 3,
+        "nameOrOID": 0,
+        "shapeAndNameOrOID": 0,
+        "sameAsSampleKey": 0
+      }
+    },
+    "all": {
+      "certificates": 211,
+      "p256": 3,
+      "p256Uncompressed65": 3,
+      "p256CA": 3,
+      "p256NonCA": 0,
+      "distinctSPKIs65": 3,
+      "nameOrOID": 0,
+      "shapeAndNameOrOID": 0,
+      "sameAsSampleKey": 0
+    },
+    "distinctCertificates": {
+      "certificates": 209,
+      "p256": 3,
+      "p256Uncompressed65": 3,
+      "p256CA": 3,
+      "p256NonCA": 0,
+      "distinctSPKIs65": 3,
+      "nameOrOID": 0,
+      "shapeAndNameOrOID": 0,
+      "sameAsSampleKey": 0
+    }
+  },
+  "native": {
+    "timestamp": "2026-12-22T15:53:31+09:00",
+    "observations": {
+      "A": {
+        "parsed": 1,
+        "publicKeys": 1,
+        "ec256": 1,
+        "uncompressed65": 1,
+        "count": 1,
+        "openssl_256": 1,
+        "openssl_256_CA_true": 0
+      },
+      "B": {
+        "parsed": 1,
+        "publicKeys": 1,
+        "ec256": 1,
+        "uncompressed65": 1,
+        "count": 1,
+        "openssl_256": 1,
+        "openssl_256_CA_true": 0
+      },
+      "login": {
+        "parsed": 33,
+        "publicKeys": 33,
+        "ec256": 0,
+        "uncompressed65": 0,
+        "count": 33,
+        "openssl_256": 0,
+        "openssl_256_CA_true": 0
+      },
+      "system": {
+        "parsed": 24,
+        "publicKeys": 24,
+        "ec256": 0,
+        "uncompressed65": 0,
+        "count": 24,
+        "openssl_256": 0,
+        "openssl_256_CA_true": 0
+      },
+      "roots": {
+        "parsed": 154,
+        "publicKeys": 154,
+        "ec256": 3,
+        "uncompressed65": 3,
+        "count": 154,
+        "openssl_256": 3,
+        "openssl_256_CA_true": 3
+      }
+    }
+  },
+  "method": {
+    "node": "v26.5.0. X.509에서 지정된 곡선과 원문 안의 SPKI를 확인했다. 비압축 점과 좌표별 직렬화를 대조한 후 인증서와 SPKI의 중복은 따로 집계했다.",
+    "macos": "Apple Security API의 SecCertificateCopyKey로 얻은 공개키만 검사했다. EC 256비트 공개키의 외부 표현이 04로 시작하는 65바이트인지 대조했다. OpenSSL로 명명된 곡선 및 기본 제약 CA 값을 확인했다.",
+    "scope": "기기 식별값과 키체인의 공개키·인증서 지문을 저장하지 않았다. A·B는 기존 연구 표본의 지문이다. 이름과 OID는 후보 선별용이다. 중복 제거는 인증서 DER 전체의 SHA-256을 기준으로 했다.",
+    "format": "id-ecPublicKey + prime256v1 (1.2.840.10045.3.1.7). 표본의 원문 SPKI 91바이트, BIT STRING 내용 66바이트, 비압축 점 65바이트."
+  }
+}

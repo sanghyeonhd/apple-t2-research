@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/deniallee/Desktop/T2UCRT/WD-FAT32-1227/wd.py", line 183, in <module>
+    try:main()
+  File "/Users/deniallee/Desktop/T2UCRT/WD-FAT32-1227/wd.py", line 154, in main
+    peers=backup()
+  File "/Users/deniallee/Desktop/T2UCRT/WD-FAT32-1227/wd.py", line 123, in backup
+    f,b,other=checkgpt(prior)
+  File "/Users/deniallee/Desktop/T2UCRT/WD-FAT32-1227/wd.py", line 105, in checkgpt
+    require(front[510:512]==b'\x55\xaa' and entries==back[:-512] and front[568:584]==back[-456:-440],'GPT 기본 표와 보조 표가 다릅니다')
+  File "/Users/deniallee/Desktop/T2UCRT/WD-FAT32-1227/wd.py", line 21, in require
+    if not ok:raise RuntimeError(why)
+RuntimeError: GPT 기본 표와 보조 표가 다릅니다

@@ -1,0 +1,33 @@
+{
+  "finished": "2026-12-27T16:32:59+09:00",
+  "type": "EFI",
+  "bootSectorFormat": "FAT32",
+  "bootSectorName": "EFI",
+  "observedFormat": "MS-DOS FAT32",
+  "observedName": "EFI",
+  "size": 199999488,
+  "offset": 874340417536,
+  "sectors": 390624,
+  "otherGPTEntriesIdentical": true,
+  "partitionMapVerified": true,
+  "fsckVerified": true,
+  "before": {
+    "directories": 1,
+    "files": 0,
+    "bytes": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "after": {
+    "directories": 0,
+    "files": 0,
+    "bytes": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "originalVolumesSameIDsAndMounts": true,
+  "bootFiles": {
+    "Catalina": "800a8c46ea2d2bc89ae197781ad6350a61eaca346f1363fa03865114d5e5449c",
+    "Sequoia": "0ba809f181fac0e7bd6dd00e11890c0a33f163cc22393063ba1089a870395243"
+  }
+}

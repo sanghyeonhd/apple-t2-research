@@ -1,0 +1,21 @@
+bridgeOS	logs/OTAUpdateLogs/restore_perform.txt	212	[21:20:30.0526-GMT]{3>5} CHECKPOINT BEGIN: (null):[0x0F09] create_production_ucrt
+bridgeOS	logs/OTAUpdateLogs/restore_perform.txt	213	[21:20:30.0526-GMT]{3>5} CHECKPOINT END: (null):[0x0F09] create_production_ucrt
+bridgeOS	logs/SystemVersion/SystemVersion.plist	7		<key>ProductBuildVersion</key>
+bridgeOS	logs/SystemVersion/SystemVersion.plist	13		<key>ProductVersion</key>
+bridgeOS	taskinfo.txt	5818	process: "mobileactivationd" [939]
+bridgeOS	jetsam_priority.txt	19	   17    0 (Idle)         4     7664KB          7792KB    N     Y     -           78  939  mobileactivationd                                                             27s            40943s          0.07%       0
+bridgeOS	ps.txt	31	root            0     -   939     1     4004   0.0  0.0   0  0        0      0 -        ??  ?s    9:59PM   0:00.00 /usr/libexec/mobileactivationd
+macOS	mddiagnose.mdsdiagnostic/store_diag.log	1044	        UUIDString = "41BBAC27-3DD1-4F43-9780-38A09A5DEA18";
+macOS	mddiagnose.mdsdiagnostic/store_diag.log	2429	        UUIDString = "538FDBB9-8738-4569-AF23-928B5F22B193";
+macOS	mddiagnose.mdsdiagnostic/store_diag.log	3564	        UUIDString = "62D0EA4F-CE0C-4C39-BF36-54E1BFEAFC2C";
+macOS	launchctl-dumpstate.txt	38091			com.apple.mobile.lockdown.activation_state => {
+macOS	launchctl-dumpstate.txt	38097					"Notification" => "com.apple.mobile.lockdown.activation_state"
+--- Verification ---
+BootSessionUUID all 3 identical: True
+BuildVersion all 3 identical: True
+OSVersion all 3 identical: True
+ProductType all 3 identical: True
+HWModel all 3 identical: True
+UniqueDeviceID all 3 identical: True
+Bridge stack snapshot 2026-12-24 11:26:24.00 +0000 Bridge OS 11.0.1 (24P6010)
+stack process mobileactivationd 939 line 5783

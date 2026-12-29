@@ -1,0 +1,265 @@
+{
+  "source_ids": [
+    "SYS35-1",
+    "SYS35-2",
+    "SYS35-3",
+    "SYS35-4",
+    "SYS35-5",
+    "SYS35-6",
+    "SYS35-7",
+    "CONT31-3",
+    "CENS34-2"
+  ],
+  "macOS": "15.7.4",
+  "device": "MacBookPro15,1",
+  "time_zone": "Asia/Seoul",
+  "admin_prompt_start": "2026-12-22T17:52:48.773210+09:00",
+  "admin_result_time": "2026-12-22T17:52:56.698838+09:00",
+  "normal": {
+    "daemon": {
+      "lsof_exit": 1,
+      "matching_ucrt": [],
+      "pgrep_exit": 0,
+      "process_count": 1,
+      "system_root_refs": null,
+      "visible_processes": 0
+    },
+    "dirs_scanned": 0,
+    "effective_root": 0,
+    "errors": {
+      "opendir:1": 1
+    },
+    "files_seen": 0,
+    "id_read": 0,
+    "id_unreadable": 0,
+    "matching_dir": [],
+    "matching_id": [],
+    "metadata_seen": 0,
+    "mount_skipped": 0,
+    "root": "/private/var/containers",
+    "root_errno": 1,
+    "root_listed": 0,
+    "symlinks_skipped": 0,
+    "top_dirs": null,
+    "ucrt_link": [],
+    "ucrt_regular": []
+  },
+  "authorized": {
+    "daemon": {
+      "absolute_refs": 16,
+      "lsof_exit": 0,
+      "matching_ucrt": [],
+      "pgrep_exit": 0,
+      "process_count": 1,
+      "system_root_refs": 0,
+      "visible_processes": 1
+    },
+    "dirs_scanned": 0,
+    "effective_root": 1,
+    "errors": {
+      "opendir:1": 1
+    },
+    "files_seen": 0,
+    "id_read": 0,
+    "id_unreadable": 0,
+    "matching_dir": [],
+    "matching_id": [],
+    "metadata_seen": 0,
+    "mount_skipped": 0,
+    "root": "/private/var/containers",
+    "root_errno": 1,
+    "root_listed": 0,
+    "symlinks_skipped": 0,
+    "top_dirs": null,
+    "ucrt_link": [],
+    "ucrt_regular": []
+  },
+  "entrycount": {
+    "path": "/private/var/containers",
+    "effective_root": false,
+    "metadata": {
+      "mode": "0o755",
+      "directory": true,
+      "owner_root": true
+    },
+    "same_device": true,
+    "control_pass": true,
+    "synthetic_control": [
+      {
+        "time": "2026-12-22T17:53:44.265+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      },
+      {
+        "time": "2026-12-22T17:53:44.268+09:00",
+        "count": 3,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      },
+      {
+        "time": "2026-12-22T17:53:44.269+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      }
+    ],
+    "report_folder": {
+      "time": "2026-12-22T17:53:44.270+09:00",
+      "count": 34,
+      "length": 32,
+      "common_bits": "0x80000008",
+      "directory_bits": "0x2",
+      "directory": true
+    },
+    "report_items": 34,
+    "observations": [
+      {
+        "time": "2026-12-22T17:53:44.264+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      },
+      {
+        "time": "2026-12-22T17:53:45.275+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      },
+      {
+        "time": "2026-12-22T17:53:46.276+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      }
+    ]
+  },
+  "findings": {
+    "macOS_system_root_entry_count": 0,
+    "directory_name_listing_complete": false,
+    "macOS_system_root_matching_names": null,
+    "macOS_system_root_matching_ids": null,
+    "macOS_target_container_path": null,
+    "macOS_ucrt_pem_path": null,
+    "bridgeOS_container_count": null,
+    "bridgeOS_ucrt_pem_path": null,
+    "device_leaf_der": null,
+    "device_leaf_sha256": null
+  },
+  "notes": [
+    "두 권한에서 디렉터리 목록을 읽지 못했다. 목록 검사에서 비어 있는 배열과 0은 미검사를 의미한다.",
+    "디렉터리 자체에서 반환한 항목 수는 0이다. 합성 항목은 제외한다.",
+    "daemon.absolute_refs는 측정 시점의 절대경로 참조 건수다. 서로 다른 파일 수 또는 모든 파일의 이력이 아니다."
+  ],
+  "macOS_daemon_file": {
+    "apple_signed": true,
+    "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+    "label": "com.apple.mobileactivationd",
+    "system_container_entitlement": false,
+    "has_path_setting": false,
+    "slices": {
+      "x86_64": {
+        "exact_filename": 1,
+        "root_path": 0,
+        "record_directory": 0
+      },
+      "arm64": {
+        "exact_filename": 1,
+        "root_path": 0,
+        "record_directory": 0
+      }
+    }
+  },
+  "mounts_at_or_below_root": 0,
+  "var_link": "private/var",
+  "additional_library_locations": {
+    "/Library/Containers": 2,
+    "/Library/Group Containers": 2,
+    "/Library/Daemon Containers": 2
+  },
+  "scan_sha256": "4cbfb3040677c1a08abaac7ada74a8c09701dc3399f3590e7085fc4578113825",
+  "repeat_count": {
+    "path": "/private/var/containers",
+    "effective_root": false,
+    "metadata": {
+      "mode": "0o755",
+      "directory": true,
+      "owner_root": true
+    },
+    "same_device": true,
+    "control_pass": true,
+    "synthetic_control": [
+      {
+        "time": "2026-12-22T17:54:56.695+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      },
+      {
+        "time": "2026-12-22T17:54:56.696+09:00",
+        "count": 3,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      },
+      {
+        "time": "2026-12-22T17:54:56.697+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      }
+    ],
+    "report_folder": {
+      "time": "2026-12-22T17:54:56.697+09:00",
+      "count": 34,
+      "length": 32,
+      "common_bits": "0x80000008",
+      "directory_bits": "0x2",
+      "directory": true
+    },
+    "report_items": 34,
+    "observations": [
+      {
+        "time": "2026-12-22T17:54:56.693+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      },
+      {
+        "time": "2026-12-22T17:54:57.698+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      },
+      {
+        "time": "2026-12-22T17:54:58.703+09:00",
+        "count": 0,
+        "length": 32,
+        "common_bits": "0x80000008",
+        "directory_bits": "0x2",
+        "directory": true
+      }
+    ]
+  }
+}

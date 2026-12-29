@@ -1,0 +1,15 @@
+{
+  "crashreporter_key" => "c0dec0dec0dec0dec0dec0dec0dec0dec0de0001"
+  "currentTaskingIDByRouting" => {
+    "ca1" => "-1"
+    "da3" => "-1"
+  }
+  "machine_config" => "iBridge2,3"
+  "os_train" => "Bridge OS 11.0.1"
+  "os_version" => "24P6010"
+  "product_version" => "11.0.1"
+  "proxyingDeviceTimeAtLastUpdate" => 1798064660.999024
+  "release_type" => "User"
+  "target_audience" => "GM"
+  "UI_country_code" => "001"
+}

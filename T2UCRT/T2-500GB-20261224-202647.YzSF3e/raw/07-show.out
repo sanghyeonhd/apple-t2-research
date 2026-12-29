@@ -1,0 +1,106 @@
+Found localbridge (bridge)
+	State: connected (connectable)
+	UUID: E0E57F47-36BA-4435-9046-96E9213A90FD
+	Product Type: iBridge2,3
+	OS Build: 11.0.1 (24P6010)
+	Messaging Protocol Version: 7
+	Encrypted RemoteXPC: disabled
+	Heartbeat:
+		Last successful heartbeat sent 5.316s ago, received 5.315s ago (took 0.002s)
+		246 heartbeats sent, 0 received
+	Properties: {
+		AppleInternal => false
+		CPUArchitecture => arm64
+		ChipID => 32786
+		EffectiveProductionStatusSEP => true
+		HWModel => J680AP
+		HasSEP => true
+		HumanReadableProductVersionString => 11.0.1
+		ThinningProductType => iBridge2,3
+		LocationID => 2148532224
+		IsUIBuild => true
+		RegionInfo => KH/A
+		HWModelDescriptionForUserVisibility => J680AP
+		DeviceSupportsLockdown => false
+		EffectiveSecurityModeAp => true
+		SigningFuse => true
+		SupplementalBuildVersion => 24P6010
+		BuildVersion => 24P6010
+		OSVersion => 11.0.1
+		BridgeVersion => 24.16.6010.0.0,0
+		SensitivePropertiesVisible => true
+		BoardRevision => 0
+		Image4CryptoHashMethod => sha2-384
+		MobileDeviceMinimumVersion => 1827.100.14
+		ProductName => Bridge OS
+		ProductType => iBridge2,3
+		SerialNumber => C02ZG0XJLVCG
+		BootSessionUUID => 241B85CA-D4F9-46A7-8309-09B4821A0309
+		BoardId => 11
+		DeviceColor => black
+		EffectiveProductionStatusAp => true
+		EffectiveSecurityModeSEP => true
+		UniqueChipID => 1143569988124710
+		UniqueDeviceID => 00008012-0004101222EB0026
+		ProductTypeDescForUserVisibility => iBridge2,3
+		OSInstallEnvironment => false
+		RemoteXPCVersionFlags => 72057594037927942
+		CertificateProductionStatus => true
+		CertificateSecurityMode => true
+		DeviceClass => Bridge
+		DeviceEnclosureColor => black
+		ModelNumber => MV912
+		RegionCode => KH
+		SecurityDomain => 1
+		InterfaceIndex => 4
+		HardwarePlatform => t8012
+		Image4Supported => true
+		IsVirtualDevice => false
+	}
+	Services:
+		com.apple.eos.LASecureIO
+		com.apple.CSCRemoteSupportd
+		com.apple.recoverylogd.bridge
+		com.apple.sysdiagnose.remote
+		com.apple.bridgeOSUpdated
+		com.apple.powerchime.remote
+		com.apple.nfcd.relay.uart
+		com.apple.CoreKDL.remoteXPC
+		com.apple.videoprocessingd.encode.remote
+		com.apple.instruments.dtservicehub
+		com.apple.RestoreRemoteServices.restoreserviced
+		com.apple.eos.BiometricKit
+		com.apple.aveservice
+		com.apple.corespeech.xpc.remote.control
+		com.apple.xpc.remote.mobile_obliteration
+		com.apple.corecaptured.remoteservice
+		com.apple.private.avvc.xpc.remote
+		com.apple.osanalytics.logTransfer
+		com.apple.TrustedAccessoryController
+		com.apple.xpc.remote.multiboot
+		com.apple.nfcd.relay.control
+		com.apple.mobile.storage_mounter_proxy.bridge
+		com.apple.sysdiagnose.remote.trusted
+		com.apple.icloud.findmydeviced.bridge
+		com.apple.mobileactivationd.bridge
+		com.apple.lskdd
+		com.apple.corespeech.xpc.remote.record
+		com.apple.internal.xpc.remote.kext_audit
+		com.apple.multiverse.remote.bridgetime
+		com.apple.mobile.storage_mounter_proxy.bridge.macOS
+	Local Services:
+		com.apple.dt.remoteFetchSymbols
+		com.apple.osanalytics.logTransfer
+		com.apple.sysdiagnose.remote
+		com.apple.mobile.notification_proxy.remote
+		com.apple.security.cryptexd.remote
+		com.apple.remote.installcoordination_proxy
+		com.apple.mobile.storage_mounter_proxy.bridge
+		com.apple.sysdiagnose.remote.trusted
+		com.apple.testmanagerd.remote.automation
+		com.apple.corecaptured.remoteservice
+		com.apple.mobile.storage_mounter_proxy.bridge.macOS
+		com.apple.testmanagerd.control
+		com.apple.osanalytics.logRelay
+		com.apple.CSCSupportd
+

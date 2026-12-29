@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Seoul",
+  "conclusion": "이 Mac에서 기존 UCRT 또는 UIK 대응 공개키를 직접 반환하는 일반 사용자용 Apple 공개 인터페이스는 확인하지 못했다.",
+  "platform": {
+    "macOS": "15.7.4",
+    "build": "24G517",
+    "architecture": "x86_64",
+    "swift": "6.1.2",
+    "build_sdk": "15.5"
+  },
+  "device_ucrt": {
+    "status": "UNKNOWN",
+    "value": null
+  },
+  "device_uik_public_key": {
+    "status": "UNKNOWN",
+    "value": null
+  },
+  "measurement_status": "CONFIRMED",
+  "system_profiler": {
+    "types": 51,
+    "type_matches": [],
+    "profiles": {
+      "SPHardwareDataType.mini": {
+        "records": 1,
+        "matched_field_count": 0
+      },
+      "SPHardwareDataType.full": {
+        "records": 1,
+        "matched_field_count": 0
+      },
+      "SPiBridgeDataType.mini": {
+        "records": 2,
+        "matched_field_count": 0
+      },
+      "SPiBridgeDataType.full": {
+        "records": 2,
+        "matched_field_count": 0
+      },
+      "SPSecureElementDataType.mini": {
+        "records": 1,
+        "matched_field_count": 0
+      }
+    },
+    "hardware": {
+      "boot_rom_version": "2094.80.5.0.0 (iBridge: 23.16.13120.0.0,0)",
+      "machine_model": "MacBookPro15,1",
+      "machine_name": "MacBook Pro"
+    },
+    "controllers": [
+      {
+        "name": "Apple T2 보안 칩",
+        "build": "23P3120"
+      },
+      {
+        "name": "Apple T2 보안 칩",
+        "build": "24P6005"
+      }
+    ],
+    "controller_schema": [
+      "_name",
+      "ibridge_boot_uuid",
+      "ibridge_build",
+      "ibridge_model_name"
+    ]
+  },
+  "io_service_exact_names": {
+    "model": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": true
+    },
+    "UCRT": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": false
+    },
+    "ucrt": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": false
+    },
+    "UniqueDeviceCertificate": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": false
+    },
+    "UniqueDeviceCert": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": false
+    },
+    "UIKPub": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": false
+    },
+    "UIKPublicKey": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": false
+    },
+    "UserIdentityPublicKey": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": false
+    },
+    "UserIdentityCertificate": {
+      "returncode": 0,
+      "error_output": false,
+      "output_nonempty": false
+    }
+  },
+  "official_api": {
+    "appAttestSupported": false,
+    "samples": [
+      {
+        "certificateDERBytes": 805,
+        "certificateHashMatches": true,
+        "id": "A",
+        "keyBits": 256,
+        "matchesPriorSPKI": true,
+        "publicKeyClass": true,
+        "publicPointBytes": 65,
+        "recognizedExtensionOIDs": [
+          "2.5.29.19",
+          "2.5.29.15",
+          "1.2.840.113635.100.10.1",
+          "1.2.840.113635.100.10.2",
+          "1.2.840.113635.100.8.7"
+        ],
+        "uncompressed": true
+      },
+      {
+        "certificateDERBytes": 839,
+        "certificateHashMatches": true,
+        "id": "B",
+        "keyBits": 256,
+        "matchesPriorSPKI": true,
+        "publicKeyClass": true,
+        "publicPointBytes": 65,
+        "recognizedExtensionOIDs": [
+          "2.5.29.19",
+          "2.5.29.15",
+          "1.2.840.113635.100.10.1"
+        ],
+        "uncompressed": true
+      }
+    ],
+    "secureEnclaveAvailable": true
+  },
+  "sdk_scope": "각 SDK의 System/Library/Frameworks 최상위 프레임워크별 공개 Headers 내부 .h 및 Modules 내부 macOS .swiftinterface. 아키텍처별 파일을 개별 집계. 검색 결과는 일치 파일 수.",
+  "sdks": {
+    "15.5": {
+      "frameworks": 264,
+      "headers": 5933,
+      "swift_interfaces": 226,
+      "matches": {
+        "UCRT": 0,
+        "UIK 및 UIKPub": 0,
+        "UniqueDeviceCert": 0,
+        "User Identity Key/Certificate": 0,
+        "FDRDC / SEP Root CA": 0,
+        "DevicePropertiesAttestation": 0
+      },
+      "read_errors": 0,
+      "selected_frameworks": {
+        "AuthenticationServices": 101,
+        "CryptoKit": 2,
+        "CryptoTokenKit": 11,
+        "DeviceCheck": 4,
+        "IOKit": 150,
+        "LocalAuthentication": 23,
+        "Security": 82,
+        "SecurityInterface": 10,
+        "SystemConfiguration": 15
+      },
+      "wider_search_file_counts": {
+        "UIK (UIKit·UIKey 제외)": 0,
+        "DeviceIdentity": 2,
+        "DeviceAttestation": 14,
+        "DeviceCertificate": 0,
+        "AttestationCertificate": 9,
+        "HardwareAttestation": 0
+      }
+    },
+    "26.2": {
+      "frameworks": 289,
+      "headers": 6132,
+      "swift_interfaces": 292,
+      "matches": {
+        "UCRT": 0,
+        "UIK 및 UIKPub": 0,
+        "UniqueDeviceCert": 0,
+        "User Identity Key/Certificate": 0,
+        "FDRDC / SEP Root CA": 0,
+        "DevicePropertiesAttestation": 0
+      },
+      "read_errors": 0,
+      "selected_frameworks": {
+        "AuthenticationServices": 105,
+        "CryptoKit": 2,
+        "CryptoTokenKit": 15,
+        "DeviceCheck": 4,
+        "IOKit": 150,
+        "LocalAuthentication": 23,
+        "Security": 82,
+        "SecurityInterface": 10,
+        "SystemConfiguration": 15
+      },
+      "wider_search_file_counts": {
+        "UIK (UIKit·UIKey 제외)": 0,
+        "DeviceIdentity": 2,
+        "DeviceAttestation": 16,
+        "DeviceCertificate": 0,
+        "AttestationCertificate": 9,
+        "HardwareAttestation": 0
+      }
+    }
+  },
+  "support_from_apple": {
+    "status": "DOCUMENTED",
+    "device_information_attestation_intel": false,
+    "app_attest_mac": false,
+    "supports_direct_ucrt_discovery": null
+  },
+  "source_ids": [
+    "ATT",
+    "MAC",
+    "POL",
+    "LOCAL-API",
+    "SYSINFO",
+    "IOREG",
+    "ENCLAVE",
+    "APPATTEST",
+    "CERTKEY",
+    "CERTVAL",
+    "KEYFORMAT",
+    "MANAGED",
+    "MDMINFO",
+    "MDMCHAIN",
+    "MDMCERT",
+    "ACME",
+    "SSO",
+    "MATTER",
+    "CONFIG"
+  ],
+  "notes": [
+    "model 항목은 IOService 검색의 양성 대조로 속성값을 저장하지 않았다.",
+    "두 표본 A와 B의 결과를 Mac 인증서에 귀속하지 않았다.",
+    "지원 여부만 조회했다. 새 키 생성, MDM 요청, 증명 요청, 키체인 조회는 하지 않았다."
+  ]
+}

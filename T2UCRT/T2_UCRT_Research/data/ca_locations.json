@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-22",
+  "model": "MacBookPro15,1",
+  "controller": "Apple T2",
+  "macOS": "15.7.4",
+  "build": "24G517",
+  "security_bundle": "61439.140.12.702.1",
+  "result": {
+    "archive_der": {
+      "AR": "CONFIRMED",
+      "AI": "CONFIRMED"
+    },
+    "macOS": {
+      "sep_root_pin": "CONFIRMED",
+      "sep_root_der_location": "UNKNOWN",
+      "fdrdc_subca_der_location": "UNKNOWN",
+      "fdrdc_subca_sha256_location": "UNKNOWN"
+    },
+    "actual_t2_chain": "UNKNOWN",
+    "t2_storage_location": "UNKNOWN",
+    "note": "조회한 범위에 한정한다. 두 CA의 연구용 원문과 기기 고유 인증서는 구분한다."
+  },
+  "source_ids": [
+    "AR",
+    "AI",
+    "ROOT21-3",
+    "POLICY12-1",
+    "ATT",
+    "LOC22-1",
+    "LOC22-2",
+    "LOC22-3",
+    "LOC22-4",
+    "LOC22-5",
+    "LOC22-6",
+    "LOC22-7",
+    "LOC22-8"
+  ],
+  "observations": {
+    "references": {
+      "AR": {
+        "cn": "SEP Root CA",
+        "bytes": 504,
+        "sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7"
+      },
+      "AI": {
+        "cn": "FDRDC-UCRT-SUBCA",
+        "bytes": 539,
+        "sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d"
+      }
+    },
+    "keychains": {
+      "chains": {
+        "login.keychain-db": {
+          "count": 33,
+          "unique": 33,
+          "amazon3": false,
+          "matches": []
+        },
+        "System.keychain": {
+          "count": 24,
+          "unique": 24,
+          "amazon3": false,
+          "matches": []
+        },
+        "SystemRootCertificates.keychain": {
+          "count": 154,
+          "unique": 154,
+          "amazon3": true,
+          "matches": []
+        }
+      },
+      "unique": 209
+    },
+    "SecTrustCopyAnchorCertificates": {
+      "count": 170,
+      "unique": 170,
+      "amazon3": true,
+      "matches": []
+    },
+    "trust_files": {
+      "stores": [
+        {
+          "root": "/System/Library/Security/Certificates.bundle/Contents/Resources",
+          "version": 2025031200,
+          "files": [
+            "AnalyticsSamplingRates.plist",
+            "Anchors.plist",
+            "AppleCertificateAuthorities.plist",
+            "AssetVersion.plist",
+            "Blocked.plist",
+            "CertificatePinning.plist",
+            "EVRoots.plist",
+            "TrustStore.html",
+            "TrustedCTLogs.plist",
+            "TrustedCTLogs_nonTLS.plist",
+            "ValidUpdate.plist",
+            "certsIndex.data",
+            "certsTable.data",
+            "manifest.data",
+            "valid.sqlite3"
+          ],
+          "cert_files": {
+            "count": 269,
+            "unique": 269,
+            "amazon3": true,
+            "matches": []
+          },
+          "matches": []
+        },
+        {
+          "root": "/System/Library/AssetsV2/com_apple_MobileAsset_PKITrustStore/purpose_auto/6dd55b0d06633a00de6f57ccb910a66a5ba2409a.asset/.AssetData",
+          "version": 2024051501,
+          "files": [
+            "AnalyticsSamplingRates.plist",
+            "AppleCertificateAuthorities.plist",
+            "AssetVersion.plist",
+            "Blocked.plist",
+            "CertificatePinning.plist",
+            "EVRoots.plist",
+            "SystemRootCertificates.keychain",
+            "TrustStore.html",
+            "TrustedCTLogs.plist",
+            "TrustedCTLogs_nonTLS.plist",
+            "certsIndex.data",
+            "certsTable.data",
+            "manifest.data"
+          ],
+          "cert_files": {
+            "count": 0,
+            "unique": 0,
+            "amazon3": false,
+            "matches": []
+          },
+          "matches": []
+        },
+        {
+          "root": "/System/Library/AssetsV2/com_apple_MobileAsset_PKITrustStore/purpose_auto/d1b36c40ecf011c1a2dfeacc93215881ad4cf525.asset/.AssetData",
+          "version": 2026091601,
+          "files": [
+            "AnalyticsSamplingRates.plist",
+            "Anchors.plist",
+            "AppleCertificateAuthorities.plist",
+            "AssetVersion.plist",
+            "CertificatePinning.plist",
+            "EVRoots.plist",
+            "SystemRootCertificates.keychain",
+            "TrustStore.html",
+            "TrustedCTLogs.plist",
+            "TrustedCTLogs_nonTLS.plist",
+            "certsIndex.data",
+            "certsTable.data",
+            "manifest.data"
+          ],
+          "cert_files": {
+            "count": 330,
+            "unique": 330,
+            "amazon3": true,
+            "matches": []
+          },
+          "matches": []
+        }
+      ],
+      "other": {
+        "/System/Library/Keychains/X509Anchors": [],
+        "/System/Library/Keychains/SystemTrustSettings.plist": [],
+        "/System/Library/Keychains/EVRoots.plist": [],
+        "/System/Library/SoftwareUpdateCertificates/iPhoneSoftwareUpdate.pem": [],
+        "/etc/ssl/cert.pem": [],
+        "/usr/libexec/trustd": [],
+        "/usr/sbin/securityd": []
+      }
+    },
+    "dyld": {
+      "folder": "/System/Cryptexes/OS/System/Library/dyld",
+      "map_sha256": "a690b51de7d9cc5161e9d238df361a1bc868d1d1dfcdcf4ca26667b5c0d647d8",
+      "files": [
+        {
+          "file": "dyld_shared_cache_x86_64h",
+          "bytes": 870350848,
+          "matches": [
+            {
+              "id": "AR",
+              "kind": "sha256",
+              "images": [
+                [
+                  "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+                  "__TEXT"
+                ]
+              ],
+              "observed_sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7"
+            }
+          ]
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.01",
+          "bytes": 804864000,
+          "matches": []
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.02",
+          "bytes": 789839872,
+          "matches": []
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.03",
+          "bytes": 753500160,
+          "matches": []
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.04",
+          "bytes": 765100032,
+          "matches": []
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.05",
+          "bytes": 779157504,
+          "matches": []
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.06",
+          "bytes": 216907776,
+          "matches": []
+        }
+      ]
+    }
+  },
+  "reference_comparison": {
+    "github_pinned_der_all_bytes_equal": [
+      "AR",
+      "AI"
+    ],
+    "separate_local_apple_knowledge_files_match_after_der_decode": [
+      "AR.der",
+      "AR.pem",
+      "AI.der",
+      "AI.pem"
+    ],
+    "signature_checks_passed": [
+      "AR ← AR",
+      "AI ← AR",
+      "A ← AI"
+    ],
+    "intermediate_marker": {
+      "oid": "1.2.840.113635.100.6.44",
+      "critical": true,
+      "value": "ucrt"
+    },
+    "source_policy_pin": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7"
+  },
+  "offline": {
+    "labels": {
+      "A": "기존 iPhone 7 UCRT",
+      "AI": "FDRDC-UCRT-SUBCA",
+      "AR": "SEP Root CA"
+    },
+    "date_utc": "2018-11-29T00:00:00Z",
+    "policy_oid": "1.2.840.113635.100.1.72",
+    "network_fetch": false,
+    "revocation_network": false,
+    "returns_compared_by_der_sha256": true,
+    "matching_runs": 2,
+    "rows": [
+      {
+        "anchor": "default",
+        "passed": false,
+        "input": [
+          "A"
+        ],
+        "output": [
+          "A"
+        ],
+        "error": -25318,
+        "policy": "X509"
+      },
+      {
+        "anchor": "default",
+        "passed": false,
+        "input": [
+          "A"
+        ],
+        "output": [
+          "A"
+        ],
+        "error": -67880,
+        "policy": "UCRT"
+      },
+      {
+        "anchor": "AR",
+        "passed": false,
+        "input": [
+          "A"
+        ],
+        "output": [
+          "A"
+        ],
+        "error": -25318,
+        "policy": "X509"
+      },
+      {
+        "anchor": "AR",
+        "passed": false,
+        "input": [
+          "A"
+        ],
+        "output": [
+          "A"
+        ],
+        "error": -67880,
+        "policy": "UCRT"
+      },
+      {
+        "anchor": "default",
+        "passed": false,
+        "input": [
+          "A",
+          "AI"
+        ],
+        "output": [
+          "A",
+          "AI"
+        ],
+        "error": -25318,
+        "policy": "X509"
+      },
+      {
+        "anchor": "default",
+        "passed": false,
+        "input": [
+          "A",
+          "AI"
+        ],
+        "output": [
+          "A",
+          "AI"
+        ],
+        "error": -67611,
+        "policy": "UCRT"
+      },
+      {
+        "anchor": "AR",
+        "passed": true,
+        "input": [
+          "A",
+          "AI"
+        ],
+        "output": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "error": 0,
+        "policy": "X509"
+      },
+      {
+        "anchor": "AR",
+        "passed": true,
+        "input": [
+          "A",
+          "AI"
+        ],
+        "output": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "error": 0,
+        "policy": "UCRT"
+      },
+      {
+        "anchor": "default",
+        "passed": false,
+        "input": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "output": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "error": -67843,
+        "policy": "X509"
+      },
+      {
+        "anchor": "default",
+        "passed": false,
+        "input": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "output": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "error": -67843,
+        "policy": "UCRT"
+      }
+    ]
+  },
+  "apple_source_archives": [
+    {
+      "id": "LOC22-5",
+      "files": 693,
+      "certificate_suffixes": 615,
+      "raw_der_matches": [],
+      "cn_matches": []
+    },
+    {
+      "id": "LOC22-6",
+      "files": 15585,
+      "certificate_suffixes": 8633,
+      "raw_der_matches": [],
+      "cn_matches": [
+        "OSX/sec/Security/SecPolicy.c",
+        "header_symlinks/Security/SecPolicyPriv.h",
+        "trust/headers/SecPolicyPriv.h"
+      ],
+      "cn": "SEP Root CA"
+    }
+  ],
+  "scope": "공개 CA 기준 자료와 macOS 공개 인증서, 기본 신뢰 목록, PKI 배포 파일, 지정된 시스템 파일, Intel dyld 캐시 7개만 대조했다. 서명 검사는 유효기간과 온라인 폐지 상태를 판정하지 않는다."
+}

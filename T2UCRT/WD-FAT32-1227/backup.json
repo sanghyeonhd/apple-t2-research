@@ -1,0 +1,15 @@
+{
+  "path": "/Users/deniallee/Library/Application Support/T2UCRT/WD-PreFAT32-kwqsqqe3",
+  "time": "2026-12-27T16:32:49+09:00",
+  "hashes": {
+    "GPT-primary.bin": "e9f2077181705edc1faa1b15226a9129ef0900a175993b86196c7d5735facaf4",
+    "GPT-secondary.bin": "dbdfb57609027acb503dea3fb86f258aaf44e6040b0536c728498dce997cf8ea",
+    "EFI-FAT16.img": "3613156efd4ea1fc63b6ffe05a04a8ef9ae860c5999bab44c6687251ec4e5b6c"
+  },
+  "peerEntries": {
+    "1048576": "e6c446b66ac475cc6d35e6025a43492dc9cb4ab15068482fde58cb94646f0cdb",
+    "874540417024": "12cd63239fa08fa010f3e9f8a24f22cd2e325f214286c4119104971064017e55",
+    "890540417024": "22181f1fa7dda92f5ace5b3fdf0ea071a13855380ca4d0e5145340e3f31ba1d3",
+    "966540414976": "51b2c26d94db5936dc4d7837bf51c7a12bdad5200ff7a3a5cb4fc89fa1865bff"
+  }
+}

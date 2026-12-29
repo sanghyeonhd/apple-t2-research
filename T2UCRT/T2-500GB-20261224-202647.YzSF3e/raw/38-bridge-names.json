@@ -1,0 +1,10 @@
+{
+  "tag": "38-bridge-names",
+  "cmd": "grep -nEi 'activation|file|diagnos|logTransfer|recoverylogd|logRelay|echo|storage_mounter|corecaptured' raw/05-dumpstate.out",
+  "start": "2026-12-24T20:28:57+09:00",
+  "end": "2026-12-24T20:28:57+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

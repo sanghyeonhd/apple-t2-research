@@ -1,0 +1,76 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-24 20:28:03.812 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:remoted] localbridge> Sending heartbeat request 254
+2026-12-24 20:28:03.812 I  remoted[146:17ef7] [com.apple.xpc.remote:connection] [0x7fb9caa05380] Enqueueing send of 1ff
+2026-12-24 20:28:03.812 I  remoted[146:17ef7] [com.apple.xpc.remote:connection] [0x7fb9caa05380] Send initiated
+2026-12-24 20:28:03.812 I  remoted[146:17ef7] [com.apple.xpc.remote:channel] [0x7fb9cba07260] Starting write of msg_id 511 (80 bytes).
+2026-12-24 20:28:03.812 I  remoted[146:17ef7] [com.apple.xpc.remote:channel] [0x7fb9cba07260] Send of msg_id 511 completed successfully
+2026-12-24 20:28:03.812 I  remoted[146:17ef7] [com.apple.xpc.remote:connection] [0x7fb9caa05380] Send completed
+2026-12-24 20:28:03.816 I  remoted[146:17e31] [com.apple.xpc.remote:channel] Delivering 511
+2026-12-24 20:28:03.816 I  remoted[146:17e31] [com.apple.xpc.remote:connection] [0x7fb9caa05380] Message 1ff received , dispatching handler block
+2026-12-24 20:28:03.816 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:remoted] localbridge> Heartbeat 254 succeeded
+2026-12-24 20:28:03.817 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:watchdog] remote_device_heartbeat() on bridge result: yes
+2026-12-24 20:28:05.509 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cac0bce0] activating connection: mach=false listener=false peer=true name=com.apple.remoted.peer[13229].0x7fb9cac0bce0
+2026-12-24 20:28:05.509 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbc05310] Channel could not return listener port.
+2026-12-24 20:28:05.509 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_unique: Returning device of type 3 (client="<private>")
+2026-12-24 20:28:05.513 Df remotectl[13229:17f41] [com.apple.xpc:connection] [0x7fa9f47044f0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-24 20:28:05.513 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] localbridge> Accepting device connection (client="<private>")
+2026-12-24 20:28:05.513 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cab11f20] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fb9cbc05310.peer[13229].0x7fb9cab11f20
+2026-12-24 20:28:05.513 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Unable to find service with name com.apple.internal.xpc.remote.echo (client="<private>")
+2026-12-24 20:28:05.513 Df remotectl[13229:17f41] [com.apple.RemoteServiceDiscovery:RemoteServiceDiscovery] remote_device_copy_service: service not found
+2026-12-24 20:28:05.514 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cab11f20] invalidated because the client process (pid 13229) either cancelled the connection or exited
+2026-12-24 20:28:05.514 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cac0bce0] invalidated because the client process (pid 13229) either cancelled the connection or exited
+2026-12-24 20:28:05.553 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cad05740] activating connection: mach=false listener=false peer=true name=com.apple.remoted.peer[13230].0x7fb9cad05740
+2026-12-24 20:28:05.553 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbc05310] Channel could not return listener port.
+2026-12-24 20:28:05.553 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_unique: Returning device of type 3 (client="<private>")
+2026-12-24 20:28:05.556 Df remotectl[13230:17f44] [com.apple.xpc:connection] [0x7f9bde8044f0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-24 20:28:05.557 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] localbridge> Accepting device connection (client="<private>")
+2026-12-24 20:28:05.557 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbe07d00] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fb9cbc05310.peer[13230].0x7fb9cbe07d00
+2026-12-24 20:28:05.557 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Unable to find service with name com.apple.internal.xpc.remote.echo (client="<private>")
+2026-12-24 20:28:05.557 Df remotectl[13230:17f44] [com.apple.RemoteServiceDiscovery:RemoteServiceDiscovery] remote_device_copy_service: service not found
+2026-12-24 20:28:05.557 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbe07d00] invalidated because the client process (pid 13230) either cancelled the connection or exited
+2026-12-24 20:28:05.557 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cad05740] invalidated because the client process (pid 13230) either cancelled the connection or exited
+2026-12-24 20:28:05.580 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca81fdf0] activating connection: mach=false listener=false peer=true name=com.apple.remoted.peer[13231].0x7fb9ca81fdf0
+2026-12-24 20:28:05.580 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbc05310] Channel could not return listener port.
+2026-12-24 20:28:05.580 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_unique: Returning device of type 3 (client="<private>")
+2026-12-24 20:28:05.583 Df remotectl[13231:17f47] [com.apple.xpc:connection] [0x7f87b1104740] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-24 20:28:05.583 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] localbridge> Accepting device connection (client="<private>")
+2026-12-24 20:28:05.583 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cb914c10] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fb9cbc05310.peer[13231].0x7fb9cb914c10
+2026-12-24 20:28:05.583 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca909150] Channel could not return listener port.
+2026-12-24 20:28:05.583 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Returning service "com.apple.mobileactivationd.bridge" (client="<private>")
+2026-12-24 20:28:05.584 Df remotectl[13231:17f47] [com.apple.xpc:connection] [0x7f87b1104cd0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-24 20:28:05.584 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] Accepting service connection for "com.apple.mobileactivationd.bridge" (client="<private>")
+2026-12-24 20:28:05.584 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cba22400] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fb9ca909150.peer[13231].0x7fb9cba22400
+2026-12-24 20:28:05.584 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] service_handler: Client lacks privilege to interact with service with name com.apple.mobileactivationd.bridge (client="<private>")
+2026-12-24 20:28:05.584 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca81fdf0] invalidated because the client process (pid 13231) either cancelled the connection or exited
+2026-12-24 20:28:05.584 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cb914c10] invalidated because the client process (pid 13231) either cancelled the connection or exited
+2026-12-24 20:28:05.584 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cba22400] invalidated because the client process (pid 13231) either cancelled the connection or exited
+2026-12-24 20:28:06.592 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbd04c90] activating connection: mach=false listener=false peer=true name=com.apple.remoted.peer[13233].0x7fb9cbd04c90
+2026-12-24 20:28:06.592 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbc05310] Channel could not return listener port.
+2026-12-24 20:28:06.592 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_unique: Returning device of type 3 (client="<private>")
+2026-12-24 20:28:06.595 Df remotectl[13233:17f56] [com.apple.xpc:connection] [0x7fa2b86044f0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-24 20:28:06.595 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] localbridge> Accepting device connection (client="<private>")
+2026-12-24 20:28:06.595 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cac0bce0] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fb9cbc05310.peer[13233].0x7fb9cac0bce0
+2026-12-24 20:28:06.595 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbd0aad0] Channel could not return listener port.
+2026-12-24 20:28:06.595 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Returning service "com.apple.sysdiagnose.remote" (client="<private>")
+2026-12-24 20:28:06.596 Df remotectl[13233:17f56] [com.apple.xpc:connection] [0x7fa2b770c290] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-24 20:28:06.596 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] Accepting service connection for "com.apple.sysdiagnose.remote" (client="<private>")
+2026-12-24 20:28:06.596 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca81fdf0] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fb9cbd0aad0.peer[13233].0x7fb9ca81fdf0
+2026-12-24 20:28:06.596 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] service_handler: Client lacks privilege to interact with service with name com.apple.sysdiagnose.remote (client="<private>")
+2026-12-24 20:28:06.596 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cac0bce0] invalidated because the client process (pid 13233) either cancelled the connection or exited
+2026-12-24 20:28:06.596 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca81fdf0] invalidated because the client process (pid 13233) either cancelled the connection or exited
+2026-12-24 20:28:06.597 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbd04c90] invalidated because the client process (pid 13233) either cancelled the connection or exited
+2026-12-24 20:28:07.887 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca81fdf0] activating connection: mach=false listener=false peer=true name=com.apple.remoted.peer[13239].0x7fb9ca81fdf0
+2026-12-24 20:28:07.887 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cbc05310] Channel could not return listener port.
+2026-12-24 20:28:07.887 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_unique: Returning device of type 3 (client="<private>")
+2026-12-24 20:28:07.890 Df remotectl[13239:17f6d] [com.apple.xpc:connection] [0x7ff0e8b04880] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-24 20:28:07.891 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] localbridge> Accepting device connection (client="<private>")
+2026-12-24 20:28:07.891 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cab11e50] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fb9cbc05310.peer[13239].0x7fb9cab11e50
+2026-12-24 20:28:07.891 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca909150] Channel could not return listener port.
+2026-12-24 20:28:07.891 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] device_get_service: Returning service "com.apple.mobileactivationd.bridge" (client="<private>")
+2026-12-24 20:28:07.891 Df remotectl[13239:17f6d] [com.apple.xpc:connection] [0x7ff0e8b04e10] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-24 20:28:07.891 I  remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] Accepting service connection for "com.apple.mobileactivationd.bridge" (client="<private>")
+2026-12-24 20:28:07.891 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca813200] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fb9ca909150.peer[13239].0x7fb9ca813200
+2026-12-24 20:28:07.891 Df remoted[146:17ef7] [com.apple.RemoteServiceDiscovery:ClientInterface] service_handler: Client lacks privilege to interact with service with name com.apple.mobileactivationd.bridge (client="<private>")
+2026-12-24 20:28:07.892 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca81fdf0] invalidated because the client process (pid 13239) either cancelled the connection or exited
+2026-12-24 20:28:07.892 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9ca813200] invalidated because the client process (pid 13239) either cancelled the connection or exited
+2026-12-24 20:28:07.892 Df remoted[146:17ef7] [com.apple.xpc:connection] [0x7fb9cab11e50] invalidated because the client process (pid 13239) either cancelled the connection or exited

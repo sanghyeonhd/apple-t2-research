@@ -1,0 +1,97 @@
+{
+  "raw/sysdiagnose/bridgeOS/mobileactivationd.log.0": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/logs/MobileActivation/mobileactivationd.log.0",
+    "sha256": "a415a13843c95dec55aeabe9007bc374fb6081437e0a9ed71e80a79495809410"
+  },
+  "raw/sysdiagnose/bridgeOS/mobileactivationd.log.1": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/logs/MobileActivation/mobileactivationd.log.1",
+    "sha256": "6be9a86bf3852392c659d728f062401632fa3e2a304ebc87873a8501e79dd158"
+  },
+  "raw/sysdiagnose/bridgeOS/mobileactivationd.log.2": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/logs/MobileActivation/mobileactivationd.log.2",
+    "sha256": "951c5d59804f8a66f97d4ac4da64bfe291e196174da7043efabcdee00ff3cd13"
+  },
+  "raw/sysdiagnose/bridgeOS/mobileactivationd.log.3": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/logs/MobileActivation/mobileactivationd.log.3",
+    "sha256": "dc118d7e4fd786093bbd933dba853766a9ea21dc56f8beff7ea63da65dc01ab4"
+  },
+  "raw/sysdiagnose/bridgeOS/mobileactivationd.log.4": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/logs/MobileActivation/mobileactivationd.log.4",
+    "sha256": "41afe5848f18fe837f1210d246c004065cf9f2f6fe4d2bc0a0b85925907093fc"
+  },
+  "raw/sysdiagnose/bridgeOS/MobileActivation.log": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/summaries/MobileActivation.log",
+    "sha256": "d1e00ce38dc11ee1b5fa984156be88f1367d0f81d9bf93fc70e333f82489e3d5"
+  },
+  "raw/sysdiagnose/bridgeOS/BridgeActivation.log": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/summaries/BridgeActivation.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "raw/sysdiagnose/bridgeOS/MobileLockdown.log": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/summaries/MobileLockdown.log",
+    "sha256": "d7c227ad0fbb1cb9f4395effc745c5d388885076c08809e3adb99aa277121c5c"
+  },
+  "raw/sysdiagnose/bridgeOS/FindMyDevice.log": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/summaries/FindMyDevice.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "raw/sysdiagnose/bridgeOS/remotectl_dumpstate.txt": {
+    "archive": "bridgeOS",
+    "path": "bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010/remotectl_dumpstate.txt",
+    "sha256": "4298407d7f82b4c8a0b28d4be519f4ebd339442d22b04f32c4d833f3299ab5a4"
+  },
+  "raw/sysdiagnose/macOS/stacks-2026-12-24-112624.ips": {
+    "archive": "macOS",
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517/crashes_and_spins/ProxiedDevice-Bridge/stacks-2026-12-24-112624.ips",
+    "sha256": "09521dd986b4625df2877d1fff9a84acb012df2df648f51b672081de093052a6"
+  },
+  "raw/sysdiagnose/macOS/SPiBridgeDataType.spx": {
+    "archive": "macOS",
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517/SystemProfiler/SPiBridgeDataType.spx",
+    "sha256": "ae3b1a5d1d34086127e3b2474440230d31de6fbe718c07f786a1c867a63eaf51"
+  },
+  "raw/sysdiagnose/macOS/MobileActivation.log": {
+    "archive": "macOS",
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517/summaries/MobileActivation.log",
+    "sha256": "2e73e0cfa534046bf8c3e0dc44c72a6d805ae2373027863ce0831be7447a9e14"
+  },
+  "raw/sysdiagnose/macOS/bridge_stackshots.log": {
+    "archive": "macOS",
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517/summaries/bridge_stackshots.log",
+    "sha256": "b764d5987d6ab87d23db680921b35d607b6a3c4a667a31ba4af72aff2c9a01e6"
+  },
+  "raw/sysdiagnose/macOS/bridge_panics.log": {
+    "archive": "macOS",
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517/summaries/bridge_panics.log",
+    "sha256": "d58c37581ca7a063cae9b4d956798e2a53e24318556cdb133f14310ad03ce37c"
+  },
+  "raw/sysdiagnose/macOS/bridge_crashes_and_spins.log": {
+    "archive": "macOS",
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517/summaries/bridge_crashes_and_spins.log",
+    "sha256": "77a9f1d0a48463bbe1103c480204a91bb5b01ed716e9c963a7d31c9545e5f06a"
+  },
+  "raw/sysdiagnose/macOS/remotectl_dumpstate.txt": {
+    "archive": "macOS",
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517/remotectl_dumpstate.txt",
+    "sha256": "ed31a4d04ba4bc313a7ca392eb0f1e16052c6f07dd7ce9ef3e9ae3970367f47d"
+  },
+  ".analysis/bridge.tar.gz": {
+    "archive": "macOS",
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517/bridge_sysdiagnose_2026.12.24_11-26-24+0000_Bridge-OS_Bridge_24P6010.tar.gz",
+    "sha256": "4081e61fb55bb7cf6bf401ab13cb7bb2d96e007068641795707383cfdc9a6597"
+  },
+  "source": {
+    "path": "sysdiagnose_2026.12.24_20-26-24+0900_macOS_MacBookPro15-1_24G517.tar.gz",
+    "bytes": 367937662,
+    "sha256": "57212c30848f0843c67d04be47463b3793a7e8f1e6c55829186d44c0f2bcd8cf"
+  }
+}

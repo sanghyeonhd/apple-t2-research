@@ -1,0 +1,13 @@
+
+APPLYING DEFAULT FILTERS:
+/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge/stacks-2026-12-24-112624.ips, Added to Candidate logs
+
+APPLYING DEFAULT FILTERS:
+SDUnitLogGlob with glob '/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge/Retired/stacks-*': found no matches
+
+
+ENFORCING SIZE LIMIT OF 0 MB ON FILTERED CANDIDATES:
+
+/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge/stacks-2026-12-24-112624.ips, Added (218119 bytes)
+
+** DONE Enforcing size limit **

@@ -1,0 +1,605 @@
+{
+  "source_ids": [
+    "CENS34-1",
+    "CENS34-2",
+    "CENS34-3",
+    "CENS34-4",
+    "CONT31-1",
+    "CONT31-2",
+    "CONT31-3"
+  ],
+  "roots": {
+    "~/Library/Containers": {
+      "status": "OK",
+      "directories": 798,
+      "non_dot": 798,
+      "dot_directories": 0,
+      "links": 0,
+      "other": 1,
+      "uuid_format": 0,
+      "exact_daemon_name": 0,
+      "marker_in_name": 0,
+      "stable_catalog": true,
+      "open_any": 65,
+      "open_every": 61,
+      "open_last": 61
+    },
+    "~/Library/Group Containers": {
+      "status": "OK",
+      "directories": 143,
+      "non_dot": 142,
+      "dot_directories": 1,
+      "links": 0,
+      "other": 0,
+      "uuid_format": 0,
+      "exact_daemon_name": 0,
+      "marker_in_name": 0,
+      "stable_catalog": true,
+      "open_any": 16,
+      "open_every": 16,
+      "open_last": 16
+    },
+    "~/Library/Daemon Containers": {
+      "status": "OK",
+      "directories": 12,
+      "non_dot": 12,
+      "dot_directories": 0,
+      "links": 0,
+      "other": 0,
+      "uuid_format": 12,
+      "exact_daemon_name": 0,
+      "marker_in_name": 0,
+      "stable_catalog": true,
+      "open_any": 8,
+      "open_every": 8,
+      "open_last": 8
+    },
+    "~/Library/GroupContainersAlias": {
+      "status": "ENOENT",
+      "directories": null
+    },
+    "/private/var/containers": {
+      "status": "EPERM",
+      "directories": null
+    }
+  },
+  "measured_roots": [
+    "~/Library/Containers",
+    "~/Library/Group Containers",
+    "~/Library/Daemon Containers"
+  ],
+  "samples": [
+    {
+      "start": "2026-12-22T17:42:37.499+09:00",
+      "end": "2026-12-22T17:42:37.991+09:00",
+      "lsof_pids": 416,
+      "lsof_warning_lines": 0,
+      "control": true,
+      "mac_daemon_before": 1,
+      "mac_daemon_after": 1,
+      "mac_daemon_stable": 1,
+      "mac_daemon_lsof_visible": 0,
+      "mac_daemon_visible_container_dirs": null,
+      "visible_ucrt_pem": 0,
+      "visible_ucrt_suffix": 0,
+      "noncatalogued_components": 0,
+      "workspace_apps": 71,
+      "unique_bundle_ids": 60,
+      "app_id_matches": 13,
+      "app_id_and_open": 13,
+      "app_id_only": 0,
+      "either_signal": 89,
+      "cwd_dirs": 62,
+      "mapped_or_text_dirs": 28,
+      "other_dirs": 0,
+      "cwd_only": 57,
+      "mapped_or_text_only": 0,
+      "numeric_fd_dirs": 30,
+      "numeric_fd_per_root": {
+        "~/Library/Containers": 6,
+        "~/Library/Group Containers": 16,
+        "~/Library/Daemon Containers": 8
+      },
+      "opened_dirs": 89,
+      "opened_dot_dirs": 0,
+      "opened_per_root": {
+        "~/Library/Containers": 65,
+        "~/Library/Group Containers": 16,
+        "~/Library/Daemon Containers": 8
+      }
+    },
+    {
+      "start": "2026-12-22T17:42:42.020+09:00",
+      "end": "2026-12-22T17:42:42.441+09:00",
+      "lsof_pids": 415,
+      "lsof_warning_lines": 0,
+      "control": true,
+      "mac_daemon_before": 1,
+      "mac_daemon_after": 1,
+      "mac_daemon_stable": 1,
+      "mac_daemon_lsof_visible": 0,
+      "mac_daemon_visible_container_dirs": null,
+      "visible_ucrt_pem": 0,
+      "visible_ucrt_suffix": 0,
+      "noncatalogued_components": 0,
+      "workspace_apps": 71,
+      "unique_bundle_ids": 60,
+      "app_id_matches": 13,
+      "app_id_and_open": 13,
+      "app_id_only": 0,
+      "either_signal": 88,
+      "cwd_dirs": 61,
+      "mapped_or_text_dirs": 28,
+      "other_dirs": 0,
+      "cwd_only": 56,
+      "mapped_or_text_only": 0,
+      "numeric_fd_dirs": 30,
+      "numeric_fd_per_root": {
+        "~/Library/Containers": 6,
+        "~/Library/Group Containers": 16,
+        "~/Library/Daemon Containers": 8
+      },
+      "opened_dirs": 88,
+      "opened_dot_dirs": 0,
+      "opened_per_root": {
+        "~/Library/Containers": 64,
+        "~/Library/Group Containers": 16,
+        "~/Library/Daemon Containers": 8
+      }
+    },
+    {
+      "start": "2026-12-22T17:42:46.471+09:00",
+      "end": "2026-12-22T17:42:46.931+09:00",
+      "lsof_pids": 412,
+      "lsof_warning_lines": 0,
+      "control": true,
+      "mac_daemon_before": 1,
+      "mac_daemon_after": 1,
+      "mac_daemon_stable": 1,
+      "mac_daemon_lsof_visible": 0,
+      "mac_daemon_visible_container_dirs": null,
+      "visible_ucrt_pem": 0,
+      "visible_ucrt_suffix": 0,
+      "noncatalogued_components": 0,
+      "workspace_apps": 71,
+      "unique_bundle_ids": 60,
+      "app_id_matches": 13,
+      "app_id_and_open": 13,
+      "app_id_only": 0,
+      "either_signal": 85,
+      "cwd_dirs": 58,
+      "mapped_or_text_dirs": 28,
+      "other_dirs": 0,
+      "cwd_only": 53,
+      "mapped_or_text_only": 0,
+      "numeric_fd_dirs": 30,
+      "numeric_fd_per_root": {
+        "~/Library/Containers": 6,
+        "~/Library/Group Containers": 16,
+        "~/Library/Daemon Containers": 8
+      },
+      "opened_dirs": 85,
+      "opened_dot_dirs": 0,
+      "opened_per_root": {
+        "~/Library/Containers": 61,
+        "~/Library/Group Containers": 16,
+        "~/Library/Daemon Containers": 8
+      }
+    }
+  ],
+  "crosscheck": {
+    "observed": "2026-12-22T17:42:47.308+09:00",
+    "mac_daemon_same_account": false,
+    "daemon_dirs": 12,
+    "caller_owned": 12,
+    "mac_daemon_account_owned": 0,
+    "diagnostic_basename_matches": {
+      "~/Library/Logs/DiagnosticReports": 0,
+      "/Library/Logs/DiagnosticReports": 0,
+      "/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge": 0
+    }
+  },
+  "totals": {
+    "non_dot": 952,
+    "including_dot": 953,
+    "any_open": 89,
+    "every_open": 85,
+    "last_open": 85,
+    "any_signal": 89,
+    "last_signal": 85
+  },
+  "spotlight": {
+    "ucrt.pem": {
+      "exit": 0,
+      "matches": 0
+    },
+    "Safari.app": {
+      "exit": 0,
+      "matches": 1
+    },
+    "ucrt.cer": {
+      "exit": 0,
+      "matches": 0
+    }
+  },
+  "mount_name_matches": 0,
+  "bridgeOS": {
+    "status": "UNKNOWN",
+    "active_count": null,
+    "absolute_ucrt_path": null,
+    "leaf_der": null,
+    "leaf_der_sha256": null
+  },
+  "prior_series": [
+    {
+      "samples": [
+        {
+          "start": "2026-12-22T17:41:11.871+09:00",
+          "end": "2026-12-22T17:41:12.378+09:00",
+          "lsof_pids": 414,
+          "lsof_warning_lines": 0,
+          "control": true,
+          "mac_daemon_before": 1,
+          "mac_daemon_after": 1,
+          "mac_daemon_stable": 1,
+          "mac_daemon_lsof_visible": 0,
+          "mac_daemon_visible_container_dirs": null,
+          "visible_ucrt_pem": 0,
+          "visible_ucrt_suffix": 0,
+          "noncatalogued_components": 0,
+          "workspace_apps": 71,
+          "unique_bundle_ids": 60,
+          "app_id_matches": 13,
+          "app_id_and_open": 13,
+          "app_id_only": 0,
+          "either_signal": 86,
+          "opened_dirs": 86,
+          "opened_dot_dirs": 0,
+          "opened_per_root": {
+            "~/Library/Containers": 61,
+            "~/Library/Group Containers": 17,
+            "~/Library/Daemon Containers": 8
+          }
+        },
+        {
+          "start": "2026-12-22T17:41:16.414+09:00",
+          "end": "2026-12-22T17:41:16.957+09:00",
+          "lsof_pids": 414,
+          "lsof_warning_lines": 0,
+          "control": true,
+          "mac_daemon_before": 1,
+          "mac_daemon_after": 1,
+          "mac_daemon_stable": 1,
+          "mac_daemon_lsof_visible": 0,
+          "mac_daemon_visible_container_dirs": null,
+          "visible_ucrt_pem": 0,
+          "visible_ucrt_suffix": 0,
+          "noncatalogued_components": 0,
+          "workspace_apps": 71,
+          "unique_bundle_ids": 60,
+          "app_id_matches": 13,
+          "app_id_and_open": 13,
+          "app_id_only": 0,
+          "either_signal": 86,
+          "opened_dirs": 86,
+          "opened_dot_dirs": 0,
+          "opened_per_root": {
+            "~/Library/Containers": 61,
+            "~/Library/Group Containers": 17,
+            "~/Library/Daemon Containers": 8
+          }
+        },
+        {
+          "start": "2026-12-22T17:41:20.995+09:00",
+          "end": "2026-12-22T17:41:21.473+09:00",
+          "lsof_pids": 413,
+          "lsof_warning_lines": 0,
+          "control": true,
+          "mac_daemon_before": 1,
+          "mac_daemon_after": 1,
+          "mac_daemon_stable": 1,
+          "mac_daemon_lsof_visible": 0,
+          "mac_daemon_visible_container_dirs": null,
+          "visible_ucrt_pem": 0,
+          "visible_ucrt_suffix": 0,
+          "noncatalogued_components": 0,
+          "workspace_apps": 71,
+          "unique_bundle_ids": 60,
+          "app_id_matches": 13,
+          "app_id_and_open": 13,
+          "app_id_only": 0,
+          "either_signal": 86,
+          "opened_dirs": 86,
+          "opened_dot_dirs": 0,
+          "opened_per_root": {
+            "~/Library/Containers": 61,
+            "~/Library/Group Containers": 17,
+            "~/Library/Daemon Containers": 8
+          }
+        }
+      ],
+      "totals": {
+        "non_dot": 952,
+        "including_dot": 953,
+        "any_open": 86,
+        "every_open": 86,
+        "last_open": 86,
+        "any_signal": 86,
+        "last_signal": 86
+      },
+      "roots": {
+        "~/Library/Containers": {
+          "status": "OK",
+          "directories": 798,
+          "non_dot": 798,
+          "dot_directories": 0,
+          "links": 0,
+          "other": 1,
+          "uuid_format": 0,
+          "exact_daemon_name": 0,
+          "marker_in_name": 0,
+          "stable_catalog": true,
+          "open_any": 61,
+          "open_every": 61,
+          "open_last": 61
+        },
+        "~/Library/Group Containers": {
+          "status": "OK",
+          "directories": 143,
+          "non_dot": 142,
+          "dot_directories": 1,
+          "links": 0,
+          "other": 0,
+          "uuid_format": 0,
+          "exact_daemon_name": 0,
+          "marker_in_name": 0,
+          "stable_catalog": true,
+          "open_any": 17,
+          "open_every": 17,
+          "open_last": 17
+        },
+        "~/Library/Daemon Containers": {
+          "status": "OK",
+          "directories": 12,
+          "non_dot": 12,
+          "dot_directories": 0,
+          "links": 0,
+          "other": 0,
+          "uuid_format": 12,
+          "exact_daemon_name": 0,
+          "marker_in_name": 0,
+          "stable_catalog": true,
+          "open_any": 8,
+          "open_every": 8,
+          "open_last": 8
+        },
+        "~/Library/GroupContainersAlias": {
+          "status": "ENOENT",
+          "directories": null
+        },
+        "/private/var/containers": {
+          "status": "EPERM",
+          "directories": null
+        }
+      }
+    },
+    {
+      "source_ids": [
+        "CENS34-1",
+        "CENS34-2",
+        "CENS34-3",
+        "CENS34-4",
+        "CONT31-1",
+        "CONT31-2",
+        "CONT31-3"
+      ],
+      "roots": {
+        "~/Library/Containers": {
+          "status": "OK",
+          "directories": 798,
+          "non_dot": 798,
+          "dot_directories": 0,
+          "links": 0,
+          "other": 1,
+          "uuid_format": 0,
+          "exact_daemon_name": 0,
+          "marker_in_name": 0,
+          "stable_catalog": true,
+          "open_any": 65,
+          "open_every": 65,
+          "open_last": 65
+        },
+        "~/Library/Group Containers": {
+          "status": "OK",
+          "directories": 143,
+          "non_dot": 142,
+          "dot_directories": 1,
+          "links": 0,
+          "other": 0,
+          "uuid_format": 0,
+          "exact_daemon_name": 0,
+          "marker_in_name": 0,
+          "stable_catalog": true,
+          "open_any": 16,
+          "open_every": 16,
+          "open_last": 16
+        },
+        "~/Library/Daemon Containers": {
+          "status": "OK",
+          "directories": 12,
+          "non_dot": 12,
+          "dot_directories": 0,
+          "links": 0,
+          "other": 0,
+          "uuid_format": 12,
+          "exact_daemon_name": 0,
+          "marker_in_name": 0,
+          "stable_catalog": true,
+          "open_any": 8,
+          "open_every": 8,
+          "open_last": 8
+        },
+        "~/Library/GroupContainersAlias": {
+          "status": "ENOENT",
+          "directories": null
+        },
+        "/private/var/containers": {
+          "status": "EPERM",
+          "directories": null
+        }
+      },
+      "measured_roots": [
+        "~/Library/Containers",
+        "~/Library/Group Containers",
+        "~/Library/Daemon Containers"
+      ],
+      "samples": [
+        {
+          "start": "2026-12-22T17:41:59.644+09:00",
+          "end": "2026-12-22T17:42:00.163+09:00",
+          "lsof_pids": 418,
+          "lsof_warning_lines": 0,
+          "control": true,
+          "mac_daemon_before": 1,
+          "mac_daemon_after": 1,
+          "mac_daemon_stable": 1,
+          "mac_daemon_lsof_visible": 0,
+          "mac_daemon_visible_container_dirs": null,
+          "visible_ucrt_pem": 0,
+          "visible_ucrt_suffix": 0,
+          "noncatalogued_components": 0,
+          "workspace_apps": 72,
+          "unique_bundle_ids": 61,
+          "app_id_matches": 13,
+          "app_id_and_open": 13,
+          "app_id_only": 0,
+          "either_signal": 89,
+          "numeric_fd_dirs": 31,
+          "numeric_fd_per_root": {
+            "~/Library/Containers": 7,
+            "~/Library/Group Containers": 16,
+            "~/Library/Daemon Containers": 8
+          },
+          "opened_dirs": 89,
+          "opened_dot_dirs": 0,
+          "opened_per_root": {
+            "~/Library/Containers": 65,
+            "~/Library/Group Containers": 16,
+            "~/Library/Daemon Containers": 8
+          }
+        },
+        {
+          "start": "2026-12-22T17:42:04.202+09:00",
+          "end": "2026-12-22T17:42:04.810+09:00",
+          "lsof_pids": 419,
+          "lsof_warning_lines": 0,
+          "control": true,
+          "mac_daemon_before": 1,
+          "mac_daemon_after": 1,
+          "mac_daemon_stable": 1,
+          "mac_daemon_lsof_visible": 0,
+          "mac_daemon_visible_container_dirs": null,
+          "visible_ucrt_pem": 0,
+          "visible_ucrt_suffix": 0,
+          "noncatalogued_components": 0,
+          "workspace_apps": 72,
+          "unique_bundle_ids": 61,
+          "app_id_matches": 13,
+          "app_id_and_open": 13,
+          "app_id_only": 0,
+          "either_signal": 89,
+          "numeric_fd_dirs": 31,
+          "numeric_fd_per_root": {
+            "~/Library/Containers": 7,
+            "~/Library/Group Containers": 16,
+            "~/Library/Daemon Containers": 8
+          },
+          "opened_dirs": 89,
+          "opened_dot_dirs": 0,
+          "opened_per_root": {
+            "~/Library/Containers": 65,
+            "~/Library/Group Containers": 16,
+            "~/Library/Daemon Containers": 8
+          }
+        },
+        {
+          "start": "2026-12-22T17:42:08.841+09:00",
+          "end": "2026-12-22T17:42:09.330+09:00",
+          "lsof_pids": 417,
+          "lsof_warning_lines": 0,
+          "control": true,
+          "mac_daemon_before": 1,
+          "mac_daemon_after": 1,
+          "mac_daemon_stable": 1,
+          "mac_daemon_lsof_visible": 0,
+          "mac_daemon_visible_container_dirs": null,
+          "visible_ucrt_pem": 0,
+          "visible_ucrt_suffix": 0,
+          "noncatalogued_components": 0,
+          "workspace_apps": 72,
+          "unique_bundle_ids": 61,
+          "app_id_matches": 13,
+          "app_id_and_open": 13,
+          "app_id_only": 0,
+          "either_signal": 89,
+          "numeric_fd_dirs": 30,
+          "numeric_fd_per_root": {
+            "~/Library/Containers": 6,
+            "~/Library/Group Containers": 16,
+            "~/Library/Daemon Containers": 8
+          },
+          "opened_dirs": 89,
+          "opened_dot_dirs": 0,
+          "opened_per_root": {
+            "~/Library/Containers": 65,
+            "~/Library/Group Containers": 16,
+            "~/Library/Daemon Containers": 8
+          }
+        }
+      ],
+      "crosscheck": {
+        "observed": "2026-12-22T17:42:09.718+09:00",
+        "mac_daemon_same_account": false,
+        "daemon_dirs": 12,
+        "caller_owned": 12,
+        "mac_daemon_account_owned": 0,
+        "diagnostic_basename_matches": {
+          "~/Library/Logs/DiagnosticReports": 0,
+          "/Library/Logs/DiagnosticReports": 0,
+          "/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge": 0
+        }
+      },
+      "totals": {
+        "non_dot": 952,
+        "including_dot": 953,
+        "any_open": 89,
+        "every_open": 89,
+        "last_open": 89,
+        "any_signal": 89,
+        "last_signal": 89
+      },
+      "spotlight": {
+        "ucrt.pem": {
+          "exit": 0,
+          "matches": 0
+        },
+        "Safari.app": {
+          "exit": 0,
+          "matches": 1
+        },
+        "ucrt.cer": {
+          "exit": 0,
+          "matches": 0
+        }
+      },
+      "mount_name_matches": 0,
+      "bridgeOS": {
+        "status": "UNKNOWN",
+        "active_count": null,
+        "absolute_ucrt_path": null,
+        "leaf_der": null,
+        "leaf_der_sha256": null
+      }
+    }
+  ]
+}

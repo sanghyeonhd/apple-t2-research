@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-27T15:01:16+09:00",
+  "installer": "Sequoia 15.8.5 (24H350)",
+  "size": 33106747392,
+  "imageBytes": 15653327810,
+  "sha256": "545eaf52ee93ba09f5a6be082736d8f92ee6cd65062fd7a471e1e4434125e4ad",
+  "imageMatches": true,
+  "marker": true,
+  "bootEFI": 723512,
+  "blessed": true
+}

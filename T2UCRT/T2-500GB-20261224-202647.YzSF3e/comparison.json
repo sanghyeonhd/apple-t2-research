@@ -1,0 +1,44 @@
+{
+  "collection": "2026-12-24T20:26:24+09:00",
+  "mac": {
+    "model": "MacBookPro15,1",
+    "internal_ssd_bytes": 500277792768,
+    "macOS": "15.7.4",
+    "build": "24G517",
+    "ActivationLockStatus": "Disabled",
+    "fm_activation_locked": "NO"
+  },
+  "bridge": {
+    "product_type": "iBridge2,3",
+    "hardware_model": "J680AP",
+    "OSVersion": "11.0.1",
+    "BuildVersion": "24P6010",
+    "BridgeVersion": "24.16.6010.0.0,0"
+  },
+  "bridge_mobileactivationd": {
+    "pid": 939,
+    "ActivationState": "Activated",
+    "should_hactivate": false,
+    "UCRT": "production",
+    "production_UCRT_validation": "success",
+    "source": "raw/sysdiagnose/bridgeOS/mobileactivationd.log.2",
+    "source_lines": [
+      199,
+      205,
+      206,
+      207,
+      209,
+      215,
+      216
+    ]
+  },
+  "data_ark": {
+    "plist_obtained": false,
+    "ActivationState": null,
+    "BrickState": null,
+    "hactivationEnabled": null,
+    "uuidString": null,
+    "BuildVersion": null
+  },
+  "notes": "null은 data_ark 원문에서 확인하지 못한 값이다. should_hactivate는 시작 로그의 별도 필드이다. ActivationLockStatus는 macOS의 표시값이다."
+}

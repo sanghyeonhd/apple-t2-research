@@ -1,0 +1,10 @@
+{
+  "tag": "55-bridge-keys",
+  "cmd": "grep -aniE 'data[ _-]?ark|brick[ _-]?state|hactivationEnabled|uuidString|ucrtType' raw/sysdiagnose/bridgeOS/mobileactivationd.log.* raw/48-bridge-log-show.out",
+  "start": "2026-12-24T20:31:28+09:00",
+  "end": "2026-12-24T20:31:28+09:00",
+  "rc": 1,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

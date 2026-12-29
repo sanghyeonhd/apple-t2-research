@@ -1,0 +1,10 @@
+{
+  "tag": "07-show",
+  "cmd": "/usr/libexec/remotectl show localbridge",
+  "start": "2026-12-24T20:26:49+09:00",
+  "end": "2026-12-24T20:26:49+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

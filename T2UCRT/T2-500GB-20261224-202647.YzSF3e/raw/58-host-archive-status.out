@@ -1,0 +1,277 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-22 12:49:12.200 Df mobileactivationd[306:b4db9] [com.apple.mobileactivationd:daemon] Activation state requested by q
+2026-12-22 12:49:12.201 Df mobileactivationd[306:b4f5a] [com.apple.mobileactivationd:daemon] -[MobileActivationMacOSDaemon getUCRTActivationLockStateWithCompletionBlock:]: Client is missing required entitlement: {
+    "com.apple.mobileactivationd.spi" = 1;
+}
+2026-12-22 12:49:12.202 Df mobileactivationd[306:b4db9] [com.apple.mobileactivationd:daemon] UCRT DEP enrollment state requested by q
+2026-12-22 12:49:12.202 Df mobileactivationd[306:b4db9] [com.apple.mobileactivationd:daemon] -[MobileActivationMacOSDaemon getUCRTDEPEnrollmentStateWithCompletionBlock:]: Client is missing required entitlement: {
+    "com.apple.mobileactivationd.spi" = 1;
+}
+2026-12-22 12:49:12.203 Df mobileactivationd[306:b4f5a] [com.apple.mobileactivationd:daemon] UCRT version info requested by q
+2026-12-22 12:49:12.203 Df mobileactivationd[306:b4f5a] [com.apple.mobileactivationd:daemon] -[MobileActivationMacOSDaemon copyUCRTVersionInfoWithCompletionBlock:]: Client is missing required entitlement: {
+    "com.apple.mobileactivationd.spi" = 1;
+}
+2026-12-22 18:42:26.299 Df findmydeviced[236:1198b2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 18:42:26.299 Df findmydeviced[236:1198b2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 18:42:26.412 Df findmydeviced[236:1198b2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 18:42:26.412 Df findmydeviced[236:1198b2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 18:43:28.299 Df findmydeviced[236:119ec5] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 18:43:28.299 Df findmydeviced[236:119ec5] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 18:46:29.052 Df findmydeviced[236:11aada] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 18:46:29.052 Df findmydeviced[236:11aada] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 18:55:30.259 Df findmydeviced[236:11ce05] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 18:55:30.259 Df findmydeviced[236:11ce05] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 19:22:31.015 Df findmydeviced[236:124cf2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 19:22:31.015 Df findmydeviced[236:124cf2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 20:22:31.778 Df findmydeviced[236:134f61] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 20:22:31.778 Df findmydeviced[236:134f61] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 21:22:33.563 Df findmydeviced[236:144e31] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 21:22:33.563 Df findmydeviced[236:144e31] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 22:22:35.046 Df findmydeviced[236:160f3a] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 22:22:35.046 Df findmydeviced[236:160f3a] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-22 23:22:35.735 Df findmydeviced[236:17499f] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-22 23:22:35.735 Df findmydeviced[236:17499f] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-23 00:22:36.843 Df findmydeviced[236:184444] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-23 00:22:36.843 Df findmydeviced[236:184444] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-23 01:22:38.063 Df findmydeviced[236:194374] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-23 01:22:38.063 Df findmydeviced[236:194374] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-23 02:22:38.870 Df findmydeviced[236:1a4d9e] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-23 02:22:38.870 Df findmydeviced[236:1a4d9e] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-23 02:22:41.778 Df findmydeviced[236:1a4d9e] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-23 02:22:41.778 Df findmydeviced[236:1a4d9e] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-23 02:23:39.030 Df findmydeviced[236:1a5b44] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-23 02:23:39.030 Df findmydeviced[236:1a5b44] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-23 02:23:45.531 Df findmydeviced[236:1a5c94] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-23 02:23:45.531 Df findmydeviced[236:1a5c94] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-23 05:18:55.630 Df mobileactivationd[331:7b4] [com.apple.mobileactivationd:daemon] bridgeOS available: true
+2026-12-23 05:18:55.631 Df mobileactivationd[331:7b4] [com.apple.mobileactivationd:daemon] Build Version: 23P3120
+2026-12-23 05:18:55.658 Df mobileactivationd[331:7b4] [com.apple.mobileactivationd:daemon] Activation State: Activated
+2026-12-24 07:18:44.531 Df findmydeviced[217:b3a2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 07:18:44.531 Df findmydeviced[217:b3a2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 07:18:44.531 Df findmydeviced[217:b3a2] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 07:18:45.488 Df findmydeviced[217:b3a2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 07:18:45.488 Df findmydeviced[217:b3a2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 07:18:45.488 Df findmydeviced[217:b3a2] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 07:18:49.032 Df findmydeviced[217:b3ae] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 07:18:49.032 Df findmydeviced[217:b3ae] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 07:18:49.032 Df findmydeviced[217:b3ae] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 07:18:49.282 Df findmydeviced[217:4bf] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 07:18:49.282 Df findmydeviced[217:4bf] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 07:18:49.282 Df findmydeviced[217:4bf] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 07:18:49.282 Df findmydeviced[217:4bf] [com.apple.icloud.findmydeviced:_] Activation lock is allowed. Getting UCRT with locked state
+2026-12-24 07:18:49.282 Df findmydeviced[217:b3b0] [com.apple.icloud.findmydeviced:_] Calling MobileActivation to flip the UCRT. Intended lock state 1
+2026-12-24 07:18:49.286 Df mobileactivationd[331:b569] [com.apple.mobileactivationd:daemon] UCRT reissue requested by findmydeviced [Credentials Provided: NO]
+2026-12-24 07:18:52.231 E  findmydeviced[217:b3a2] [com.apple.icloud.findmydeviced:_] Error while getting UCRT re-issued. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f79fa408500 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 07:18:52.231 E  findmydeviced[217:b3a2] [com.apple.icloud.findmydeviced:_] Could not get UCRT with activationLock = true. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f79fa408500 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 07:18:52.280 Df findmydeviced[217:b3a2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 07:18:52.280 Df findmydeviced[217:b3a2] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 07:18:52.280 Df findmydeviced[217:b3a2] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 07:19:41.756 Df findmydeviced[217:b9f8] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 07:19:41.757 Df findmydeviced[217:b9f8] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 07:19:41.785 Df findmydeviced[217:b9f8] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 07:19:41.785 Df findmydeviced[217:b9f8] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 07:21:03.875 Df findmydeviced[217:c029] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 07:21:03.875 Df findmydeviced[217:c029] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 07:21:03.905 Df findmydeviced[217:c029] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 07:21:03.905 Df findmydeviced[217:c029] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 07:21:18.939 Df findmydeviced[217:c029] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 07:21:18.939 Df findmydeviced[217:c029] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 07:21:18.963 Df findmydeviced[217:c029] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 07:21:18.963 Df findmydeviced[217:c029] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 07:21:25.498 Df findmydeviced[217:c2aa] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 07:21:25.499 Df findmydeviced[217:c2aa] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 07:21:25.527 Df findmydeviced[217:c2aa] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 07:21:25.527 Df findmydeviced[217:c2aa] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 07:21:52.945 Df findmydeviced[217:c47f] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 07:21:52.946 Df findmydeviced[217:c47f] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 07:21:52.975 Df findmydeviced[217:c47f] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 07:21:52.975 Df findmydeviced[217:c47f] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 07:22:09.596 Df findmydeviced[217:c563] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 07:22:09.597 Df findmydeviced[217:c563] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 07:22:09.621 Df findmydeviced[217:c563] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 07:22:09.621 Df findmydeviced[217:c563] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 07:24:03.455 Df findmydeviced[217:d2ee] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 07:24:03.456 Df findmydeviced[217:d2ee] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 07:24:03.500 Df findmydeviced[217:d2ee] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 07:24:03.500 Df findmydeviced[217:d2ee] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 07:24:39.897 Df findmydeviced[217:d626] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 07:24:39.897 Df findmydeviced[217:d626] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 07:24:39.924 Df findmydeviced[217:d626] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 07:24:39.924 Df findmydeviced[217:d626] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 07:25:57.231 Df findmydeviced[220:4c6] [com.apple.icloud.findmydeviced:_] FMDLocalActivationLockInfoManager posted activationLockInfo changed notification after startup
+2026-12-24 07:26:00.680 Df findmydeviced[220:653] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 07:26:00.680 Df findmydeviced[220:653] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 07:26:00.680 Df findmydeviced[220:653] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 07:26:02.033 Df findmydeviced[220:653] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 07:26:02.033 Df findmydeviced[220:653] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 07:26:02.033 Df findmydeviced[220:653] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 07:26:02.074 Df findmydeviced[220:762] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 07:26:02.074 Df findmydeviced[220:762] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 07:26:02.074 Df findmydeviced[220:762] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 11:13:50.574 Df findmydeviced[219:4c9] [com.apple.icloud.findmydeviced:_] FMDLocalActivationLockInfoManager posted activationLockInfo changed notification after startup
+2026-12-24 11:13:54.175 Df findmydeviced[219:4dc] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 11:13:54.175 Df findmydeviced[219:4dc] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 11:13:54.175 Df findmydeviced[219:4dc] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 11:13:55.098 Df findmydeviced[219:4dc] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 11:13:55.098 Df findmydeviced[219:4dc] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 11:13:55.098 Df findmydeviced[219:4dc] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 11:13:55.108 Df findmydeviced[219:736] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 11:13:55.108 Df findmydeviced[219:736] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 11:13:55.108 Df findmydeviced[219:736] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 11:14:55.454 Df findmydeviced[219:e56] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 11:14:55.454 Df findmydeviced[219:e56] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 11:14:55.454 Df findmydeviced[219:e56] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 11:27:49.771 Df findmydeviced[220:4b4] [com.apple.icloud.findmydeviced:_] FMDLocalActivationLockInfoManager posted activationLockInfo changed notification after startup
+2026-12-24 11:27:53.224 Df findmydeviced[220:65d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 11:27:53.224 Df findmydeviced[220:65d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 11:27:53.224 Df findmydeviced[220:65d] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 11:27:54.145 Df findmydeviced[220:65d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 11:27:54.145 Df findmydeviced[220:65d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 11:27:54.145 Df findmydeviced[220:65d] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 11:27:54.157 Df findmydeviced[220:72c] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 11:27:54.157 Df findmydeviced[220:72c] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 11:27:54.157 Df findmydeviced[220:72c] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 18:26:49.113 Df findmydeviced[220:4d0] [com.apple.icloud.findmydeviced:_] FMDLocalActivationLockInfoManager posted activationLockInfo changed notification after startup
+2026-12-24 18:26:52.367 Df findmydeviced[220:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 18:26:52.367 Df findmydeviced[220:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 18:26:52.367 Df findmydeviced[220:4e0] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 18:26:53.291 Df findmydeviced[220:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 18:26:53.291 Df findmydeviced[220:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 18:26:53.291 Df findmydeviced[220:4e0] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 18:26:53.301 Df findmydeviced[220:735] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 18:26:53.301 Df findmydeviced[220:735] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 18:26:53.301 Df findmydeviced[220:735] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:45:45.581 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] FMDLocalActivationLockInfoManager posted activationLockInfo changed notification after startup
+2026-12-24 19:45:49.133 Df findmydeviced[222:649] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:45:49.133 Df findmydeviced[222:649] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:45:49.133 Df findmydeviced[222:649] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:45:50.038 Df findmydeviced[222:649] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:45:50.038 Df findmydeviced[222:649] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:45:50.038 Df findmydeviced[222:649] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:45:50.048 Df findmydeviced[222:735] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:45:50.048 Df findmydeviced[222:735] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:45:50.048 Df findmydeviced[222:735] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:46:50.535 Df findmydeviced[222:24b6] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:46:50.535 Df findmydeviced[222:24b6] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:46:50.535 Df findmydeviced[222:24b6] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:48:11.074 Df findmydeviced[222:4069] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:48:11.074 Df findmydeviced[222:4069] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:48:11.074 Df findmydeviced[222:4069] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:48:11.614 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] bridgeOS available: true
+2026-12-24 19:48:11.615 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] Build Version: 24P6010
+2026-12-24 19:48:11.663 Df mobileactivationd[4854:4625] [com.apple.mobileactivationd:daemon] Activation State: Activated
+2026-12-24 19:48:11.665 Df mobileactivationd[4854:4625] [com.apple.xpc.activity:Client] xpc_activity_register: com.apple.mobileactivationd.UCRT.OOB, criteria: check-in
+2026-12-24 19:48:11.665 Df mobileactivationd[4854:4625] [com.apple.xpc.activity:Client] _xpc_activity_register: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), 0
+2026-12-24 19:48:11.665 Df mobileactivationd[4854:4625] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), check-in
+2026-12-24 19:48:11.666 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] xpc_activity_set_criteria, lower half: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), check-in
+2026-12-24 19:48:11.666 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), check-in
+2026-12-24 19:48:11.666 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), setting state now to 0
+2026-12-24 19:48:11.666 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), 0
+2026-12-24 19:48:11.666 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] __XPC_ACTIVITY_CALLING_HANDLER__: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), current state 0, pending state 0
+2026-12-24 19:48:11.667 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] __XPC_ACTIVITY_CALLING_HANDLER__ returned from handler: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), current state 0, pending state 0
+2026-12-24 19:48:11.667 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800), 1
+2026-12-24 19:48:11.669 Df mobileactivationd[4854:4634] [com.apple.xpc.activity:Client] xpc_activity_register: com.apple.mobileactivationd.UCRT.OOB, criteria: dictionary
+2026-12-24 19:48:11.669 Df mobileactivationd[4854:4634] [com.apple.xpc.activity:Client] _xpc_activity_register: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), 0
+2026-12-24 19:48:11.669 Df mobileactivationd[4854:4634] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), dict
+2026-12-24 19:48:11.669 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] xpc_activity_set_criteria, lower half: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), dict
+2026-12-24 19:48:11.669 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), dict
+2026-12-24 19:48:11.669 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_criteria: xpc_set_event com.apple.mobileactivationd.UCRT.OOB, 1
+2026-12-24 19:48:11.669 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] xpc_activity_set_criteria: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), setting state now to 1
+2026-12-24 19:48:11.669 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), 1
+2026-12-24 19:48:11.686 Df findmydeviced[222:449d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:48:11.686 Df findmydeviced[222:449d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:48:11.686 Df findmydeviced[222:449d] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:48:11.921 Df findmydeviced[222:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:48:11.921 Df findmydeviced[222:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:48:11.921 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:48:11.921 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] Activation lock is allowed. Getting UCRT with locked state
+2026-12-24 19:48:11.921 Df findmydeviced[222:45bf] [com.apple.icloud.findmydeviced:_] Calling MobileActivation to flip the UCRT. Intended lock state 1
+2026-12-24 19:48:11.922 Df mobileactivationd[4854:4633] [com.apple.mobileactivationd:daemon] UCRT reissue requested by findmydeviced [Credentials Provided: NO]
+2026-12-24 19:48:12.135 Df findmydeviced[222:4069] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:48:12.135 Df findmydeviced[222:4069] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:48:12.135 Df findmydeviced[222:4069] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:48:12.348 Df findmydeviced[222:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:48:12.348 Df findmydeviced[222:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:48:12.348 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:48:12.348 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] Activation lock is allowed. Getting UCRT with locked state
+2026-12-24 19:48:16.303 E  findmydeviced[222:462d] [com.apple.icloud.findmydeviced:_] Error while getting UCRT re-issued. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f9fd5810130 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 19:48:16.303 E  findmydeviced[222:462d] [com.apple.icloud.findmydeviced:_] Could not get UCRT with activationLock = true. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f9fd5810130 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 19:48:16.315 Df findmydeviced[222:462d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:48:16.315 Df findmydeviced[222:462d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:48:16.315 Df findmydeviced[222:462d] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:48:16.317 Df findmydeviced[222:45bf] [com.apple.icloud.findmydeviced:_] Calling MobileActivation to flip the UCRT. Intended lock state 1
+2026-12-24 19:48:16.317 Df mobileactivationd[4854:462e] [com.apple.mobileactivationd:daemon] UCRT reissue requested by findmydeviced [Credentials Provided: NO]
+2026-12-24 19:48:20.369 E  findmydeviced[222:449d] [com.apple.icloud.findmydeviced:_] Error while getting UCRT re-issued. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f9fd3415d10 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 19:48:20.369 E  findmydeviced[222:449d] [com.apple.icloud.findmydeviced:_] Could not get UCRT with activationLock = true. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f9fd3415d10 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 19:48:20.383 Df findmydeviced[222:449d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:48:20.383 Df findmydeviced[222:449d] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:48:20.383 Df findmydeviced[222:449d] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_dispatch: beginning dispatch, activity name com.apple.mobileactivationd.UCRT.OOB, seqno 1
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_dispatch: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60): found an activity with matching seqno 1
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_dispatch: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800): found an activity with seqno 0 older than the event's seqno 1. Unregistering it.
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] __xpc_activity_unregister: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800) seqno: 0, (is registered)
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_dispose: com.apple.mobileactivationd.UCRT.OOB (0x7f792a009800) seqno: 0, (not running)
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_unregister: com.apple.mobileactivationd.UCRT.OOB 1, last registration: false
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_begin_running: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60) seqno: 1.
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_dispatch: lower half, activity name com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), seqno from top half was 1
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_dispatch: created connection 0x7f792a214be0 for activity name com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), seqno 1
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), 2
+2026-12-24 19:48:24.325 Df mobileactivationd[4854:4630] [com.apple.xpc.activity:Client] _xpc_activity_set_state: send new state to CTS: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), 2
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_state_from_cts: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), set activity state to 2
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] __XPC_ACTIVITY_CALLING_HANDLER__: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), current state 2, pending state 0
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] __XPC_ACTIVITY_CALLING_HANDLER__ returned from handler: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), current state 2, pending state 0
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), 5
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:462a] [com.apple.xpc.activity:Client] _xpc_activity_set_state: send new state to CTS: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), 5
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:4633] [com.apple.xpc.activity:Client] _xpc_activity_set_state_from_cts: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60), set activity state to 5
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:4633] [com.apple.xpc.activity:Client] __xpc_activity_unregister: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60) seqno: 1, (is registered)
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:4633] [com.apple.xpc.activity:Client] _xpc_activity_unregister: com.apple.mobileactivationd.UCRT.OOB 1, last registration: true
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:4633] [com.apple.xpc.activity:Client] _xpc_activity_end_running: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60) seqno: 1.
+2026-12-24 19:48:24.326 Df mobileactivationd[4854:4633] [com.apple.xpc.activity:Client] _xpc_activity_dispose: com.apple.mobileactivationd.UCRT.OOB (0x7f792d305d60) seqno: 1, (not running)
+2026-12-24 19:53:20.019 Df findmydeviced[222:6de4] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:53:20.019 Df findmydeviced[222:6de4] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:53:20.019 Df findmydeviced[222:6de4] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:53:20.521 Df findmydeviced[222:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:53:20.521 Df findmydeviced[222:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:53:20.521 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:53:20.521 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] Activation lock is allowed. Getting UCRT with locked state
+2026-12-24 19:53:20.521 Df findmydeviced[222:6dea] [com.apple.icloud.findmydeviced:_] Calling MobileActivation to flip the UCRT. Intended lock state 1
+2026-12-24 19:53:20.522 Df mobileactivationd[4854:6d43] [com.apple.mobileactivationd:daemon] UCRT reissue requested by findmydeviced [Credentials Provided: NO]
+2026-12-24 19:53:23.069 E  findmydeviced[222:6e0e] [com.apple.icloud.findmydeviced:_] Error while getting UCRT re-issued. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f9fd581c4f0 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 19:53:23.069 E  findmydeviced[222:6e0e] [com.apple.icloud.findmydeviced:_] Could not get UCRT with activationLock = true. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f9fd581c4f0 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 19:53:23.130 Df findmydeviced[222:6e0e] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:53:23.130 Df findmydeviced[222:6e0e] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:53:23.130 Df findmydeviced[222:6e0e] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:58:57.773 Df findmydeviced[222:8f99] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:58:57.773 Df findmydeviced[222:8f99] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:58:57.773 Df findmydeviced[222:8f99] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:58:58.220 Df findmydeviced[222:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:58:58.220 Df findmydeviced[222:4e0] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:58:58.220 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 19:58:58.220 Df findmydeviced[222:4e0] [com.apple.icloud.findmydeviced:_] Activation lock is allowed. Getting UCRT with locked state
+2026-12-24 19:58:58.220 Df findmydeviced[222:9106] [com.apple.icloud.findmydeviced:_] Calling MobileActivation to flip the UCRT. Intended lock state 1
+2026-12-24 19:58:58.222 Df mobileactivationd[4854:8fd7] [com.apple.mobileactivationd:daemon] UCRT reissue requested by findmydeviced [Credentials Provided: NO]
+2026-12-24 19:59:00.722 E  findmydeviced[222:90f9] [com.apple.icloud.findmydeviced:_] Error while getting UCRT re-issued. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f9fd34045d0 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 19:59:00.722 E  findmydeviced[222:90f9] [com.apple.icloud.findmydeviced:_] Could not get UCRT with activationLock = true. Error - Error Domain=com.apple.MobileActivation.ErrorDomain Code=-5 UserInfo={NSLocalizedDescription=<private>, NSUnderlyingError=0x7f9fd34045d0 {Error Domain=com.apple.MobileActivation.ServerErrorDomain Code=403 UserInfo={NSLocalizedDescription=<private>}}}
+2026-12-24 19:59:00.775 Df findmydeviced[222:90f9] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM: 0  inDEP: n  DEP+MDM: 0  Super: 0
+2026-12-24 19:59:00.775 Df findmydeviced[222:90f9] [com.apple.ManagedClient:ManagedClient] CP_IsActivationLockAllowed: MDM Denies activation lock: 0
+2026-12-24 19:59:00.775 Df findmydeviced[222:90f9] [com.apple.icloud.findmydeviced:_] FMDRealManagedClient: CP_IsActivationLockAllowed: 1
+2026-12-24 20:10:55.507 Df findmydeviced[222:faa9] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 20:10:55.508 Df findmydeviced[222:faa9] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 20:10:55.536 Df findmydeviced[222:faa9] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 20:10:55.536 Df findmydeviced[222:faa9] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 20:12:39.401 Df findmydeviced[222:1059c] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 20:12:39.401 Df findmydeviced[222:1059c] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 20:12:39.428 Df findmydeviced[222:1059c] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 20:12:39.428 Df findmydeviced[222:1059c] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 20:25:44.421 Df findmydeviced[222:16116] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 20:25:44.422 Df findmydeviced[222:16116] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 20:25:44.452 Df findmydeviced[222:16116] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 20:25:44.452 Df findmydeviced[222:16116] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 20:27:12.857 Df findmydeviced[222:16e4d] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 20:27:12.857 Df findmydeviced[222:16e4d] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 20:27:12.889 Df findmydeviced[222:16e4d] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 20:27:12.889 Df findmydeviced[222:16e4d] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)
+2026-12-24 20:27:18.928 Df findmydeviced[222:16e4d] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockCapableUsingCallback:]
+2026-12-24 20:27:18.929 Df findmydeviced[222:16e4d] [com.apple.icloud.findmydeviced:_] DAEMON API: -[FMDFMMXPCServer isActivationLockedUsingCallback:]
+2026-12-24 20:27:18.965 Df findmydeviced[222:16e4d] [com.apple.icloud.findmydeviced:_] Got UCRT state - [<private>]
+2026-12-24 20:27:18.965 Df findmydeviced[222:16e4d] [com.apple.icloud.findmydeviced:_] UCRT state - [2]. Error getting UCRT state - (null)

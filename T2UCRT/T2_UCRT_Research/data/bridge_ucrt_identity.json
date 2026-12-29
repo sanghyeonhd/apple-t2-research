@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-22",
+  "machine": {
+    "model": "MacBookPro15,1",
+    "cpu": "x86_64",
+    "controller": "Apple T2",
+    "os": "macOS 15.7.4",
+    "build": "24G517",
+    "ibridge": "23.16.13120.0.0,0"
+  },
+  "source_ids": [
+    "BR27-1",
+    "BR27-2",
+    "ROOT21-3",
+    "IND26-3",
+    "IND26-4",
+    "CALL25-1",
+    "CALL25-3",
+    "ATT",
+    "FLOW13-1",
+    "PROG24-4"
+  ],
+  "scope": "공개 인증서의 처리 역할을 확인하기 위해 Apple 서명된 호스트 설치 파일과 기존 통합 로그의 집계만 대조했다. 실제 서비스와 통신하지 않았다.",
+  "conclusions": {
+    "bridge_identifier": "CONFIRMED",
+    "service_name": "com.apple.mobileactivationd.bridge",
+    "runtime_server_executable_in_T2": "UNKNOWN",
+    "intended_UCRT_role": "INFERRED",
+    "actual_response_certificate_is_UCRT": "UNKNOWN",
+    "actual_issuer_is_FDRDC_UCRT_SUBCA": "UNKNOWN",
+    "passed_to_evaluateUCRTTrustWithCerts": "UNKNOWN",
+    "actual_three_object_origins": "UNKNOWN"
+  },
+  "observed": {
+    "local": {
+      "file_sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+      "x86_64": true,
+      "apple_signature_verified": true,
+      "host_label": "com.apple.mobileactivationd",
+      "service_identifier": "com.apple.mobileactivationd.bridge",
+      "appears_in_entitlements": true,
+      "queue_label": true,
+      "client_service_selection_matches": true,
+      "server_listener_matches": true,
+      "local_mach_label_is_same": false,
+      "BridgeOS_reference_in_connection_code": true,
+      "xpc_reference_in_transport": true,
+      "certificate_scope": {
+        "UCRT_named_certificate_builder": 1,
+        "bridge_response_field_to_SecCertificateCreateWithData": true,
+        "creation_sites_in_this_function": 1,
+        "distinct_direct_callers": 6,
+        "same_caller_uses_leaf_oid": 1,
+        "same_object_proven": false,
+        "markers": {
+          "1.2.840.113635.100.10.1": {
+            "present_in_file": true,
+            "in_builder": false,
+            "in_immediate_callers": 1,
+            "in_bridge_flow": 0
+          },
+          "1.2.840.113635.100.6.44": {
+            "present_in_file": false,
+            "in_builder": false,
+            "in_immediate_callers": 0,
+            "in_bridge_flow": 0
+          },
+          "UniqueDeviceCertificate": {
+            "present_in_file": true,
+            "in_builder": false,
+            "in_immediate_callers": 0,
+            "in_bridge_flow": 0
+          },
+          "FDRDC-UCRT-SUBCA": {
+            "present_in_file": false,
+            "in_builder": false,
+            "in_immediate_callers": 0,
+            "in_bridge_flow": 0
+          },
+          "SEP Root CA": {
+            "present_in_file": false,
+            "in_builder": false,
+            "in_immediate_callers": 0,
+            "in_bridge_flow": 0
+          }
+        }
+      },
+      "assembler_direct_entries": 0,
+      "direct_reference_to_assembler_by_builder": false,
+      "raw_response_read": false
+    },
+    "marker_order": {
+      "after_builder_to_leaf_marker": {
+        "found": false,
+        "unresolved": 0
+      },
+      "after_marker_to_builder": {
+        "found": true,
+        "unresolved": 0
+      }
+    },
+    "metadata": {
+      "file_sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+      "apple_signature": true,
+      "remoted_apple_signature": true,
+      "host_label": "com.apple.mobileactivationd",
+      "bridge_name_in_local_MachServices": false,
+      "name_in_signed_metadata": true,
+      "name_in_x86_64_strings": true,
+      "marker_in_x86_64_strings": true,
+      "direct_calls": 0
+    },
+    "aggregate_logs": [
+      {
+        "process": "mobileactivationd",
+        "window": "30d",
+        "exit": 0,
+        "clock_warn": true,
+        "errors": 0,
+        "terms": {
+          "com.apple.mobileactivationd.bridge": 0,
+          "UniqueDeviceCertificate": 0,
+          "UCRT": 12,
+          "FDRDC-UCRT-SUBCA": 0,
+          "SEP Root CA": 0,
+          "SecCertificateCreateWithData": 0,
+          "evaluateUCRTTrustWithCerts": 0,
+          "CTEvaluateUcrt": 0,
+          "bridgeOS": 5
+        },
+        "service_and_ucrt": 0,
+        "service_and_ucrt_and_caller": 0,
+        "matched": 17
+      },
+      {
+        "process": "remoted",
+        "window": "1d",
+        "exit": 0,
+        "clock_warn": true,
+        "errors": 0,
+        "terms": {
+          "com.apple.mobileactivationd.bridge": 38,
+          "UniqueDeviceCertificate": 0,
+          "UCRT": 0,
+          "FDRDC-UCRT-SUBCA": 0,
+          "SEP Root CA": 0,
+          "SecCertificateCreateWithData": 0,
+          "evaluateUCRTTrustWithCerts": 0,
+          "CTEvaluateUcrt": 0
+        },
+        "service_and_ucrt": 0,
+        "service_and_ucrt_and_caller": 0,
+        "matched": 38
+      }
+    ],
+    "remoted_whole_name_check": {
+      "exit": 0,
+      "substring_matches": 38,
+      "whole_matches": 38,
+      "counts": {
+        "device": 36,
+        "service": 38
+      },
+      "groups": [
+        [
+          [
+            "device",
+            "service"
+          ],
+          36
+        ],
+        [
+          [
+            "service"
+          ],
+          2
+        ]
+      ],
+      "errors": 0,
+      "clock_warn": true
+    }
+  },
+  "interpretation": [
+    "서비스 등록 이름과 실제 bridgeOS의 실행 파일 이름을 구분한다.",
+    "함수의 의도는 코드상 UCRT를 다루는 것으로 보인다. 응답의 DER, 발급자, 기기별 지문은 확인하지 않았다.",
+    "같은 호출자 내 표지 참조에서 인증서 생성 호출로 이어지는 흐름은 확인했으나, 그 반대 방향은 확인하지 못했다.",
+    "두 로그의 검색 기간이 다르다. 시계 조정 경고가 있었다. 이벤트 수로 요청 횟수나 성공을 추정하지 않았다.",
+    "메타데이터 재검사는 코드 서명·이름·직접 호출 수에 한정한다. 원문 로그와 인증서 응답은 저장하지 않았다."
+  ],
+  "settings_changed": false,
+  "live_calls_sent": false
+}

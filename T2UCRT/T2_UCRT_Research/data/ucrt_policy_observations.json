@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-22",
+  "model": "MacBookPro15,1",
+  "macOS": "15.7.4",
+  "build": "24G517",
+  "kernel_source_version": "11417.140.69.708.3",
+  "security_bundle": "61439.140.12.702.1",
+  "policy_oid": "1.2.840.113635.100.1.72",
+  "policy_oid_roundtrip": true,
+  "api": "SecPolicyCreateWithProperties / SecTrustEvaluateWithError",
+  "network_fetch": false,
+  "revocation_network": false,
+  "private_symbol_called": false,
+  "system_trust_modified": false,
+  "samples": {
+    "A": "기존 iPhone 7 표본",
+    "B": "Apple 테스트 표본",
+    "C": "이 Mac의 실제 UCRT는 미확보, 평가 대상에서 제외"
+  },
+  "anchor_meaning": {
+    "default": "macOS 기본 신뢰 기준",
+    "sample": "해당 평가 객체에만 지정한 표본의 루트 인증서"
+  },
+  "basic_x509": [
+    {
+      "sample": "A",
+      "as_of": "2026-12-22",
+      "trust_basis": "default",
+      "passed": false,
+      "error": -67843,
+      "chain_length": 3
+    },
+    {
+      "sample": "A",
+      "as_of": "2026-12-22",
+      "trust_basis": "sample",
+      "passed": false,
+      "error": -67818,
+      "chain_length": 3
+    },
+    {
+      "sample": "A",
+      "as_of": "2018-11-29T00:00:00Z",
+      "trust_basis": "default",
+      "passed": false,
+      "error": -67843,
+      "chain_length": 3
+    },
+    {
+      "sample": "A",
+      "as_of": "2018-11-29T00:00:00Z",
+      "trust_basis": "sample",
+      "passed": true,
+      "error": 0,
+      "chain_length": 3
+    },
+    {
+      "sample": "B",
+      "as_of": "2026-12-22",
+      "trust_basis": "default",
+      "passed": false,
+      "error": -67843,
+      "chain_length": 3
+    },
+    {
+      "sample": "B",
+      "as_of": "2026-12-22",
+      "trust_basis": "sample",
+      "passed": false,
+      "error": -67818,
+      "chain_length": 3
+    },
+    {
+      "sample": "B",
+      "as_of": "2018-11-29T00:00:00Z",
+      "trust_basis": "default",
+      "passed": false,
+      "error": -67843,
+      "chain_length": 3
+    },
+    {
+      "sample": "B",
+      "as_of": "2018-11-29T00:00:00Z",
+      "trust_basis": "sample",
+      "passed": true,
+      "error": 0,
+      "chain_length": 3
+    }
+  ],
+  "unique_device_certificate": [
+    {
+      "sample": "A",
+      "as_of": "2026-12-22",
+      "trust_basis": "default",
+      "passed": false,
+      "error": -67843,
+      "chain_length": 3
+    },
+    {
+      "sample": "A",
+      "as_of": "2026-12-22",
+      "trust_basis": "sample",
+      "passed": true,
+      "error": 0,
+      "chain_length": 3
+    },
+    {
+      "sample": "A",
+      "as_of": "2018-11-29T00:00:00Z",
+      "trust_basis": "default",
+      "passed": false,
+      "error": -67843,
+      "chain_length": 3
+    },
+    {
+      "sample": "A",
+      "as_of": "2018-11-29T00:00:00Z",
+      "trust_basis": "sample",
+      "passed": true,
+      "error": 0,
+      "chain_length": 3
+    },
+    {
+      "sample": "B",
+      "as_of": "2026-12-22",
+      "trust_basis": "default",
+      "passed": false,
+      "error": -67612,
+      "chain_length": 3
+    },
+    {
+      "sample": "B",
+      "as_of": "2026-12-22",
+      "trust_basis": "sample",
+      "passed": false,
+      "error": -67612,
+      "chain_length": 3
+    },
+    {
+      "sample": "B",
+      "as_of": "2018-11-29T00:00:00Z",
+      "trust_basis": "default",
+      "passed": false,
+      "error": -67612,
+      "chain_length": 3
+    },
+    {
+      "sample": "B",
+      "as_of": "2018-11-29T00:00:00Z",
+      "trust_basis": "sample",
+      "passed": false,
+      "error": -67612,
+      "chain_length": 3
+    }
+  ],
+  "repeated_policy_results_match": true,
+  "device_ucrt": "UNKNOWN",
+  "device_uik_public_key": "UNKNOWN",
+  "sources": [
+    {
+      "tag": "xnu-11417.140.69",
+      "commit": "43a90889846e00bfb5cf1d255cdc0a701a1e05a4",
+      "filename": "EXTERNAL_HEADERS/CoreTrust/CTEvaluate.h",
+      "sha256": "79669911df30af818225ffde305cf8cbf94298f94db62cecd3679492f8edcd8c",
+      "lines": [
+        162,
+        173
+      ],
+      "url": "https://github.com/apple-oss-distributions/xnu/blob/43a90889846e00bfb5cf1d255cdc0a701a1e05a4/EXTERNAL_HEADERS/CoreTrust/CTEvaluate.h",
+      "source_id": "POLICY12-1"
+    },
+    {
+      "tag": "Security-61439.140.12",
+      "commit": "69137e520532e175818418ad240a16f56684e8ad",
+      "filename": "OSX/sec/Security/SecPolicy.c",
+      "sha256": "8712a6292144227877f0293db591d99449dddaa5b397e2c7094a7b2ec96324df",
+      "lines": [
+        4174
+      ],
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/sec/Security/SecPolicy.c",
+      "source_id": "POLICY12-2"
+    },
+    {
+      "tag": "Security-61439.140.12",
+      "commit": "69137e520532e175818418ad240a16f56684e8ad",
+      "filename": "trust/headers/SecPolicyPriv.h",
+      "sha256": "d7185cc85688e39379daf98009c3bf00bf613236ffad906450bbbb42ffbf3bf4",
+      "lines": [
+        1544
+      ],
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/trust/headers/SecPolicyPriv.h",
+      "source_id": "POLICY12-3"
+    },
+    {
+      "tag": "Security-61439.140.12",
+      "commit": "69137e520532e175818418ad240a16f56684e8ad",
+      "filename": "OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist",
+      "sha256": "2d1ef3f0409c89065a4f21d125f3ec20e74781d2e8ce757599b93bb86203042a",
+      "lines": [
+        2035,
+        2056
+      ],
+      "url": "https://github.com/apple-oss-distributions/Security/blob/69137e520532e175818418ad240a16f56684e8ad/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist",
+      "source_id": "POLICY12-4"
+    },
+    {
+      "tag": "Security-59306.11.20",
+      "commit": "5366a77746f485a8846aeabf7e8b64d3a25cebfd",
+      "filename": "OSX/sec/Security/SecPolicy.c",
+      "sha256": "3271673ddc182dcdca4bfd79eea1685b1a7a2a2b61cfb662b03b9437cb234fa0",
+      "lines": [
+        3674
+      ],
+      "url": "https://github.com/apple-oss-distributions/Security/blob/5366a77746f485a8846aeabf7e8b64d3a25cebfd/OSX/sec/Security/SecPolicy.c",
+      "source_id": "POLICY12-5"
+    },
+    {
+      "tag": "Security-59306.11.20",
+      "commit": "5366a77746f485a8846aeabf7e8b64d3a25cebfd",
+      "filename": "OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist",
+      "sha256": "eabd71aa57b7462d4fe5c9bf4ed88bd0c27939a420f9744da6f4cbba52e8ae26",
+      "lines": [
+        1852,
+        1873
+      ],
+      "url": "https://github.com/apple-oss-distributions/Security/blob/5366a77746f485a8846aeabf7e8b64d3a25cebfd/OSX/shared_regressions/si-20-sectrust-policies-data/PinningPolicyTrustTest.plist",
+      "source_id": "POLICY12-6"
+    }
+  ]
+}

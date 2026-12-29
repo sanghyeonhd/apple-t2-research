@@ -1,0 +1,59 @@
+section	line	name	ServiceVersion	UsesRemoteXPC	UsesBridgeXPC	EncryptSocketData
+macOS · Local device / Services	46	com.apple.CSCSupportd				
+macOS · Local device / Services	47	com.apple.testmanagerd.remote.automation				
+macOS · Local device / Services	48	com.apple.security.cryptexd.remote				
+macOS · Local device / Services	49	com.apple.mobile.storage_mounter_proxy.bridge				
+macOS · Local device / Services	50	com.apple.osanalytics.logTransfer				
+macOS · Local device / Services	51	com.apple.osanalytics.logRelay				
+macOS · Local device / Services	52	com.apple.remote.installcoordination_proxy				
+macOS · Local device / Services	53	com.apple.dt.remoteFetchSymbols				
+macOS · Local device / Services	54	com.apple.corecaptured.remoteservice				
+macOS · Local device / Services	55	com.apple.sysdiagnose.remote.trusted				
+macOS · Local device / Services	56	com.apple.mobile.notification_proxy.remote				
+macOS · Local device / Services	57	com.apple.sysdiagnose.remote				
+macOS · Local device / Services	58	com.apple.mobile.storage_mounter_proxy.bridge.macOS				
+macOS · Local device / Services	59	ssh				
+T2 · Found localbridge / Services	123	com.apple.eos.LASecureIO				false
+T2 · Found localbridge / Services	127	com.apple.CSCRemoteSupportd	4	true		false
+T2 · Found localbridge / Services	134	com.apple.recoverylogd.bridge	1	true		false
+T2 · Found localbridge / Services	141	com.apple.sysdiagnose.remote		true		false
+T2 · Found localbridge / Services	146	com.apple.bridgeOSUpdated		true		false
+T2 · Found localbridge / Services	151	com.apple.powerchime.remote		true		false
+T2 · Found localbridge / Services	156	com.apple.nfcd.relay.uart			false	false
+T2 · Found localbridge / Services	161	com.apple.CoreKDL.remoteXPC				false
+T2 · Found localbridge / Services	165	com.apple.videoprocessingd.encode.remote		true		false
+T2 · Found localbridge / Services	170	com.apple.instruments.dtservicehub				false
+T2 · Found localbridge / Services	178	com.apple.RestoreRemoteServices.restoreserviced	2	true		false
+T2 · Found localbridge / Services	185	com.apple.eos.BiometricKit		false		false
+T2 · Found localbridge / Services	190	com.apple.aveservice		true		false
+T2 · Found localbridge / Services	195	com.apple.corespeech.xpc.remote.control		true		false
+T2 · Found localbridge / Services	200	com.apple.xpc.remote.mobile_obliteration		true		false
+T2 · Found localbridge / Services	205	com.apple.corecaptured.remoteservice		true		false
+T2 · Found localbridge / Services	210	com.apple.private.avvc.xpc.remote		true		false
+T2 · Found localbridge / Services	215	com.apple.osanalytics.logTransfer		true		false
+T2 · Found localbridge / Services	220	com.apple.TrustedAccessoryController		true		false
+T2 · Found localbridge / Services	225	com.apple.xpc.remote.multiboot		true		false
+T2 · Found localbridge / Services	230	com.apple.nfcd.relay.control			false	false
+T2 · Found localbridge / Services	235	com.apple.mobile.storage_mounter_proxy.bridge	1	true		false
+T2 · Found localbridge / Services	242	com.apple.sysdiagnose.remote.trusted		true		false
+T2 · Found localbridge / Services	247	com.apple.icloud.findmydeviced.bridge	1	true		false
+T2 · Found localbridge / Services	254	com.apple.mobileactivationd.bridge	1	true		false
+T2 · Found localbridge / Services	261	com.apple.lskdd		1		false
+T2 · Found localbridge / Services	266	com.apple.corespeech.xpc.remote.record		true		false
+T2 · Found localbridge / Services	271	com.apple.internal.xpc.remote.kext_audit		true		false
+T2 · Found localbridge / Services	276	com.apple.multiverse.remote.bridgetime				false
+T2 · Found localbridge / Services	280	com.apple.mobile.storage_mounter_proxy.bridge.macOS	1	true		false
+macOS · Found localbridge / Local Services	288	com.apple.dt.remoteFetchSymbols				
+macOS · Found localbridge / Local Services	289	com.apple.osanalytics.logTransfer				
+macOS · Found localbridge / Local Services	290	com.apple.sysdiagnose.remote				
+macOS · Found localbridge / Local Services	291	com.apple.mobile.notification_proxy.remote				
+macOS · Found localbridge / Local Services	292	com.apple.security.cryptexd.remote				
+macOS · Found localbridge / Local Services	293	com.apple.remote.installcoordination_proxy				
+macOS · Found localbridge / Local Services	294	com.apple.mobile.storage_mounter_proxy.bridge				
+macOS · Found localbridge / Local Services	295	com.apple.sysdiagnose.remote.trusted				
+macOS · Found localbridge / Local Services	296	com.apple.testmanagerd.remote.automation				
+macOS · Found localbridge / Local Services	297	com.apple.corecaptured.remoteservice				
+macOS · Found localbridge / Local Services	298	com.apple.mobile.storage_mounter_proxy.bridge.macOS				
+macOS · Found localbridge / Local Services	299	com.apple.testmanagerd.control				
+macOS · Found localbridge / Local Services	300	com.apple.osanalytics.logRelay				
+macOS · Found localbridge / Local Services	301	com.apple.CSCSupportd				

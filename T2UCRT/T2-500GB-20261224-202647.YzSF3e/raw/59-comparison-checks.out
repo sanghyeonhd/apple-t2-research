@@ -1,0 +1,8 @@
+Startups 43 states Counter({'Unactivated': 34, 'Activated': 7, '': 2})
+By build and product Counter({('21P4222', 'iBridge2,3', 'false', 'Unactivated'): 24, ('24P6010', 'iBridge2,3', 'false', 'Unactivated'): 10, ('21P4222', 'iBridge2,3', 'false', 'Activated'): 5, ('21P4222', 'iBridge2,3', 'false', ''): 2, ('21P4222', 'iFPGA_XGSC0', 'true', 'Activated'): 1, ('24P6010', 'iBridge2,3', 'false', 'Activated'): 1})
+Last record {'log': 'mobileactivationd.log.2', 'line': 198, 'log_time': 'Wed Dec 23 21:59:43 2026', 'pid': '939', 'build_version': '24P6010', 'product_type': 'iBridge2,3', 'device_class': 'Bridge', 'hardware_model': 'J680AP', 'should_hactivate': 'false', 'production_UCRT_validated_line': 215, 'Hactivation_message_line': '', 'activation_state': 'Activated', 'state_line': 216}
+All activation lines Counter({'Unactivated': 34, 'Activated': 7})
+BootSessionUUID matches across live observations
+bridgeOS unified log mobileactivationd pids Counter({'939': 7799})
+ActivationState requests 90 occurrences 90
+ActivationLockState requests 20 occurrences 20

@@ -1,0 +1,15 @@
+
+APPLYING DEFAULT FILTERS:
+SDUnitLogGlob with glob '/System/Volumes/Hardware/MobileActivation/logs/*txt': found no matches
+
+APPLYING DEFAULT FILTERS:
+SDUnitLogGlob with glob '/System/Library/Caches/MobileActivation/baa*': found no matches
+
+APPLYING DEFAULT FILTERS:
+SDUnitLogGlob with glob '/System/Volumes/Hardware/MobileActivation/logs/baa*': found no matches
+
+
+ENFORCING SIZE LIMIT OF 5 MB ON FILTERED CANDIDATES:
+
+
+** DONE Enforcing size limit **

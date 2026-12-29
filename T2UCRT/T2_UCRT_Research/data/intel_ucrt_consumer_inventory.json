@@ -1,0 +1,169 @@
+{
+  "files": [
+    {
+      "root": "/bin",
+      "status": "checked",
+      "intel": 33,
+      "bytes": 4379344
+    },
+    {
+      "root": "/sbin",
+      "status": "checked",
+      "intel": 42,
+      "bytes": 2718416
+    },
+    {
+      "root": "/usr/bin",
+      "status": "checked",
+      "intel": 466,
+      "bytes": 174931376,
+      "control_files": 2,
+      "errors": 1
+    },
+    {
+      "root": "/usr/sbin",
+      "status": "checked",
+      "intel": 179,
+      "bytes": 49457616,
+      "control_files": 5,
+      "errors": 3
+    },
+    {
+      "root": "/usr/lib",
+      "status": "checked",
+      "intel": 80,
+      "bytes": 9179664
+    },
+    {
+      "root": "/usr/libexec",
+      "status": "checked",
+      "intel": 535,
+      "bytes": 285309216,
+      "control_files": 17,
+      "errors": 5
+    },
+    {
+      "root": "/System/Applications",
+      "status": "checked",
+      "intel": 206,
+      "bytes": 300226656
+    },
+    {
+      "root": "/System/Library/CoreServices",
+      "status": "checked",
+      "intel": 402,
+      "bytes": 122586120,
+      "control_files": 1
+    },
+    {
+      "root": "/System/Library/Frameworks",
+      "status": "checked",
+      "intel": 420,
+      "bytes": 137593272,
+      "control_files": 3
+    },
+    {
+      "root": "/System/Library/PrivateFrameworks",
+      "status": "checked",
+      "intel": 741,
+      "bytes": 451513056,
+      "control_files": 16
+    },
+    {
+      "root": "/System/Library/ExtensionKit",
+      "status": "checked",
+      "intel": 194,
+      "bytes": 58580544,
+      "control_files": 3
+    },
+    {
+      "root": "/System/Library/Extensions",
+      "status": "checked",
+      "intel": 73,
+      "bytes": 208086688,
+      "control_files": 1
+    },
+    {
+      "root": "/System/Library/PreferencePanes",
+      "status": "checked",
+      "intel": 25,
+      "bytes": 2121088,
+      "control_files": 1
+    },
+    {
+      "root": "/System/Library/SystemExtensions",
+      "status": "absent_or_link"
+    },
+    {
+      "root": "/System/Library/Services",
+      "status": "checked",
+      "intel": 7,
+      "bytes": 1634928
+    },
+    {
+      "root": "/System/Library/Screen Savers",
+      "status": "checked",
+      "intel": 2,
+      "bytes": 75424
+    }
+  ],
+  "cache": [
+    {
+      "file": "dyld_shared_cache_x86_64h",
+      "size": 870350848,
+      "control": 4,
+      "matches": {}
+    },
+    {
+      "file": "dyld_shared_cache_x86_64h.01",
+      "size": 804864000,
+      "control": 3,
+      "matches": {}
+    },
+    {
+      "file": "dyld_shared_cache_x86_64h.02",
+      "size": 789839872,
+      "control": 1,
+      "matches": {}
+    },
+    {
+      "file": "dyld_shared_cache_x86_64h.03",
+      "size": 753500160,
+      "control": 3,
+      "matches": {}
+    },
+    {
+      "file": "dyld_shared_cache_x86_64h.04",
+      "size": 765100032,
+      "control": 2,
+      "matches": {}
+    },
+    {
+      "file": "dyld_shared_cache_x86_64h.05",
+      "size": 779157504,
+      "control": 1,
+      "matches": {}
+    },
+    {
+      "file": "dyld_shared_cache_x86_64h.06",
+      "size": 216907776,
+      "control": 2,
+      "matches": {}
+    }
+  ],
+  "matched": [
+    {
+      "program": "/usr/libexec/mobileactivationd",
+      "markers": {
+        "UCRT_FILENAME": 1,
+        "copy_ucrt_path": 5,
+        "ucrt.pem": 1,
+        "MobileActivation/ucrt": 1
+      }
+    }
+  ],
+  "count": 3405,
+  "errors": 9,
+  "cache_bytes": 4979720192,
+  "positive_controls": 49
+}

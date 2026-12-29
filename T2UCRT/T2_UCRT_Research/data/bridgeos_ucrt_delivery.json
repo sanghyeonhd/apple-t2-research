@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-22",
+  "source_ids": [
+    "23P3120",
+    "24P6005",
+    "SRC28-1",
+    "ATT",
+    "AI",
+    "AR",
+    "CALL25-1",
+    "BOS29-1",
+    "BOS29-2",
+    "BOS29-3",
+    "BOS29-4"
+  ],
+  "host": {
+    "model": "MacBookPro15,1",
+    "macOS": "15.7.4 (24G517)",
+    "chip": "Apple T2",
+    "mac_program_sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+    "controller_builds": [
+      "23P3120",
+      "24P6005"
+    ],
+    "system_firmware_ibridge": "23.16.13120.0.0,0",
+    "proxied_diagnostics": {
+      "os_train": "Bridge OS 10.3",
+      "os_version": "23P3120",
+      "product_version": "10.3",
+      "metadata_update_day_KST": "2026-12-22",
+      "after_host_boot_by_clock": true
+    },
+    "local_log": {
+      "window": "1d",
+      "processes": [
+        "mobileactivationd"
+      ],
+      "exit": 0,
+      "errors": 0,
+      "clock_warning": true,
+      "counts": {
+        "23P3120": 2,
+        "24P6005": 0,
+        "23.16.13120.0.0": 0,
+        "verify_ucrt": 0,
+        "evaluateUCRTTrustWithCerts": 0,
+        "copyUCRTMacOS": 0,
+        "FDRDC-UCRT-SUBCA": 0,
+        "SEP Root CA": 0
+      }
+    },
+    "version_log_comparison": {
+      "window": "1d",
+      "processes": [
+        "mobileactivationd"
+      ],
+      "exit": 0,
+      "errors": 0,
+      "clock_warning": true,
+      "counts": {
+        "23P3120": 2,
+        "BridgeOS": 0,
+        "Bridge OS": 0,
+        "Bridge": 0,
+        "version": 2,
+        "build": 2,
+        "connected": 0,
+        "detected": 0,
+        "firmware": 0,
+        "OSVersion": 0,
+        "remote": 0,
+        "UCRT": 0,
+        "com.apple.mobileactivationd.bridge": 0,
+        "device": 0,
+        "10.3": 0,
+        "10.3 (23P3120)": 0
+      }
+    },
+    "query_limit": "여러 프로세스를 묶은 1일·1시간 검색은 시간 초과. mobileactivationd 단독 1일 검색만 집계했다. 시계 조정 경고가 있었다."
+  },
+  "distributions": {
+    "23P3120": {
+      "distribution": {
+        "build": "23P3120",
+        "version": "10.3",
+        "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/082-56467/962D072B-EDAB-46EC-9DB9-92019A5C59FA/iBridge2,1,iBridge2,10,iBridge2,12,iBridge2,14,iBridge2,15,iBridge2,16,iBridge2,19,iBridge2,20,iBridge2,21,iBridge2,22,iBridge2,3,iBridge2,4,iBridge2,5,iBridge2,6,iBridge2,7,iBridge2,8_10.3_23P3120_Restore.ipsw",
+        "ipsw_size": 731303550,
+        "ipsw_hash_reference": "b0d592c9489b175515760815f9dd8a8df559c6f14d831b8ce441d0a6df1d866e",
+        "manifest_sha256": "548346d9fc7fda1cc64d98f12c33e9a2966b25360f2950adacdac627b293bc98",
+        "identity_count": 32,
+        "os_file": "043-46596-128.dmg",
+        "os_file_bytes": 176928902,
+        "os_digest": "b60c993a38c4072d2c90ca586cc11f99dea0370b3897710c98643dfa5c83ce889246fbc752b0fbeee6467719cdea7f6b",
+        "os_crc32": "641d125d",
+        "actual_sha384": "b60c993a38c4072d2c90ca586cc11f99dea0370b3897710c98643dfa5c83ce889246fbc752b0fbeee6467719cdea7f6b",
+        "zip_crc_ok": true,
+        "manifest_digest_matches": true,
+        "mount_readonly": true,
+        "encrypted": false,
+        "system_version": {
+          "ProductBuildVersion": "23P3120",
+          "ProductName": "Bridge OS",
+          "ProductVersion": "10.3"
+        },
+        "program": "/usr/libexec/mobileactivationd",
+        "bytes": 751328,
+        "sha256": "b5fee9f64831eb2019d88fc11d95b36bbbeb30aadd8677cb2fa86510ae38c009",
+        "launch_label": "com.apple.mobileactivationd",
+        "launch_program_matches": true,
+        "launch_contains_bridge": true
+      },
+      "component_integrity": {
+        "identifier": "com.apple.mobileactivationd",
+        "adhoc": true,
+        "local_content_integrity": true,
+        "public_cache_digest_verified": true,
+        "public_cache_digest": "a241195cb3b027a4db57dd9af95c7182b799b0ff83a7cf982a987c9580164a1b197d694827723b449243bd8dad5b3a19",
+        "program_cdhash": "59e3f7a72b00ec0aefbc156bd65ce8dc3b790291",
+        "cdhash_matches_in_apple_static_trust_cache": 1
+      },
+      "public_checks": {
+        "build": "23P3120",
+        "sha256": "b5fee9f64831eb2019d88fc11d95b36bbbeb30aadd8677cb2fa86510ae38c009",
+        "arch": "arm64",
+        "bytes": 751328,
+        "verify_ucrt_defined": true,
+        "public_CA": {
+          "FDRDC-UCRT-SUBCA.der": {
+            "bytes": 539,
+            "sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+            "PEM_occurrences": 1,
+            "matches_reference": true
+          },
+          "SEP-Root-CA.der": {
+            "bytes": 504,
+            "sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+            "PEM_occurrences": 1,
+            "matches_reference": true
+          }
+        },
+        "static": {
+          "store_to_verify": 1,
+          "verify_to_three": 1,
+          "verify_to_CA_loader": 2,
+          "response_to_copy": 1,
+          "copy_to_verifier": 0,
+          "response_to_verifier": 0,
+          "response_DER": 1,
+          "copy_X509": 1,
+          "service_name_in_listener": true
+        }
+      },
+      "data_flow": {
+        "verify_and_store_same_input": true,
+        "read_and_store_same_location_expression": true,
+        "read_first_pem": true,
+        "certificate_DER_in_reply": true,
+        "callback_for_certificate_found": true,
+        "response_value_key_matches_macOS": true,
+        "matched_host_rebuilds_certificate": true
+      }
+    },
+    "24P6005": {
+      "distribution": {
+        "build": "24P6005",
+        "version": "11.0",
+        "url": "https://updates.cdn-apple.com/2026FallFCS/fullrestores/140-55161/E2CF296A-8792-4933-8B38-F810EB1D9EAD/iBridge2,1,iBridge2,10,iBridge2,12,iBridge2,14,iBridge2,15,iBridge2,16,iBridge2,19,iBridge2,20,iBridge2,21,iBridge2,22,iBridge2,3,iBridge2,4,iBridge2,5,iBridge2,6,iBridge2,7,iBridge2,8_11.0_24P6005_Restore.ipsw",
+        "ipsw_size": 742648126,
+        "ipsw_hash_reference": "a05d18e176ca66838c00aac28164850c3c2e30fc65e209a1425b2947141b5c1b",
+        "manifest_sha256": "f9106d25811d0a6ee34dec0eefaa3006325b788d07ce8ae89be2c69585dc5956",
+        "identity_count": 32,
+        "os_file": "141-53221-005.dmg",
+        "os_file_bytes": 179525029,
+        "os_digest": "b33b639c9a05c6765bdf1117146abc7b801384901eb752966612c65d3c004379fa38c1d3a705dc362818519a0f1cd19e",
+        "os_crc32": "7c9b99bd",
+        "actual_sha384": "b33b639c9a05c6765bdf1117146abc7b801384901eb752966612c65d3c004379fa38c1d3a705dc362818519a0f1cd19e",
+        "zip_crc_ok": true,
+        "manifest_digest_matches": true,
+        "mount_readonly": true,
+        "encrypted": false,
+        "system_version": {
+          "ProductBuildVersion": "24P6005",
+          "ProductName": "Bridge OS",
+          "ProductVersion": "11.0"
+        },
+        "program": "/usr/libexec/mobileactivationd",
+        "bytes": 773536,
+        "sha256": "26a218e981dc9dee789ac1167bc608c38f8a9264158e7701aeff538cd13aae72",
+        "launch_label": "com.apple.mobileactivationd",
+        "launch_program_matches": true,
+        "launch_contains_bridge": true
+      },
+      "component_integrity": {
+        "identifier": "com.apple.mobileactivationd",
+        "adhoc": true,
+        "local_content_integrity": true,
+        "public_cache_digest_verified": true,
+        "public_cache_digest": "eec7097d14f3278dbb61e13bca2d50e6bb3ade48e17d9907eac7a172a4d73aefd9a218f24820ec2b668b7587ca7bdf10",
+        "program_cdhash": "2c3b69120df0db3fdac58fbdefdbd192b9ec2384",
+        "cdhash_matches_in_apple_static_trust_cache": 1
+      },
+      "public_checks": {
+        "build": "24P6005",
+        "sha256": "26a218e981dc9dee789ac1167bc608c38f8a9264158e7701aeff538cd13aae72",
+        "arch": "arm64",
+        "bytes": 773536,
+        "verify_ucrt_defined": true,
+        "public_CA": {
+          "FDRDC-UCRT-SUBCA.der": {
+            "bytes": 539,
+            "sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+            "PEM_occurrences": 1,
+            "matches_reference": true
+          },
+          "SEP-Root-CA.der": {
+            "bytes": 504,
+            "sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+            "PEM_occurrences": 1,
+            "matches_reference": true
+          }
+        },
+        "static": {
+          "store_to_verify": 1,
+          "verify_to_three": 1,
+          "verify_to_CA_loader": 2,
+          "response_to_copy": 1,
+          "copy_to_verifier": 0,
+          "response_to_verifier": 0,
+          "response_DER": 1,
+          "copy_X509": 1,
+          "service_name_in_listener": true
+        }
+      },
+      "data_flow": {
+        "verify_and_store_same_input": true,
+        "read_and_store_same_location_expression": true,
+        "read_first_pem": true,
+        "certificate_DER_in_reply": true,
+        "callback_for_certificate_found": true,
+        "response_value_key_matches_macOS": true,
+        "matched_host_rebuilds_certificate": true
+      }
+    }
+  },
+  "conclusions": {
+    "firmware_verify_ucrt_and_two_CA": "CONFIRMED",
+    "bridgeOS_response_path_for_saved_first_certificate": "CONFIRMED",
+    "usual_response_is_previously_verified_UCRT": "INFERRED",
+    "likely_current_build": "23P3120",
+    "current_build_status": "INFERRED",
+    "exact_running_T2_binary_match": "UNKNOWN",
+    "observed_response_matches_verified_certificate": "UNKNOWN",
+    "per_request_reverification": "UNKNOWN"
+  },
+  "scope": {
+    "firmware_source": "Apple CDN에서 범위 요청으로 BuildManifest, OS 이미지, 신뢰 캐시를 대조했다. IPSW 전체 해시는 비교용 목록 값이며 직접 계산하지 않았다.",
+    "macOS_compare": "현재 Mac의 Intel 코드와 배포본의 bridgeOS arm64 코드를 별도로 대조했다.",
+    "live_bridge_query": false,
+    "protected_data_access": false,
+    "activation_replay": false,
+    "raw_log_saved": false,
+    "images_detached_and_removed": true,
+    "catalina_modified": false
+  }
+}

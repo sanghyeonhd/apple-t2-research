@@ -1,0 +1,77 @@
+{
+  "checked": "2026-12-23T05:57:45+09:00",
+  "tdmModel": "MacBookPro15,1",
+  "system": "disk15s1",
+  "data": "disk15s2",
+  "systemDataPaired": true,
+  "snapshotSelected": true,
+  "snapshotSealed": true,
+  "snapshotReadOnly": true,
+  "baseSeal": "Broken",
+  "activeSourceSnapshotNameMatches": true,
+  "prebootEFIBlessed": true,
+  "version": {
+    "source": [
+      "15.7.4",
+      "24G517"
+    ],
+    "targetSnapshot": [
+      "15.7.4",
+      "24G517"
+    ],
+    "targetPreboot": [
+      "15.7.4",
+      "24G517"
+    ]
+  },
+  "supported": {
+    "snapshot": true,
+    "preboot": true
+  },
+  "matches": {
+    "preboot usr/standalone/OS.dmg.root_hash": true,
+    "preboot System/Library/CoreServices/boot.efi": true,
+    "preboot boot/System/Library/KernelCollections/BootKernelExtensions.kc": true,
+    "preboot System/Library/CoreServices/SystemVersion.plist": true,
+    "system System/Library/CoreServices/boot.efi": true,
+    "system System/Library/Kernels/kernel": true,
+    "system System/Library/CoreServices/SystemVersion.plist": true,
+    "system usr/lib/dyld": true,
+    "system bin/launchctl": true,
+    "system System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow": true,
+    "system System/Library/CoreServices/Finder.app/Contents/MacOS/Finder": true
+  },
+  "rolesBytes": {
+    "Data": 375738466304,
+    "System": 11261009920,
+    "Preboot": 4984725504,
+    "Recovery": 1330581504
+  },
+  "freeBytes": 73326698496,
+  "fileVault": {
+    "Data": false,
+    "System": false,
+    "Preboot": false,
+    "Recovery": false
+  },
+  "cryptoMigration": false,
+  "recoveryImage": true,
+  "homePresent": true,
+  "setupMarker": true,
+  "homeFolders": {
+    "Desktop": true,
+    "Documents": true,
+    "Downloads": true,
+    "Pictures": true,
+    "Music": true,
+    "Movies": true,
+    "Public": true,
+    "Library": true
+  },
+  "installer": {
+    "size": 33028960256,
+    "marker": true,
+    "bootEFI": true,
+    "imageBytes": 15653327810
+  }
+}

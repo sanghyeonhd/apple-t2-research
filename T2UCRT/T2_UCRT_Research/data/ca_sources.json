@@ -1,0 +1,1129 @@
+{
+  "date": "2026-12-22",
+  "model": "MacBookPro15,1",
+  "chip": "Apple T2",
+  "macOS": "15.7.4",
+  "build": "24G517",
+  "security_bundle": "61439.140.12.702.1",
+  "source_ids": [
+    "A",
+    "AI",
+    "AR",
+    "ATT",
+    "POLICY12-1",
+    "ROOT21-3",
+    "LOC22-2",
+    "LOC22-6",
+    "FLOW13-3",
+    "FLOW13-5",
+    "SRC23-1",
+    "SRC23-2",
+    "SRC23-3",
+    "SRC23-4",
+    "SRC23-5",
+    "SRC23-6",
+    "SRC23-7",
+    "SRC23-8",
+    "SRC23-9",
+    "SRC23-10",
+    "SRC23-11"
+  ],
+  "observed_scope": "현재 Mac의 macOS에서 기존 iPhone 7 UCRT를 오프라인 검증했다. 이 Mac에 발급된 인증서로 시험하지 않았다.",
+  "results": {
+    "reference_intermediate": "호출자가 전달한 입력 인증서 AI",
+    "reference_root": "호출자가 해당 검사에만 지정한 앵커 AR",
+    "keychains_changed_result": false,
+    "can_infer_live_t2_provenance": false,
+    "actual_t2_ca_source": "UNKNOWN",
+    "actual_t2_ucrt": "UNKNOWN",
+    "device_coretrust_input": "UNKNOWN",
+    "trust_settings_changed": false
+  },
+  "methods": {
+    "policy_oid": "1.2.840.113635.100.1.72",
+    "labels": {
+      "A": "기존 iPhone 7 UCRT",
+      "AI": "FDRDC-UCRT-SUBCA",
+      "AR": "SEP Root CA"
+    },
+    "keychains": "1은 기본값, 0은 해당 SecTrust 객체에서 검색 차단",
+    "custom": "현재 평가에만 지정한 앵커. 빈 배열은 별도 지정 없음",
+    "network": "발급자 및 폐지 정보 네트워크 조회 차단",
+    "now": "2026-12-22",
+    "past": "2018-11-29T00:00:00Z",
+    "matching_runs": 2,
+    "unpublished_sdk_calls": [
+      "SecTrustSetKeychainsAllowed",
+      "SecTrustGetKeychainsAllowed",
+      "SecTrustCopyInputCertificates",
+      "SecTrustGetAppleAnchors"
+    ],
+    "positive_control": "Apple WWDR G3 단독 입력과 기본 X.509 정책. Apple Root CA로 서명 검증 성공",
+    "oidAIA": "1.3.6.1.5.5.7.1.1",
+    "oidCaIssuers": "1.3.6.1.5.5.7.48.2"
+  },
+  "proof_apple_source": [
+    {
+      "name": "AppleRootCA",
+      "cn": "Apple Root CA",
+      "bytes": 1215,
+      "sha256": "b0b1730ecbc7ff4505142c49f1295e6eda6bcaed7e2c68c5be91b5a11001f024"
+    },
+    {
+      "name": "AppleRootG2",
+      "cn": "Apple Root CA - G2",
+      "bytes": 1430,
+      "sha256": "c2b9b042dd57830e7d117dac55ac8ae19407d38e41d88f3215bc3a890444a050"
+    },
+    {
+      "name": "AppleRootG3",
+      "cn": "Apple Root CA - G3",
+      "bytes": 583,
+      "sha256": "63343abfb89a6a03ebb57e9b3f5fa7be7c4f5c756f3017b3a8c488c3653e9179"
+    },
+    {
+      "name": "ApplePlatformBackportRSARootG1",
+      "cn": "Apple Platform Backport RSA Root CA - G1",
+      "bytes": 1402,
+      "sha256": "fb3f6cf69467b5fa9ffa2b3b392b6e5e775bbb09c77b6e759e9038e26bbf9049"
+    },
+    {
+      "name": "ApplePlatformBackportECCRootG1",
+      "cn": "Apple Platform Backport ECC Root CA - G1",
+      "bytes": 556,
+      "sha256": "eda23b3f224f45e0952f20e4d2b33e000d49c8044c1168de47b443cd2b3536dc"
+    }
+  ],
+  "proof_reference": [
+    {
+      "id": "A",
+      "bytes": 805,
+      "sha256": "fa24b89c4993c96c54a158f4defa3e823b18a8a7a2b95afc3e34920f254187c5",
+      "infoAccessPresent": false,
+      "oidAIA": false,
+      "oidCaIssuers": false,
+      "signedByParent": true,
+      "ca": false
+    },
+    {
+      "id": "AI",
+      "bytes": 539,
+      "sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+      "infoAccessPresent": false,
+      "oidAIA": false,
+      "oidCaIssuers": false,
+      "signedByParent": true,
+      "ca": true
+    },
+    {
+      "id": "AR",
+      "bytes": 504,
+      "sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+      "infoAccessPresent": false,
+      "oidAIA": false,
+      "oidCaIssuers": false,
+      "signedByParent": true,
+      "ca": true
+    }
+  ],
+  "local": {
+    "basic_control": [
+      {
+        "chain": [
+          "WWDR-G3",
+          "Apple Root CA"
+        ],
+        "passed": true,
+        "before": {
+          "keychains": 0,
+          "input": [
+            "WWDR-G3"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "WWDR-G3"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": 0
+      },
+      {
+        "chain": [
+          "WWDR-G3",
+          "Apple Root CA"
+        ],
+        "passed": true,
+        "before": {
+          "keychains": 1,
+          "input": [
+            "WWDR-G3"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "WWDR-G3"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": 0
+      }
+    ],
+    "evaluations": [
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": -67880
+      },
+      {
+        "chain": [
+          "A",
+          "AI"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67611
+      },
+      {
+        "chain": [
+          "A",
+          "AI"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67611
+      },
+      {
+        "chain": [
+          "A",
+          "AI"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67611
+      },
+      {
+        "chain": [
+          "A",
+          "AI"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67611
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": true,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": 0
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": true,
+        "as_of": "now",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": 0
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": true,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": 0
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": true,
+        "as_of": "now",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": 0
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67843
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67843
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": false,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67843
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": false,
+        "as_of": "now",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [],
+          "network": 0
+        },
+        "error": -67843
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": true,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": 0
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": true,
+        "as_of": "now",
+        "before": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 0,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": 0
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": true,
+        "as_of": "2018-11-29",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": 0
+      },
+      {
+        "chain": [
+          "A",
+          "AI",
+          "AR"
+        ],
+        "passed": true,
+        "as_of": "now",
+        "before": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "after": {
+          "keychains": 1,
+          "input": [
+            "A",
+            "AI",
+            "AR"
+          ],
+          "custom": [
+            "AR"
+          ],
+          "network": 0
+        },
+        "error": 0
+      }
+    ],
+    "apple_anchors": [
+      {
+        "bytes": 1215,
+        "sha256": "b0b1730ecbc7ff4505142c49f1295e6eda6bcaed7e2c68c5be91b5a11001f024"
+      },
+      {
+        "bytes": 1430,
+        "sha256": "c2b9b042dd57830e7d117dac55ac8ae19407d38e41d88f3215bc3a890444a050"
+      },
+      {
+        "bytes": 583,
+        "sha256": "63343abfb89a6a03ebb57e9b3f5fa7be7c4f5c756f3017b3a8c488c3653e9179"
+      },
+      {
+        "bytes": 1402,
+        "sha256": "fb3f6cf69467b5fa9ffa2b3b392b6e5e775bbb09c77b6e759e9038e26bbf9049"
+      },
+      {
+        "bytes": 556,
+        "sha256": "eda23b3f224f45e0952f20e4d2b33e000d49c8044c1168de47b443cd2b3536dc"
+      }
+    ]
+  }
+}

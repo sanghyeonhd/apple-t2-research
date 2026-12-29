@@ -1,0 +1,10 @@
+{
+  "tag": "25-activation-details",
+  "cmd": "/usr/bin/log show --last 80m --info --debug --style compact --predicate 'process == \"mobileactivationd\" OR subsystem BEGINSWITH[c] \"com.apple.mobileactivation\" OR eventMessage CONTAINS[c] \"data_ark\" OR eventMessage CONTAINS[c] \"BrickState\" OR eventMessage CONTAINS[c] \"hactivationEnabled\" OR eventMessage CONTAINS[c] \"UCRT\" OR eventMessage CONTAINS[c] \"activation lock status\"'",
+  "start": "2026-12-24T20:27:45+09:00",
+  "end": "2026-12-24T20:31:42+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 300,
+  "stdin": "closed"
+}

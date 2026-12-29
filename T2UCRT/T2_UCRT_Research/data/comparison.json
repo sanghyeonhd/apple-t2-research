@@ -1,0 +1,2420 @@
+{
+  "date": "2026-12-22",
+  "language": "ko",
+  "statuses": {
+    "CONFIRMED": "파일 또는 로컬 출력에서 직접 검증",
+    "DOCUMENTED": "공식 문서 또는 소스에서 확인",
+    "INFERRED": "간접 근거로 추정",
+    "UNKNOWN": "판정할 근거 부족",
+    "NOT PRESENT": "직접 분석한 표본에 해당 필드 없음",
+    "RECONSTRUCTED": "기존 조사 기록에서 재구성"
+  },
+  "scope": "공개 인증서 관측. C는 인증서 표본 미확보. null은 status와 함께 해석한다.",
+  "machine": {
+    "model_name": "MacBook Pro",
+    "model_identifier": "MacBookPro15,1",
+    "matching_model": "MacBook Pro (15형, 2019년)",
+    "matching_model_status": "INFERRED",
+    "architecture": "x86_64",
+    "cpu": "Intel Core i9-9880H 2.30 GHz · 8코어",
+    "display": "내장 Retina 2880 × 1800",
+    "gpu": [
+      "Intel UHD Graphics 630",
+      "Radeon Pro 560X"
+    ],
+    "macos": "15.7.4",
+    "build": "24G517",
+    "controller": "Apple T2 보안 칩",
+    "firmware": "2094.80.5.0.0",
+    "iBridge": "23.16.13120.0.0,0",
+    "controller_builds": [
+      "23P3120",
+      "24P6005"
+    ],
+    "active_bridgeos": {
+      "value": null,
+      "status": "UNKNOWN"
+    },
+    "chip_alias": {
+      "value": "T8012",
+      "status": "INFERRED"
+    },
+    "hardware_observations": "CONFIRMED",
+    "public_certificates": {
+      "로그인": {
+        "rc": 0,
+        "읽은_인증서": 33,
+        "파싱_오류": 0,
+        "관련_후보": [],
+        "이름_조회": {
+          "UCRT": [
+            0,
+            0
+          ],
+          "UniqueDeviceCertificate": [
+            0,
+            0
+          ],
+          "FDRDC-UCRT-SUBCA": [
+            0,
+            0
+          ],
+          "SEP Root CA": [
+            0,
+            0
+          ]
+        }
+      },
+      "시스템": {
+        "rc": 0,
+        "읽은_인증서": 24,
+        "파싱_오류": 0,
+        "관련_후보": [],
+        "이름_조회": {
+          "UCRT": [
+            0,
+            0
+          ],
+          "UniqueDeviceCertificate": [
+            0,
+            0
+          ],
+          "FDRDC-UCRT-SUBCA": [
+            0,
+            0
+          ],
+          "SEP Root CA": [
+            0,
+            0
+          ]
+        }
+      },
+      "시스템 루트": {
+        "rc": 0,
+        "읽은_인증서": 154,
+        "파싱_오류": 0,
+        "관련_후보": [],
+        "이름_조회": {
+          "UCRT": [
+            0,
+            0
+          ],
+          "UniqueDeviceCertificate": [
+            0,
+            0
+          ],
+          "FDRDC-UCRT-SUBCA": [
+            0,
+            0
+          ],
+          "SEP Root CA": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "device_attribution": {
+    "A": {
+      "product": "iPhone 7",
+      "product_type": "iPhone9,1",
+      "status": "RECONSTRUCTED",
+      "source": "CHAT,HIST",
+      "note": "기종은 기존 기록에서 가져옴. CHIP 0x8010과 버전·빌드는 DER에서 확인"
+    },
+    "B": {
+      "source": "FIX",
+      "status": "DOCUMENTED",
+      "note": "UniqueDeviceCert 테스트 자료"
+    }
+  },
+  "certificates": {
+    "A": {
+      "id": "A",
+      "role": "iPhone 7 기기 말단",
+      "status": "CONFIRMED",
+      "file": "references/originals/iPhone7-UCRT.pem",
+      "source_bytes": 1147,
+      "file_sha256": "a362838511a8a2e3f39343249d0da43633cd8e6b4723d6ac4c62a7242bb0ca0c",
+      "der_bytes": 805,
+      "der_sha256": "fa24b89c4993c96c54a158f4defa3e823b18a8a7a2b95afc3e34920f254187c5",
+      "x509_version": 3,
+      "issuer": "ST=California / O=Apple Inc. / CN=FDRDC-UCRT-SUBCA",
+      "subject": "ST=California / O=Apple Inc. / OU=ucrt Leaf Certificate / CN=[가림]",
+      "serial_number": "[가림]",
+      "not_before": "2018-11-28T17:31:36Z",
+      "not_after": "2018-12-05T17:41:36Z",
+      "expired_on_research_date": true,
+      "signature_algorithm": "ECDSA + SHA-256",
+      "signature_oid": "1.2.840.10045.4.3.2",
+      "spki": {
+        "algorithm": "id-ecPublicKey",
+        "algorithm_oid": "1.2.840.10045.2.1",
+        "curve": "P-256 (prime256v1)",
+        "curve_oid": "1.2.840.10045.3.1.7",
+        "key_bits": 256,
+        "format": "비압축 EC 점",
+        "key_payload_bytes": 65,
+        "bit_string_content_bytes": 66,
+        "unused_bits": 0,
+        "spki_der_bytes": 91,
+        "spki_sha256": "1896b4534c26edd396d4588aafbb99b968cb4168a4774b805d3b5be61f1c5e8f"
+      },
+      "extensions": {
+        "2.5.29.19": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 2,
+          "extension_der_bytes": 14,
+          "offset": 347,
+          "octet_content_offset": 359,
+          "inner_type": "SEQUENCE",
+          "decoded": "CA=FALSE"
+        },
+        "2.5.29.15": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 4,
+          "extension_der_bytes": 16,
+          "offset": 361,
+          "octet_content_offset": 373,
+          "inner_type": "BIT STRING",
+          "decoded": "digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment"
+        },
+        "1.2.840.113635.100.10.1": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 265,
+          "extension_der_bytes": 284,
+          "offset": 377,
+          "octet_content_offset": 396,
+          "inner_type": "SET",
+          "decoded": "SET · PRIVATE 태그 8개"
+        },
+        "1.2.840.113635.100.10.2": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 5,
+          "extension_der_bytes": 20,
+          "offset": 661,
+          "octet_content_offset": 676,
+          "inner_type": "SEQUENCE",
+          "decoded": "SEQUENCE { INTEGER 0 }"
+        },
+        "1.2.840.113635.100.8.7": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 23,
+          "extension_der_bytes": 38,
+          "offset": 681,
+          "octet_content_offset": 696,
+          "inner_type": "SEQUENCE",
+          "decoded": "SEQUENCE · [1400] 12.1, [1403] 16B92"
+        }
+      },
+      "hardware": {
+        "CHIP": {
+          "type": "INTEGER",
+          "offset": 415,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5,
+          "status": "CONFIRMED",
+          "private_tag": 1128810832,
+          "entry_der_bytes": 20,
+          "value": "0x8010"
+        },
+        "ECID": {
+          "type": "INTEGER",
+          "offset": 435,
+          "header_bytes": 2,
+          "content_bytes": 7,
+          "der_bytes": 9,
+          "status": "CONFIRMED",
+          "private_tag": 1162037572,
+          "entry_der_bytes": 24,
+          "value": "[가림]"
+        },
+        "bmac": {
+          "type": "OCTET STRING",
+          "offset": 459,
+          "header_bytes": 2,
+          "content_bytes": 17,
+          "der_bytes": 19,
+          "status": "CONFIRMED",
+          "private_tag": 1651335523,
+          "entry_der_bytes": 34,
+          "value": "[가림]"
+        },
+        "imei": {
+          "type": "OCTET STRING",
+          "offset": 493,
+          "header_bytes": 2,
+          "content_bytes": 15,
+          "der_bytes": 17,
+          "status": "CONFIRMED",
+          "private_tag": 1768777065,
+          "entry_der_bytes": 32,
+          "value": "[가림]"
+        },
+        "meid": {
+          "type": "OCTET STRING",
+          "offset": 525,
+          "header_bytes": 2,
+          "content_bytes": 14,
+          "der_bytes": 16,
+          "status": "CONFIRMED",
+          "private_tag": 1835362660,
+          "entry_der_bytes": 31,
+          "value": "[가림]"
+        },
+        "srnm": {
+          "type": "OCTET STRING",
+          "offset": 556,
+          "header_bytes": 2,
+          "content_bytes": 12,
+          "der_bytes": 14,
+          "status": "CONFIRMED",
+          "private_tag": 1936879213,
+          "entry_der_bytes": 29,
+          "value": "[가림]"
+        },
+        "udid": {
+          "type": "OCTET STRING",
+          "offset": 585,
+          "header_bytes": 2,
+          "content_bytes": 40,
+          "der_bytes": 42,
+          "status": "CONFIRMED",
+          "private_tag": 1969514852,
+          "entry_der_bytes": 57,
+          "value": "[가림]"
+        },
+        "wmac": {
+          "type": "OCTET STRING",
+          "offset": 642,
+          "header_bytes": 2,
+          "content_bytes": 17,
+          "der_bytes": 19,
+          "status": "CONFIRMED",
+          "private_tag": 2003657059,
+          "entry_der_bytes": 34,
+          "value": "[가림]"
+        }
+      },
+      "os_fields": {
+        "1400": {
+          "type": "OCTET STRING",
+          "offset": 702,
+          "header_bytes": 2,
+          "content_bytes": 4,
+          "der_bytes": 6,
+          "status": "CONFIRMED",
+          "value": "12.1"
+        },
+        "1403": {
+          "type": "OCTET STRING",
+          "offset": 712,
+          "header_bytes": 2,
+          "content_bytes": 5,
+          "der_bytes": 7,
+          "status": "CONFIRMED",
+          "value": "16B92"
+        }
+      },
+      "asn1": {
+        "Certificate": {
+          "type": "SEQUENCE",
+          "offset": 0,
+          "header_bytes": 4,
+          "content_bytes": 801,
+          "der_bytes": 805
+        },
+        "tbsCertificate": {
+          "type": "SEQUENCE",
+          "offset": 4,
+          "header_bytes": 4,
+          "content_bytes": 711,
+          "der_bytes": 715
+        },
+        "version": {
+          "type": "CONTEXT [0]",
+          "offset": 8,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5
+        },
+        "serialNumber": {
+          "type": "INTEGER",
+          "offset": 13,
+          "header_bytes": 2,
+          "content_bytes": 6,
+          "der_bytes": 8
+        },
+        "signature": {
+          "type": "SEQUENCE",
+          "offset": 21,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "issuer": {
+          "type": "SEQUENCE",
+          "offset": 33,
+          "header_bytes": 2,
+          "content_bytes": 69,
+          "der_bytes": 71
+        },
+        "validity": {
+          "type": "SEQUENCE",
+          "offset": 104,
+          "header_bytes": 2,
+          "content_bytes": 30,
+          "der_bytes": 32
+        },
+        "subject": {
+          "type": "SEQUENCE",
+          "offset": 136,
+          "header_bytes": 2,
+          "content_bytes": 110,
+          "der_bytes": 112
+        },
+        "subjectPublicKeyInfo": {
+          "type": "SEQUENCE",
+          "offset": 248,
+          "header_bytes": 2,
+          "content_bytes": 89,
+          "der_bytes": 91
+        },
+        "algorithmIdentifier": {
+          "type": "SEQUENCE",
+          "offset": 250,
+          "header_bytes": 2,
+          "content_bytes": 19,
+          "der_bytes": 21
+        },
+        "subjectPublicKey": {
+          "type": "BIT STRING",
+          "offset": 271,
+          "header_bytes": 2,
+          "content_bytes": 66,
+          "der_bytes": 68
+        },
+        "extensions [3]": {
+          "type": "CONTEXT [3]",
+          "offset": 339,
+          "header_bytes": 4,
+          "content_bytes": 376,
+          "der_bytes": 380
+        },
+        "Extensions": {
+          "type": "SEQUENCE",
+          "offset": 343,
+          "header_bytes": 4,
+          "content_bytes": 372,
+          "der_bytes": 376
+        },
+        "signatureAlgorithm": {
+          "type": "SEQUENCE",
+          "offset": 719,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "signatureValue": {
+          "type": "BIT STRING",
+          "offset": 731,
+          "header_bytes": 2,
+          "content_bytes": 72,
+          "der_bytes": 74
+        }
+      }
+    },
+    "B": {
+      "id": "B",
+      "role": "Apple 테스트 말단",
+      "status": "CONFIRMED",
+      "file": "references/public/ucrt.cer",
+      "source_bytes": 839,
+      "file_sha256": "47d4b645179c8faabb52fa7f93d90bc592892ef501e76a7c53d21f89f1697322",
+      "der_bytes": 839,
+      "der_sha256": "47d4b645179c8faabb52fa7f93d90bc592892ef501e76a7c53d21f89f1697322",
+      "x509_version": 3,
+      "issuer": "ST=California / O=Apple, Inc. / CN=ucrt test secp256r1 Intermediate Certificate",
+      "subject": "ST=California / O=Apple, Inc. / CN=ucrt test secp256r1 Leaf Certificate",
+      "serial_number": "[가림]",
+      "not_before": "2016-02-02T23:22:35Z",
+      "not_after": "2026-01-30T23:22:35Z",
+      "expired_on_research_date": true,
+      "signature_algorithm": "ECDSA + SHA-256",
+      "signature_oid": "1.2.840.10045.4.3.2",
+      "spki": {
+        "algorithm": "id-ecPublicKey",
+        "algorithm_oid": "1.2.840.10045.2.1",
+        "curve": "P-256 (prime256v1)",
+        "curve_oid": "1.2.840.10045.3.1.7",
+        "key_bits": 256,
+        "format": "비압축 EC 점",
+        "key_payload_bytes": 65,
+        "bit_string_content_bytes": 66,
+        "unused_bits": 0,
+        "spki_der_bytes": 91,
+        "spki_sha256": "64928f744865740a8deba2d84b025c1f2475ffd7fe25e99f0760635ddfff3386"
+      },
+      "extensions": {
+        "2.5.29.19": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 2,
+          "extension_der_bytes": 14,
+          "offset": 351,
+          "octet_content_offset": 363,
+          "inner_type": "SEQUENCE",
+          "decoded": "CA=FALSE"
+        },
+        "2.5.29.15": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 4,
+          "extension_der_bytes": 16,
+          "offset": 365,
+          "octet_content_offset": 377,
+          "inner_type": "BIT STRING",
+          "decoded": "digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment"
+        },
+        "1.2.840.113635.100.10.1": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 354,
+          "extension_der_bytes": 373,
+          "offset": 381,
+          "octet_content_offset": 400,
+          "inner_type": "SET",
+          "decoded": "SET · PRIVATE 태그 12개"
+        }
+      },
+      "hardware": {
+        "BORD": {
+          "type": "INTEGER",
+          "offset": 419,
+          "header_bytes": 2,
+          "content_bytes": 1,
+          "der_bytes": 3,
+          "status": "CONFIRMED",
+          "private_tag": 1112494660,
+          "entry_der_bytes": 18,
+          "value": "[가림]"
+        },
+        "CHIP": {
+          "type": "INTEGER",
+          "offset": 437,
+          "header_bytes": 2,
+          "content_bytes": 2,
+          "der_bytes": 4,
+          "status": "CONFIRMED",
+          "private_tag": 1128810832,
+          "entry_der_bytes": 19,
+          "value": "0x7000"
+        },
+        "ECID": {
+          "type": "INTEGER",
+          "offset": 456,
+          "header_bytes": 2,
+          "content_bytes": 4,
+          "der_bytes": 6,
+          "status": "CONFIRMED",
+          "private_tag": 1162037572,
+          "entry_der_bytes": 21,
+          "value": "[가림]"
+        },
+        "bbcp": {
+          "type": "INTEGER",
+          "offset": 477,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5,
+          "status": "CONFIRMED",
+          "private_tag": 1650615152,
+          "entry_der_bytes": 20,
+          "value": "[가림]"
+        },
+        "bbsn": {
+          "type": "OCTET STRING",
+          "offset": 497,
+          "header_bytes": 2,
+          "content_bytes": 4,
+          "der_bytes": 6,
+          "status": "CONFIRMED",
+          "private_tag": 1650619246,
+          "entry_der_bytes": 21,
+          "value": "[가림]"
+        },
+        "bmac": {
+          "type": "OCTET STRING",
+          "offset": 518,
+          "header_bytes": 2,
+          "content_bytes": 17,
+          "der_bytes": 19,
+          "status": "CONFIRMED",
+          "private_tag": 1651335523,
+          "entry_der_bytes": 34,
+          "value": "[가림]"
+        },
+        "emac": {
+          "type": "OCTET STRING",
+          "offset": 552,
+          "header_bytes": 2,
+          "content_bytes": 17,
+          "der_bytes": 19,
+          "status": "CONFIRMED",
+          "private_tag": 1701667171,
+          "entry_der_bytes": 34,
+          "value": "[가림]"
+        },
+        "imei": {
+          "type": "OCTET STRING",
+          "offset": 586,
+          "header_bytes": 2,
+          "content_bytes": 15,
+          "der_bytes": 17,
+          "status": "CONFIRMED",
+          "private_tag": 1768777065,
+          "entry_der_bytes": 32,
+          "value": "[가림]"
+        },
+        "meid": {
+          "type": "OCTET STRING",
+          "offset": 618,
+          "header_bytes": 2,
+          "content_bytes": 14,
+          "der_bytes": 16,
+          "status": "CONFIRMED",
+          "private_tag": 1835362660,
+          "entry_der_bytes": 31,
+          "value": "[가림]"
+        },
+        "srnm": {
+          "type": "OCTET STRING",
+          "offset": 649,
+          "header_bytes": 2,
+          "content_bytes": 12,
+          "der_bytes": 14,
+          "status": "CONFIRMED",
+          "private_tag": 1936879213,
+          "entry_der_bytes": 29,
+          "value": "[가림]"
+        },
+        "udid": {
+          "type": "OCTET STRING",
+          "offset": 678,
+          "header_bytes": 2,
+          "content_bytes": 40,
+          "der_bytes": 42,
+          "status": "CONFIRMED",
+          "private_tag": 1969514852,
+          "entry_der_bytes": 57,
+          "value": "[가림]"
+        },
+        "wmac": {
+          "type": "OCTET STRING",
+          "offset": 735,
+          "header_bytes": 2,
+          "content_bytes": 17,
+          "der_bytes": 19,
+          "status": "CONFIRMED",
+          "private_tag": 2003657059,
+          "entry_der_bytes": 34,
+          "value": "[가림]"
+        }
+      },
+      "os_fields": {},
+      "asn1": {
+        "Certificate": {
+          "type": "SEQUENCE",
+          "offset": 0,
+          "header_bytes": 4,
+          "content_bytes": 835,
+          "der_bytes": 839
+        },
+        "tbsCertificate": {
+          "type": "SEQUENCE",
+          "offset": 4,
+          "header_bytes": 4,
+          "content_bytes": 746,
+          "der_bytes": 750
+        },
+        "version": {
+          "type": "CONTEXT [0]",
+          "offset": 8,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5
+        },
+        "serialNumber": {
+          "type": "INTEGER",
+          "offset": 13,
+          "header_bytes": 2,
+          "content_bytes": 1,
+          "der_bytes": 3
+        },
+        "signature": {
+          "type": "SEQUENCE",
+          "offset": 16,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "issuer": {
+          "type": "SEQUENCE",
+          "offset": 28,
+          "header_bytes": 2,
+          "content_bytes": 98,
+          "der_bytes": 100
+        },
+        "validity": {
+          "type": "SEQUENCE",
+          "offset": 128,
+          "header_bytes": 2,
+          "content_bytes": 30,
+          "der_bytes": 32
+        },
+        "subject": {
+          "type": "SEQUENCE",
+          "offset": 160,
+          "header_bytes": 2,
+          "content_bytes": 90,
+          "der_bytes": 92
+        },
+        "subjectPublicKeyInfo": {
+          "type": "SEQUENCE",
+          "offset": 252,
+          "header_bytes": 2,
+          "content_bytes": 89,
+          "der_bytes": 91
+        },
+        "algorithmIdentifier": {
+          "type": "SEQUENCE",
+          "offset": 254,
+          "header_bytes": 2,
+          "content_bytes": 19,
+          "der_bytes": 21
+        },
+        "subjectPublicKey": {
+          "type": "BIT STRING",
+          "offset": 275,
+          "header_bytes": 2,
+          "content_bytes": 66,
+          "der_bytes": 68
+        },
+        "extensions [3]": {
+          "type": "CONTEXT [3]",
+          "offset": 343,
+          "header_bytes": 4,
+          "content_bytes": 407,
+          "der_bytes": 411
+        },
+        "Extensions": {
+          "type": "SEQUENCE",
+          "offset": 347,
+          "header_bytes": 4,
+          "content_bytes": 403,
+          "der_bytes": 407
+        },
+        "signatureAlgorithm": {
+          "type": "SEQUENCE",
+          "offset": 754,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "signatureValue": {
+          "type": "BIT STRING",
+          "offset": 766,
+          "header_bytes": 2,
+          "content_bytes": 71,
+          "der_bytes": 73
+        }
+      }
+    },
+    "AI": {
+      "id": "AI",
+      "role": "기기 인증서 중간 CA",
+      "status": "CONFIRMED",
+      "file": "references/public/FDRDC-UCRT-SUBCA.der",
+      "source_bytes": 539,
+      "file_sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+      "der_bytes": 539,
+      "der_sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+      "x509_version": 3,
+      "issuer": "CN=SEP Root CA / O=Apple Inc. / ST=California",
+      "subject": "ST=California / O=Apple Inc. / CN=FDRDC-UCRT-SUBCA",
+      "serial_number": "[가림]",
+      "not_before": "2016-04-25T23:45:47Z",
+      "not_after": "2029-06-24T21:43:24Z",
+      "expired_on_research_date": false,
+      "signature_algorithm": "ECDSA + SHA-256",
+      "signature_oid": "1.2.840.10045.4.3.2",
+      "spki": {
+        "algorithm": "id-ecPublicKey",
+        "algorithm_oid": "1.2.840.10045.2.1",
+        "curve": "P-256 (prime256v1)",
+        "curve_oid": "1.2.840.10045.3.1.7",
+        "key_bits": 256,
+        "format": "비압축 EC 점",
+        "key_payload_bytes": 65,
+        "bit_string_content_bytes": 66,
+        "unused_bits": 0,
+        "spki_der_bytes": 91,
+        "spki_sha256": "58afbbbce492cd5e3a9b11bcc5198b9bb55005a1c700cbdfafc03fba455ff43b"
+      },
+      "extensions": {
+        "2.5.29.14": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 22,
+          "extension_der_bytes": 31,
+          "offset": 299,
+          "octet_content_offset": 308,
+          "inner_type": "OCTET STRING",
+          "decoded": "OCTET STRING"
+        },
+        "2.5.29.19": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 5,
+          "extension_der_bytes": 17,
+          "offset": 330,
+          "octet_content_offset": 342,
+          "inner_type": "SEQUENCE",
+          "decoded": "CA=TRUE"
+        },
+        "2.5.29.35": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 24,
+          "extension_der_bytes": 33,
+          "offset": 347,
+          "octet_content_offset": 356,
+          "inner_type": "SEQUENCE",
+          "decoded": "SEQUENCE"
+        },
+        "2.5.29.15": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 4,
+          "extension_der_bytes": 16,
+          "offset": 380,
+          "octet_content_offset": 392,
+          "inner_type": "BIT STRING",
+          "decoded": "keyCertSign, cRLSign"
+        },
+        "1.2.840.113635.100.6.44": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 6,
+          "extension_der_bytes": 24,
+          "offset": 396,
+          "octet_content_offset": 414,
+          "inner_type": "IA5String",
+          "decoded": "IA5String \"ucrt\""
+        }
+      },
+      "hardware": {},
+      "os_fields": {},
+      "asn1": {
+        "Certificate": {
+          "type": "SEQUENCE",
+          "offset": 0,
+          "header_bytes": 4,
+          "content_bytes": 535,
+          "der_bytes": 539
+        },
+        "tbsCertificate": {
+          "type": "SEQUENCE",
+          "offset": 4,
+          "header_bytes": 4,
+          "content_bytes": 412,
+          "der_bytes": 416
+        },
+        "version": {
+          "type": "CONTEXT [0]",
+          "offset": 8,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5
+        },
+        "serialNumber": {
+          "type": "INTEGER",
+          "offset": 13,
+          "header_bytes": 2,
+          "content_bytes": 8,
+          "der_bytes": 10
+        },
+        "signature": {
+          "type": "SEQUENCE",
+          "offset": 23,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "issuer": {
+          "type": "SEQUENCE",
+          "offset": 35,
+          "header_bytes": 2,
+          "content_bytes": 64,
+          "der_bytes": 66
+        },
+        "validity": {
+          "type": "SEQUENCE",
+          "offset": 101,
+          "header_bytes": 2,
+          "content_bytes": 30,
+          "der_bytes": 32
+        },
+        "subject": {
+          "type": "SEQUENCE",
+          "offset": 133,
+          "header_bytes": 2,
+          "content_bytes": 69,
+          "der_bytes": 71
+        },
+        "subjectPublicKeyInfo": {
+          "type": "SEQUENCE",
+          "offset": 204,
+          "header_bytes": 2,
+          "content_bytes": 89,
+          "der_bytes": 91
+        },
+        "algorithmIdentifier": {
+          "type": "SEQUENCE",
+          "offset": 206,
+          "header_bytes": 2,
+          "content_bytes": 19,
+          "der_bytes": 21
+        },
+        "subjectPublicKey": {
+          "type": "BIT STRING",
+          "offset": 227,
+          "header_bytes": 2,
+          "content_bytes": 66,
+          "der_bytes": 68
+        },
+        "extensions [3]": {
+          "type": "CONTEXT [3]",
+          "offset": 295,
+          "header_bytes": 2,
+          "content_bytes": 123,
+          "der_bytes": 125
+        },
+        "Extensions": {
+          "type": "SEQUENCE",
+          "offset": 297,
+          "header_bytes": 2,
+          "content_bytes": 121,
+          "der_bytes": 123
+        },
+        "signatureAlgorithm": {
+          "type": "SEQUENCE",
+          "offset": 420,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "signatureValue": {
+          "type": "BIT STRING",
+          "offset": 432,
+          "header_bytes": 2,
+          "content_bytes": 105,
+          "der_bytes": 107
+        }
+      }
+    },
+    "AR": {
+      "id": "AR",
+      "role": "SEP 루트 CA",
+      "status": "CONFIRMED",
+      "file": "references/public/SEP-Root-CA.der",
+      "source_bytes": 504,
+      "file_sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+      "der_bytes": 504,
+      "der_sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+      "x509_version": 3,
+      "issuer": "CN=SEP Root CA / O=Apple Inc. / ST=California",
+      "subject": "CN=SEP Root CA / O=Apple Inc. / ST=California",
+      "serial_number": "[가림]",
+      "not_before": "2014-06-24T21:43:24Z",
+      "not_after": "2029-06-24T21:43:24Z",
+      "expired_on_research_date": false,
+      "signature_algorithm": "ECDSA + SHA-384",
+      "signature_oid": "1.2.840.10045.4.3.3",
+      "spki": {
+        "algorithm": "id-ecPublicKey",
+        "algorithm_oid": "1.2.840.10045.2.1",
+        "curve": "P-384 (secp384r1)",
+        "curve_oid": "1.3.132.0.34",
+        "key_bits": 384,
+        "format": "비압축 EC 점",
+        "key_payload_bytes": 97,
+        "bit_string_content_bytes": 98,
+        "unused_bits": 0,
+        "spki_der_bytes": 120,
+        "spki_sha256": "5b698e1234f24400a4205c6435d11bc3aa79d42c7e4f5d9af8a0092cef2ecf37"
+      },
+      "extensions": {
+        "2.5.29.14": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 22,
+          "extension_der_bytes": 31,
+          "offset": 323,
+          "octet_content_offset": 332,
+          "inner_type": "OCTET STRING",
+          "decoded": "OCTET STRING"
+        },
+        "2.5.29.19": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 5,
+          "extension_der_bytes": 17,
+          "offset": 354,
+          "octet_content_offset": 366,
+          "inner_type": "SEQUENCE",
+          "decoded": "CA=TRUE"
+        },
+        "2.5.29.15": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 4,
+          "extension_der_bytes": 16,
+          "offset": 371,
+          "octet_content_offset": 383,
+          "inner_type": "BIT STRING",
+          "decoded": "keyCertSign, cRLSign"
+        }
+      },
+      "hardware": {},
+      "os_fields": {},
+      "asn1": {
+        "Certificate": {
+          "type": "SEQUENCE",
+          "offset": 0,
+          "header_bytes": 4,
+          "content_bytes": 500,
+          "der_bytes": 504
+        },
+        "tbsCertificate": {
+          "type": "SEQUENCE",
+          "offset": 4,
+          "header_bytes": 4,
+          "content_bytes": 379,
+          "der_bytes": 383
+        },
+        "version": {
+          "type": "CONTEXT [0]",
+          "offset": 8,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5
+        },
+        "serialNumber": {
+          "type": "INTEGER",
+          "offset": 13,
+          "header_bytes": 2,
+          "content_bytes": 8,
+          "der_bytes": 10
+        },
+        "signature": {
+          "type": "SEQUENCE",
+          "offset": 23,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "issuer": {
+          "type": "SEQUENCE",
+          "offset": 35,
+          "header_bytes": 2,
+          "content_bytes": 64,
+          "der_bytes": 66
+        },
+        "validity": {
+          "type": "SEQUENCE",
+          "offset": 101,
+          "header_bytes": 2,
+          "content_bytes": 30,
+          "der_bytes": 32
+        },
+        "subject": {
+          "type": "SEQUENCE",
+          "offset": 133,
+          "header_bytes": 2,
+          "content_bytes": 64,
+          "der_bytes": 66
+        },
+        "subjectPublicKeyInfo": {
+          "type": "SEQUENCE",
+          "offset": 199,
+          "header_bytes": 2,
+          "content_bytes": 118,
+          "der_bytes": 120
+        },
+        "algorithmIdentifier": {
+          "type": "SEQUENCE",
+          "offset": 201,
+          "header_bytes": 2,
+          "content_bytes": 16,
+          "der_bytes": 18
+        },
+        "subjectPublicKey": {
+          "type": "BIT STRING",
+          "offset": 219,
+          "header_bytes": 2,
+          "content_bytes": 98,
+          "der_bytes": 100
+        },
+        "extensions [3]": {
+          "type": "CONTEXT [3]",
+          "offset": 319,
+          "header_bytes": 2,
+          "content_bytes": 66,
+          "der_bytes": 68
+        },
+        "Extensions": {
+          "type": "SEQUENCE",
+          "offset": 321,
+          "header_bytes": 2,
+          "content_bytes": 64,
+          "der_bytes": 66
+        },
+        "signatureAlgorithm": {
+          "type": "SEQUENCE",
+          "offset": 387,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "signatureValue": {
+          "type": "BIT STRING",
+          "offset": 399,
+          "header_bytes": 2,
+          "content_bytes": 103,
+          "der_bytes": 105
+        }
+      }
+    },
+    "BI": {
+      "id": "BI",
+      "role": "테스트 중간 CA",
+      "status": "CONFIRMED",
+      "file": "references/public/ucrtTestIntermediate.cer",
+      "source_bytes": 499,
+      "file_sha256": "a6124752d8dc222cc0f15c240c2b3a73d34e82decd0a08d6aada478f6130e652",
+      "der_bytes": 499,
+      "der_sha256": "a6124752d8dc222cc0f15c240c2b3a73d34e82decd0a08d6aada478f6130e652",
+      "x509_version": 3,
+      "issuer": "ST=California / O=Apple, Inc. / CN=ucrt test secp256r1 Root Certificate Authority",
+      "subject": "ST=California / O=Apple, Inc. / CN=ucrt test secp256r1 Intermediate Certificate",
+      "serial_number": "[가림]",
+      "not_before": "2016-01-29T21:06:25Z",
+      "not_after": "2026-01-26T21:06:25Z",
+      "expired_on_research_date": true,
+      "signature_algorithm": "ECDSA + SHA-256",
+      "signature_oid": "1.2.840.10045.4.3.2",
+      "spki": {
+        "algorithm": "id-ecPublicKey",
+        "algorithm_oid": "1.2.840.10045.2.1",
+        "curve": "P-256 (prime256v1)",
+        "curve_oid": "1.2.840.10045.3.1.7",
+        "key_bits": 256,
+        "format": "비압축 EC 점",
+        "key_payload_bytes": 65,
+        "bit_string_content_bytes": 66,
+        "unused_bits": 0,
+        "spki_der_bytes": 91,
+        "spki_sha256": "37eff9e43e8325e2fafaf0fdb255940e46b32dbd320970672ad7fd6dce6493c0"
+      },
+      "extensions": {
+        "2.5.29.19": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 5,
+          "extension_der_bytes": 17,
+          "offset": 357,
+          "octet_content_offset": 369,
+          "inner_type": "SEQUENCE",
+          "decoded": "CA=TRUE"
+        },
+        "2.5.29.15": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 4,
+          "extension_der_bytes": 16,
+          "offset": 374,
+          "octet_content_offset": 386,
+          "inner_type": "BIT STRING",
+          "decoded": "keyCertSign, cRLSign"
+        },
+        "1.2.840.113635.100.6.44": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 6,
+          "extension_der_bytes": 24,
+          "offset": 390,
+          "octet_content_offset": 408,
+          "inner_type": "IA5String",
+          "decoded": "IA5String \"ucrt\""
+        }
+      },
+      "hardware": {},
+      "os_fields": {},
+      "asn1": {
+        "Certificate": {
+          "type": "SEQUENCE",
+          "offset": 0,
+          "header_bytes": 4,
+          "content_bytes": 495,
+          "der_bytes": 499
+        },
+        "tbsCertificate": {
+          "type": "SEQUENCE",
+          "offset": 4,
+          "header_bytes": 4,
+          "content_bytes": 406,
+          "der_bytes": 410
+        },
+        "version": {
+          "type": "CONTEXT [0]",
+          "offset": 8,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5
+        },
+        "serialNumber": {
+          "type": "INTEGER",
+          "offset": 13,
+          "header_bytes": 2,
+          "content_bytes": 1,
+          "der_bytes": 3
+        },
+        "signature": {
+          "type": "SEQUENCE",
+          "offset": 16,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "issuer": {
+          "type": "SEQUENCE",
+          "offset": 28,
+          "header_bytes": 2,
+          "content_bytes": 100,
+          "der_bytes": 102
+        },
+        "validity": {
+          "type": "SEQUENCE",
+          "offset": 130,
+          "header_bytes": 2,
+          "content_bytes": 30,
+          "der_bytes": 32
+        },
+        "subject": {
+          "type": "SEQUENCE",
+          "offset": 162,
+          "header_bytes": 2,
+          "content_bytes": 98,
+          "der_bytes": 100
+        },
+        "subjectPublicKeyInfo": {
+          "type": "SEQUENCE",
+          "offset": 262,
+          "header_bytes": 2,
+          "content_bytes": 89,
+          "der_bytes": 91
+        },
+        "algorithmIdentifier": {
+          "type": "SEQUENCE",
+          "offset": 264,
+          "header_bytes": 2,
+          "content_bytes": 19,
+          "der_bytes": 21
+        },
+        "subjectPublicKey": {
+          "type": "BIT STRING",
+          "offset": 285,
+          "header_bytes": 2,
+          "content_bytes": 66,
+          "der_bytes": 68
+        },
+        "extensions [3]": {
+          "type": "CONTEXT [3]",
+          "offset": 353,
+          "header_bytes": 2,
+          "content_bytes": 59,
+          "der_bytes": 61
+        },
+        "Extensions": {
+          "type": "SEQUENCE",
+          "offset": 355,
+          "header_bytes": 2,
+          "content_bytes": 57,
+          "der_bytes": 59
+        },
+        "signatureAlgorithm": {
+          "type": "SEQUENCE",
+          "offset": 414,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "signatureValue": {
+          "type": "BIT STRING",
+          "offset": 426,
+          "header_bytes": 2,
+          "content_bytes": 71,
+          "der_bytes": 73
+        }
+      }
+    },
+    "BR": {
+      "id": "BR",
+      "role": "테스트 루트 CA",
+      "status": "CONFIRMED",
+      "file": "references/public/ucrtTestRootCA.cer",
+      "source_bytes": 551,
+      "file_sha256": "3963d5c0164f43a6a9b860dbcd8c8eb3713a97e7f36e3abea4b2816478ed4749",
+      "der_bytes": 551,
+      "der_sha256": "3963d5c0164f43a6a9b860dbcd8c8eb3713a97e7f36e3abea4b2816478ed4749",
+      "x509_version": 3,
+      "issuer": "ST=California / O=Apple, Inc. / CN=ucrt test secp256r1 Root Certificate Authority",
+      "subject": "ST=California / O=Apple, Inc. / CN=ucrt test secp256r1 Root Certificate Authority",
+      "serial_number": "[가림]",
+      "not_before": "2015-12-15T01:57:23Z",
+      "not_after": "2025-12-12T01:57:23Z",
+      "expired_on_research_date": true,
+      "signature_algorithm": "ECDSA + SHA-256",
+      "signature_oid": "1.2.840.10045.4.3.2",
+      "spki": {
+        "algorithm": "id-ecPublicKey",
+        "algorithm_oid": "1.2.840.10045.2.1",
+        "curve": "P-256 (prime256v1)",
+        "curve_oid": "1.2.840.10045.3.1.7",
+        "key_bits": 256,
+        "format": "비압축 EC 점",
+        "key_payload_bytes": 65,
+        "bit_string_content_bytes": 66,
+        "unused_bits": 0,
+        "spki_der_bytes": 91,
+        "spki_sha256": "ad211511192893288a71f0fd0c2291b9e956c688d25d997ce06b945b5803312d"
+      },
+      "extensions": {
+        "2.5.29.14": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 22,
+          "extension_der_bytes": 31,
+          "offset": 367,
+          "octet_content_offset": 376,
+          "inner_type": "OCTET STRING",
+          "decoded": "OCTET STRING"
+        },
+        "2.5.29.19": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 5,
+          "extension_der_bytes": 17,
+          "offset": 398,
+          "octet_content_offset": 410,
+          "inner_type": "SEQUENCE",
+          "decoded": "CA=TRUE"
+        },
+        "2.5.29.35": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 24,
+          "extension_der_bytes": 33,
+          "offset": 415,
+          "octet_content_offset": 424,
+          "inner_type": "SEQUENCE",
+          "decoded": "SEQUENCE"
+        },
+        "2.5.29.15": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 4,
+          "extension_der_bytes": 16,
+          "offset": 448,
+          "octet_content_offset": 460,
+          "inner_type": "BIT STRING",
+          "decoded": "digitalSignature, keyCertSign, cRLSign"
+        }
+      },
+      "hardware": {},
+      "os_fields": {},
+      "asn1": {
+        "Certificate": {
+          "type": "SEQUENCE",
+          "offset": 0,
+          "header_bytes": 4,
+          "content_bytes": 547,
+          "der_bytes": 551
+        },
+        "tbsCertificate": {
+          "type": "SEQUENCE",
+          "offset": 4,
+          "header_bytes": 4,
+          "content_bytes": 456,
+          "der_bytes": 460
+        },
+        "version": {
+          "type": "CONTEXT [0]",
+          "offset": 8,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5
+        },
+        "serialNumber": {
+          "type": "INTEGER",
+          "offset": 13,
+          "header_bytes": 2,
+          "content_bytes": 9,
+          "der_bytes": 11
+        },
+        "signature": {
+          "type": "SEQUENCE",
+          "offset": 24,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "issuer": {
+          "type": "SEQUENCE",
+          "offset": 36,
+          "header_bytes": 2,
+          "content_bytes": 100,
+          "der_bytes": 102
+        },
+        "validity": {
+          "type": "SEQUENCE",
+          "offset": 138,
+          "header_bytes": 2,
+          "content_bytes": 30,
+          "der_bytes": 32
+        },
+        "subject": {
+          "type": "SEQUENCE",
+          "offset": 170,
+          "header_bytes": 2,
+          "content_bytes": 100,
+          "der_bytes": 102
+        },
+        "subjectPublicKeyInfo": {
+          "type": "SEQUENCE",
+          "offset": 272,
+          "header_bytes": 2,
+          "content_bytes": 89,
+          "der_bytes": 91
+        },
+        "algorithmIdentifier": {
+          "type": "SEQUENCE",
+          "offset": 274,
+          "header_bytes": 2,
+          "content_bytes": 19,
+          "der_bytes": 21
+        },
+        "subjectPublicKey": {
+          "type": "BIT STRING",
+          "offset": 295,
+          "header_bytes": 2,
+          "content_bytes": 66,
+          "der_bytes": 68
+        },
+        "extensions [3]": {
+          "type": "CONTEXT [3]",
+          "offset": 363,
+          "header_bytes": 2,
+          "content_bytes": 99,
+          "der_bytes": 101
+        },
+        "Extensions": {
+          "type": "SEQUENCE",
+          "offset": 365,
+          "header_bytes": 2,
+          "content_bytes": 97,
+          "der_bytes": 99
+        },
+        "signatureAlgorithm": {
+          "type": "SEQUENCE",
+          "offset": 464,
+          "header_bytes": 2,
+          "content_bytes": 10,
+          "der_bytes": 12
+        },
+        "signatureValue": {
+          "type": "BIT STRING",
+          "offset": 476,
+          "header_bytes": 2,
+          "content_bytes": 73,
+          "der_bytes": 75
+        }
+      }
+    },
+    "SB": {
+      "id": "SB",
+      "role": "보안 시동용 매니페스트 서명 말단",
+      "status": "CONFIRMED",
+      "file": "references/public/T8012-TssLive-ManifestKey-RevA-DataCenter.der",
+      "source_bytes": 1710,
+      "file_sha256": "a1d50c838b5786d327ac3b5b6efd89191039c71c6c78c8eabea47c9853912b52",
+      "der_bytes": 1710,
+      "der_sha256": "a1d50c838b5786d327ac3b5b6efd89191039c71c6c78c8eabea47c9853912b52",
+      "x509_version": 3,
+      "issuer": "CN=Apple Secure Boot Root CA - G2 / O=Apple Inc. / C=US",
+      "subject": "CN=T8012-TssLive-ManifestKey-RevA-DataCenter / O=Apple Inc. / C=US",
+      "serial_number": "[가림]",
+      "not_before": "2015-09-02T20:40:47Z",
+      "not_after": "2034-12-14T20:13:10Z",
+      "expired_on_research_date": false,
+      "signature_algorithm": "RSA PKCS#1 v1.5 + SHA-384",
+      "signature_oid": "1.2.840.113549.1.1.12",
+      "spki": {
+        "algorithm": "rsaEncryption",
+        "algorithm_oid": "1.2.840.113549.1.1.1",
+        "curve": null,
+        "curve_oid": null,
+        "key_bits": 4096,
+        "format": "DER RSAPublicKey",
+        "key_payload_bytes": 526,
+        "bit_string_content_bytes": 527,
+        "unused_bits": 0,
+        "spki_der_bytes": 550,
+        "spki_sha256": "496f60e84874357cf760a0298c3b34f48e3af29280fc494310698f5409cea8b1"
+      },
+      "extensions": {
+        "2.5.29.14": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 22,
+          "extension_der_bytes": 31,
+          "offset": 793,
+          "octet_content_offset": 802,
+          "inner_type": "OCTET STRING",
+          "decoded": "OCTET STRING"
+        },
+        "2.5.29.19": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 2,
+          "extension_der_bytes": 14,
+          "offset": 824,
+          "octet_content_offset": 836,
+          "inner_type": "SEQUENCE",
+          "decoded": "CA=FALSE"
+        },
+        "2.5.29.35": {
+          "status": "CONFIRMED",
+          "critical": false,
+          "extnValue_bytes": 24,
+          "extension_der_bytes": 33,
+          "offset": 838,
+          "octet_content_offset": 847,
+          "inner_type": "SEQUENCE",
+          "decoded": "SEQUENCE"
+        },
+        "2.5.29.15": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 4,
+          "extension_der_bytes": 16,
+          "offset": 871,
+          "octet_content_offset": 883,
+          "inner_type": "BIT STRING",
+          "decoded": "digitalSignature"
+        },
+        "1.2.840.113635.100.6.1.15": {
+          "status": "CONFIRMED",
+          "critical": true,
+          "extnValue_bytes": 268,
+          "extension_der_bytes": 291,
+          "offset": 887,
+          "octet_content_offset": 910,
+          "decoded": "Apple 전용 값 · 의미 미판정"
+        }
+      },
+      "hardware": {},
+      "os_fields": {},
+      "asn1": {
+        "Certificate": {
+          "type": "SEQUENCE",
+          "offset": 0,
+          "header_bytes": 4,
+          "content_bytes": 1706,
+          "der_bytes": 1710
+        },
+        "tbsCertificate": {
+          "type": "SEQUENCE",
+          "offset": 4,
+          "header_bytes": 4,
+          "content_bytes": 1170,
+          "der_bytes": 1174
+        },
+        "version": {
+          "type": "CONTEXT [0]",
+          "offset": 8,
+          "header_bytes": 2,
+          "content_bytes": 3,
+          "der_bytes": 5
+        },
+        "serialNumber": {
+          "type": "INTEGER",
+          "offset": 13,
+          "header_bytes": 2,
+          "content_bytes": 8,
+          "der_bytes": 10
+        },
+        "signature": {
+          "type": "SEQUENCE",
+          "offset": 23,
+          "header_bytes": 2,
+          "content_bytes": 13,
+          "der_bytes": 15
+        },
+        "issuer": {
+          "type": "SEQUENCE",
+          "offset": 38,
+          "header_bytes": 2,
+          "content_bytes": 75,
+          "der_bytes": 77
+        },
+        "validity": {
+          "type": "SEQUENCE",
+          "offset": 115,
+          "header_bytes": 2,
+          "content_bytes": 30,
+          "der_bytes": 32
+        },
+        "subject": {
+          "type": "SEQUENCE",
+          "offset": 147,
+          "header_bytes": 2,
+          "content_bytes": 86,
+          "der_bytes": 88
+        },
+        "subjectPublicKeyInfo": {
+          "type": "SEQUENCE",
+          "offset": 235,
+          "header_bytes": 4,
+          "content_bytes": 546,
+          "der_bytes": 550
+        },
+        "algorithmIdentifier": {
+          "type": "SEQUENCE",
+          "offset": 239,
+          "header_bytes": 2,
+          "content_bytes": 13,
+          "der_bytes": 15
+        },
+        "subjectPublicKey": {
+          "type": "BIT STRING",
+          "offset": 254,
+          "header_bytes": 4,
+          "content_bytes": 527,
+          "der_bytes": 531
+        },
+        "extensions [3]": {
+          "type": "CONTEXT [3]",
+          "offset": 785,
+          "header_bytes": 4,
+          "content_bytes": 389,
+          "der_bytes": 393
+        },
+        "Extensions": {
+          "type": "SEQUENCE",
+          "offset": 789,
+          "header_bytes": 4,
+          "content_bytes": 385,
+          "der_bytes": 389
+        },
+        "signatureAlgorithm": {
+          "type": "SEQUENCE",
+          "offset": 1178,
+          "header_bytes": 2,
+          "content_bytes": 13,
+          "der_bytes": 15
+        },
+        "signatureValue": {
+          "type": "BIT STRING",
+          "offset": 1193,
+          "header_bytes": 4,
+          "content_bytes": 513,
+          "der_bytes": 517
+        }
+      }
+    },
+    "C": {
+      "role": "현재 Intel T2 Mac의 UCRT",
+      "status": "UNKNOWN",
+      "file": null,
+      "spki": null,
+      "extensions": null,
+      "hardware": null,
+      "os_fields": null
+    }
+  },
+  "rows": [
+    {
+      "group": "인증서",
+      "field": "구조",
+      "A": {
+        "value": "X.509 v3 · 말단 · CA=FALSE",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "X.509 v3 · 말단 · CA=FALSE",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "발급자 CN",
+      "A": {
+        "value": "FDRDC-UCRT-SUBCA",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "ucrt test secp256r1 Intermediate Certificate",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "주체",
+      "A": {
+        "value": "ST=California / O=Apple Inc. / OU=ucrt Leaf Certificate / CN=[가림]",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "ST=California / O=Apple, Inc. / CN=ucrt test secp256r1 Leaf Certificate",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "인증서 DER",
+      "A": {
+        "value": "805 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "839 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "서명 대상 DER",
+      "A": {
+        "value": "715 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "750 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "TBSCertificate",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "서명 알고리즘",
+      "A": {
+        "value": "ECDSA + SHA-256",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "ECDSA + SHA-256",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "유효기간 시작",
+      "A": {
+        "value": "2018-11-28 17:31:36 UTC",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "2016-02-02 23:22:35 UTC",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "유효기간 끝",
+      "A": {
+        "value": "2018-12-05 17:41:36 UTC",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "2026-01-30 23:22:35 UTC",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "두 표본 모두 조사일 기준 날짜 경과",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "전체 확장",
+      "A": {
+        "value": "5개",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "3개",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "하드웨어 필드",
+      "A": {
+        "value": "8개",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "12개",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "인증서",
+      "field": "DER SHA-256",
+      "A": {
+        "value": "fa24b89c4993c96c54a158f4defa3e823b18a8a7a2b95afc3e34920f254187c5",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "47d4b645179c8faabb52fa7f93d90bc592892ef501e76a7c53d21f89f1697322",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "공개키",
+      "field": "알고리즘",
+      "A": {
+        "value": "id-ecPublicKey",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "id-ecPublicKey",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "공개키",
+      "field": "곡선",
+      "A": {
+        "value": "P-256 (prime256v1)",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "P-256 (prime256v1)",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "공개키",
+      "field": "키 크기",
+      "A": {
+        "value": "256 bit",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "256 bit",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "공개키",
+      "field": "점 표현",
+      "A": {
+        "value": "비압축 EC 점",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "비압축 EC 점",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "공개키",
+      "field": "공개키 점",
+      "A": {
+        "value": "65 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "65 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "04 + X 32 B + Y 32 B",
+      "oid": null
+    },
+    {
+      "group": "공개키",
+      "field": "BIT STRING 내용",
+      "A": {
+        "value": "66 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "66 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "미사용 비트 수를 알리는 1 B 포함",
+      "oid": null
+    },
+    {
+      "group": "공개키",
+      "field": "전체 SPKI",
+      "A": {
+        "value": "91 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "91 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "",
+      "oid": null
+    },
+    {
+      "group": "공개키",
+      "field": "SPKI SHA-256",
+      "A": {
+        "value": "1896b4534c26edd396d4588aafbb99b968cb4168a4774b805d3b5be61f1c5e8f",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "64928f744865740a8deba2d84b025c1f2475ffd7fe25e99f0760635ddfff3386",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "점의 형식은 같고 값은 다름",
+      "oid": null
+    },
+    {
+      "group": "확장 OID",
+      "field": "Basic Constraints",
+      "A": {
+        "value": "SEQUENCE · 2 B · 필수",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "SEQUENCE · 2 B · 필수",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "CA 여부를 표시한다. 두 말단은 모두 빈 SEQUENCE이며 기본값 CA=FALSE다.",
+      "oid": "2.5.29.19"
+    },
+    {
+      "group": "확장 OID",
+      "field": "Key Usage",
+      "A": {
+        "value": "BIT STRING · 4 B · 필수",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "BIT STRING · 4 B · 필수",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "키 용도를 지정하는 비트열이다. 두 말단의 인코딩은 03 02 04 F0으로 같다.",
+      "oid": "2.5.29.15"
+    },
+    {
+      "group": "확장 OID",
+      "field": "하드웨어 속성",
+      "A": {
+        "value": "SET · 265 B · 비필수",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "SET · 354 B · 비필수",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "두 말단 모두 SET 안에 4자 코드별 PRIVATE 태그를 사용한다. Apple 정책에서 말단 표지로 검사하나 BAA 예시에도 있다.",
+      "oid": "1.2.840.113635.100.10.1"
+    },
+    {
+      "group": "확장 OID",
+      "field": "Apple 전용 정수 구조",
+      "A": {
+        "value": "SEQUENCE · 5 B · 비필수",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "iPhone 7에서 SEQUENCE 안의 INTEGER 0으로 관측했다. 값의 정책 의미는 UNKNOWN이다.",
+      "oid": "1.2.840.113635.100.10.2"
+    },
+    {
+      "group": "확장 OID",
+      "field": "OS 환경 정보",
+      "A": {
+        "value": "SEQUENCE · 23 B · 비필수",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "이 표본에서 [1400]과 [1403] 안의 바이트열이 버전과 빌드 표기에 대응한다.",
+      "oid": "1.2.840.113635.100.8.7"
+    },
+    {
+      "group": "하드웨어",
+      "field": "BORD",
+      "A": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "B": {
+        "value": "INTEGER · 1 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "보드 코드 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "CHIP",
+      "A": {
+        "value": "INTEGER · 3 B · 0x8010",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "INTEGER · 2 B · 0x7000",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "칩 코드 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "ECID",
+      "A": {
+        "value": "INTEGER · 7 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "INTEGER · 4 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "기기 칩 식별자 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "bbcp",
+      "A": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "B": {
+        "value": "INTEGER · 3 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "베이스밴드 칩 코드로 추정 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "bbsn",
+      "A": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "B": {
+        "value": "OCTET STRING · 4 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "베이스밴드 일련번호로 추정 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "bmac",
+      "A": {
+        "value": "OCTET STRING · 17 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "OCTET STRING · 17 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "Bluetooth 주소 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "emac",
+      "A": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "B": {
+        "value": "OCTET STRING · 17 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "이더넷 주소로 추정 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "imei",
+      "A": {
+        "value": "OCTET STRING · 15 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "OCTET STRING · 15 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "IMEI · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "meid",
+      "A": {
+        "value": "OCTET STRING · 14 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "OCTET STRING · 14 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "MEID · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "srnm",
+      "A": {
+        "value": "OCTET STRING · 12 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "OCTET STRING · 12 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "일련번호 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "udid",
+      "A": {
+        "value": "OCTET STRING · 40 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "OCTET STRING · 40 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "UDID · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "wmac",
+      "A": {
+        "value": "OCTET STRING · 17 B",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": "OCTET STRING · 17 B",
+        "status": "CONFIRMED"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "Wi-Fi 주소 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "하드웨어",
+      "field": "seid",
+      "A": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "B": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "보안 요소 식별자 · 길이는 값 바이트 기준",
+      "oid": null
+    },
+    {
+      "group": "운영체제",
+      "field": "[1400] OS 버전",
+      "A": {
+        "value": "OCTET STRING · 4 B · 12.1",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "관측한 태그와 원문 표기",
+      "oid": null
+    },
+    {
+      "group": "운영체제",
+      "field": "[1403] OS 빌드",
+      "A": {
+        "value": "OCTET STRING · 5 B · 16B92",
+        "status": "CONFIRMED"
+      },
+      "B": {
+        "value": null,
+        "status": "NOT PRESENT"
+      },
+      "C": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "note": "관측한 태그와 원문 표기",
+      "oid": null
+    }
+  ],
+  "signature_checks": {
+    "method": "Node.js X509Certificate.verify 및 issuer·subject 대조",
+    "individual_signatures": {
+      "A": {
+        "issuer_id": "AI",
+        "matches": true
+      },
+      "AI": {
+        "issuer_id": "AR",
+        "matches": true
+      },
+      "AR": {
+        "issuer_id": "AR",
+        "matches": true
+      },
+      "B": {
+        "issuer_id": "BI",
+        "matches": true
+      },
+      "BI": {
+        "issuer_id": "BR",
+        "matches": true
+      },
+      "BR": {
+        "issuer_id": "BR",
+        "matches": true
+      }
+    },
+    "root_reference_match": {
+      "AR": "POL",
+      "BR": "FIX"
+    },
+    "openssl_verify": {
+      "reference_utc": "2018-11-29T00:00:00Z",
+      "result": "A와 B 모두 실패",
+      "error": 34,
+      "depth": 1,
+      "reason": "unhandled critical extension",
+      "observed_critical_private_oid": "1.2.840.113635.100.6.44"
+    },
+    "apple_trust_status": "UNKNOWN"
+  },
+  "unknowns": [
+    "현재 Mac에 대응하는 UCRT의 원문과 발급기관, 일련번호, 유효기간 및 체인",
+    "이 Mac의 UIK 대응 공개키, 곡선, 인코딩 길이 및 SPKI",
+    "T2 UCRT의 하드웨어 코드와 OS 확장, 자료형 및 critical 플래그",
+    "두 컨트롤러 빌드 중 현재 실행 중인 bridgeOS와 두 항목이 표시되는 이유",
+    "Library JSON·HTML 원본의 실제 바이트 수와 SHA-256",
+    "대학 서버 PDF와 10월 17일 저자 공개본 사이의 차이",
+    "iPhone 7 표본의 원 기기 소유 관계 및 Apple의 현재 신뢰·폐지 판정"
+  ],
+  "units": "B는 바이트. offset은 각 인증서 DER 시작에서 0부터 센 위치다. 확장 길이는 extnValue의 내용, 하드웨어 값은 태그와 길이를 제외한 내용 기준이다."
+}

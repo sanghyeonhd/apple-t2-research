@@ -1,0 +1,331 @@
+{
+  "question": "Intel T2 펌웨어가 시동 전에 확인하는 활성화 인증서와 이 Mac의 UCRT는 동일한가?",
+  "status": "UNKNOWN",
+  "same_certificate": null,
+  "same_type": null,
+  "conclusion": "공개 자료와 현재 Mac에서 두 설명을 같은 인증서에 연결할 식별 근거를 확보하지 못했다. 서로 다르다는 증거도 없다.",
+  "evidence": [
+    {
+      "status": "DOCUMENTED",
+      "result": "T2 펌웨어는 시동 전에 유효한 활성화 인증서가 있는지 확인한다. UEFI가 T2에 조회하는 항목은 활성화 상태다.",
+      "source_ids": [
+        "FLOW13-1",
+        "T2ID14-1"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "Apple Silicon의 LocalPolicy 문서에는 Activation Lock/ucrt가 명시되어 있다.",
+      "source_ids": [
+        "SIL",
+        "T2ID14-2"
+      ]
+    },
+    {
+      "status": "DOCUMENTED",
+      "result": "증명 서비스는 UIK 공개키에 대응하는 ucrt를 Apple 활성화 레코드에서 찾는다.",
+      "source_ids": [
+        "ATT"
+      ]
+    },
+    {
+      "status": "CONFIRMED",
+      "result": "Apple 테스트의 iPhoneActivation·UniqueDeviceCert·BAA_UCRT에 할당된 표본은 서로 다르다. 어느 파일도 이 Mac의 활성화 인증서로 식별되지 않았다.",
+      "source_ids": [
+        "T2ID14-3",
+        "T2ID14-4",
+        "T2ID14-5",
+        "T2ID14-6",
+        "T2ID14-7",
+        "FLOW13-5",
+        "FLOW13-6"
+      ]
+    },
+    {
+      "status": "CONFIRMED",
+      "result": "이 Mac의 공개 키체인에서 기준을 만족한 후보가 없고 시스템 정보는 비교 가능한 인증서 지문을 표시하지 않았다.",
+      "source_ids": []
+    },
+    {
+      "status": "UNKNOWN",
+      "result": "양쪽 역할에 대응하는 기기 인증서의 DER 지문을 비교할 수 없다.",
+      "source_ids": [
+        "5280"
+      ]
+    }
+  ],
+  "local": {
+    "timestamp": "2026-12-22T15:28:00+09:00",
+    "macos": "15.7.4",
+    "build": "24G517",
+    "system_info": {
+      "mini": {
+        "model": "MacBookPro15,1",
+        "t2_detected": true,
+        "status_field_has_text": false,
+        "fields": {
+          "SPHardwareDataType": [
+            {
+              "total": 13,
+              "relevant_names": []
+            }
+          ],
+          "SPiBridgeDataType": [
+            {
+              "total": 4,
+              "relevant_names": []
+            },
+            {
+              "total": 4,
+              "relevant_names": []
+            }
+          ]
+        }
+      },
+      "full": {
+        "model": "MacBookPro15,1",
+        "t2_detected": true,
+        "status_field_has_text": true,
+        "fields": {
+          "SPHardwareDataType": [
+            {
+              "total": 17,
+              "relevant_names": [
+                "activation_lock_status"
+              ]
+            }
+          ],
+          "SPiBridgeDataType": [
+            {
+              "total": 4,
+              "relevant_names": []
+            },
+            {
+              "total": 4,
+              "relevant_names": []
+            }
+          ]
+        }
+      }
+    },
+    "public_certificates": [
+      {
+        "store": "login",
+        "entries": 33,
+        "parse_errors": 0,
+        "matches": 0,
+        "details": {
+          "activation_in_subject_or_issuer": 0,
+          "ucrt_or_identity_name": 0,
+          "leaf_extension": 0,
+          "intermediate_extension": 0,
+          "leaf_oid_bytes": 0,
+          "intermediate_oid_bytes": 0
+        }
+      },
+      {
+        "store": "system",
+        "entries": 24,
+        "parse_errors": 0,
+        "matches": 0,
+        "details": {
+          "activation_in_subject_or_issuer": 0,
+          "ucrt_or_identity_name": 0,
+          "leaf_extension": 0,
+          "intermediate_extension": 0,
+          "leaf_oid_bytes": 0,
+          "intermediate_oid_bytes": 0
+        }
+      },
+      {
+        "store": "system_roots",
+        "entries": 154,
+        "parse_errors": 0,
+        "matches": 0,
+        "details": {
+          "activation_in_subject_or_issuer": 0,
+          "ucrt_or_identity_name": 0,
+          "leaf_extension": 0,
+          "intermediate_extension": 0,
+          "leaf_oid_bytes": 0,
+          "intermediate_oid_bytes": 0
+        }
+      }
+    ],
+    "known_samples": {
+      "A": {
+        "activation_in_subject_or_issuer": false,
+        "ucrt_or_identity_name": true,
+        "leaf_extension": true,
+        "intermediate_extension": false,
+        "leaf_oid_bytes": true,
+        "intermediate_oid_bytes": false
+      },
+      "AI": {
+        "activation_in_subject_or_issuer": false,
+        "ucrt_or_identity_name": true,
+        "leaf_extension": false,
+        "intermediate_extension": true,
+        "leaf_oid_bytes": false,
+        "intermediate_oid_bytes": true
+      },
+      "B": {
+        "activation_in_subject_or_issuer": false,
+        "ucrt_or_identity_name": true,
+        "leaf_extension": true,
+        "intermediate_extension": false,
+        "leaf_oid_bytes": true,
+        "intermediate_oid_bytes": false
+      },
+      "BI": {
+        "activation_in_subject_or_issuer": false,
+        "ucrt_or_identity_name": true,
+        "leaf_extension": false,
+        "intermediate_extension": true,
+        "leaf_oid_bytes": false,
+        "intermediate_oid_bytes": true
+      },
+      "SB": {
+        "activation_in_subject_or_issuer": false,
+        "ucrt_or_identity_name": false,
+        "leaf_extension": false,
+        "intermediate_extension": false,
+        "leaf_oid_bytes": false,
+        "intermediate_oid_bytes": false
+      }
+    }
+  },
+  "checks": {
+    "entry_count": 211,
+    "entries_with_matches": 0,
+    "name_matching": "주체와 발급자 이름에서 영숫자 이외의 문자와 대소문자 차이를 무시하고 activation, ucrt, uik, uniquedevicecert, useridentitycert, uniquedeviceidentifiercert, useridentitykey를 대조했다.",
+    "extension_matching": "OpenSSL로 해석한 확장 이름과 DER의 OID 인코딩을 각각 확인했다. 중간 표지는 값까지 판정하지 않고 후보를 넓게 검색했다.",
+    "leaf_extension": "1.2.840.113635.100.10.1",
+    "intermediate_extension": "1.2.840.113635.100.6.44",
+    "known_samples": "A는 기존 iPhone 7 표본, AI는 해당 중간 CA, B와 BI는 Apple 테스트 말단과 중간 CA, SB는 T8012 매니페스트 서명용 표본이다.",
+    "host_scope": "일반 사용자로 시스템 정보와 표준 키체인의 공개 인증서만 조회했다. 잠금 상태 값이나 기기 식별값, 키체인 인증서 원문과 지문은 저장하지 않았다."
+  },
+  "apple_public_tests": [
+    {
+      "test": "UniqueDeviceCert",
+      "policy": "1.2.840.113635.100.1.72",
+      "file": "ucrt.cer",
+      "bytes": 839,
+      "sha256": "47d4b645179c8faabb52fa7f93d90bc592892ef501e76a7c53d21f89f1697322",
+      "issuer_cn": "ucrt test secp256r1 Intermediate Certificate",
+      "algorithm": "id-ecPublicKey",
+      "observations": {
+        "activation_in_subject_or_issuer": false,
+        "ucrt_or_identity_name": true,
+        "leaf_extension": true,
+        "intermediate_extension": false,
+        "leaf_oid_bytes": true,
+        "intermediate_oid_bytes": false
+      }
+    },
+    {
+      "test": "iPhoneActivation",
+      "policy": "1.2.840.113635.100.1.49",
+      "file": "device_activation.cer",
+      "bytes": 875,
+      "sha256": "08387ea2a27959d825ca0ca3e350b7a242b2549df64f6e79253788c936eb0c11",
+      "issuer_cn": "Apple iPhone Certification Authority",
+      "algorithm": "rsaEncryption",
+      "observations": {
+        "activation_in_subject_or_issuer": true,
+        "ucrt_or_identity_name": false,
+        "leaf_extension": false,
+        "intermediate_extension": false,
+        "leaf_oid_bytes": false,
+        "intermediate_oid_bytes": false
+      }
+    },
+    {
+      "test": "BAA_UCRT",
+      "policy": "1.2.840.113635.100.1.85",
+      "file": "baa_ucrt_leaf.cer",
+      "bytes": 1033,
+      "sha256": "b39c22db3f16e0e68ec3d8693dc1e90973b6f7bd4a72e3bd142e8145c40d3c9d",
+      "issuer_cn": "Basic Attestation User Sub CA1",
+      "algorithm": "id-ecPublicKey",
+      "observations": {
+        "activation_in_subject_or_issuer": false,
+        "ucrt_or_identity_name": false,
+        "leaf_extension": true,
+        "intermediate_extension": false,
+        "leaf_oid_bytes": true,
+        "intermediate_oid_bytes": false
+      }
+    }
+  ],
+  "source_scan": {
+    "groups": [
+      "activation certificate 및 activation lock certificate의 표기 변형",
+      "UIK 단어 또는 user identity key·certificate",
+      "ucrt 또는 unique device cert·certificate"
+    ],
+    "scope": "공개본에서 선택한 코드·헤더·설정·문서의 일반 텍스트 파일만 대소문자 구분 없이 검색했다. 같은 파일에 첫 번째 그룹과 나머지 그룹 중 하나가 동시에 있는지 확인했다. 간접 참조나 비공개 펌웨어는 판정할 수 없다.",
+    "extensions": [
+      ".h",
+      ".m",
+      ".mm",
+      ".cpp",
+      ".swift",
+      ".cc",
+      ".c",
+      ".hpp",
+      ".list",
+      ".plist",
+      ".iig",
+      ".defs",
+      ".txt",
+      ".md",
+      ".inc",
+      ".xml",
+      ".html",
+      ".exp",
+      ".py",
+      ".tbd",
+      ".rs",
+      ".swiftinterface"
+    ],
+    "archives": [
+      {
+        "tag": "Security-59306.11.20",
+        "repo": "Security",
+        "commit": "5366a77746f485a8846aeabf7e8b64d3a25cebfd",
+        "files": 3647,
+        "matching_file_counts": [
+          0,
+          2,
+          4
+        ],
+        "joint_match_count": 0
+      },
+      {
+        "tag": "Security-61439.140.12",
+        "repo": "Security",
+        "commit": "69137e520532e175818418ad240a16f56684e8ad",
+        "files": 6544,
+        "matching_file_counts": [
+          0,
+          3,
+          5
+        ],
+        "joint_match_count": 0
+      },
+      {
+        "tag": "xnu-11417.140.69",
+        "repo": "xnu",
+        "commit": "43a90889846e00bfb5cf1d255cdc0a701a1e05a4",
+        "files": 4582,
+        "matching_file_counts": [
+          0,
+          0,
+          1
+        ],
+        "joint_match_count": 0
+      }
+    ]
+  }
+}

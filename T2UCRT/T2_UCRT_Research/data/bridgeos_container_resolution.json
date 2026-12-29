@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-22",
+  "source_ids": [
+    "PATH30-1",
+    "SRC28-1",
+    "BOS29-3",
+    "BOS29-4",
+    "ATT",
+    "CALL25-2",
+    "AI",
+    "CONT31-1",
+    "CONT31-2",
+    "CONT31-3",
+    "CONT31-4",
+    "CONT31-5"
+  ],
+  "findings": {
+    "process": "bridgeOS mobileactivationd",
+    "resolver": "container_system_path_for_identifier",
+    "base_selection": "CONFIRMED",
+    "relative_location": "Library/activation_records/ucrt.pem",
+    "runtime_absolute_path": null,
+    "runtime_absolute_path_status": "UNKNOWN",
+    "runtime_certificate_der": null,
+    "runtime_leaf_sha256": null,
+    "runtime_certificate_status": "UNKNOWN",
+    "runtime_container_uuid": null,
+    "runtime_service_identity_matching_rule": "UNKNOWN"
+  },
+  "bridgeOS_static": {
+    "23P3120": {
+      "build": "23P3120",
+      "program_sha256": "b5fee9f64831eb2019d88fc11d95b36bbbeb30aadd8677cb2fa86510ae38c009",
+      "os_image_sha384": "b60c993a38c4072d2c90ca586cc11f99dea0370b3897710c98643dfa5c83ce889246fbc752b0fbeee6467719cdea7f6b",
+      "manifest_digest_matches": true,
+      "deployment_image_read_only": true,
+      "OS_image_filename_hits": 0,
+      "directory_listing_errors": 0,
+      "system_container_entitlement": true,
+      "base": "bridgeOS mobileactivationd system container",
+      "base_resolved_at_runtime": true,
+      "relative_directory": "Library/activation_records",
+      "filename": "ucrt.pem",
+      "path_symbol_matches_both": true,
+      "helper_call_count": {
+        "read": 1,
+        "store": 3
+      },
+      "tools": [
+        "otool",
+        "llvm-objdump"
+      ],
+      "first_certificate_index": 0,
+      "system_path_once": true,
+      "relative_folder_once": true,
+      "explicit_identifier_supplied": false,
+      "reply_certificate_items": 1,
+      "launch_label": "com.apple.mobileactivationd",
+      "launch_program_matches": true,
+      "launch_keys_contains_path": false,
+      "launch_home_overridden": false,
+      "launch_uses_container_literal": false,
+      "system_class_selected": true,
+      "no_explicit_identifier_list": true,
+      "no_explicit_group_list": true,
+      "uses_platform_context": true,
+      "query_result_index": 0,
+      "client_query_supports_XPC": true,
+      "reads_returned_object_path": true,
+      "returns_path_copy": true,
+      "container_manager_launch_label": "com.apple.containermanagerd",
+      "manager_program_in_image": true,
+      "system_manager_program_in_image": true
+    },
+    "24P6005": {
+      "build": "24P6005",
+      "program_sha256": "26a218e981dc9dee789ac1167bc608c38f8a9264158e7701aeff538cd13aae72",
+      "os_image_sha384": "b33b639c9a05c6765bdf1117146abc7b801384901eb752966612c65d3c004379fa38c1d3a705dc362818519a0f1cd19e",
+      "manifest_digest_matches": true,
+      "deployment_image_read_only": true,
+      "OS_image_filename_hits": 0,
+      "directory_listing_errors": 0,
+      "system_container_entitlement": true,
+      "base": "bridgeOS mobileactivationd system container",
+      "base_resolved_at_runtime": true,
+      "relative_directory": "Library/activation_records",
+      "filename": "ucrt.pem",
+      "path_symbol_matches_both": true,
+      "helper_call_count": {
+        "read": 1,
+        "store": 3
+      },
+      "tools": [
+        "otool",
+        "llvm-objdump"
+      ],
+      "first_certificate_index": 0,
+      "system_path_once": true,
+      "relative_folder_once": true,
+      "explicit_identifier_supplied": false,
+      "reply_certificate_items": 1,
+      "launch_label": "com.apple.mobileactivationd",
+      "launch_program_matches": true,
+      "launch_keys_contains_path": false,
+      "launch_home_overridden": false,
+      "launch_uses_container_literal": false,
+      "system_class_selected": true,
+      "no_explicit_identifier_list": true,
+      "no_explicit_group_list": true,
+      "uses_platform_context": true,
+      "query_result_index": 0,
+      "client_query_supports_XPC": true,
+      "reads_returned_object_path": true,
+      "returns_path_copy": true,
+      "container_manager_launch_label": "com.apple.containermanagerd",
+      "manager_program_in_image": true,
+      "system_manager_program_in_image": true
+    }
+  },
+  "macOS_public": {
+    "hw_model": "MacBookPro15,1",
+    "system_version": "15.7.4",
+    "builds": [
+      "23P3120",
+      "24P6005"
+    ],
+    "has_Apple_T2": true,
+    "hardware_fields_with_ucrt_markers": 0,
+    "exact_public_ioreg_properties": {
+      "UCRT": false,
+      "ucrt": false,
+      "UCRTCertificate": false,
+      "UniqueDeviceCertificate": false,
+      "UCRTData": false,
+      "UCRTPEM": false,
+      "UCRTDER": false,
+      "UCRTSHA256": false,
+      "UCRT-SHA256": false,
+      "ucrt-sha256": false,
+      "UCRTFingerprint": false,
+      "UCRTCertificateSHA256": false,
+      "UniqueDeviceCertificateSHA256": false,
+      "UCRTDigest": false,
+      "UCRTHash": false,
+      "model": true
+    },
+    "spotlight": {
+      "ucrt.pem": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.der": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.cer": {
+        "hits": 0,
+        "outside_project": 0
+      },
+      "ucrt.crt": {
+        "hits": 0,
+        "outside_project": 0
+      }
+    },
+    "public_certificate_check": {
+      "control": {
+        "iPhone7": {
+          "verified": true,
+          "embedded": true,
+          "named": true
+        },
+        "apple_test": {
+          "verified": false,
+          "embedded": true,
+          "named": true
+        }
+      },
+      "checked": {
+        "login": {
+          "total": 33,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        },
+        "system": {
+          "total": 24,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        },
+        "roots": {
+          "total": 154,
+          "signature": 0,
+          "leaf_OID": 0,
+          "subject_or_issuer": 0,
+          "candidates": 0
+        }
+      },
+      "distinct": 209
+    },
+    "macOS_executable": {
+      "apple_signature": true,
+      "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+      "system_container_entitlement": false,
+      "label": "com.apple.mobileactivationd",
+      "fixed_container_or_home": false
+    },
+    "macOS_mounted_bridgeOS_by_volume_name": 0,
+    "public_diagnostics": {
+      "directly_named_activation_reports": 0,
+      "proxied_build": "23P3120",
+      "has_ucrt_or_container_path_field": false
+    },
+    "log": {
+      "process": "mobileactivationd",
+      "requested": "30d",
+      "counts": {
+        "ucrt_events": 12,
+        "sha256_labels": 0,
+        "hex_32_bytes": 0,
+        "pem_markers": 0,
+        "filename": 0,
+        "absolute_ucrt_suffix": 0,
+        "container_ref": 0
+      },
+      "clock_warn": true,
+      "exit": 0,
+      "errors": 0
+    }
+  },
+  "limits": [
+    "배포본의 제어 흐름과 반환 형식을 확인했다. 실제 T2의 조회 결과를 관찰하지 않았다.",
+    "일반 앱 컨테이너에 대한 문서나 호스트의 경로를 bridgeOS의 절대경로로 대입하지 않았다.",
+    "로그는 요청 기간의 보존을 보장하지 않는다. Spotlight 검색에 대조용 프로젝트 파일도 표시되지 않았다."
+  ],
+  "scope": {
+    "public_firmware_only": true,
+    "live_service_calls": false,
+    "protected_store_opened": false,
+    "activation_records_read": false,
+    "system_settings_changed": false,
+    "raw_logs_kept": false
+  }
+}

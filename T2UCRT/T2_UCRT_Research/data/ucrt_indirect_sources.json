@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-22",
+  "machine": {
+    "model": "MacBookPro15,1",
+    "cpu": "x86_64",
+    "controller": "Apple T2",
+    "os": "macOS 15.7.4",
+    "build": "24G517",
+    "ibridge": "23.16.13120.0.0,0"
+  },
+  "program": "/usr/libexec/mobileactivationd",
+  "source_ids": [
+    "CALL25-1",
+    "CALL25-2",
+    "CALL25-3",
+    "LOC22-6",
+    "ATT",
+    "FLOW13-1",
+    "PROG24-4",
+    "IND26-1",
+    "IND26-2",
+    "IND26-3",
+    "IND26-4",
+    "IND26-5"
+  ],
+  "scope": "Apple 서명된 설치 파일에서 대상 이름 및 입력 유형을 대조했다. 프로그램 실행이나 인증 요청을 유도하지 않았다.",
+  "verdict": {
+    "indirect_caller": "UNKNOWN",
+    "actual_invocation": "UNKNOWN",
+    "actual_three_inputs_origin": [
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    "bridge_to_one_certificate": "CONFIRMED",
+    "peer_is_local_T2": "INFERRED",
+    "connected_to_three_certificate_path": "UNKNOWN",
+    "middle_equals_FDRDC_UCRT_SUBCA": "UNKNOWN",
+    "one_certificate_equals_device_ucrt": "UNKNOWN"
+  },
+  "observations": {
+    "names": {
+      "files": [
+        {
+          "program": "mobileactivationd",
+          "apple_signature": true,
+          "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+          "target_ascii": 4,
+          "target_utf16le": 0
+        },
+        {
+          "program": "findmydeviced",
+          "apple_signature": true,
+          "sha256": "822af8e535c55f6bf9c8157b92792d03974406a8280cb1f2efb7097804a5f687",
+          "target_ascii": 0,
+          "target_utf16le": 0
+        },
+        {
+          "program": "trustd",
+          "apple_signature": true,
+          "sha256": "480549152a44788b23c52daf2e5a8c66012d8349e71218e6cf40dbdaeeae2128",
+          "target_ascii": 0,
+          "target_utf16le": 0
+        },
+        {
+          "program": "securityd",
+          "apple_signature": true,
+          "sha256": "bdbb1e358d516d7f0b7b0c50a851c77fd1d8c0aa35e625c239321eea96959461",
+          "target_ascii": 0,
+          "target_utf16le": 0
+        },
+        {
+          "program": "fairplaydeviceidentityd",
+          "apple_signature": true,
+          "sha256": "0f1a44abbaeca4c7aa5ad93a9539317ead2dadfeecf2790c2d329c993eb40616",
+          "target_ascii": 0,
+          "target_utf16le": 0
+        },
+        {
+          "program": "bosUpdateProxy",
+          "apple_signature": true,
+          "sha256": "faf1e904e4bf796f2f5c553d234830eb53a58d834d8822f8355f712819904985",
+          "target_ascii": 0,
+          "target_utf16le": 0
+        }
+      ],
+      "roles": {
+        "-exports": {
+          "target": 1,
+          "control": 0
+        },
+        "-imports": {
+          "target": 0,
+          "control": 1
+        },
+        "-fixups": {
+          "target": 0,
+          "control": 1
+        },
+        "-symbolic_fixups": {
+          "target": 0,
+          "control": 1
+        },
+        "-objc": {
+          "target": 0,
+          "control": 0
+        },
+        "-inits": {
+          "target": 0,
+          "control": 0
+        },
+        "-function_starts": {
+          "target": 1,
+          "control": 0
+        }
+      },
+      "cache": [
+        {
+          "file": "dyld_shared_cache_x86_64h",
+          "bytes": 870350848,
+          "markers": {
+            "evaluateUCRTTrustWithCerts": 0,
+            "evaluateUCRTTrust": 0,
+            "CTEvaluateUcrtTestRoot": 1,
+            "CTEvaluateUcrt": 1,
+            "SecCertificateCopyData": 1,
+            "target_ascii": 0,
+            "target_utf16le": 0
+          }
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.01",
+          "bytes": 804864000,
+          "markers": {
+            "evaluateUCRTTrustWithCerts": 0,
+            "evaluateUCRTTrust": 0,
+            "CTEvaluateUcrtTestRoot": 1,
+            "CTEvaluateUcrt": 1,
+            "SecCertificateCopyData": 1,
+            "target_ascii": 0,
+            "target_utf16le": 0
+          }
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.02",
+          "bytes": 789839872,
+          "markers": {
+            "evaluateUCRTTrustWithCerts": 0,
+            "evaluateUCRTTrust": 0,
+            "CTEvaluateUcrtTestRoot": 1,
+            "CTEvaluateUcrt": 1,
+            "SecCertificateCopyData": 1,
+            "target_ascii": 0,
+            "target_utf16le": 0
+          }
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.03",
+          "bytes": 753500160,
+          "markers": {
+            "evaluateUCRTTrustWithCerts": 0,
+            "evaluateUCRTTrust": 0,
+            "CTEvaluateUcrtTestRoot": 1,
+            "CTEvaluateUcrt": 1,
+            "SecCertificateCopyData": 1,
+            "target_ascii": 0,
+            "target_utf16le": 0
+          }
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.04",
+          "bytes": 765100032,
+          "markers": {
+            "evaluateUCRTTrustWithCerts": 0,
+            "evaluateUCRTTrust": 0,
+            "CTEvaluateUcrtTestRoot": 0,
+            "CTEvaluateUcrt": 0,
+            "SecCertificateCopyData": 1,
+            "target_ascii": 0,
+            "target_utf16le": 0
+          }
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.05",
+          "bytes": 779157504,
+          "markers": {
+            "evaluateUCRTTrustWithCerts": 0,
+            "evaluateUCRTTrust": 0,
+            "CTEvaluateUcrtTestRoot": 0,
+            "CTEvaluateUcrt": 0,
+            "SecCertificateCopyData": 1,
+            "target_ascii": 0,
+            "target_utf16le": 0
+          }
+        },
+        {
+          "file": "dyld_shared_cache_x86_64h.06",
+          "bytes": 216907776,
+          "markers": {
+            "evaluateUCRTTrustWithCerts": 0,
+            "evaluateUCRTTrust": 0,
+            "CTEvaluateUcrtTestRoot": 0,
+            "CTEvaluateUcrt": 0,
+            "SecCertificateCopyData": 2,
+            "target_ascii": 0,
+            "target_utf16le": 0
+          }
+        }
+      ]
+    },
+    "static_reference_checks": {
+      "link_checks": {
+        "target_function_count": 992,
+        "observed_direct_parent_count": 0,
+        "reaches_assembly_by_direct_calls": false,
+        "distinct_functions_with_target_literal": 1,
+        "target_literal_only_in_same_function": true,
+        "literal_use_in_function_with_dynamic_name_lookup": false,
+        "named_lookup_calls": 8,
+        "bridge_response_to_certificate": true,
+        "remote_service_and_bridgeOS_reference": true,
+        "xpc_reference": true,
+        "verified_runtime_peer": false,
+        "bridge_constructor_mentions_target_intermediate": false,
+        "bridge_constructor_mentions_target_root": false,
+        "bridge_certificate_matches_actual_leaf": "UNKNOWN",
+        "ucrt_named_functions_with_SecCertificateCreateWithData": 1
+      },
+      "reference_counts": {
+        "evaluateUCRTTrustWithCerts": {
+          "rip_to_body": 0,
+          "loader_rebases_to_body": 0,
+          "direct_xrefs": 0
+        },
+        "evaluateUCRTTrust": {
+          "rip_to_body": 0,
+          "loader_rebases_to_body": 0,
+          "direct_xrefs": 1
+        },
+        "CTEvaluateUcrt": {
+          "rip_to_body": 0,
+          "loader_rebases_to_body": 0,
+          "direct_xrefs": 0
+        },
+        "CTEvaluateUcrtTestRoot": {
+          "rip_to_body": 0,
+          "loader_rebases_to_body": 0,
+          "direct_xrefs": 1
+        }
+      },
+      "coverage": {
+        "rip_total": 11733,
+        "rip_to_function_count": 1,
+        "rebases": 3164,
+        "rebase_to_function_count": 233,
+        "target_objc_name_hits": 0,
+        "symbolic_fixup_name_hits": 0
+      },
+      "literal_checks": {
+        "references_to_name_not_code": 9,
+        "all_name_references_in_same_body": true,
+        "rebases_to_name": 0,
+        "target_name_occurrences_by_segment": {
+          "__PAGEZERO": 0,
+          "__TEXT": 1,
+          "__DATA_CONST": 0,
+          "__DATA": 0,
+          "__LINKEDIT": 1
+        },
+        "raw_pointer_to_function_in_data": 0
+      }
+    },
+    "source_archives": [
+      {
+        "project": "xnu",
+        "commit": "43a90889846e00bfb5cf1d255cdc0a701a1e05a4",
+        "url": "https://codeload.github.com/apple-oss-distributions/xnu/tar.gz/43a90889846e00bfb5cf1d255cdc0a701a1e05a4",
+        "bytes": 16390858,
+        "sha256": "a4d8d9de9a12f59f83e52ce00f72ec7a8486b4270489468463f42ee2cf0ca97a",
+        "regular_files": 5502,
+        "substring_hits_by_file": {
+          "evaluateUCRTTrustWithCerts": 0,
+          "evaluateUCRTTrust": 0,
+          "CTEvaluateUcrtTestRoot": 1,
+          "CTEvaluateUcrt": 1
+        }
+      },
+      {
+        "project": "Security",
+        "commit": "69137e520532e175818418ad240a16f56684e8ad",
+        "url": "https://codeload.github.com/apple-oss-distributions/Security/tar.gz/69137e520532e175818418ad240a16f56684e8ad",
+        "bytes": 30217085,
+        "sha256": "341292aba0693ac08005250617d927acbe7503e9851dcee54c928f3d5b18e0ff",
+        "regular_files": 15585,
+        "substring_hits_by_file": {
+          "evaluateUCRTTrustWithCerts": 0,
+          "evaluateUCRTTrust": 0,
+          "CTEvaluateUcrtTestRoot": 0,
+          "CTEvaluateUcrt": 0
+        }
+      }
+    ],
+    "logs": {
+      "process": "mobileactivationd",
+      "window": "30d",
+      "matches": 12,
+      "keywords": {
+        "CTEvaluateUcrtTestRoot": 0,
+        "CTEvaluateUcrt": 0,
+        "evaluateUCRTTrustWithCerts": 0,
+        "evaluateUCRTTrust": 0,
+        "UniqueDeviceCertificate": 0,
+        "FDRDC-UCRT-SUBCA": 0,
+        "SEP Root CA": 0,
+        "Failed to verify UCRT.": 0,
+        "Failed to verify/store UCRT": 0,
+        "UCRT reissue requested by": 7,
+        "UCRT": 12,
+        "bridge": 0,
+        "SecCertificateCreateWithData": 0,
+        "XPC": 0,
+        "SecCertificateCopyData": 0
+      },
+      "clock_warn": true,
+      "errors": 0,
+      "exit": 0
+    }
+  },
+  "notes": [
+    "코드 내부 및 로더와 이름 기반 참조에 한정한다. 0건은 조사한 표현과 범위 안의 결과다.",
+    "브리지 응답에서 데이터 항목을 꺼내 인증서 생성 API에 전달하는 정적 경로를 관찰했다. 검증에 쓰인 실제 객체와 동일한지는 미확인이다.",
+    "로그 검색은 최근 30일 중 이 프로그램에서 UCRT, UniqueDeviceCertificate 또는 SEP Root CA가 표시된 이벤트에 한정했다. 시각 조정 경고가 있었다.",
+    "공유 캐시는 파일별로 끝이 NUL인 이름과 대상의 ASCII·UTF-16LE 연속 표현을 검사했다. 캐시 7개의 바이트는 중복 제거 전이다.",
+    "실행 중인 인증 서비스, 활성화 레코드, 토큰, 키 자료, 기기 인증 요청은 조사 대상에 포함하지 않았다."
+  ]
+}

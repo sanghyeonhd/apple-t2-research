@@ -1,0 +1,10 @@
+{
+  "tag": "16-com.apple.internal.xpc.remote.echo",
+  "cmd": "/usr/libexec/remotectl get-property E0E57F47-36BA-4435-9046-96E9213A90FD com.apple.internal.xpc.remote.echo UsesRemoteXPC",
+  "start": "2026-12-24T20:27:12+09:00",
+  "end": "2026-12-24T20:27:12+09:00",
+  "rc": 65,
+  "timed_out": false,
+  "limit_s": 5,
+  "stdin": "closed"
+}

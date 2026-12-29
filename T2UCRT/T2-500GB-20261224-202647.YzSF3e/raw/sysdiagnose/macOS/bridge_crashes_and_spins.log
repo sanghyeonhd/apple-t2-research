@@ -1,0 +1,12 @@
+
+APPLYING PREDICATE (NOT lastPathComponent BEGINSWITH "stacks-") AND (NOT lastPathComponent BEGINSWITH "Analytics-") AND (NOT lastPathComponent BEGINSWITH "xp_amp_app_usage_dnu-") AND (lastPathComponent ENDSWITH "ips" OR lastPathComponent ENDSWITH "ips.synced"):
+/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge/Analytics-2026-12-23-223556.ips.ca.synced, File did not match predicate
+/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge/deviceMetadata.proxy, File did not match predicate
+/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge/Analytics-2026-12-24-012054.ips.ca.synced, File did not match predicate
+/Library/Logs/DiagnosticReports/ProxiedDevice-Bridge/stacks-2026-12-24-112624.ips, File did not match predicate
+
+
+ENFORCING SIZE LIMIT OF 20 MB ON FILTERED CANDIDATES:
+
+
+** DONE Enforcing size limit **

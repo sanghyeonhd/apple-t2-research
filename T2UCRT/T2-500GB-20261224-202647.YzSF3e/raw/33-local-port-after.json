@@ -1,0 +1,10 @@
+{
+  "tag": "33-local-port-after",
+  "cmd": "/usr/sbin/lsof -nP -iTCP:23456 -sTCP:LISTEN",
+  "start": "2026-12-24T20:28:08+09:00",
+  "end": "2026-12-24T20:28:08+09:00",
+  "rc": 1,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

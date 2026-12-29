@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-22",
+  "host": {
+    "model": "MacBookPro15,1",
+    "processor": "x86_64",
+    "chip": "Apple T2",
+    "macOS": "15.7.4 (24G517)"
+  },
+  "source_ids": [
+    "A",
+    "AI",
+    "AR",
+    "CALL25-1",
+    "IND26-3",
+    "BR27-2",
+    "SRC28-1",
+    "SRC28-2",
+    "SRC28-3",
+    "SRC28-4",
+    "SRC28-5"
+  ],
+  "conclusions": {
+    "embedded_CA_PEMs_both_architectures": "CONFIRMED",
+    "arm64e_macOS_three_input_path": "CONFIRMED",
+    "intel_bridge_certificate_role_if_device_UCRT": "INFERRED",
+    "intel_bridge_certificate_passed_as_any_of_three": "UNKNOWN",
+    "intel_active_intermediate_source": "UNKNOWN",
+    "intel_active_root_source": "UNKNOWN",
+    "bridgeOS_runtime_equivalent_to_arm64e_macOS": "UNKNOWN"
+  },
+  "reproducible": {
+    "program": "/usr/libexec/mobileactivationd",
+    "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+    "apple_signature_all_architectures": true,
+    "architectures": {
+      "x86_64": {
+        "certificates": {
+          "UCRTSubCAPEM": {
+            "reference": "FDRDC-UCRT-SUBCA.der",
+            "buffer_bytes": 786,
+            "pem_bytes": 785,
+            "der_bytes": 539,
+            "der_sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+            "pem_sha256": "0813045b3e11780411d9551ea148a5c01d21d7ac9a76dff5a67ce22e94fbed61",
+            "equals_public_der": true,
+            "openssl_der_equal": true,
+            "exact_pem_count": 1,
+            "contiguous_der_count": 0
+          },
+          "UCRTRootCAPEM": {
+            "reference": "SEP-Root-CA.der",
+            "buffer_bytes": 737,
+            "pem_bytes": 736,
+            "der_bytes": 504,
+            "der_sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+            "pem_sha256": "1197d3d58e0065163531a4e66f366dcb51e2a6161a9c12b887d0a8d19559e8e0",
+            "equals_public_der": true,
+            "openssl_der_equal": true,
+            "exact_pem_count": 1,
+            "contiguous_der_count": 0
+          }
+        },
+        "calls": {
+          "verify_ucrt_defined": false,
+          "direct_entry_count": 0,
+          "verifier_to_three": 0,
+          "store_to_verifier": 0,
+          "copy_to_three": 0,
+          "copy_to_verifier": 0,
+          "copy_and_store_common_callers": 1,
+          "copy_and_three_common_callers": 0,
+          "copy_callers": 6,
+          "selected_certificate_calls": {
+            "storeUCRT": [],
+            "copyUCRT": [
+              "SecCertificateCreateWithData"
+            ],
+            "copyRootCertificate": [],
+            "evaluateUCRTTrustWithCerts": [
+              "SecCertificateCopyData",
+              "SecCertificateCopyData",
+              "SecCertificateCopyData",
+              "SecCertificateCopyKey",
+              "evaluateUCRTTrust"
+            ]
+          }
+        }
+      },
+      "arm64e": {
+        "certificates": {
+          "UCRTSubCAPEM": {
+            "reference": "FDRDC-UCRT-SUBCA.der",
+            "buffer_bytes": 786,
+            "pem_bytes": 785,
+            "der_bytes": 539,
+            "der_sha256": "cbcb453fc59c36f7edef85c6cb2098bf61bc86d6c71c04c342898e4d8fa53e8d",
+            "pem_sha256": "0813045b3e11780411d9551ea148a5c01d21d7ac9a76dff5a67ce22e94fbed61",
+            "equals_public_der": true,
+            "openssl_der_equal": true,
+            "exact_pem_count": 1,
+            "contiguous_der_count": 0
+          },
+          "UCRTRootCAPEM": {
+            "reference": "SEP-Root-CA.der",
+            "buffer_bytes": 737,
+            "pem_bytes": 736,
+            "der_bytes": 504,
+            "der_sha256": "d1df8200f3894ee996f377df763b0a168fd96c58c03ec9b05fa56479c0e8c9e7",
+            "pem_sha256": "1197d3d58e0065163531a4e66f366dcb51e2a6161a9c12b887d0a8d19559e8e0",
+            "equals_public_der": true,
+            "openssl_der_equal": true,
+            "exact_pem_count": 1,
+            "contiguous_der_count": 0
+          }
+        },
+        "calls": {
+          "verify_ucrt_defined": true,
+          "direct_entry_count": 1,
+          "verifier_to_three": 1,
+          "store_to_verifier": 1,
+          "copy_to_three": 0,
+          "copy_to_verifier": 0,
+          "copy_and_store_common_callers": 1,
+          "copy_and_three_common_callers": 0,
+          "copy_callers": 10,
+          "selected_certificate_calls": {
+            "storeUCRT": [
+              "lockcrypto_decode_pems",
+              "SecCertificateCreateWithData",
+              "verify_ucrt"
+            ],
+            "verify_ucrt": [
+              "lockcrypto_decode_pems",
+              "SecCertificateCreateWithData",
+              "SecCertificateCreateWithData",
+              "copyRootCertificate",
+              "lockcrypto_cert_from_pem_data",
+              "copyRootCertificate",
+              "lockcrypto_cert_from_pem_data",
+              "evaluateUCRTTrustWithCerts"
+            ],
+            "copyUCRT": [
+              "lockcrypto_decode_pems",
+              "SecCertificateCreateWithData"
+            ],
+            "copyRootCertificate": [],
+            "evaluateUCRTTrustWithCerts": [
+              "SecCertificateCopyData",
+              "SecCertificateCopyData",
+              "SecCertificateCopyData",
+              "SecCertificateCopyKey",
+              "evaluateUCRTTrust"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "additional_checks": {
+    "direct_call_counts_by_two_tools": {
+      "tools": [
+        "otool",
+        "llvm-objdump"
+      ],
+      "x86_64": {
+        "verify_ucrt": 0,
+        "evaluateUCRTTrustWithCerts": 0,
+        "copyRootCertificate": 1,
+        "copyUCRT": 6,
+        "storeUCRT": 2
+      },
+      "arm64e": {
+        "verify_ucrt": 1,
+        "evaluateUCRTTrustWithCerts": 1,
+        "copyRootCertificate": 5,
+        "copyUCRT": 10,
+        "storeUCRT": 2
+      }
+    },
+    "independent_X509_comparison": {
+      "tool": "Node.js X509Certificate",
+      "slices_checked": [
+        "x86_64",
+        "arm64e"
+      ],
+      "pem_blocks_per_slice": 23,
+      "matching_intermediate_per_slice": 1,
+      "matching_root_per_slice": 1,
+      "root_self_signature": true,
+      "root_verifies_intermediate": true,
+      "intermediate_verifies_reference_iPhone7": true,
+      "host_T2_leaf_available": false
+    },
+    "intel_static_review": {
+      "input_DER_order": [
+        1,
+        2,
+        3
+      ],
+      "public_key_copied_from_input": 3,
+      "copyRootCertificate_has_refs": [
+        "UCRTSubCAPEM",
+        "UCRTRootCAPEM"
+      ],
+      "shared_caller": "읽기와 저장을 모두 호출하는 한 곳에서 저장 데이터는 기존 실행 문맥의 별도 필드에서 가져온다. 읽기 반환값을 그대로 전달하는 흐름은 확인되지 않았다."
+    },
+    "arm64e_macOS_static_review": {
+      "direct_path": [
+        "storeUCRT",
+        "verify_ucrt",
+        "evaluateUCRTTrustWithCerts"
+      ],
+      "source": "저장 요청에 들어온 PEM 데이터",
+      "inputs": [
+        {
+          "position": 1,
+          "role": "기기 말단",
+          "source": "첫 번째 CERTIFICATE 항목"
+        },
+        {
+          "position": 2,
+          "role": "중간 CA",
+          "source": "두 번째 항목이 있으면 그 항목을 사용. 한 장만 있으면 copyRootCertificate를 통해 내장 중간 CA를 선택하는 경로가 있다.",
+          "embedded_reference": "UCRTSubCAPEM"
+        },
+        {
+          "position": 3,
+          "role": "루트 CA",
+          "source": "copyRootCertificate를 통한 내장 루트 선택",
+          "embedded_reference": "UCRTRootCAPEM"
+        }
+      ],
+      "scope": "일반 배포용 인증서 선택 경로를 대조했다. 특정 기기의 실행 인자나 T2의 bridgeOS 코드를 관찰한 결과가 아니다."
+    }
+  },
+  "limits": [
+    "두 CA가 내장됐다는 사실로 이 Mac의 실제 체인이나 기기 말단을 식별할 수 없다.",
+    "기존 iPhone 7 표본의 서명 확인은 현재 기기의 신뢰 판정이나 활성화 결과가 아니다."
+  ],
+  "live_calls_sent": false,
+  "protected_storage_read": false,
+  "runtime_arguments_observed": false,
+  "settings_changed": false
+}

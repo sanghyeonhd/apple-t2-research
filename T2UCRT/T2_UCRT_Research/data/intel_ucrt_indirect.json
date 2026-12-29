@@ -1,0 +1,259 @@
+{
+  "arch": "x86_64",
+  "sha256": "367d0930ec2212629b33cbfeb430f046569e0a28f50e3776dea3881cc972e50d",
+  "intel_sha256": "3d62ba456c47cff7bd2b6ff905659042ea6bb05e3ef3c5b56cc6f30f24454235",
+  "apple_signature": true,
+  "mach_type": "MH_EXECUTE",
+  "twolevel": true,
+  "names": {
+    "UCRT_FILENAME": {
+      "total": 1,
+      "symbol_table": 1,
+      "outside": 0,
+      "symbols": [
+        "_UCRT_FILENAME"
+      ]
+    },
+    "copy_ucrt_path": {
+      "total": 5,
+      "symbol_table": 5,
+      "outside": 0,
+      "symbols": [
+        "_copy_ucrt_path",
+        "___copy_ucrt_path_block_invoke",
+        "_copy_ucrt_path.cold.1",
+        "_copy_ucrt_path.retval",
+        "_copy_ucrt_path.onceToken"
+      ]
+    }
+  },
+  "table_markers": {
+    "-imports": {
+      "UCRT_FILENAME": 0,
+      "copy_ucrt_path": 0
+    },
+    "-exports": {
+      "UCRT_FILENAME": 1,
+      "copy_ucrt_path": 1
+    },
+    "-fixups": {
+      "UCRT_FILENAME": 0,
+      "copy_ucrt_path": 0
+    },
+    "-inits": {
+      "UCRT_FILENAME": 0,
+      "copy_ucrt_path": 0
+    },
+    "-objc": {
+      "UCRT_FILENAME": 0,
+      "copy_ucrt_path": 0
+    },
+    "-function_starts": {
+      "UCRT_FILENAME": 0,
+      "copy_ucrt_path": 3
+    }
+  },
+  "dlsym": {
+    "by_library": {
+      "AppleVirtualPlatform": 6,
+      "AuthKit": 2
+    },
+    "matches": 0
+  },
+  "pointers": {
+    "rebases": 3164,
+    "to_function_starts": 233,
+    "target_hits": {
+      "UCRT_FILENAME": 0,
+      "copy_ucrt_path": 0,
+      "block": 0,
+      "retval": 0,
+      "onceToken": 0
+    },
+    "to_inner_block": 1
+  },
+  "code_refs": {
+    "UCRT_FILENAME": {},
+    "copy_ucrt_path": {},
+    "block": {
+      "_copy_ucrt_path.cold.1": 1
+    },
+    "retval": {
+      "_copy_ucrt_path": 1,
+      "___copy_ucrt_path_block_invoke": 7
+    },
+    "onceToken": {
+      "_copy_ucrt_path": 1,
+      "_copy_ucrt_path.cold.1": 1
+    }
+  },
+  "calls": {
+    "copy_ucrt_path": [],
+    "copyUCRT": [
+      "___ucrt_oob_activity_handler_block_invoke.27",
+      "___ucrt_oob_activity_handler_block_invoke_2.45",
+      "___dcrt_oob_activity_handler_block_invoke.87",
+      "-[MobileActivationMacOSDaemon _issueDCRT:options:withCompletionBlock:]",
+      "-[MobileActivationMacOSDaemon _issueClientCertificateWithReferenceKey:rkData:baaCertificateType:options:completion:]",
+      "-[MobileActivationMacOSDaemon copyAttestationDictionaryWithCompletionBlock:options:completion:]"
+    ],
+    "storeUCRT": [
+      "___ucrt_oob_activity_handler_block_invoke_2.45",
+      "-[MobileActivationMacOSDaemon _handleActivationInfo:activationData:options:withCompletionBlock:]"
+    ],
+    "copyUCRTVersionInformation": [
+      "-[MobileActivationMacOSDaemon copyUCRTVersionInfoWithCompletionBlock:]"
+    ]
+  },
+  "version": {
+    "method_calls_version": 1,
+    "version_calls_bridge": 1,
+    "version_calls_filename_helper": 0
+  },
+  "dependencies": [
+    {
+      "library": "Foundation",
+      "rows": 4637,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "RemoteXPC",
+      "rows": 156,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "RemoteServiceDiscovery",
+      "rows": 169,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "Security",
+      "rows": 1446,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "IOKit",
+      "rows": 621,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "CFNetwork",
+      "rows": 1719,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "SoftLinking",
+      "rows": 13,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "CrashReporterSupport",
+      "rows": 261,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "MultiverseSupport",
+      "rows": 129,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "CryptoTokenKit",
+      "rows": 310,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "CoreTime",
+      "rows": 98,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "FindMyDevice",
+      "rows": 83,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "Network",
+      "rows": 1371,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "libbootpolicy.dylib",
+      "rows": 31,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "libMobileGestalt.dylib",
+      "rows": 275,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "libobjc.A.dylib",
+      "rows": 152,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "libSystem.B.dylib",
+      "rows": 101,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    },
+    {
+      "library": "CoreFoundation",
+      "rows": 914,
+      "markers": {
+        "UCRT_FILENAME": 0,
+        "copy_ucrt_path": 0
+      }
+    }
+  ]
+}

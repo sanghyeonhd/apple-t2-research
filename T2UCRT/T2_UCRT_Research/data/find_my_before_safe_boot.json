@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-22T18:57:18+09:00",
+  "boot_epoch": 1797869641,
+  "boot_local": "2026-12-22T01:14:01+09:00",
+  "kern_safeboot": 0,
+  "mode": "normal_boot",
+  "internal": true,
+  "activation_lock": "activation_lock_disabled",
+  "latest_prior_observation": {
+    "received": "18:55:30.748616",
+    "authkit_non_gs": "18:55:30.753626",
+    "response_to_authkit_ms": 5.01,
+    "summary": "18:55:30.759992",
+    "client_response_time": "18:55:30.760254",
+    "status": 433,
+    "next_retry": "19:22:30"
+  },
+  "previous_observations_end": "2026-12-22 18:56:00"
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "12-sysdiag-running",
+  "cmd": "ps -axo pid,uid,etime,stat,command | grep -E ' (sudo )?(/usr/bin/)?sysdiagnose( |$)' | grep -v grep\nls -ld /private/var/tmp/*sysdiagnose*(N) ~/Desktop/*sysdiagnose*(N)",
+  "start": "2026-12-24T20:27:11+09:00",
+  "end": "2026-12-24T20:27:11+09:00",
+  "rc": 0,
+  "timed_out": false,
+  "limit_s": 30,
+  "stdin": "closed"
+}

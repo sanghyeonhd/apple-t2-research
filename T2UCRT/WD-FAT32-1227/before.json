@@ -1,0 +1,56 @@
+{
+  "disk2s1": {
+    "Size": 874339368960,
+    "PartitionMapPartitionOffset": 1048576,
+    "Content": "Microsoft Basic Data",
+    "FilesystemName": "NTFS",
+    "VolumeName": "Elements",
+    "MountPoint": "/Volumes/Elements",
+    "tag": "fca1239d38eef12ace9ce39d68fdf458449c2006d1c40e189a0487c0eed0225c"
+  },
+  "disk2s2": {
+    "Size": 199229440,
+    "PartitionMapPartitionOffset": 874340417536,
+    "Content": "EFI",
+    "FilesystemName": "MS-DOS FAT16",
+    "VolumeName": "EFI",
+    "MountPoint": "",
+    "tag": "42e2389adf8e6f1faf6f4dd6aab8febe037d2935320aa5de74abed2910410bbf"
+  },
+  "disk2s3": {
+    "Size": 15865782272,
+    "PartitionMapPartitionOffset": 874540417024,
+    "Content": "Apple_HFS",
+    "FilesystemName": "Journaled HFS+",
+    "VolumeName": "Install macOS Catalina",
+    "MountPoint": "/Volumes/Install macOS Catalina",
+    "tag": "fd3d553cb2f49671e5d1dc412b855f9b93c5a169707f9e5055d3f56115261cad"
+  },
+  "disk2s4": {
+    "Size": 75999997952,
+    "PartitionMapPartitionOffset": 890540417024,
+    "Content": "Apple_APFS",
+    "FilesystemName": null,
+    "VolumeName": "",
+    "MountPoint": "",
+    "tag": "cbc9691e1a02e417de96665f00a05790d7a422064910896b59717625bc259464"
+  },
+  "disk2s5": {
+    "Size": 33495932928,
+    "PartitionMapPartitionOffset": 966540414976,
+    "Content": "Apple_HFS",
+    "FilesystemName": "Journaled HFS+",
+    "VolumeName": "Install macOS Sequoia",
+    "MountPoint": "/Volumes/Install macOS Sequoia",
+    "tag": "338dfa32a76575c2c3aac71c13a537cd5951afed5133940fdad6b2dec817019f"
+  },
+  "disk3s1": {
+    "Size": 75999997952,
+    "PartitionMapPartitionOffset": null,
+    "Content": "41504653-0000-11AA-AA11-00306543ECAC",
+    "FilesystemName": "APFS",
+    "VolumeName": "CatalinaExternal",
+    "MountPoint": "/Volumes/CatalinaExternal",
+    "tag": "fd8ca669059a1601d3e26fa979a3a75d76c55ca5446105ece837f07a1047b853"
+  }
+}

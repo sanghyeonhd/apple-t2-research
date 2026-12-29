@@ -1,0 +1,137 @@
+{
+  "signed_settings": {
+    "AppleIDSettings": {
+      "verified_apple": true,
+      "app_sandbox": true,
+      "disk_service_listed": true,
+      "disk_service_temporary_exception": true,
+      "diskmanagementd_listed": true
+    },
+    "InternetAccountsSettingsExtension": {
+      "verified_apple": true,
+      "app_sandbox": true,
+      "disk_service_listed": false,
+      "disk_service_temporary_exception": false,
+      "diskmanagementd_listed": false
+    }
+  },
+  "disks": {
+    "current_boot": {
+      "DeviceIdentifier": "disk1s7s1",
+      "Internal": true,
+      "BooterDeviceIdentifier": "disk1s2",
+      "RecoveryDeviceIdentifier": "disk1s3"
+    },
+    "external_catalina": [
+      {
+        "partition": "disk8s3",
+        "bus": "USB",
+        "bootable_flag": true,
+        "volume_label_matches_catalina": true
+      }
+    ]
+  },
+  "events": {
+    "start": "2026-12-22 18:41:00",
+    "end": "2026-12-22 18:46:42",
+    "time_zone": "Asia/Seoul",
+    "checks": {
+      "AppleIDSettings": {
+        "pass": 8,
+        "no_recovery": 0,
+        "disk_null_minus69812": 0,
+        "storage_xpc_error": 0
+      },
+      "InternetAccountsSettingsExtension": {
+        "pass": 0,
+        "no_recovery": 2,
+        "disk_null_minus69812": 2,
+        "storage_xpc_error": 2
+      }
+    },
+    "register_sent": [
+      "18:42:26.300"
+    ],
+    "register_responses": [
+      {
+        "time": "18:42:27.849",
+        "status": 433
+      },
+      {
+        "time": "18:43:28.754",
+        "status": 433
+      },
+      {
+        "time": "18:46:29.908",
+        "status": 433
+      }
+    ],
+    "register_scheduled_retries": [
+      {
+        "at": "18:42:27.849",
+        "scheduled_for": "18:43:27"
+      },
+      {
+        "at": "18:43:28.755",
+        "scheduled_for": "18:46:28"
+      },
+      {
+        "at": "18:46:29.908",
+        "scheduled_for": "18:55:29"
+      }
+    ],
+    "cfnetwork_status_433_times": [
+      "18:42:27.849",
+      "18:43:28.754",
+      "18:46:29.908"
+    ],
+    "ucrt_server_403_messages": 0,
+    "ucrt_reissue_request_messages": 0,
+    "ucrt_readings": [
+      {
+        "at": "18:42:35.346",
+        "number": 3,
+        "read_error": false
+      },
+      {
+        "at": "18:42:59.829",
+        "number": 3,
+        "read_error": false
+      },
+      {
+        "at": "18:43:45.558",
+        "number": 3,
+        "read_error": false
+      },
+      {
+        "at": "18:44:37.544",
+        "number": 3,
+        "read_error": false
+      }
+    ],
+    "activation_locked_callbacks": [
+      {
+        "at": "18:42:35.346",
+        "value": 0
+      },
+      {
+        "at": "18:42:59.829",
+        "value": 0
+      },
+      {
+        "at": "18:43:45.558",
+        "value": 0
+      },
+      {
+        "at": "18:44:37.544",
+        "value": 0
+      }
+    ],
+    "mdm_denial_markers": 0,
+    "mdm_allowed_markers": 4
+  },
+  "system_information": {
+    "time": "2026-12-22T18:47:28+09:00",
+    "activation_lock_status": "activation_lock_disabled"
+  }
+}
