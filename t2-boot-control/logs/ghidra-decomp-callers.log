@@ -1,0 +1,270 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1996 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3983 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessProject)  
+INFO  REPORT: Processing project file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java 'fffffff00665bf10' 'fffffff00665b1a8' 'fffffff006651edc' 'fffffff006652fe8'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff00665bf10 @ fffffff00665bf10 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void FUN_fffffff00665bf10(long param_1,undefined8 param_2)
+
+{
+  byte bVar1;
+  ulong extraout_x8;
+  undefined4 local_28;
+  undefined4 uStack_24;
+  
+  bVar1 = *(byte *)(param_1 + 4);
+  FUN_fffffff006653cac();
+  if ((extraout_x8 & 1) != 0) {
+    _IOLog("MacEFIManager:%s - Received kSMCNotifyBootStatus notification, newState = %d\n");
+  }
+  FUN_fffffff0066510b8(param_2,(ulong)bVar1);
+  if ((bVar1 & 0xf0) == 0) {
+    uStack_24 = *(undefined4 *)(&DAT_fffffff005b0b418 + ((ulong)bVar1 & 0xf) * 4);
+  }
+  else {
+    uStack_24 = 0x4e4b4e55;
+  }
+  local_28 = 0x1f;
+  if ((DAT_fffffff007c355b9 >> 2 & 1) == 0) {
+    FUN_fffffff006653880(DAT_fffffff007c355b0,&local_28,0x424f4f54);
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff00665bf10 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff00665b1a8 @ fffffff00665b1a8 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+ulong FUN_fffffff00665b1a8(long param_1)
+
+{
+  ulong uVar1;
+  long lVar2;
+  ulong unaff_x19;
+  undefined1 auVar3 [16];
+  ulong local_40;
+  undefined4 local_38;
+  undefined8 local_30;
+  undefined4 local_28;
+  
+  auVar3 = FUN_fffffff006653da0();
+  if ((auVar3._0_8_ & 1) != 0) {
+    return (ulong)((int)unaff_x19 + 0x1a);
+  }
+  if (*(long *)(param_1 + 0x120) == 0) {
+    return unaff_x19;
+  }
+  if (*(long *)(param_1 + 0x270) == 0) {
+    local_28 = 0;
+    local_30 = 0;
+    uVar1 = FUN_fffffff006653ce0(param_1,auVar3._8_8_,&local_30);
+    if ((int)uVar1 != 0) goto LAB_fffffff00665b240;
+    local_38 = 0;
+    local_40 = 0;
+    uVar1 = FUN_fffffff00665b70c(param_1,0x786f626d,&local_40);
+    if ((int)uVar1 != 0) goto LAB_fffffff00665b240;
+    lVar2 = FUN_fffffff006648c14
+                      (param_1,local_28,*(long *)(param_1 + 0x120) + (local_40 >> 0x20),local_38);
+    *(long *)(param_1 + 0x270) = lVar2;
+    if (lVar2 == 0) {
+      return (ulong)((int)unaff_x19 + 0xb);
+    }
+    FUN_fffffff00664f41c(param_1);
+    FUN_fffffff006650518(param_1);
+  }
+  uVar1 = 0;
+LAB_fffffff00665b240:
+  return uVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff00665b1a8 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff006651edc @ fffffff006651edc ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+undefined8 FUN_fffffff006651edc(long param_1,int *param_2,long *param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  char *pcVar3;
+  int *piVar4;
+  long lVar5;
+  undefined8 uVar6;
+  ulong uVar7;
+  uint *puVar8;
+  ulong local_50;
+  uint local_48;
+  
+  if (param_3 == (long *)0x0) {
+    uVar6 = 0xe00002c2;
+    if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+      return 0xe00002c2;
+    }
+    pcVar3 = "MacEFIManager:%s - section snapshot buffer is NULL\n";
+    goto LAB_fffffff006652050;
+  }
+  if (*param_2 == 1) {
+    piVar4 = (int *)(**(code **)(*param_3 + 0xd8))(param_3);
+    iVar1 = *piVar4;
+    uVar2 = piVar4[1];
+    uVar7 = (ulong)uVar2;
+    lVar5 = (**(code **)(*param_3 + 0xd8))(param_3);
+    if (iVar1 != 0x6d736965) {
+      uVar6 = 0xe00002c2;
+      if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+        return 0xe00002c2;
+      }
+      pcVar3 = "MacEFIManager:%s - Invalid ISM header\n";
+      goto LAB_fffffff006652050;
+    }
+    iVar1 = (**(code **)(*param_3 + 0xa0))(param_3);
+    if (iVar1 != *(int *)(param_1 + 0x240)) {
+      uVar6 = 0xe00002c2;
+      if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+        return 0xe00002c2;
+      }
+      pcVar3 = "MacEFIManager:%s - section snapshot size mismatch\n";
+      goto LAB_fffffff006652050;
+    }
+    if (uVar2 == 0) {
+      uVar6 = 0xe00002c2;
+    }
+    else {
+      puVar8 = (uint *)(lVar5 + 0x18);
+      do {
+        local_48 = 0;
+        local_50 = 0;
+        uVar6 = FUN_fffffff00665b70c(param_1,puVar8[-2],&local_50);
+        if ((int)uVar6 != 0) {
+          if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+            return uVar6;
+          }
+          goto LAB_fffffff00665215c;
+        }
+        if (*puVar8 != local_48) {
+          if ((DAT_fffffff007c35548 >> 1 & 1) != 0) {
+            _IOLog("MacEFIManager:%s - bad sizes image %u vs ism %u\n");
+          }
+          return 0xe0000001;
+        }
+        lVar5 = (**(code **)(*param_3 + 0xd8))(param_3);
+        FUN_fffffff006653928
+                  (*(long *)(param_1 + 0x120) + (local_50 >> 0x20),
+                   lVar5 + (ulong)puVar8[-1] + (ulong)(uVar2 * 0xc + 0x10),*puVar8,1);
+        puVar8 = puVar8 + 3;
+        uVar7 = uVar7 - 1;
+      } while (uVar7 != 0);
+      uVar6 = 0;
+    }
+  }
+  else {
+    if (*param_2 != 0) {
+      uVar6 = 0xe00002c2;
+      if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+        return 0xe00002c2;
+      }
+      pcVar3 = "MacEFIManager:%s - Unsupported SectionType %d\n";
+      goto LAB_fffffff006652050;
+    }
+    local_48 = 0;
+    local_50 = 0;
+    uVar6 = FUN_fffffff00665b70c(param_1,0x7261766e,&local_50);
+    if ((int)uVar6 != 0) {
+      if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+        return uVar6;
+      }
+LAB_fffffff00665215c:
+      pcVar3 = "MacEFIManager:%s - getIsmDataSection failure = 0x%08x\n";
+      goto LAB_fffffff006652050;
+    }
+    uVar2 = (**(code **)(*param_3 + 0xa0))(param_3);
+    if (local_48 < uVar2) {
+      uVar6 = 0xe00002c2;
+      if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+        return 0xe00002c2;
+      }
+      pcVar3 = "MacEFIManager:%s - section snapshot size too large for intended section\n";
+      goto LAB_fffffff006652050;
+    }
+    uVar6 = FUN_fffffff006649038(*(undefined8 *)(param_1 + 0x270),local_48,param_3);
+    FUN_fffffff00664f41c(param_1);
+    FUN_fffffff006650518(param_1);
+    if (((int)uVar6 != 0) && ((DAT_fffffff007c35548 >> 1 & 1) != 0)) {
+      _IOLog("MacEFIManager:%s - Error trying to reconstruct the NVRAM dictionary - 0x%08x\n");
+    }
+    lVar5 = FUN_fffffff006649400(*(undefined8 *)(param_1 + 0x270));
+    if (lVar5 == 0) {
+      FUN_fffffff00665c094(param_1);
+    }
+    else {
+      FUN_fffffff00665c06c(param_1,lVar5);
+    }
+  }
+  if ((DAT_fffffff007c35548 & 1) == 0) {
+    return uVar6;
+  }
+  (**(code **)(*param_3 + 0xa0))(param_3);
+  pcVar3 = "MacEFIManager:%s - Successfully restored 0x%x bytes to data section\n";
+LAB_fffffff006652050:
+  _IOLog(pcVar3);
+  return uVar6;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff006651edc ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff006652fe8 @ fffffff006652fe8 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+char * FUN_fffffff006652fe8(char param_1)
+
+{
+  if ((byte)(param_1 + 1U) < 0x11) {
+    return (&PTR_s_Invalid_fffffff006f1da90)[(byte)(param_1 + 1U)];
+  }
+  return "Unknown";
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff006652fe8 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  

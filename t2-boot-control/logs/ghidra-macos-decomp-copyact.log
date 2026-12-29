@@ -1,0 +1,253 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1788 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3515 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessProject)  
+INFO  REPORT: Processing project file: /macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java '100007d88' '100008050'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC _copyActivationState @ 100007d88 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void _copyActivationState(undefined8 param_1,undefined8 param_2,undefined8 *param_3)
+
+{
+  undefined *puVar1;
+  ID IVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  long lVar6;
+  undefined8 uVar7;
+  long lVar8;
+  undefined8 local_68;
+  undefined8 local_60;
+  undefined8 *local_58;
+  long local_50;
+  undefined *local_48;
+  undefined *local_40;
+  long local_38;
+  
+  local_38 = *(long *)PTR____stack_chk_guard_100072740;
+  local_48 = _kMACommandKey;
+  local_40 = _kMAGetActivationStateRequest;
+  IVar2 = NSDictionary::dictionaryWithObjects_forKeys_count_
+                    ((ID)PTR__OBJC_CLASS___NSDictionary_100072bc0,
+                     PTR_s_dictionaryWithObjects_forKeys_co_100080c00,&local_40,&local_48,1);
+  local_60 = _objc_retainAutoreleasedReturnValue(IVar2);
+  local_68 = 0;
+  uVar3 = _bridge_call_and_response(0,local_60,&local_68);
+  uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+  uVar4 = (*(code *)PTR__objc_retain_100072640)(local_68);
+  uVar5 = _isNSDictionary(uVar3);
+  lVar6 = _objc_retainAutoreleasedReturnValue(uVar5);
+  (*(code *)PTR__objc_release_100072638)(lVar6);
+  puVar1 = PTR_s_objectForKeyedSubscript__100080c50;
+  if (lVar6 == 0) {
+    local_50 = 0;
+    uVar5 = _createAndLogError("copyActivationState",0x58a,_MobileActivationErrorDomain,
+                               0xffffffffffffffff,uVar4,&cf_Failedtoreceiveresponse_);
+    uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+    (*(code *)PTR__objc_release_100072638)(uVar4);
+    uVar7 = 0;
+    lVar6 = 0;
+  }
+  else {
+    local_58 = param_3;
+    uVar5 = (*(code *)PTR__objc_msgSend_100072610)
+                      (uVar3,PTR_s_objectForKeyedSubscript__100080c50,_kErrorKey);
+    uVar7 = _objc_retainAutoreleasedReturnValue(uVar5);
+    uVar5 = _isNSString(uVar7);
+    lVar6 = _objc_retainAutoreleasedReturnValue(uVar5);
+    (*(code *)PTR__objc_release_100072638)(lVar6);
+    if (lVar6 == 0) {
+      uVar5 = (*(code *)PTR__objc_msgSend_100072610)(uVar3,puVar1,_kMAValueKey);
+      lVar8 = _objc_retainAutoreleasedReturnValue(uVar5);
+      uVar5 = _isNSString(lVar8);
+      lVar6 = _objc_retainAutoreleasedReturnValue(uVar5);
+      (*(code *)PTR__objc_release_100072638)(lVar6);
+      if (lVar6 == 0) {
+        lVar6 = 0;
+        local_50 = lVar8;
+        uVar5 = _createAndLogError("copyActivationState",0x596,_MobileActivationErrorDomain,
+                                   0xffffffffffffffff,0,&cf_Invalidresponsemessage_);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(uVar4);
+      }
+      else {
+        lVar6 = (*(code *)PTR__objc_retain_100072640)(lVar8);
+        uVar5 = uVar4;
+        local_50 = lVar6;
+      }
+    }
+    else {
+      local_50 = 0;
+      uVar5 = _createAndLogError("copyActivationState",0x590,_MobileActivationErrorDomain,
+                                 0xffffffffffffffff,0,&cf_Erroroccuredduringrequest___,uVar7);
+      uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+      (*(code *)PTR__objc_release_100072638)(uVar4);
+      lVar6 = 0;
+    }
+    param_3 = local_58;
+  }
+  if ((param_3 != (undefined8 *)0x0) && (lVar6 == 0)) {
+    uVar4 = _objc_retainAutorelease(uVar5);
+    *param_3 = uVar4;
+  }
+  puVar1 = PTR__objc_release_100072638;
+  (*(code *)PTR__objc_release_100072638)(uVar7);
+  (*(code *)puVar1)(uVar3);
+  (*(code *)puVar1)(local_60);
+  (*(code *)puVar1)(local_50);
+  (*(code *)puVar1)(uVar5);
+  if (*(long *)PTR____stack_chk_guard_100072740 != local_38) {
+                    /* WARNING: Subroutine does not return */
+    ___stack_chk_fail();
+  }
+  _objc_autoreleaseReturnValue(lVar6);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 100007d88 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC _copyUCRTActivationLockState @ 100008050 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void _copyUCRTActivationLockState(undefined8 param_1,undefined8 *param_2)
+
+{
+  undefined *puVar1;
+  ID IVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  long lVar6;
+  undefined8 uVar7;
+  long lVar8;
+  undefined8 local_68;
+  undefined8 local_60;
+  undefined8 *local_58;
+  long local_50;
+  undefined *local_48;
+  undefined *local_40;
+  long local_38;
+  
+  local_38 = *(long *)PTR____stack_chk_guard_100072740;
+  local_48 = _kMACommandKey;
+  local_40 = _kMAGetActivationLockStateRequest;
+  IVar2 = NSDictionary::dictionaryWithObjects_forKeys_count_
+                    ((ID)PTR__OBJC_CLASS___NSDictionary_100072bc0,
+                     PTR_s_dictionaryWithObjects_forKeys_co_100080c00,&local_40,&local_48,1);
+  local_60 = _objc_retainAutoreleasedReturnValue(IVar2);
+  local_68 = 0;
+  uVar3 = _bridge_call_and_response(0,local_60,&local_68);
+  uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+  uVar4 = (*(code *)PTR__objc_retain_100072640)(local_68);
+  uVar5 = _isNSDictionary(uVar3);
+  lVar6 = _objc_retainAutoreleasedReturnValue(uVar5);
+  (*(code *)PTR__objc_release_100072638)(lVar6);
+  puVar1 = PTR_s_objectForKeyedSubscript__100080c50;
+  if (lVar6 == 0) {
+    local_50 = 0;
+    uVar5 = _createAndLogError("copyUCRTActivationLockState",0x5dc,_MobileActivationErrorDomain,
+                               0xffffffffffffffff,uVar4,&cf_Failedtoreceiveresponse_);
+    uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+    (*(code *)PTR__objc_release_100072638)(uVar4);
+    lVar6 = 0;
+    uVar7 = 0;
+  }
+  else {
+    local_58 = param_2;
+    uVar5 = (*(code *)PTR__objc_msgSend_100072610)
+                      (uVar3,PTR_s_objectForKeyedSubscript__100080c50,_kErrorKey);
+    uVar7 = _objc_retainAutoreleasedReturnValue(uVar5);
+    uVar5 = _isNSString(uVar7);
+    lVar6 = _objc_retainAutoreleasedReturnValue(uVar5);
+    (*(code *)PTR__objc_release_100072638)(lVar6);
+    if (lVar6 == 0) {
+      uVar5 = (*(code *)PTR__objc_msgSend_100072610)(uVar3,puVar1,_kMAValueKey);
+      lVar8 = _objc_retainAutoreleasedReturnValue(uVar5);
+      uVar5 = _isNSString(lVar8);
+      lVar6 = _objc_retainAutoreleasedReturnValue(uVar5);
+      (*(code *)PTR__objc_release_100072638)(lVar6);
+      if (lVar6 == 0) {
+        lVar6 = 0;
+        local_50 = lVar8;
+        uVar5 = _createAndLogError("copyUCRTActivationLockState",0x5e8,_MobileActivationErrorDomain,
+                                   0xffffffffffffffff,0,&cf_Invalidresponsemessage_);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(uVar4);
+      }
+      else {
+        lVar6 = (*(code *)PTR__objc_retain_100072640)(lVar8);
+        uVar5 = uVar4;
+        local_50 = lVar6;
+      }
+    }
+    else {
+      local_50 = 0;
+      uVar5 = _createAndLogError("copyUCRTActivationLockState",0x5e2,_MobileActivationErrorDomain,
+                                 0xffffffffffffffff,0,&cf_Erroroccurredduringrequest___,uVar7);
+      uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+      (*(code *)PTR__objc_release_100072638)(uVar4);
+      lVar6 = 0;
+    }
+    param_2 = local_58;
+  }
+  if ((param_2 != (undefined8 *)0x0) && (lVar6 == 0)) {
+    uVar4 = _objc_retainAutorelease(uVar5);
+    *param_2 = uVar4;
+  }
+  puVar1 = PTR__objc_release_100072638;
+  (*(code *)PTR__objc_release_100072638)(uVar7);
+  (*(code *)puVar1)(uVar3);
+  (*(code *)puVar1)(local_60);
+  (*(code *)puVar1)(local_50);
+  (*(code *)puVar1)(uVar5);
+  if (*(long *)PTR____stack_chk_guard_100072740 != local_38) {
+                    /* WARNING: Subroutine does not return */
+    ___stack_chk_fail();
+  }
+  _objc_autoreleaseReturnValue(lVar6);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 100008050 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  

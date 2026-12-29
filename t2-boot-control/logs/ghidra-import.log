@@ -1,0 +1,124 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1775 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Starting cache cleanup: /var/tmp/deniallee-ghidra/fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (4359 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: AARCH64:LE:64:AppleSilicon:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec?MD5=7ba630766031c95f7c73aae05a864934...
+SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - BSDKernel.kext
+SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - Libkern.kext
+SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - Mach.kext
+SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - IOKit.kext
+SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - Unsupported.kext
+SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - Private.kext
+SymbolTableCommand> Failed to markup: LC_SYMTAB (symbols) - MACFramework.kext
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+WARN  WARNING! Repairing body of function at fffffff007392cb0 (ClearFlowAndRepairCmd)  
+ERROR ... function body repair failed due to overlap with another function: fffffff007392cb0 (ClearFlowAndRepairCmd)  
+WARN  Decompiling fffffff0071f9928, pcode error at ffffffc0000019f4: Could not follow disassembly flow into non-existing memory at ffffffc0000019f4 (DecompileCallback)  
+WARN  Decompiling fffffff0078782e8: Unable to read bytes at ram:00000000 (DecompileCallback)  
+ERROR Failed to create function at fffffff006053038 since its body contains referring thunk at fffffff006053128 (CreateFunctionCmd)  
+ERROR Failed to create function at fffffff0063d3490 since its body contains referring thunk at fffffff0063d3524 (CreateFunctionCmd)  
+ERROR Failed to create function at fffffff006614e84 since its body contains referring thunk at fffffff006614f88 (CreateFunctionCmd)  
+WARN  Decompiling fffffff0067ea658: Unable to read bytes at ram:ffffffec1e4e6590 (DecompileCallback)  
+WARN  Decompiling fffffff0067ea658: Unable to read bytes at ram:ffffffec1e4e6590 (DecompileCallback)  
+WARN  Decompiling fffffff00762e350, pcode error at ffffffef98638938: Could not follow disassembly flow into non-existing memory at ffffffef98638938 (DecompileCallback)  
+WARN  Decompiling fffffff00762e350, pcode error at ffffffefb4a5ec8c: Could not follow disassembly flow into non-existing memory at ffffffefb4a5ec8c (DecompileCallback)  
+WARN  Decompiling fffffff0074042e8: Unable to read bytes at ram:00000008 (DecompileCallback)  
+WARN  Decompiling fffffff0067ea658: Unable to read bytes at ram:ffffffec1e4e6590 (DecompileCallback)  
+WARN  Decompiling fffffff0067ea658: Unable to read bytes at ram:ffffffec1e4e6590 (DecompileCallback)  
+WARN  Decompiling fffffff0078144bc: Unable to read bytes at ram:fffffff007a47af0 (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/deniallee-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    AARCH64 ELF PLT Thunks                     0.001 secs
+    ASCII Strings                              5.219 secs
+    Apply Data Archives                        1.616 secs
+    Basic Constant Reference Analyzer        656.134 secs
+    Call Convention ID                        71.689 secs
+    Call-Fixup Installer                      60.340 secs
+    Create Address Tables                      8.313 secs
+    Create Address Tables - One Time         146.054 secs
+    Create Function                           69.131 secs
+    Data Reference                           282.261 secs
+    Decompiler Switch Analysis               969.044 secs
+    Demangler GNU                              9.012 secs
+    Disassemble                              128.620 secs
+    Disassemble Entry Points                  58.217 secs
+    Disassemble Entry Points - One Time        1.618 secs
+    Embedded Media                             0.407 secs
+    External Entry References                  0.102 secs
+    Function ID                                0.131 secs
+    Function Start Search                     10.839 secs
+    Function Start Search After Code          82.231 secs
+    Function Start Search After Data          54.476 secs
+    Function Start Search delayed - One Time  30.608 secs
+    Mach-O Function Starts                    12.542 secs
+    Non-Returning Functions - Discovered     478.344 secs
+    Non-Returning Functions - Known            0.067 secs
+    Reference                                374.208 secs
+    Shared Return Calls                       23.650 secs
+    Source Language Support                    0.227 secs
+    Stack                                    164.128 secs
+    Subroutine References                     66.297 secs
+    Subroutine References - One Time           0.038 secs
+    Variadic Function Signature Override      53.495 secs
+-----------------------------------------------------
+     Total Time   3819 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/macefi/kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  /kernelcache.release.ibridge2p.dec: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /kernelcache.release.ibridge2p.dec (T2Boot:/kernelcache.release.ibridge2p.dec) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

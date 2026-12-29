@@ -1,0 +1,272 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1743 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3764 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessProject)  
+INFO  REPORT: Processing project file: /MobileActivationMacOS (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java '7ff81ce8bb3b'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC _createActivationRequestMacOS @ 7ff81ce8bb3b ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+ulong _createActivationRequestMacOS(undefined8 *param_1,undefined8 param_2,undefined8 *param_3)
+
+{
+  code *pcVar1;
+  undefined *puVar2;
+  undefined8 *puVar3;
+  char cVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  undefined8 uVar7;
+  long lVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  long lVar11;
+  cfstringStruct *pcVar12;
+  code *pcVar13;
+  ulong uVar14;
+  double dVar15;
+  undefined8 local_98;
+  undefined8 local_90;
+  undefined8 local_88;
+  undefined8 local_80;
+  undefined8 *local_78;
+  long local_70;
+  undefined8 local_68;
+  long local_60;
+  undefined8 *local_58;
+  long local_50;
+  undefined8 local_48;
+  undefined8 local_40;
+  undefined8 local_38;
+  
+  local_78 = param_1;
+  local_58 = param_3;
+  uVar5 = (*_DAT_7ff84005e578)(param_2);
+  uVar6 = _objc_alloc(_DAT_7ff84000acd8);
+  pcVar13 = _DAT_7ff84005e4f0;
+  uVar7 = (*_DAT_7ff84005e4f0)(uVar6,PTR_DAT_7ff8429bf418,&cfstringStruct_7ff8429bd688);
+  local_68 = _objc_retainAutoreleasedReturnValue(uVar7);
+  pcVar1 = _DAT_7ff84005e560;
+  (*_DAT_7ff84005e560)(uVar6);
+  uVar6 = _kMAOptionsNetworkTimeoutInterval;
+  local_48 = uVar5;
+  uVar5 = (*pcVar13)(uVar5,PTR_DAT_7ff8429bf208,_kMAOptionsNetworkTimeoutInterval);
+  uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+  uVar7 = _isNSNumber(uVar5);
+  lVar8 = _objc_retainAutoreleasedReturnValue(uVar7);
+  (*pcVar1)(lVar8);
+  (*pcVar1)(uVar5);
+  uVar5 = local_48;
+  if (lVar8 == 0) {
+    lVar8 = 0;
+LAB_7ff81ce8bc3e:
+    pcVar13 = _DAT_7ff84005e560;
+    local_60 = _objc_opt_new(&_OBJC_CLASS___MobileActivationMacOS);
+    local_70 = lVar8;
+    if (local_60 == 0) {
+      local_50 = 0;
+      uVar6 = _createMobileActivationError
+                        ("createActivationRequestMacOS",0x136,_MobileActivationErrorDomain,
+                         0xffffffffffffffff,0,&cfstringStruct_7ff8429bd6e8);
+      uVar7 = _objc_retainAutoreleasedReturnValue(uVar6);
+      local_60 = 0;
+    }
+    else {
+      local_98 = 0;
+      uVar6 = (*_DAT_7ff84005e4f0)(local_60,PTR_DAT_7ff8429bf428,uVar5,&local_98);
+      lVar8 = _objc_retainAutoreleasedReturnValue(uVar6);
+      uVar6 = (*_DAT_7ff84005e578)(local_98);
+      if (lVar8 != 0) {
+        local_90 = uVar6;
+        local_50 = lVar8;
+        uVar7 = _copyGestaltKeyMacOS(&cfstringStruct_7ff8429bd508,&local_90);
+        uVar7 = _objc_retainAutoreleasedReturnValue(uVar7);
+        uVar9 = (*_DAT_7ff84005e578)(local_90);
+        (*pcVar13)(uVar6);
+        local_40 = uVar7;
+        uVar6 = _isNSString(uVar7);
+        lVar8 = _objc_retainAutoreleasedReturnValue(uVar6);
+        (*pcVar13)(lVar8);
+        if (lVar8 == 0) {
+          local_38 = 0;
+          uVar6 = _createMobileActivationError
+                            ("createActivationRequestMacOS",0x142,_MobileActivationErrorDomain,
+                             0xffffffffffffffff,uVar9,&cfstringStruct_7ff8429bd728,
+                             &cfstringStruct_7ff8429bd508);
+          uVar7 = _objc_retainAutoreleasedReturnValue(uVar6);
+          (*_DAT_7ff84005e560)(uVar9);
+        }
+        else {
+          local_88 = 0;
+          local_80 = uVar9;
+          cVar4 = _createXMLRequest(local_50,&local_88,&local_80);
+          pcVar1 = _DAT_7ff84005e578;
+          local_38 = (*_DAT_7ff84005e578)(local_88);
+          uVar10 = (*pcVar1)(local_80);
+          (*_DAT_7ff84005e560)(uVar9);
+          if (cVar4 == '\0') {
+            pcVar12 = &cfstringStruct_7ff8429bd748;
+            uVar6 = 0x147;
+          }
+          else {
+            uVar5 = _objc_alloc(_DAT_7ff84001cea8);
+            uVar6 = _ACTIVATION_TOOL_USER_AGENT;
+            uVar7 = _copy_calling_process_name();
+            uVar7 = _objc_retainAutoreleasedReturnValue(uVar7);
+            lVar8 = (*_DAT_7ff84005e4f0)
+                              (uVar5,PTR_DAT_7ff8429bf1a8,&cfstringStruct_7ff8429bd768,uVar6,uVar7);
+            (*_DAT_7ff84005e560)(uVar7);
+            uVar6 = local_38;
+            puVar2 = PTR_DAT_7ff8429bf1d8;
+            pcVar1 = _DAT_7ff84005e4f0;
+            if (lVar8 != 0) {
+              (*_DAT_7ff84005e4f0)(local_38,PTR_DAT_7ff8429bf1d8,lVar8,&cfstringStruct_7ff8429bd128)
+              ;
+              (*pcVar1)(uVar6,puVar2,local_40,&cfstringStruct_7ff8429bd7a8);
+              uVar5 = (*pcVar1)(_DAT_7ff84000acc8,PTR_DAT_7ff8429bf1f0,_ACTIVATION_URL_MACOS);
+              uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+              (*pcVar1)(uVar6,PTR_DAT_7ff8429bf1f8,uVar5);
+              (*_DAT_7ff84005e560)(uVar5);
+              if (local_70 != 0) {
+                (*pcVar1)(local_70,PTR_DAT_7ff8429bf420);
+                (*pcVar1)(uVar6,PTR_DAT_7ff8429bf1c0);
+              }
+              cVar4 = _is_internal_build();
+              pcVar13 = _DAT_7ff84005e560;
+              if (cVar4 != '\0') {
+                local_58 = _kMAUCRTOOBOverrideURL;
+                uVar6 = (*_DAT_7ff84005e4f0)(local_68,PTR_DAT_7ff8429bf208);
+                uVar6 = _objc_retainAutoreleasedReturnValue(uVar6);
+                uVar5 = _isNSString(uVar6);
+                lVar11 = _objc_retainAutoreleasedReturnValue(uVar5);
+                (*pcVar13)(lVar11);
+                (*pcVar13)(uVar6);
+                pcVar1 = _DAT_7ff84005e4f0;
+                uVar5 = _DAT_7ff84000acc8;
+                uVar6 = 0;
+                if (lVar11 != 0) {
+                  uVar6 = (*_DAT_7ff84005e4f0)(local_68,PTR_DAT_7ff8429bf208,local_58);
+                  uVar6 = _objc_retainAutoreleasedReturnValue(uVar6);
+                  uVar5 = (*pcVar1)(uVar5,PTR_DAT_7ff8429bf1f0,uVar6);
+                  uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+                  (*pcVar1)(local_38,PTR_DAT_7ff8429bf1f8,uVar5);
+                  pcVar13 = _DAT_7ff84005e560;
+                  (*_DAT_7ff84005e560)(uVar5);
+                  (*pcVar13)(uVar6);
+                }
+              }
+              puVar3 = local_78;
+              uVar14 = CONCAT71((int7)((ulong)uVar6 >> 8),1);
+              if (local_78 != (undefined8 *)0x0) {
+                local_38 = _objc_retainAutorelease(local_38);
+                *puVar3 = local_38;
+              }
+              uVar5 = local_48;
+              uVar6 = local_40;
+              goto LAB_7ff81ce8c132;
+            }
+            pcVar12 = &cfstringStruct_7ff8429bd788;
+            uVar6 = 0x14d;
+          }
+          uVar6 = _createMobileActivationError
+                            ("createActivationRequestMacOS",uVar6,_MobileActivationErrorDomain,
+                             0xffffffffffffffff,0,pcVar12);
+          uVar7 = _objc_retainAutoreleasedReturnValue(uVar6);
+          (*_DAT_7ff84005e560)(uVar10);
+          uVar5 = local_48;
+        }
+        uVar6 = local_40;
+        goto LAB_7ff81ce8c10f;
+      }
+      local_50 = 0;
+      uVar7 = _createMobileActivationError
+                        ("createActivationRequestMacOS",0x13c,_MobileActivationErrorDomain,
+                         0xffffffffffffffff,uVar6,&cfstringStruct_7ff8429bd708);
+      uVar7 = _objc_retainAutoreleasedReturnValue(uVar7);
+      (*_DAT_7ff84005e560)(uVar6);
+    }
+    local_38 = 0;
+    uVar6 = 0;
+  }
+  else {
+    uVar6 = (*pcVar13)(local_48,PTR_DAT_7ff8429bf208,uVar6);
+    lVar8 = _objc_retainAutoreleasedReturnValue(uVar6);
+    dVar15 = (double)(*pcVar13)(lVar8,PTR_DAT_7ff8429bf420);
+    if (0.0 < dVar15) goto LAB_7ff81ce8bc3e;
+    local_50 = 0;
+    local_70 = lVar8;
+    uVar6 = _createMobileActivationError
+                      ("createActivationRequestMacOS",0x12f,_MobileActivationErrorDomain,
+                       0xfffffffffffffffe,0,&cfstringStruct_7ff8429bd6c8,lVar8);
+    uVar7 = _objc_retainAutoreleasedReturnValue(uVar6);
+    local_38 = 0;
+    local_60 = 0;
+    uVar6 = 0;
+    pcVar13 = _DAT_7ff84005e560;
+  }
+LAB_7ff81ce8c10f:
+  puVar3 = local_58;
+  uVar10 = uVar7;
+  if (local_58 != (undefined8 *)0x0) {
+    uVar10 = _objc_retainAutorelease(uVar7);
+    *puVar3 = uVar10;
+  }
+  lVar8 = 0;
+  uVar14 = 0;
+LAB_7ff81ce8c132:
+  (*pcVar13)(uVar6);
+  (*pcVar13)(local_70);
+  (*pcVar13)(lVar8);
+  (*pcVar13)(local_68);
+  (*pcVar13)(local_60);
+  (*pcVar13)(uVar10);
+  (*pcVar13)(local_38);
+  (*pcVar13)(local_50);
+  (*pcVar13)(uVar5);
+  return uVar14 & 0xffffffff;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8bb3b ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /MobileActivationMacOS (HeadlessAnalyzer)  

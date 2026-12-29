@@ -1,0 +1,111 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1726 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3593 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (HeadlessProject)  
+INFO  REPORT: Processing project file: /BDS_BootPicker.pe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java '0000ded2' '000177bb'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_0000ded2 @ 0000ded2 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+undefined8 * FUN_0000ded2(undefined8 param_1,undefined8 *param_2)
+
+{
+  ulonglong uVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  
+  uVar1 = DAT_00022000;
+  puVar3 = (undefined8 *)0x0;
+  lVar2 = FUN_0001dc10();
+  if (lVar2 == -0x7ffffffffffffffb) {
+    puVar3 = FUN_000135a9(0);
+    if (puVar3 == (undefined8 *)0x0) {
+      puVar3 = (undefined8 *)0x0;
+      goto LAB_0000df79;
+    }
+    lVar2 = FUN_0001dc10();
+  }
+  *param_2 = 0;
+LAB_0000df79:
+  if (DAT_00022000 != uVar1) {
+                    /* WARNING: Subroutine does not return */
+    FUN_000010db(uVar1);
+  }
+  return puVar3;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 0000ded2 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_000177bb @ 000177bb ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+undefined8 * FUN_000177bb(undefined8 param_1,undefined8 param_2,undefined8 *param_3)
+
+{
+  ulonglong uVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  
+  uVar1 = DAT_00022000;
+  puVar3 = (undefined8 *)0x0;
+  lVar2 = FUN_0001dc10();
+  if (lVar2 == -0x7ffffffffffffffb) {
+    puVar3 = FUN_000135a9(0);
+    if (puVar3 == (undefined8 *)0x0) {
+      puVar3 = (undefined8 *)0x0;
+      goto LAB_00017858;
+    }
+    lVar2 = FUN_0001dc10();
+    if (-1 < lVar2) {
+    }
+  }
+  *param_3 = 0;
+LAB_00017858:
+  if (DAT_00022000 != uVar1) {
+                    /* WARNING: Subroutine does not return */
+    FUN_000010db(uVar1);
+  }
+  return puVar3;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 000177bb ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /BDS_BootPicker.pe (HeadlessAnalyzer)  

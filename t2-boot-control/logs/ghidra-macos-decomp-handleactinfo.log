@@ -1,0 +1,211 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3086 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (6957 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessProject)  
+INFO  REPORT: Processing project file: /macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java '1000185d6'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC _handleActivationInfo:activationData:options:withCompletionBlock: @ 1000185d6 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* Function Stack Size: 0x30 bytes */
+
+void MobileActivationMacOSDaemon::_handleActivationInfo_activationData_options_withCompletionBlock_
+               (ID param_1,SEL param_2,ID param_3,ID param_4,ID param_5,ID param_6,
+               undefined4 param_7)
+
+{
+  undefined *puVar1;
+  undefined *puVar2;
+  char cVar3;
+  undefined8 uVar4;
+  ID IVar5;
+  undefined8 uVar6;
+  long lVar7;
+  undefined8 uVar8;
+  undefined *local_100;
+  undefined8 local_f8;
+  code *local_f0;
+  undefined *local_e8;
+  ID local_e0;
+  undefined8 local_d8;
+  undefined8 *local_d0;
+  undefined *local_c8;
+  undefined8 local_c0;
+  code *local_b8;
+  undefined *local_b0;
+  undefined8 local_a8;
+  undefined8 local_a0;
+  undefined8 *local_98;
+  undefined8 local_90;
+  undefined1 local_88;
+  undefined8 local_80;
+  undefined8 local_78;
+  undefined8 local_70;
+  ID local_68;
+  undefined8 local_60;
+  undefined8 local_58;
+  undefined8 local_50;
+  long local_48;
+  undefined8 local_40;
+  long local_38;
+  
+  puVar1 = PTR__objc_retain_100072640;
+  local_58 = (*(code *)PTR__objc_retain_100072640)(param_3);
+  local_60 = (*(code *)puVar1)(param_4);
+  local_40 = (*(code *)puVar1)(param_5);
+  uVar4 = (*(code *)puVar1)(param_6);
+  local_a0 = 0;
+  local_90 = 0x2020000000;
+  local_88 = 0;
+  local_98 = &local_a0;
+  IVar5 = xpcQueue(param_1,PTR_s_xpcQueue_100080fc8);
+  uVar6 = _objc_retainAutoreleasedReturnValue(IVar5);
+  _dispatch_assert_queue_V2(uVar6);
+  (*(code *)PTR__objc_release_100072638)(uVar6);
+  local_100 = PTR___NSConcreteStackBlock_100072700;
+  local_f8 = 0xc2000000;
+  local_f0 = 
+  ___96__MobileActivationMacOSDaemon__handleActivationInfo_activationData_options_withCompletionBlock___block_invoke
+  ;
+  local_e8 = &___block_descriptor_56_e8_32s40bs48r_e17_v16__0__NSError_8l;
+  local_e0 = param_1;
+  local_d0 = &local_a0;
+  local_d8 = (*(code *)PTR__objc_retain_100072640)(uVar4);
+  local_70 = local_d8;
+  local_48 = _objc_retainBlock(&local_100);
+  puVar1 = PTR_s_dark_100080fd0;
+  IVar5 = dark(param_1,PTR_s_dark_100080fd0);
+  uVar6 = _objc_retainAutoreleasedReturnValue(IVar5);
+  local_80 = 0;
+  uVar4 = _copyActivationState(uVar6,0);
+  local_50 = _objc_retainAutoreleasedReturnValue(uVar4);
+  uVar4 = (*(code *)PTR__objc_retain_100072640)(local_80);
+  (*(code *)PTR__objc_release_100072638)(uVar6);
+  uVar6 = _isNSString(local_50);
+  lVar7 = _objc_retainAutoreleasedReturnValue(uVar6);
+  (*(code *)PTR__objc_release_100072638)(lVar7);
+  if (lVar7 == 0) {
+    local_38 = 0;
+    uVar6 = _createAndLogError("-[MobileActivationMacOSDaemon _handleActivationInfo:activationData:options:withCompletionBlock:]"
+                               ,0x344,_MobileActivationErrorDomain,0xffffffffffffffff,uVar4,
+                               &cf_Failedtoretrieveactivationstate_);
+    uVar6 = _objc_retainAutoreleasedReturnValue(uVar6);
+LAB_10001896b:
+    (*(code *)PTR__objc_release_100072638)(uVar4);
+  }
+  else {
+    cVar3 = (*(code *)PTR__objc_msgSend_100072610)
+                      (local_50,PTR_s_isEqualToString__100080eb0,_kMAActivationStateActivated);
+    if (cVar3 == '\0') {
+      *(undefined1 *)(local_98 + 3) = 1;
+    }
+    puVar2 = _kMAOptionsUseCommittedUIK;
+    uVar6 = (*(code *)PTR__objc_msgSend_100072610)
+                      (local_40,PTR_s_objectForKeyedSubscript__100080c50,_kMAOptionsUseCommittedUIK)
+    ;
+    local_38 = _objc_retainAutoreleasedReturnValue(uVar6);
+    if (local_38 != 0) {
+      uVar6 = _isNSNumber(local_38);
+      lVar7 = _objc_retainAutoreleasedReturnValue(uVar6);
+      (*(code *)PTR__objc_release_100072638)(lVar7);
+      if (lVar7 == 0) {
+        uVar6 = _createAndLogError("-[MobileActivationMacOSDaemon _handleActivationInfo:activationData:options:withCompletionBlock:]"
+                                   ,0x34e,_MobileActivationErrorDomain,0xffffffffffffffff,0,
+                                   &cf_Invalidoption_____,puVar2);
+        uVar6 = _objc_retainAutoreleasedReturnValue(uVar6);
+        goto LAB_10001896b;
+      }
+    }
+    IVar5 = dark(param_1,puVar1);
+    uVar8 = _objc_retainAutoreleasedReturnValue(IVar5);
+    local_78 = uVar4;
+    cVar3 = _storeUCRT(uVar8,local_60,local_40);
+    local_68 = param_1;
+    uVar6 = (*(code *)PTR__objc_retain_100072640)(local_78);
+    puVar1 = PTR__objc_release_100072638;
+    (*(code *)PTR__objc_release_100072638)(uVar4);
+    (*(code *)puVar1)(uVar8);
+    if (cVar3 == '\0') {
+      uVar4 = _createAndLogError("-[MobileActivationMacOSDaemon _handleActivationInfo:activationData:options:withCompletionBlock:]"
+                                 ,0x353,_MobileActivationErrorDomain,0xffffffffffffffff,uVar6,
+                                 &cf_FailedtostoreUCRT_);
+      uVar8 = _objc_retainAutoreleasedReturnValue(uVar4);
+      uVar4 = uVar6;
+      uVar6 = uVar8;
+      goto LAB_10001896b;
+    }
+    cVar3 = (*(code *)PTR__objc_msgSend_100072610)(local_38,PTR_s_boolValue_100080d80);
+    IVar5 = local_68;
+    if (cVar3 == '\0') {
+      local_c8 = PTR___NSConcreteStackBlock_100072700;
+      local_c0 = 0xc2000000;
+      local_b8 = 
+      ___96__MobileActivationMacOSDaemon__handleActivationInfo_activationData_options_withCompletionBlock___block_invoke_178
+      ;
+      local_b0 = &___block_descriptor_40_e8_32bs_e34_v24__0__NSDictionary_8__NSError_16l;
+      local_a8 = (*(code *)PTR__objc_retain_100072640)(local_48);
+      (*(code *)PTR__objc_msgSend_100072610)
+                (IVar5,PTR_s__issueDCRT_options_withCompletio_100081020,local_58,local_40,&local_c8)
+      ;
+      (*(code *)PTR__objc_release_100072638)(local_a8);
+      goto LAB_100018981;
+    }
+  }
+  (**(code **)(local_48 + 0x10))(local_48,uVar6);
+LAB_100018981:
+  puVar1 = PTR__objc_release_100072638;
+  (*(code *)PTR__objc_release_100072638)(local_48);
+  (*(code *)puVar1)(local_d8);
+  __Block_object_dispose(&local_a0,8);
+  (*(code *)puVar1)(local_38);
+  (*(code *)puVar1)(local_50);
+  (*(code *)puVar1)(uVar6);
+  (*(code *)puVar1)(local_70);
+  (*(code *)puVar1)(local_40);
+  (*(code *)puVar1)(local_60);
+  (*(code *)puVar1)(local_58);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 1000185d6 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  

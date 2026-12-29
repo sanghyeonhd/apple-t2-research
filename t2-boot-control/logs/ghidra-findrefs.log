@@ -1,0 +1,101 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1706 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3528 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessProject)  
+INFO  REPORT: Processing project file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: FindPolicyRefs  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/FindPolicyRefs.java (HeadlessAnalyzer)  
+INFO  FindPolicyRefs.java> STRING StartupManagerPolicy @ fffffff005b1a24b (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664f7f0  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664f8e4  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066504cc  DATA  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY StartupManagerPolicy hits=1 (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING StartupManagerManagedPolicy @ fffffff005b1a3d7 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664fccc  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664fd5c  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066504cc  DATA  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY StartupManagerManagedPolicy hits=1 (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING AppleSecureBootPolicy @ fffffff005b182a1 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664f454  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664f534  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066504cc  DATA  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff006652748  PARAM  FUN_fffffff006652700@fffffff006652700 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff006652798  DATA  FUN_fffffff006652700@fffffff006652700 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664e118  PARAM  FUN_fffffff00664dbe8@fffffff00664dbe8 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664e4a4  DATA  FUN_fffffff00664dbe8@fffffff00664dbe8 (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING AppleSecureBootPolicy @ fffffff005b6c075 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff006792ddc  PARAM  FUN_fffffff006792d48@fffffff006792d48 (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY AppleSecureBootPolicy hits=2 (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING AppleSecureBootUefiPolicy @ fffffff005b1a1d3 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664f5a8  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664f69c  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066504cc  DATA  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066527ec  PARAM  FUN_fffffff006652700@fffffff006652700 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00665283c  DATA  FUN_fffffff006652700@fffffff006652700 (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY AppleSecureBootUefiPolicy hits=1 (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING AppleSecureBootWindowsPolicy @ fffffff005b1a20c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664f6cc  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664f7c0  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066504cc  DATA  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY AppleSecureBootWindowsPolicy hits=1 (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING AppleSecureBootManagedPolicy @ fffffff005b1a34a (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664fa7c  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664fb0c  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066504cc  DATA  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY AppleSecureBootManagedPolicy hits=1 (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING AppleSecureBootWindowsManagedPolicy @ fffffff005b1a389 (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664fba4  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00664fc34  PARAM  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066504cc  DATA  FUN_fffffff00664f41c@fffffff00664f41c (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY AppleSecureBootWindowsManagedPolicy hits=1 (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING efi-boot-args @ fffffff005b19d1b (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff006653170  READ  FUN_fffffff0066530cc@fffffff0066530cc (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING efi-boot-args @ fffffff005b19d2a (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff00665328c  PARAM  FUN_fffffff0066530cc@fffffff0066530cc (GhidraScript)  
+INFO  FindPolicyRefs.java>    XREF fffffff0066532c4  DATA  FUN_fffffff0066530cc@fffffff0066530cc (GhidraScript)  
+INFO  FindPolicyRefs.java> STRING efi-boot-args @ fffffff005b19dab (GhidraScript)  
+INFO  FindPolicyRefs.java>    (no xrefs) (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY efi-boot-args hits=3 (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY efi-boot-device hits=0 (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY BootOrder hits=0 (GhidraScript)  
+INFO  FindPolicyRefs.java> SUMMARY Boot0080 hits=0 (GhidraScript)  
+INFO  FindPolicyRefs.java> DONE FindPolicyRefs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  

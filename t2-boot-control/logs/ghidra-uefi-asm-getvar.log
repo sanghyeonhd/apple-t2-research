@@ -1,0 +1,110 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1681 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3479 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (HeadlessProject)  
+INFO  REPORT: Processing project file: /BDS_BootPicker.pe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpAsm.java '0000ded2'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DumpAsm.java (HeadlessAnalyzer)  
+INFO  DumpAsm.java> FUNC FUN_0000ded2 0000ded2 .. 0000dfa1 (GhidraScript)  
+INFO  DumpAsm.java> 0000ded2  PUSH RBP (GhidraScript)  
+INFO  DumpAsm.java> 0000ded3  MOV RBP,RSP (GhidraScript)  
+INFO  DumpAsm.java> 0000ded6  PUSH R15 (GhidraScript)  
+INFO  DumpAsm.java> 0000ded8  PUSH R14 (GhidraScript)  
+INFO  DumpAsm.java> 0000deda  PUSH RSI (GhidraScript)  
+INFO  DumpAsm.java> 0000dedb  PUSH RDI (GhidraScript)  
+INFO  DumpAsm.java> 0000dedc  PUSH RBX (GhidraScript)  
+INFO  DumpAsm.java> 0000dedd  SUB RSP,0x38 (GhidraScript)  
+INFO  DumpAsm.java> 0000dee1  MOV RBX,R8 (GhidraScript)  
+INFO  DumpAsm.java> 0000dee4  MOV RDI,RDX (GhidraScript)  
+INFO  DumpAsm.java> 0000dee7  MOV R14,RCX (GhidraScript)  
+INFO  DumpAsm.java> 0000deea  LEA RAX,[0x22000] (GhidraScript)  
+INFO  DumpAsm.java> 0000def1  MOV RAX,qword ptr [RAX] (GhidraScript)  
+INFO  DumpAsm.java> 0000def4  MOV qword ptr [RBP + -0x30],RAX (GhidraScript)  
+INFO  DumpAsm.java> 0000def8  XOR ESI,ESI (GhidraScript)  
+INFO  DumpAsm.java> 0000defa  LEA R15,[RBP + -0x38] (GhidraScript)  
+INFO  DumpAsm.java> 0000defe  MOV qword ptr [R15],RSI (GhidraScript)  
+INFO  DumpAsm.java> 0000df01  MOV RAX,qword ptr [0x00023510] (GhidraScript)  
+INFO  DumpAsm.java> 0000df08  MOV R11,qword ptr [RAX + 0x48] (GhidraScript)  
+INFO  DumpAsm.java> 0000df0c  MOV qword ptr [RSP + 0x20],RSI (GhidraScript)  
+INFO  DumpAsm.java> 0000df11  LEA RDX,[0x22cc0] (GhidraScript)  
+INFO  DumpAsm.java> 0000df18  MOV R9,R15 (GhidraScript)  
+INFO  DumpAsm.java> 0000df1b  CALL 0x0001dc10 (GhidraScript)  
+INFO  DumpAsm.java> 0000df20  MOV RDX,-0x7ffffffffffffffb (GhidraScript)  
+INFO  DumpAsm.java> 0000df2a  MOV RCX,qword ptr [R15] (GhidraScript)  
+INFO  DumpAsm.java> 0000df2d  CMP RAX,RDX (GhidraScript)  
+INFO  DumpAsm.java> 0000df30  JNZ 0x0000df76 (GhidraScript)  
+INFO  DumpAsm.java> 0000df32  CALL 0x000135a9 (GhidraScript)  
+INFO  DumpAsm.java> 0000df37  TEST RAX,RAX (GhidraScript)  
+INFO  DumpAsm.java> 0000df3a  JZ 0x0000df70 (GhidraScript)  
+INFO  DumpAsm.java> 0000df3c  MOV RSI,RAX (GhidraScript)  
+INFO  DumpAsm.java> 0000df3f  MOV RAX,qword ptr [0x00023510] (GhidraScript)  
+INFO  DumpAsm.java> 0000df46  MOV R11,qword ptr [RAX + 0x48] (GhidraScript)  
+INFO  DumpAsm.java> 0000df4a  MOV qword ptr [RSP + 0x20],RSI (GhidraScript)  
+INFO  DumpAsm.java> 0000df4f  LEA RDX,[0x22cc0] (GhidraScript)  
+INFO  DumpAsm.java> 0000df56  LEA R9,[RBP + -0x38] (GhidraScript)  
+INFO  DumpAsm.java> 0000df5a  MOV RCX,R14 (GhidraScript)  
+INFO  DumpAsm.java> 0000df5d  MOV R8,RBX (GhidraScript)  
+INFO  DumpAsm.java> 0000df60  CALL 0x0001dc10 (GhidraScript)  
+INFO  DumpAsm.java> 0000df65  TEST RAX,RAX (GhidraScript)  
+INFO  DumpAsm.java> 0000df68  JS 0x0000df74 (GhidraScript)  
+INFO  DumpAsm.java> 0000df6a  MOV RCX,qword ptr [RBP + -0x38] (GhidraScript)  
+INFO  DumpAsm.java> 0000df6e  JMP 0x0000df76 (GhidraScript)  
+INFO  DumpAsm.java> 0000df70  XOR ESI,ESI (GhidraScript)  
+INFO  DumpAsm.java> 0000df72  JMP 0x0000df79 (GhidraScript)  
+INFO  DumpAsm.java> 0000df74  XOR ECX,ECX (GhidraScript)  
+INFO  DumpAsm.java> 0000df76  MOV qword ptr [RDI],RCX (GhidraScript)  
+INFO  DumpAsm.java> 0000df79  LEA RAX,[0x22000] (GhidraScript)  
+INFO  DumpAsm.java> 0000df80  MOV RAX,qword ptr [RAX] (GhidraScript)  
+INFO  DumpAsm.java> 0000df83  CMP RAX,qword ptr [RBP + -0x30] (GhidraScript)  
+INFO  DumpAsm.java> 0000df87  JNZ 0x0000df99 (GhidraScript)  
+INFO  DumpAsm.java> 0000df89  MOV RAX,RSI (GhidraScript)  
+INFO  DumpAsm.java> 0000df8c  ADD RSP,0x38 (GhidraScript)  
+INFO  DumpAsm.java> 0000df90  POP RBX (GhidraScript)  
+INFO  DumpAsm.java> 0000df91  POP RDI (GhidraScript)  
+INFO  DumpAsm.java> 0000df92  POP RSI (GhidraScript)  
+INFO  DumpAsm.java> 0000df93  POP R14 (GhidraScript)  
+INFO  DumpAsm.java> 0000df95  POP R15 (GhidraScript)  
+INFO  DumpAsm.java> 0000df97  POP RBP (GhidraScript)  
+INFO  DumpAsm.java> 0000df98  RET (GhidraScript)  
+INFO  DumpAsm.java> 0000df99  MOV RCX,qword ptr [RBP + -0x30] (GhidraScript)  
+INFO  DumpAsm.java> 0000df9d  CALL 0x000010db (GhidraScript)  
+INFO  DumpAsm.java> DONE DumpAsm (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /BDS_BootPicker.pe (HeadlessAnalyzer)  

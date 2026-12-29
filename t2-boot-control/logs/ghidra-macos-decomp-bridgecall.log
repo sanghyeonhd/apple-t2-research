@@ -1,0 +1,326 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1731 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3600 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-macos/MAC (HeadlessProject)  
+INFO  REPORT: Processing project file: /macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java '1000357a2' '100035122'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC _bridge_call_and_response @ 1000357a2 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void _bridge_call_and_response(undefined8 param_1,undefined8 param_2,undefined8 *param_3)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  undefined *puVar4;
+  undefined8 *puVar5;
+  char cVar6;
+  long lVar7;
+  undefined8 local_48;
+  undefined8 local_40;
+  undefined8 *local_38;
+  
+  lVar7 = 0;
+  local_48 = 0;
+  local_40 = 0;
+  local_38 = param_3;
+  cVar6 = _bridge_call_and_response_internal(param_1,param_2,&local_48,&local_40);
+  puVar4 = PTR__objc_retain_100072640;
+  uVar1 = (*(code *)PTR__objc_retain_100072640)(local_48);
+  uVar2 = (*(code *)puVar4)(local_40);
+  if (cVar6 != '\0') {
+    lVar7 = (*(code *)PTR__objc_retain_100072640)(uVar1);
+  }
+  puVar5 = local_38;
+  if ((local_38 != (undefined8 *)0x0) && (lVar7 == 0)) {
+    uVar3 = _objc_retainAutorelease(uVar2);
+    *puVar5 = uVar3;
+  }
+  puVar4 = PTR__objc_release_100072638;
+  (*(code *)PTR__objc_release_100072638)(uVar2);
+  (*(code *)puVar4)(uVar1);
+  _objc_autoreleaseReturnValue(lVar7);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 1000357a2 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC _bridge_call_and_response_internal @ 100035122 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+ulong _bridge_call_and_response_internal
+                (int param_1,undefined8 param_2,undefined8 *param_3,undefined8 *param_4)
+
+{
+  undefined *puVar1;
+  undefined *puVar2;
+  long lVar3;
+  ID IVar4;
+  undefined8 uVar5;
+  undefined **ppuVar6;
+  undefined8 uVar7;
+  long lVar8;
+  undefined *puVar9;
+  void *pvVar10;
+  undefined7 uVar12;
+  ulong uVar11;
+  undefined8 local_88;
+  long local_80;
+  ID local_78;
+  undefined8 *local_70;
+  long local_68;
+  long local_60;
+  long local_58;
+  undefined8 local_50;
+  long local_48;
+  undefined8 *local_40;
+  long local_38;
+  
+  lVar3 = (*(code *)PTR__objc_retain_100072640)(param_2);
+  local_80 = lVar3;
+  if (lVar3 == 0) {
+    uVar7 = 0;
+    uVar5 = _createMobileActivationError
+                      ("bridge_call_and_response_internal",0xa2,_MobileActivationErrorDomain,
+                       0xfffffffffffffffe,0,&cf_Invalidinput_);
+    uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+    local_78 = 0;
+    local_68 = 0;
+    lVar3 = 0;
+    local_48 = 0;
+    local_60 = 0;
+    local_38 = 0;
+    local_58 = 0;
+  }
+  else {
+    local_40 = param_4;
+    IVar4 = _objc_alloc(PTR__OBJC_CLASS___NSMutableDictionary_100072bd8);
+    IVar4 = NSMutableDictionary::initWithDictionary_
+                      (IVar4,PTR_s_initWithDictionary__100080f00,lVar3);
+    if (IVar4 == 0) {
+      uVar5 = _createMobileActivationError
+                        ("bridge_call_and_response_internal",0xa8,_MobileActivationErrorDomain,
+                         0xffffffffffffffff,0,&cf_Failedtocreatedictionary_);
+      uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+      local_78 = 0;
+LAB_1000352cc:
+      local_68 = 0;
+LAB_1000354a6:
+      uVar7 = 0;
+      lVar3 = 0;
+      local_48 = 0;
+      local_60 = 0;
+      local_38 = 0;
+      local_58 = 0;
+    }
+    else {
+      uVar5 = _copy_calling_process_name();
+      lVar3 = _objc_retainAutoreleasedReturnValue(uVar5);
+      local_78 = IVar4;
+      if (lVar3 == 0) {
+        uVar5 = _createMobileActivationError
+                          ("bridge_call_and_response_internal",0xae,_MobileActivationErrorDomain,
+                           0xffffffffffffffff,0,&cf_Failedtoretrieveprocessname_);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        goto LAB_1000352cc;
+      }
+      NSMutableDictionary::setObject_forKeyedSubscript_
+                (IVar4,PTR_s_setObject_forKeyedSubscript__100080c60,lVar3,_kMAHostProcessName);
+      local_68 = lVar3;
+      if (param_1 != 1) {
+        if (param_1 == 0) {
+          ppuVar6 = &_kMABridgeConnectionID;
+          goto LAB_1000352e4;
+        }
+        uVar7 = 0;
+LAB_10003545c:
+        uVar5 = _createMobileActivationError
+                          ("bridge_call_and_response_internal",0xc2,_MobileActivationErrorDomain,
+                           0xffffffffffffffff,uVar7,&cf_Failedtocreateremoteconnection_);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(uVar7);
+        goto LAB_1000354a6;
+      }
+      ppuVar6 = &_kMARecoveryLogBridgeConnectionID;
+LAB_1000352e4:
+      local_88 = 0;
+      local_70 = param_3;
+      uVar5 = _copyRemoteServiceConnection(*ppuVar6,&local_88);
+      lVar3 = _objc_retainAutoreleasedReturnValue(uVar5);
+      uVar5 = (*(code *)PTR__objc_retain_100072640)(local_88);
+      if (lVar3 == 0) {
+        uVar7 = _objc_retainAutorelease(uVar5);
+      }
+      else {
+        (*(code *)PTR__objc_retain_100072640)(lVar3);
+        uVar7 = 0;
+      }
+      puVar1 = PTR__objc_release_100072638;
+      (*(code *)PTR__objc_release_100072638)(uVar5);
+      (*(code *)puVar1)(lVar3);
+      uVar7 = (*(code *)PTR__objc_retain_100072640)(uVar7);
+      if (lVar3 == 0) goto LAB_10003545c;
+      local_50 = uVar7;
+      lVar8 = __CFXPCCreateXPCObjectFromCFObject(IVar4);
+      uVar7 = local_50;
+      local_58 = lVar3;
+      if (lVar8 == 0) {
+        uVar5 = _createMobileActivationError
+                          ("bridge_call_and_response_internal",200,_MobileActivationErrorDomain,
+                           0xffffffffffffffff,local_50,&cf_FailedtocreateXPCdictionary_____,IVar4);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(uVar7);
+        lVar3 = 0;
+        local_48 = 0;
+        local_60 = 0;
+        goto LAB_10003567c;
+      }
+      lVar3 = _xpc_dictionary_create(0,0,0);
+      puVar2 = PTR_s_UTF8String_100080d98;
+      puVar1 = _kMABridgeXPCRequestEncodedDictionary;
+      local_60 = lVar8;
+      if (lVar3 == 0) {
+        uVar5 = _createMobileActivationError
+                          ("bridge_call_and_response_internal",0xce,_MobileActivationErrorDomain,
+                           0xffffffffffffffff,0,&cf_Failedtocreatexpcdictionary_);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(local_50);
+        lVar3 = 0;
+LAB_100035674:
+        local_48 = 0;
+        goto LAB_10003567c;
+      }
+      uVar5 = (*(code *)PTR__objc_msgSend_100072610)
+                        (_kMABridgeXPCRequestEncodedDictionary,PTR_s_UTF8String_100080d98);
+      _xpc_dictionary_set_value(lVar3,uVar5,lVar8);
+      if (local_70 == (undefined8 *)0x0) {
+        _xpc_remote_connection_send_message(local_58,lVar3);
+        uVar12 = (undefined7)((ulong)puVar1 >> 8);
+        local_38 = 0;
+        local_48 = 0;
+        uVar7 = 0;
+LAB_10003561d:
+        uVar11 = CONCAT71(uVar12,1);
+        uVar5 = local_50;
+        goto LAB_1000354f2;
+      }
+      lVar8 = _xpc_remote_connection_send_message_with_reply_sync(local_58,lVar3);
+      if (lVar8 == 0) {
+        uVar5 = _createMobileActivationError
+                          ("bridge_call_and_response_internal",0xd7,_MobileActivationErrorDomain,
+                           0xffffffffffffffff,0,&cf_FailedtoreceiveXPCreply_);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(local_50);
+        goto LAB_100035674;
+      }
+      puVar9 = (undefined *)_xpc_get_type(lVar8);
+      local_48 = lVar8;
+      if (puVar9 == PTR___xpc_type_dictionary_100072790) {
+        uVar5 = (*(code *)PTR__objc_msgSend_100072610)
+                          (_kMABridgeXPCResponseEncodedDictionary,puVar2);
+        uVar5 = _xpc_dictionary_get_value(lVar8,uVar5);
+        local_38 = _objc_retainAutoreleasedReturnValue(uVar5);
+        if (local_38 == 0) {
+          uVar5 = _createMobileActivationError
+                            ("bridge_call_and_response_internal",0xe4,_MobileActivationErrorDomain,
+                             0xfffffffffffffffe,0,&cf_XPCmessagemissingkey_______,puVar1,lVar8);
+          uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+          (*(code *)PTR__objc_release_100072638)(local_50);
+          goto LAB_10003567c;
+        }
+        uVar7 = __CFXPCCreateCFObjectFromXPCObject(local_38);
+        uVar5 = _isNSDictionary(uVar7);
+        lVar8 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(lVar8);
+        if (lVar8 != 0) {
+          uVar7 = _objc_retainAutorelease(uVar7);
+          *local_70 = uVar7;
+          uVar12 = (undefined7)((ulong)lVar8 >> 8);
+          goto LAB_10003561d;
+        }
+        uVar5 = _createMobileActivationError
+                          ("bridge_call_and_response_internal",0xea,_MobileActivationErrorDomain,
+                           0xffffffffffffffff,0,&cf_FailedtocreatedictionaryfromXPCmessage_);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(local_50);
+      }
+      else {
+        pvVar10 = (void *)_xpc_copy_description(lVar8);
+        uVar5 = _createMobileActivationError
+                          ("bridge_call_and_response_internal",0xdd,_MobileActivationErrorDomain,
+                           0xffffffffffffffff,0,&cf_Unexpectedmessage__s,pvVar10);
+        uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+        (*(code *)PTR__objc_release_100072638)(local_50);
+        _free(pvVar10);
+LAB_10003567c:
+        uVar7 = 0;
+        local_38 = 0;
+      }
+    }
+    param_4 = local_40;
+  }
+  if (param_4 == (undefined8 *)0x0) {
+    uVar11 = 0;
+  }
+  else {
+    uVar5 = _objc_retainAutorelease(uVar5);
+    *param_4 = uVar5;
+    uVar11 = 0;
+  }
+LAB_1000354f2:
+  puVar1 = PTR__objc_release_100072638;
+  (*(code *)PTR__objc_release_100072638)(local_58);
+  (*(code *)puVar1)(local_38);
+  (*(code *)puVar1)(local_60);
+  (*(code *)puVar1)(local_48);
+  (*(code *)puVar1)(lVar3);
+  (*(code *)puVar1)(local_68);
+  (*(code *)puVar1)(uVar5);
+  (*(code *)puVar1)(local_78);
+  (*(code *)puVar1)(uVar7);
+  (*(code *)puVar1)(local_80);
+  return uVar11 & 0xffffffff;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 100035122 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /macos_mobileactivationd.x86_64 (HeadlessAnalyzer)  

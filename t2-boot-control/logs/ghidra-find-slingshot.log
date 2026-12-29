@@ -1,0 +1,65 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1695 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3494 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessProject)  
+INFO  REPORT: Processing project file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: FindAnyRefs.java 'FvAppSlingShot' 'recovery-boot-mode' '_vfs_is_basesystem' 'BaseSystem'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/FindAnyRefs.java (HeadlessAnalyzer)  
+INFO  FindAnyRefs.java> STRING [FvAppSlingShot] @ fffffff005b1ac66 (GhidraScript)  
+INFO  FindAnyRefs.java>    XREF fffffff006f1dac8  DATA  (no func) (GhidraScript)  
+INFO  FindAnyRefs.java> SUMMARY [FvAppSlingShot] hits=1 (GhidraScript)  
+INFO  FindAnyRefs.java> STRING [recovery-boot-mode] @ fffffff005951105 (GhidraScript)  
+INFO  FindAnyRefs.java>    (no xrefs) (GhidraScript)  
+INFO  FindAnyRefs.java> STRING [recovery-boot-mode] @ fffffff0070a7245 (GhidraScript)  
+INFO  FindAnyRefs.java>    (no xrefs) (GhidraScript)  
+INFO  FindAnyRefs.java> STRING [recovery-boot-mode] @ fffffff0070a7268 (GhidraScript)  
+INFO  FindAnyRefs.java>    (no xrefs) (GhidraScript)  
+INFO  FindAnyRefs.java> SUMMARY [recovery-boot-mode] hits=3 (GhidraScript)  
+INFO  FindAnyRefs.java> STRING [_vfs_is_basesystem] @ fffffff007b41df3 (GhidraScript)  
+INFO  FindAnyRefs.java>    (no xrefs) (GhidraScript)  
+INFO  FindAnyRefs.java> STRING [_vfs_is_basesystem] @ fffffff007beeafa (GhidraScript)  
+INFO  FindAnyRefs.java>    XREF fffffff007bbf528  DATA  (no func) (GhidraScript)  
+INFO  FindAnyRefs.java> SUMMARY [_vfs_is_basesystem] hits=2 (GhidraScript)  
+INFO  FindAnyRefs.java> STRING [BaseSystem] @ fffffff005bc354c (GhidraScript)  
+INFO  FindAnyRefs.java>    XREF fffffff006f77858  DATA  (no func) (GhidraScript)  
+INFO  FindAnyRefs.java> SUMMARY [BaseSystem] hits=1 (GhidraScript)  
+INFO  FindAnyRefs.java> DONE FindAnyRefs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  

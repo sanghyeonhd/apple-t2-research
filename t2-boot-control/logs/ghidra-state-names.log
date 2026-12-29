@@ -1,0 +1,65 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1689 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3493 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessProject)  
+INFO  REPORT: Processing project file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpStringTable.java 'fffffff006f1da90' '18'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DumpStringTable.java (HeadlessAnalyzer)  
+INFO  DumpStringTable.java> 0 fffffff005b1ac30  Invalid (GhidraScript)  
+INFO  DumpStringTable.java> 1 fffffff005b1ac38  Off (GhidraScript)  
+INFO  DumpStringTable.java> 2 fffffff005b1ac3c  PEI (GhidraScript)  
+INFO  DumpStringTable.java> 3 fffffff005b1ac40  DXE (GhidraScript)  
+INFO  DumpStringTable.java> 4 fffffff005b1ac44  EarlyBDS (GhidraScript)  
+INFO  DumpStringTable.java> 5 fffffff005b1ac4d  FvAppBootPicker (GhidraScript)  
+INFO  DumpStringTable.java> 6 fffffff005b1ac5d  FvAppTDM (GhidraScript)  
+INFO  DumpStringTable.java> 7 fffffff005b1ac66  FvAppSlingShot (GhidraScript)  
+INFO  DumpStringTable.java> 8 fffffff005b1ac75  FvAppPasswordUI (GhidraScript)  
+INFO  DumpStringTable.java> 9 fffffff005b1ac85  LateBDS (GhidraScript)  
+INFO  DumpStringTable.java> 10 fffffff005b1ac8d  RecoveryOS (GhidraScript)  
+INFO  DumpStringTable.java> 11 fffffff005b1ac98  Diags (GhidraScript)  
+INFO  DumpStringTable.java> 12 fffffff005b1ac9e  MacOS (GhidraScript)  
+INFO  DumpStringTable.java> 13 fffffff005b1aca4  OtherOS (GhidraScript)  
+INFO  DumpStringTable.java> 14 fffffff005b1acac  ExitBS (GhidraScript)  
+INFO  DumpStringTable.java> 15 fffffff005b1acb3  S3 (GhidraScript)  
+INFO  DumpStringTable.java> 16 fffffff005b1acb6  S4 (GhidraScript)  
+INFO  DumpStringTable.java> 17 fffffff007c35648   (GhidraScript)  
+INFO  DumpStringTable.java> DONE DumpStringTable (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  

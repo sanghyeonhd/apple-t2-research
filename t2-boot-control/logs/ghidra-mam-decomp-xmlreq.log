@@ -1,0 +1,141 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2931 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (6433 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessProject)  
+INFO  REPORT: Processing project file: /MobileActivationMacOS (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java '7ff81ce8e936'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC _createXMLRequest @ 7ff81ce8e936 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+ulong _createXMLRequest(undefined8 param_1,long *param_2,undefined8 *param_3)
+
+{
+  code *pcVar1;
+  long *plVar2;
+  undefined8 uVar3;
+  long lVar4;
+  long lVar5;
+  undefined8 uVar6;
+  undefined8 uVar7;
+  cfstringStruct *pcVar8;
+  ulong uVar9;
+  undefined8 local_48;
+  long local_40;
+  long *local_38;
+  
+  local_40 = (*_DAT_7ff84005e578)();
+  if (local_40 == 0) {
+    lVar4 = 0;
+    uVar3 = _createMobileActivationError
+                      ("createXMLRequest",0x39,_MobileActivationErrorDomain,0xfffffffffffffffe,0,
+                       &cfstringStruct_7ff8429bd068);
+    uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+  }
+  else {
+    local_48 = 0;
+    uVar3 = (*_DAT_7ff84005e4f0)(_DAT_7ff84001cdf0,PTR_DAT_7ff8429bf178,local_40,100,0,&local_48);
+    lVar4 = _objc_retainAutoreleasedReturnValue(uVar3);
+    uVar3 = (*_DAT_7ff84005e578)(local_48);
+    if (lVar4 == 0) {
+      pcVar8 = &cfstringStruct_7ff8429be9a8;
+      lVar4 = 0;
+      uVar7 = 0x43;
+      uVar6 = uVar3;
+    }
+    else {
+      lVar5 = _objc_alloc_init(_DAT_7ff84001ccf8);
+      pcVar1 = _DAT_7ff84005e4f0;
+      if (lVar5 != 0) {
+        local_38 = param_2;
+        (*_DAT_7ff84005e4f0)(lVar5,PTR_DAT_7ff8429bf1b8,0);
+        (*pcVar1)((double)_NETWORK_TIMEOUT_SECONDS,lVar5,PTR_DAT_7ff8429bf1c0);
+        (*pcVar1)(lVar5,PTR_DAT_7ff8429bf1c8,&cfstringStruct_7ff8429bd0a8);
+        uVar6 = (*pcVar1)(_DAT_7ff84001cea8,PTR_DAT_7ff8429bf1d0,&cfstringStruct_7ff8429be9c8);
+        uVar6 = _objc_retainAutoreleasedReturnValue(uVar6);
+        (*pcVar1)(lVar5,PTR_DAT_7ff8429bf1d8,uVar6,&cfstringStruct_7ff8429bd0c8);
+        (*_DAT_7ff84005e560)(uVar6);
+        uVar6 = _DAT_7ff84001cea8;
+        uVar7 = (*pcVar1)(lVar4,PTR_DAT_7ff8429bf1e0);
+        uVar6 = (*pcVar1)(uVar6,PTR_DAT_7ff8429bf1d0,&cfstringStruct_7ff8429bd0e8,uVar7);
+        uVar6 = _objc_retainAutoreleasedReturnValue(uVar6);
+        (*pcVar1)(lVar5,PTR_DAT_7ff8429bf1d8,uVar6,&cfstringStruct_7ff8429bd108);
+        (*_DAT_7ff84005e560)(uVar6);
+        (*pcVar1)(lVar5,PTR_DAT_7ff8429bf1e8,lVar4);
+        plVar2 = local_38;
+        uVar9 = CONCAT71((int7)((ulong)uVar6 >> 8),1);
+        if (local_38 != (long *)0x0) {
+          lVar5 = _objc_retainAutorelease(lVar5);
+          *plVar2 = lVar5;
+        }
+        goto LAB_7ff81ce8eb9b;
+      }
+      pcVar8 = &cfstringStruct_7ff8429bd088;
+      uVar7 = 0x4a;
+      uVar6 = 0;
+    }
+    uVar6 = _createMobileActivationError
+                      ("createXMLRequest",uVar7,_MobileActivationErrorDomain,0xffffffffffffffff,
+                       uVar6,pcVar8);
+    uVar6 = _objc_retainAutoreleasedReturnValue(uVar6);
+    (*_DAT_7ff84005e560)(uVar3);
+    uVar3 = uVar6;
+  }
+  if (param_3 != (undefined8 *)0x0) {
+    uVar3 = _objc_retainAutorelease(uVar3);
+    *param_3 = uVar3;
+  }
+  uVar9 = 0;
+  lVar5 = 0;
+LAB_7ff81ce8eb9b:
+  pcVar1 = _DAT_7ff84005e560;
+  (*_DAT_7ff84005e560)(lVar4);
+  (*pcVar1)(lVar5);
+  (*pcVar1)(uVar3);
+  (*pcVar1)(local_40);
+  return uVar9 & 0xffffffff;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8e936 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /MobileActivationMacOS (HeadlessAnalyzer)  

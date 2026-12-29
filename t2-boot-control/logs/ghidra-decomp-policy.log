@@ -1,0 +1,984 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1740 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3549 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra/T2Boot (HeadlessProject)  
+INFO  REPORT: Processing project file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java 'fffffff00664f41c' 'fffffff006652700' 'fffffff00664dbe8' 'fffffff006792d48' 'fffffff0066530cc'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff00664f41c @ fffffff00664f41c ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void FUN_fffffff00664f41c(long param_1)
+
+{
+  uint uVar1;
+  code *pcVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 *puVar5;
+  undefined1 *puVar6;
+  OSDictionary *pOVar7;
+  long *plVar8;
+  OSMetaClassBase *pOVar9;
+  long *plVar10;
+  long lVar11;
+  char *pcVar12;
+  void *pvVar13;
+  ulong uVar14;
+  undefined8 uVar15;
+  undefined8 uVar16;
+  OSMetaClass *pOVar17;
+  undefined **ppuVar18;
+  undefined1 local_85;
+  undefined1 local_84;
+  undefined1 local_83;
+  undefined1 local_82;
+  undefined1 local_81;
+  undefined4 local_80;
+  undefined1 local_7a;
+  undefined1 local_79;
+  long *local_78;
+  undefined4 local_6c;
+  undefined4 local_68;
+  char local_61;
+  
+  local_61 = '\0';
+  local_78 = (long *)0x0;
+  local_6c = 0;
+  local_68 = 1;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_61,"AppleSecureBootPolicy",&DAT_fffffff005b0b478,&local_6c,
+                     &local_68,&local_78);
+  if (iVar3 != 0) goto LAB_fffffff006650450;
+  if (local_61 == '\0') {
+    puVar6 = (undefined1 *)(**(code **)(*local_78 + 0xd8))();
+    *(undefined1 *)(param_1 + 0x22f) = *puVar6;
+  }
+  else {
+    if ((*(byte *)(param_1 + 0x261) & 1) != 0) {
+      if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+        _IOLog("%s - AppleSecureBoot \'dmsb\' tag found in MacEFI.img4\n");
+      }
+      *(undefined1 *)(param_1 + 0x22f) = 0;
+    }
+    iVar3 = FUN_fffffff00664e4e4("macefi.secure_boot_policy",param_1 + 0x22f,1);
+    if ((iVar3 != 0) && ((DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - %s boot argument found, using value of %u\n");
+    }
+  }
+  iVar3 = FUN_fffffff00665293c
+                    (param_1,&local_61,"AppleSecureBootPolicy",&DAT_fffffff005b0b478,0x10000007,1,
+                     param_1 + 0x22f);
+  if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+  if (local_78 != (long *)0x0) {
+    (**(code **)(*local_78 + 0x28))();
+  }
+  local_78 = (long *)0x0;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - %s final value is %u\n");
+  }
+  local_68 = 1;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_61,"AppleSecureBootUefiPolicy",&DAT_fffffff005b0b478,&local_6c,
+                     &local_68,&local_78);
+  if (iVar3 != 0) goto LAB_fffffff006650450;
+  if (local_61 == '\0') {
+    puVar6 = (undefined1 *)(**(code **)(*local_78 + 0xd8))();
+    *(undefined1 *)(param_1 + 0x230) = *puVar6;
+  }
+  else {
+    iVar3 = FUN_fffffff00664e4e4("macefi.secure_boot_uefi_policy",param_1 + 0x230,1);
+    if ((iVar3 != 0) && ((DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - %s boot argument found, using value of %u\n");
+    }
+  }
+  if (local_78 != (long *)0x0) {
+    (**(code **)(*local_78 + 0x28))();
+  }
+  local_78 = (long *)0x0;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - %s final value is %u\n");
+  }
+  iVar3 = FUN_fffffff00665293c
+                    (param_1,&local_61,"AppleSecureBootUefiPolicy",&DAT_fffffff005b0b478,0x10000007,
+                     1,param_1 + 0x230);
+  if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+  local_79 = 0;
+  local_68 = 1;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_61,"AppleSecureBootWindowsPolicy",&DAT_fffffff005b0b478,
+                     &local_6c,&local_68,&local_78);
+  if (iVar3 != 0) goto LAB_fffffff006650450;
+  if (local_61 == '\0') {
+    puVar6 = (undefined1 *)(**(code **)(*local_78 + 0xd8))();
+    local_79 = *puVar6;
+  }
+  else {
+    iVar3 = FUN_fffffff00664e4e4("macefi.secure_boot_windows_policy",&local_79,1);
+    if ((iVar3 != 0) && ((DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - %s boot argument found, using value of %u\n");
+    }
+  }
+  if (local_78 != (long *)0x0) {
+    (**(code **)(*local_78 + 0x28))();
+  }
+  local_78 = (long *)0x0;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - %s final value is %u\n");
+  }
+  iVar3 = FUN_fffffff00665293c
+                    (param_1,&local_61,"AppleSecureBootWindowsPolicy",&DAT_fffffff005b0b478,
+                     0x10000007,1,&local_79);
+  if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+  local_7a = 0;
+  local_68 = 1;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_61,"StartupManagerPolicy",&DAT_fffffff005b0b518,&local_6c,
+                     &local_68,&local_78);
+  if (iVar3 != 0) goto LAB_fffffff006650450;
+  if (local_61 == '\0') {
+    puVar6 = (undefined1 *)(**(code **)(*local_78 + 0xd8))();
+    local_7a = *puVar6;
+  }
+  else {
+    iVar3 = FUN_fffffff00664e4e4("macefi.startup_manager_policy",&local_7a,1);
+    if ((iVar3 != 0) && ((DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - %s boot argument found, using value of %u\n");
+    }
+  }
+  if (local_78 != (long *)0x0) {
+    (**(code **)(*local_78 + 0x28))();
+  }
+  local_78 = (long *)0x0;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - %s final value is %u\n");
+  }
+  iVar3 = FUN_fffffff00665293c
+                    (param_1,&local_61,"StartupManagerPolicy",&DAT_fffffff005b0b518,0x10000007,1,
+                     &local_7a);
+  if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+  local_80 = 10;
+  local_68 = 4;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_61,"FirmwareSecurityMitigationsPolicy",&DAT_fffffff005b0b528,
+                     &local_6c,&local_68,&local_78);
+  if (iVar3 != 0) goto LAB_fffffff006650450;
+  if (local_61 == '\0') {
+    puVar5 = (undefined4 *)(**(code **)(*local_78 + 0xd8))();
+    local_80 = *puVar5;
+  }
+  else {
+    iVar3 = FUN_fffffff00664e4e4("macefi.firmware_security_mitigations_policy",&local_80,4);
+    if ((iVar3 != 0) && ((DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - %s boot argument found, using value of 0x%x\n");
+    }
+  }
+  if (local_78 != (long *)0x0) {
+    (**(code **)(*local_78 + 0x28))();
+  }
+  local_78 = (long *)0x0;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - %s final value published is %u\n");
+  }
+  iVar3 = FUN_fffffff00665293c
+                    (param_1,&local_61,"FirmwareSecurityMitigationsPolicy",&DAT_fffffff005b0b528,
+                     0x10000007,4,&local_80);
+  if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+  local_81 = 0;
+  iVar3 = FUN_fffffff00665293c
+                    (param_1,&local_61,"AppleSecureVariableWriteInRecoveryTest",
+                     &DAT_fffffff005b0b478,0x10000007,1,&local_81);
+  if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+  local_82 = 0;
+  local_68 = 1;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_61,"AppleSecureBootManagedPolicy",&DAT_fffffff005b0b478,
+                     &local_6c,&local_68,&local_78);
+  plVar8 = local_78;
+  if (iVar3 != 0) goto LAB_fffffff006650450;
+  if (local_61 == '\0') {
+    puVar6 = (undefined1 *)(**(code **)(*local_78 + 0xd8))(local_78);
+    local_82 = *puVar6;
+LAB_fffffff00664fb50:
+    (**(code **)(*plVar8 + 0x28))(plVar8);
+  }
+  else {
+    iVar3 = FUN_fffffff00664e4e4("macefi.secure_boot_managed_policy",&local_82,1);
+    if ((iVar3 != 0) && ((DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - %s boot argument found, using value of %u\n");
+    }
+    iVar3 = FUN_fffffff00665293c
+                      (param_1,&local_61,"AppleSecureBootManagedPolicy",&DAT_fffffff005b0b478,7,1,
+                       &local_82);
+    if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+    plVar8 = local_78;
+    if (local_78 != (long *)0x0) goto LAB_fffffff00664fb50;
+  }
+  local_78 = (long *)0x0;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - %s final value is %u\n");
+  }
+  local_83 = 0;
+  local_68 = 1;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_61,"AppleSecureBootWindowsManagedPolicy",&DAT_fffffff005b0b478,
+                     &local_6c,&local_68,&local_78);
+  plVar8 = local_78;
+  if (iVar3 != 0) goto LAB_fffffff006650450;
+  if (local_61 == '\0') {
+    puVar6 = (undefined1 *)(**(code **)(*local_78 + 0xd8))(local_78);
+    local_83 = *puVar6;
+LAB_fffffff00664fc78:
+    (**(code **)(*plVar8 + 0x28))(plVar8);
+  }
+  else {
+    iVar3 = FUN_fffffff00664e4e4("macefi.secure_boot_windows_managed_policy",&local_83,1);
+    if ((iVar3 != 0) && ((DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - %s boot argument found, using value of %u\n");
+    }
+    iVar3 = FUN_fffffff00665293c
+                      (param_1,&local_61,"AppleSecureBootWindowsManagedPolicy",&DAT_fffffff005b0b478
+                       ,7,1,&local_83);
+    if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+    plVar8 = local_78;
+    if (local_78 != (long *)0x0) goto LAB_fffffff00664fc78;
+  }
+  local_78 = (long *)0x0;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - %s final value is %u\n");
+  }
+  local_84 = 0;
+  local_68 = 1;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_61,"StartupManagerManagedPolicy",&DAT_fffffff005b0b518,&local_6c
+                     ,&local_68,&local_78);
+  plVar8 = local_78;
+  if (iVar3 != 0) {
+LAB_fffffff006650450:
+                    /* WARNING: Subroutine does not return */
+    _panic("\"nvramGetVariableBridgeOS ret=0x%08x\" @%s:%d");
+  }
+  if (local_61 == '\0') {
+    puVar6 = (undefined1 *)(**(code **)(*local_78 + 0xd8))(local_78);
+    local_84 = *puVar6;
+LAB_fffffff00664fda0:
+    (**(code **)(*plVar8 + 0x28))(plVar8);
+  }
+  else {
+    iVar3 = FUN_fffffff00664e4e4("macefi.startup_manager_managed_policy",&local_84,1);
+    if ((iVar3 != 0) && ((DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - %s boot argument found, using value of %u\n");
+    }
+    iVar3 = FUN_fffffff00665293c
+                      (param_1,&local_61,"StartupManagerManagedPolicy",&DAT_fffffff005b0b518,7,1,
+                       &local_84);
+    if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+    plVar8 = local_78;
+    if (local_78 != (long *)0x0) goto LAB_fffffff00664fda0;
+  }
+  local_78 = (long *)0x0;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - %s final value is %u\n");
+  }
+  FUN_fffffff00665293c(param_1,&local_61,&DAT_fffffff005b1a419,&DAT_fffffff005b0b538,0,0,0);
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - Attempt to delete %s returned: ret=0x%08x VarReturnValue=0x%08x\n");
+  }
+  iVar3 = FUN_fffffff00665293c
+                    (param_1,&local_61,&DAT_fffffff005b1a419,&DAT_fffffff005b0b538,0x10000027,
+                     DAT_fffffff005b0b8dc,&DAT_fffffff005b0b580);
+  if ((iVar3 == 0) && (local_61 == '\0')) {
+    FUN_fffffff00665293c(param_1,&local_61,&DAT_fffffff005b1a462,&DAT_fffffff005b0b538,0,0,0);
+    if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+      _IOLog("%s - Attempt to delete %s returned: ret=0x%08x VarReturnValue=0x%08x\n");
+    }
+    iVar3 = FUN_fffffff00665293c
+                      (param_1,&local_61,&DAT_fffffff005b1a462,&DAT_fffffff005b0b538,0x10000027,
+                       DAT_fffffff005b0b3cc,&DAT_fffffff005b0b068);
+    if ((iVar3 == 0) && (local_61 == '\0')) {
+      FUN_fffffff00665293c(param_1,&local_61,&DAT_fffffff005b1a466,&DAT_fffffff005b0b548,0,0,0);
+      if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+        _IOLog("%s - Attempt to delete %s returned: ret=0x%08x VarReturnValue=0x%08x\n");
+      }
+      iVar3 = FUN_fffffff00665293c
+                        (param_1,&local_61,&DAT_fffffff005b1a466,&DAT_fffffff005b0b548,0x10000027,
+                         DAT_fffffff005b0afe8,&DAT_fffffff005b0a9e0);
+      if ((iVar3 == 0) && (local_61 == '\0')) {
+        FUN_fffffff00665293c(param_1,&local_61,&DAT_fffffff005b1a469,&DAT_fffffff005b0b548,0,0,0);
+        if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+          _IOLog("%s - Attempt to delete %s returned: ret=0x%08x VarReturnValue=0x%08x\n");
+        }
+        iVar3 = FUN_fffffff00665293c
+                          (param_1,&local_61,&DAT_fffffff005b1a469,&DAT_fffffff005b0b548,0x10000027,
+                           DAT_fffffff005b0c76c,&DAT_fffffff005b0b8e0);
+        if ((iVar3 == 0) && (local_61 == '\0')) {
+          FUN_fffffff00665293c(param_1,&local_61,"BridgeOSVersion",&DAT_fffffff005b0b458,0,0,0);
+          if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+            _IOLog("%s - Attempt to delete %s returned: ret=0x%08x VarReturnValue=0x%08x\n");
+          }
+          FUN_fffffff00665293c
+                    (param_1,&local_61,"BridgeOSBootSessionUUID",&DAT_fffffff005b0b458,0,0,0);
+          if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+            _IOLog("%s - Attempt to delete %s returned: ret=0x%08x VarReturnValue=0x%08x\n");
+          }
+          FUN_fffffff00665293c
+                    (param_1,&local_61,"BridgeOSPanicWatchdogEnabled",&DAT_fffffff005b0b458,0,0,0);
+          if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+            _IOLog("%s - Attempt to delete %s returned: ret=0x%08x VarReturnValue=0x%08x\n");
+          }
+          FUN_fffffff0066530cc(param_1);
+          pOVar7 = (OSDictionary *)IOService::nameMatching("options",(OSDictionary *)0x0);
+          if (pOVar7 != (OSDictionary *)0x0) {
+            plVar8 = (long *)IOService::waitForMatchingService(pOVar7,0xffffffffffffffff);
+            if (plVar8 != (long *)0x0) {
+              pOVar9 = (OSMetaClassBase *)
+                       (**(code **)(*plVar8 + 0x118))(plVar8,"panicmedic-panic-count");
+              pOVar17 = *(OSMetaClass **)PTR_metaClass_fffffff006f1c420;
+              plVar10 = (long *)OSMetaClassBase::safeMetaCast(pOVar9,pOVar17);
+              if ((plVar10 != (long *)0x0) &&
+                 (lVar11 = (**(code **)(*plVar10 + 0xd8))(), lVar11 != 0)) {
+                iVar3 = FUN_fffffff00665293c
+                                  (param_1,&local_61,"panicmedic-panic-count",&DAT_fffffff005b0b458,
+                                   0,0,0);
+                if (iVar3 != 0) {
+LAB_fffffff0066503c0:
+                    /* WARNING: Subroutine does not return */
+                  _panic("\"delete via SetVariable %s failed: ret=0x%08x\\n\" @%s:%d");
+                }
+                iVar3 = (**(code **)(*plVar10 + 0xa0))(plVar10);
+                uVar1 = iVar3 + 1;
+                pcVar12 = operator_new__((ulong)uVar1);
+                iVar3 = (**(code **)(*plVar10 + 0xa0))(plVar10);
+                if (uVar1 < iVar3 + 1U) {
+LAB_fffffff0066504dc:
+                    /* WARNING: Does not return */
+                  pcVar2 = (code *)SoftwareBreakpoint(0xbffe,0xfffffff0066504e0);
+                  (*pcVar2)();
+                }
+                ___bzero(pcVar12,(ulong)(iVar3 + 1U));
+                pvVar13 = (void *)(**(code **)(*plVar10 + 0xd8))(plVar10);
+                uVar4 = (**(code **)(*plVar10 + 0xa0))(plVar10);
+                if (uVar1 < uVar4) goto LAB_fffffff0066504dc;
+                _memcpy(pcVar12,pvVar13,(ulong)uVar4);
+                uVar14 = _strtoul(pcVar12,(char **)0x0,0x10);
+                operator_delete__(pcVar12);
+                if (uVar14 - 1 < 0xfe) {
+                  local_85 = (undefined1)uVar14;
+                  iVar3 = FUN_fffffff00665293c
+                                    (param_1,&local_61,"panicmedic-panic-count",
+                                     &DAT_fffffff005b0b458,0x10000003,1,&local_85);
+                  if ((iVar3 != 0) || (local_61 != '\0')) goto LAB_fffffff0066504d0;
+                }
+              }
+              pcVar12 = "battery-health";
+              ppuVar18 = &PTR_s_fm_account_masked_fffffff006f1d960;
+              do {
+                pOVar9 = (OSMetaClassBase *)(**(code **)(*plVar8 + 0x118))(plVar8,pcVar12);
+                plVar10 = (long *)OSMetaClassBase::safeMetaCast(pOVar9,pOVar17);
+                if ((plVar10 != (long *)0x0) &&
+                   (lVar11 = (**(code **)(*plVar10 + 0xd8))(), lVar11 != 0)) {
+                  iVar3 = FUN_fffffff00665293c(param_1,&local_61,pcVar12,ppuVar18 + -2,0,0,0);
+                  if (iVar3 != 0) goto LAB_fffffff0066503c0;
+                  uVar15 = (**(code **)(*plVar10 + 0xa0))(plVar10);
+                  uVar16 = (**(code **)(*plVar10 + 0xd8))(plVar10);
+                  iVar3 = FUN_fffffff00665293c
+                                    (param_1,&local_61,pcVar12,ppuVar18 + -2,0x10000007,uVar15,
+                                     uVar16);
+                  if (iVar3 != 0) goto LAB_fffffff0066503c0;
+                }
+                pcVar12 = *ppuVar18;
+                ppuVar18 = ppuVar18 + 3;
+              } while (pcVar12 != (char *)0x0);
+              (**(code **)(*plVar8 + 0x28))(plVar8);
+            }
+            (**(code **)(*(long *)pOVar7 + 0x28))(pOVar7);
+          }
+          return;
+        }
+      }
+    }
+  }
+LAB_fffffff0066504d0:
+                    /* WARNING: Subroutine does not return */
+  _panic("\"SetVariable %s failed: ret=0x%08x VarReturnValue=0x%08x\\n\" @%s:%d");
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff00664f41c ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff006652700 @ fffffff006652700 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void FUN_fffffff006652700(long param_1)
+
+{
+  char cVar1;
+  long *plVar2;
+  int iVar3;
+  char *pcVar4;
+  long *local_48;
+  undefined4 local_3c;
+  undefined4 local_38;
+  char local_31;
+  
+  local_31 = '\0';
+  local_48 = (long *)0x0;
+  local_3c = 0;
+  local_38 = 1;
+  iVar3 = FUN_fffffff0066523dc
+                    (param_1,&local_31,"AppleSecureBootPolicy",&DAT_fffffff005b0b478,&local_3c,
+                     &local_38,&local_48);
+  plVar2 = local_48;
+  if (iVar3 == 0) {
+    if (local_31 == '\0') {
+      pcVar4 = (char *)(**(code **)(*local_48 + 0xd8))(local_48);
+      cVar1 = *pcVar4;
+      if (*(char *)(param_1 + 0x22f) != cVar1) {
+        if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+          _IOLog("%s - Updated the value of %s from %u to %u\n");
+        }
+        *(char *)(param_1 + 0x22f) = cVar1;
+      }
+      (**(code **)(*plVar2 + 0x28))(plVar2);
+      local_48 = (long *)0x0;
+    }
+    local_38 = 1;
+    iVar3 = FUN_fffffff0066523dc
+                      (param_1,&local_31,"AppleSecureBootUefiPolicy",&DAT_fffffff005b0b478,&local_3c
+                       ,&local_38,&local_48);
+    plVar2 = local_48;
+    if (iVar3 == 0) {
+      if (local_31 == '\0') {
+        pcVar4 = (char *)(**(code **)(*local_48 + 0xd8))(local_48);
+        cVar1 = *pcVar4;
+        if (*(char *)(param_1 + 0x230) != cVar1) {
+          if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+            _IOLog("%s - Updated the value of %s from %u to %u\n");
+          }
+          *(char *)(param_1 + 0x230) = cVar1;
+        }
+        (**(code **)(*plVar2 + 0x28))(plVar2);
+      }
+      return;
+    }
+  }
+                    /* WARNING: Subroutine does not return */
+  _panic("\"nvramGetVariableBridgeOS ret=0x%08x\" @%s:%d");
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff006652700 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff00664dbe8 @ fffffff00664dbe8 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Removing unreachable block (ram,0xfffffff00664dc88) */
+/* WARNING: Type propagation algorithm not settling */
+
+ulong FUN_fffffff00664dbe8(OSObject *param_1,long *param_2)
+
+{
+  OSObject OVar1;
+  int iVar2;
+  ulong uVar3;
+  long lVar4;
+  undefined8 uVar5;
+  OSDictionary *pOVar6;
+  OSMetaClassBase *pOVar7;
+  long *plVar8;
+  int *piVar9;
+  IOMemoryMap *pIVar10;
+  undefined4 *puVar11;
+  OSMetaClass *pOVar12;
+  OSObject *pOVar13;
+  char *pcVar14;
+  undefined8 *puVar15;
+  undefined8 local_80;
+  int local_74;
+  undefined8 local_70;
+  byte local_61;
+  
+  local_70 = 0;
+  local_74 = 0;
+  uVar3 = (**(code **)(PTR_vtable_fffffff006f1c500 + 0x2c0))();
+  if ((int)uVar3 == 0) {
+    return uVar3;
+  }
+  local_80 = 0;
+  *(undefined4 *)(param_1 + 0x278) = 0x4000;
+  param_1[0x88] = (OSObject)0x0;
+  param_1[0xa0] = (OSObject)0x0;
+  _PE_parse_boot_argn("mem.notidpanic",param_1 + 0x89,1);
+  iVar2 = FUN_fffffff00664e4e4("macefi.debug",&local_74,4);
+  if ((iVar2 == 0) || (local_74 == 0)) {
+    if ((DAT_fffffff007c35548 & 1) != 0) goto LAB_fffffff00664dc94;
+  }
+  else {
+    DAT_fffffff007c35548 = 1;
+LAB_fffffff00664dc94:
+    _IOLog("MacEFIManager:%s - %s = 0x%x, gMacEFIMgrDebugFlags = 0x%x\n");
+  }
+  *(long **)(param_1 + 0xc0) = param_2;
+  lVar4 = IOWorkLoop::workLoop();
+  *(long *)(param_1 + 200) = lVar4;
+  if (lVar4 == 0) {
+    if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+      return 0;
+    }
+    pcVar14 = "MacEFIManager:%s - _workLoop is NULL\n";
+    goto LAB_fffffff00664e4bc;
+  }
+  lVar4 = IOCommandGate::commandGate
+                    (param_1,(_func_int_OSObject_ptr_void_ptr_void_ptr_void_ptr_void_ptr *)0x0);
+  pOVar13 = param_1 + 0xd0;
+  *(long *)pOVar13 = lVar4;
+  if (lVar4 == 0) {
+    if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+      return 0;
+    }
+    pcVar14 = "MacEFIManager:%s - _commandGate is NULL\n";
+    goto LAB_fffffff00664e4bc;
+  }
+  uVar5 = (**(code **)(**(long **)(param_1 + 200) + 0xa0))(*(long **)(param_1 + 200),lVar4);
+  if ((int)uVar5 != 0) {
+    FUN_fffffff00665bcf0(pOVar13,uVar5,&local_61);
+    return (ulong)local_61;
+  }
+  lVar4 = _thread_call_allocate_with_options(FUN_fffffff00664e590,param_1,1,1);
+  *(long *)(param_1 + 0xd8) = lVar4;
+  if (lVar4 == 0) {
+    if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+      return 0;
+    }
+    pcVar14 = "MacEFIManager:%s - _upstreamNotifyThread is NULL\n";
+    goto LAB_fffffff00664e4bc;
+  }
+  lVar4 = OSArray::withCapacity(1);
+  *(long *)(param_1 + 0xe0) = lVar4;
+  if (lVar4 == 0) {
+    if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+      return 0;
+    }
+    pcVar14 = "MacEFIManager:%s - _upstreamNotifyArray is NULL\n";
+    goto LAB_fffffff00664e4bc;
+  }
+  lVar4 = _IOLockAlloc();
+  *(long *)(param_1 + 0xe8) = lVar4;
+  if (lVar4 == 0) {
+    if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+      return 0;
+    }
+    pcVar14 = "MacEFIManager:%s - _upstreamNotifyArrayLock is NULL\n";
+    goto LAB_fffffff00664e4bc;
+  }
+  pOVar6 = (OSDictionary *)IOService::serviceMatching("AppleSMC",(OSDictionary *)0x0);
+  if (pOVar6 != (OSDictionary *)0x0) {
+    pOVar7 = (OSMetaClassBase *)IOService::waitForMatchingService(pOVar6,0xffffffffffffffff);
+    lVar4 = OSMetaClassBase::safeMetaCast(pOVar7,*(OSMetaClass **)PTR_PTR_fffffff006f1c3c0);
+    *(long *)(param_1 + 0xf0) = lVar4;
+    if (lVar4 == 0) goto LAB_fffffff00664e4e0;
+    (**(code **)(*(long *)pOVar6 + 0x28))(pOVar6);
+  }
+  plVar8 = (long *)FUN_fffffff00664e6a4(param_2,"saf-capable",4,0);
+  if (plVar8 == (long *)0x0) {
+    OVar1 = (OSObject)0x0;
+  }
+  else {
+    piVar9 = (int *)(**(code **)(*plVar8 + 0xd8))();
+    OVar1 = (OSObject)(*piVar9 != 0);
+  }
+  param_1[0x98] = OVar1;
+  if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+    _IOLog("%s - _safSupported: %s\n");
+    OVar1 = param_1[0x98];
+  }
+  if (((byte)OVar1 & 1) == 0) {
+    FUN_fffffff00665bd54(pOVar13);
+    return 0;
+  }
+  pIVar10 = (IOMemoryMap *)(**(code **)(*param_2 + 0x3d0))(param_2,0,0);
+  *(IOMemoryMap **)(param_1 + 0xa8) = pIVar10;
+  if (pIVar10 == (IOMemoryMap *)0x0) {
+    FUN_fffffff00665bcc8();
+LAB_fffffff00664e4c8:
+    FUN_fffffff00665bca0();
+LAB_fffffff00664e4cc:
+    FUN_fffffff00665bc78();
+LAB_fffffff00664e4d0:
+    FUN_fffffff00665bc50();
+LAB_fffffff00664e4d4:
+    FUN_fffffff00665bbd8();
+LAB_fffffff00664e4d8:
+    FUN_fffffff00665bc28();
+  }
+  else {
+    if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+      IOMemoryMap::getPhysicalAddress(pIVar10);
+      _IOLog("%s - _eSPIAPMemoryMap: 0x%016llx\n");
+    }
+    pIVar10 = (IOMemoryMap *)(**(code **)(*param_2 + 0x3d0))(param_2,1,0);
+    *(IOMemoryMap **)(param_1 + 0xb0) = pIVar10;
+    if (pIVar10 == (IOMemoryMap *)0x0) goto LAB_fffffff00664e4c8;
+    if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+      IOMemoryMap::getPhysicalAddress(pIVar10);
+      _IOLog("%s - _eSPISMCMemoryMap: 0x%016llx\n");
+    }
+    plVar8 = (long *)FUN_fffffff00664e6a4(param_2,"mac-efi-payload-size",4,0);
+    if (plVar8 == (long *)0x0) goto LAB_fffffff00664e4cc;
+    puVar11 = (undefined4 *)(**(code **)(*plVar8 + 0xd8))();
+    *(undefined4 *)(param_1 + 0x9c) = *puVar11;
+    if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+      _IOLog("%s - _macEFIPayloadSize: 0x%08x\n");
+    }
+    pIVar10 = (IOMemoryMap *)(**(code **)(*param_2 + 0x3d0))(param_2,2,0);
+    *(IOMemoryMap **)(param_1 + 0xb8) = pIVar10;
+    if (pIVar10 == (IOMemoryMap *)0x0) goto LAB_fffffff00664e4d0;
+    if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+      IOMemoryMap::getPhysicalAddress(pIVar10);
+      _IOLog("%s - _macEFILandingMap: 0x%016llx\n");
+    }
+    plVar8 = (long *)OSSymbol::withCStringNoCopy("system-state-notify");
+    if (plVar8 == (long *)0x0) {
+      return 0;
+    }
+    iVar2 = (**(code **)(**(long **)(param_1 + 0xf0) + 0x598))
+                      (*(long **)(param_1 + 0xf0),plVar8,FUN_fffffff00665ae64,param_1,0,&local_70);
+    if ((iVar2 != 0) && ((DAT_fffffff007c35548 >> 1 & 1) != 0)) {
+      _IOLog("MacEFIManager:%s - SMC callback registration failed with status %u\n");
+    }
+    (**(code **)(*plVar8 + 0x28))(plVar8);
+    uVar3 = FUN_fffffff00665afac(param_1);
+    if ((uVar3 & 1) == 0) goto LAB_fffffff00664e4d4;
+    iVar2 = _kernel_thread_start(&LAB_fffffff00665b070,param_1,&local_80);
+    if (iVar2 == 0) {
+      _thread_deallocate(local_80);
+    }
+    else if ((DAT_fffffff007c35548 >> 1 & 1) != 0) {
+      _IOLog("MacEFIManager:%s - TDMHandlerThread kick off failed\n");
+    }
+    FUN_fffffff00664e7a4(param_1);
+    if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+      _IOLog("%s - setting up interrupts\n");
+    }
+    FUN_fffffff00664e8b8(param_1);
+    *(undefined2 *)(param_1 + 0x260) = 0;
+    *(undefined2 *)(param_1 + 0x22f) = 0x202;
+    plVar8 = (long *)OSSerializer::forTarget
+                               (param_1,(_func_bool_void_ptr_void_ptr_OSSerialize_ptr *)
+                                        &LAB_fffffff00664ea30,(void *)0x0);
+    if (plVar8 == (long *)0x0) {
+      if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+        return 0;
+      }
+      pcVar14 = "MacEFIManager:%s - failed to create serializer for RecoveryPolicy\n";
+      goto LAB_fffffff00664e4bc;
+    }
+    (**(code **)(*(long *)param_1 + 200))(param_1,"RecoveryPolicy",plVar8);
+    (**(code **)(*plVar8 + 0x28))(plVar8);
+    plVar8 = (long *)OSSerializer::forTarget(param_1,FUN_fffffff00664eaa8,(void *)0x0);
+    if (plVar8 == (long *)0x0) {
+joined_r0xfffffff00664e470:
+      if ((DAT_fffffff007c35548 >> 1 & 1) == 0) {
+        return 0;
+      }
+      pcVar14 = "MacEFIManager:%s - failed to create serializer for %s\n";
+LAB_fffffff00664e4bc:
+      _IOLog(pcVar14);
+      return 0;
+    }
+    (**(code **)(*(long *)param_1 + 200))(param_1,"Variables",plVar8);
+    (**(code **)(*plVar8 + 0x28))(plVar8);
+    plVar8 = (long *)OSSerializer::forTarget(param_1,FUN_fffffff00664eb14,(void *)0x0);
+    if (plVar8 == (long *)0x0) goto joined_r0xfffffff00664e470;
+    (**(code **)(*(long *)param_1 + 200))(param_1,"OverrideVariables",plVar8);
+    (**(code **)(*plVar8 + 0x28))(plVar8);
+    plVar8 = (long *)OSSerializer::forTarget(param_1,FUN_fffffff00664eb80,(void *)0x0);
+    if (plVar8 == (long *)0x0) goto joined_r0xfffffff00664e470;
+    (**(code **)(*(long *)param_1 + 200))(param_1,"AppleSecureBootPolicy",plVar8);
+    (**(code **)(*plVar8 + 0x28))(plVar8);
+    (**(code **)(*(long *)param_1 + 0x2a0))(param_1,0);
+    lVar4 = _IOMallocData(0x1694);
+    *(long *)(param_1 + 0x90) = lVar4;
+    if (lVar4 == 0) goto LAB_fffffff00664e4d8;
+    DAT_fffffff007c35638 = param_1;
+    param_1[0x244] = (OSObject)0x0;
+    *(undefined4 *)(param_1 + 0x248) = 0;
+    *(undefined8 *)(param_1 + 600) = 0;
+    *(undefined8 *)(param_1 + 0x250) = 0;
+    *(undefined2 *)(param_1 + 0x22d) = 0;
+    puVar15 = &DAT_fffffff007c36698;
+    lVar4 = 8;
+    pOVar12 = *(OSMetaClass **)PTR_metaClass_fffffff006f1c420;
+    do {
+      pcVar14 = (char *)puVar15[-3];
+      iVar2 = _strcmp("ApSecurityMode",pcVar14);
+      if (iVar2 == 0) {
+        plVar8 = (long *)IORegistryEntry::getRegistryRoot();
+        pOVar7 = (OSMetaClassBase *)(**(code **)(*plVar8 + 0x130))(plVar8,puVar15[-2],*puVar15,1);
+        plVar8 = (long *)OSMetaClassBase::safeMetaCast(pOVar7,pOVar12);
+        if ((plVar8 != (long *)0x0) && (iVar2 = (**(code **)(*plVar8 + 0xa0))(), iVar2 != 0)) {
+          pOVar13 = (OSObject *)(**(code **)(*plVar8 + 0xd8))(plVar8);
+          param_1[0x22e] = *pOVar13;
+          if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+            pcVar14 = "%s - _SecMode=%u\n";
+            goto LAB_fffffff00664e2dc;
+          }
+        }
+      }
+      else {
+        iVar2 = _strcmp("ApProductionStatus",pcVar14);
+        if (iVar2 == 0) {
+          plVar8 = (long *)IORegistryEntry::getRegistryRoot();
+          pOVar7 = (OSMetaClassBase *)(**(code **)(*plVar8 + 0x130))(plVar8,puVar15[-2],*puVar15,1);
+          plVar8 = (long *)OSMetaClassBase::safeMetaCast(pOVar7,pOVar12);
+          if ((plVar8 != (long *)0x0) && (iVar2 = (**(code **)(*plVar8 + 0xa0))(plVar8), iVar2 != 0)
+             ) {
+            pOVar13 = (OSObject *)(**(code **)(*plVar8 + 0xd8))(plVar8);
+            param_1[0x22e] = *pOVar13;
+            if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+              _IOLog("%s - _SecMode=%u\n");
+            }
+          }
+          pOVar13 = (OSObject *)(**(code **)(*plVar8 + 0xd8))(plVar8);
+          param_1[0x22d] = *pOVar13;
+          if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+            pcVar14 = "%s - _ProdStatus=%u\n";
+LAB_fffffff00664e2dc:
+            _IOLog(pcVar14);
+          }
+        }
+      }
+      puVar15 = puVar15 + 5;
+      lVar4 = lVar4 + -1;
+    } while (lVar4 != 0);
+    if (((param_1[0x22e] == (OSObject)0x0) || (param_1[0x22d] == (OSObject)0x0)) &&
+       (param_1[0x260] = (OSObject)0x1, (DAT_fffffff007c35548 >> 2 & 1) != 0)) {
+      _IOLog("%s - Dev-fused system always set for internal use\n");
+    }
+    lVar4 = _IOMallocZeroData((DAT_fffffff007c35640[3] + 0xc) * DAT_fffffff007c35640[2]);
+    *(long *)(param_1 + 0x280) = lVar4;
+    puVar11 = DAT_fffffff007c35640;
+    if (lVar4 != 0) {
+      *(long *)(DAT_fffffff007c35640 + 4) = lVar4;
+      *puVar11 = 0;
+      return 1;
+    }
+  }
+  FUN_fffffff00665bc00();
+LAB_fffffff00664e4e0:
+                    /* WARNING: Subroutine does not return */
+  FUN_fffffff00665bbb0();
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff00664dbe8 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff006792d48 @ fffffff006792d48 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+undefined8 FUN_fffffff006792d48(long param_1,ulonglong *param_2,long param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  long lVar3;
+  long *plVar4;
+  long *plVar5;
+  void *pvVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  long *local_68;
+  uint local_5c [2];
+  char local_51;
+  
+  uVar8 = 0;
+  uVar7 = 0xe00002bd;
+  local_51 = '\0';
+  local_5c[0] = 4;
+  local_5c[1] = 0;
+  local_68 = (long *)0x0;
+  if (*(char *)(param_1 + 0xe0) == '\0') {
+    lVar3 = FUN_fffffff006792f60(param_1);
+    if (lVar3 == 0) {
+      return 0xe00002bc;
+    }
+    OSData::withCapacity(4);
+    iVar1 = thunk_FUN_fffffff0066523dc
+                      (lVar3,&local_51,"csr-active-config",&DAT_fffffff005b6c240,local_5c + 1,
+                       local_5c,&local_68);
+    if (iVar1 == 0) {
+      if (local_51 == -0x7c) {
+        *(undefined4 *)(param_1 + 0xe8) = 0;
+      }
+      else if ((local_51 == '\0') && (local_5c[0] - 1 < 4)) {
+        pvVar6 = (void *)(**(code **)(*local_68 + 0xd8))();
+        _memcpy((void *)(param_1 + 0xe8),pvVar6,(ulong)local_5c[0]);
+      }
+    }
+    uVar8 = thunk_FUN_fffffff0066523dc
+                      (lVar3,&local_51,"AppleSecureBootPolicy",&DAT_fffffff005b6c250,local_5c + 1,
+                       local_5c,&local_68);
+    if ((int)uVar8 == 0) {
+      if (local_51 == -0x7c) {
+        *(undefined4 *)(param_1 + 0xe4) = 0;
+      }
+      else if ((local_51 == '\0') && (local_5c[0] - 1 < 4)) {
+        pvVar6 = (void *)(**(code **)(*local_68 + 0xd8))();
+        _memcpy((void *)(param_1 + 0xe4),pvVar6,(ulong)local_5c[0]);
+      }
+    }
+    *(undefined1 *)(param_1 + 0xe0) = 1;
+  }
+  plVar4 = (long *)IOMemoryDescriptor::withAddressRange
+                             (*param_2,(ulong)(uint)param_2[1],3,*(task **)(param_1 + 0xf8));
+  if (plVar4 != (long *)0x0) {
+    plVar5 = (long *)(**(code **)(*plVar4 + 0xe8))(plVar4,0);
+    if (plVar5 != (long *)0x0) {
+      uVar7 = (**(code **)(*plVar5 + 0x78))();
+      uVar2 = FUN_fffffff006792574
+                        (*(undefined8 *)(param_1 + 0xf0),*(undefined4 *)(param_1 + 0xe8),
+                         *(undefined4 *)(param_1 + 0xe4),uVar7,(int)param_2[1]);
+      *(undefined4 *)(param_3 + 0xc) = uVar2;
+      (**(code **)(*plVar5 + 0x28))(plVar5);
+      uVar7 = uVar8;
+    }
+    (**(code **)(*plVar4 + 0x28))(plVar4);
+    if ((int)uVar7 == 0) {
+      return uVar7;
+    }
+  }
+  *(undefined4 *)(param_3 + 0xc) = 0xffffffd9;
+  return uVar7;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff006792d48 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC FUN_fffffff0066530cc @ fffffff0066530cc ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void FUN_fffffff0066530cc(undefined8 param_1)
+
+{
+  int iVar1;
+  long *plVar2;
+  char *pcVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  size_t sVar6;
+  byte *pbVar7;
+  ulong uVar8;
+  char local_471;
+  size_t local_470;
+  char local_468 [7];
+  char cStack_461;
+  char acStack_460 [8];
+  byte local_458 [1024];
+  long local_58;
+  
+  local_58 = *(long *)PTR____stack_chk_guard_fffffff006f1c530;
+  ___bzero(local_458,0x400);
+  local_470 = 0x400;
+  local_471 = '\0';
+  iVar1 = _kernel_sysctlbyname("kern.bootargs",local_458,&local_470,(void *)0x0,0);
+  if (iVar1 == 0) {
+    plVar2 = (long *)OSData::withCapacity(0x20);
+    local_468[0] = s_efi_boot_args__fffffff005b19d1b[0];
+    local_468[1] = s_efi_boot_args__fffffff005b19d1b[1];
+    local_468[2] = s_efi_boot_args__fffffff005b19d1b[2];
+    local_468[3] = s_efi_boot_args__fffffff005b19d1b[3];
+    local_468[4] = s_efi_boot_args__fffffff005b19d1b[4];
+    local_468[5] = s_efi_boot_args__fffffff005b19d1b[5];
+    local_468[6] = s_efi_boot_args__fffffff005b19d1b[6];
+    cStack_461 = s_efi_boot_args__fffffff005b19d1b[7];
+    acStack_460[0] = s_efi_boot_args__fffffff005b19d1b[8];
+    acStack_460[1] = s_efi_boot_args__fffffff005b19d1b[9];
+    acStack_460[2] = s_efi_boot_args__fffffff005b19d1b[10];
+    acStack_460[3] = s_efi_boot_args__fffffff005b19d1b[0xb];
+    acStack_460[4] = s_efi_boot_args__fffffff005b19d1b[0xc];
+    acStack_460[5] = s_efi_boot_args__fffffff005b19d1b[0xd];
+    acStack_460[6] = s_efi_boot_args__fffffff005b19d1b[0xe];
+    if (local_458[0] != 0) {
+      pbVar7 = local_458;
+      sVar6 = local_470;
+      do {
+        pcVar3 = _strnstr((char *)pbVar7,local_468,sVar6);
+        if (pcVar3 == (char *)0x0) break;
+        uVar8 = 0;
+        for (pbVar7 = (byte *)(pcVar3 + 0xe); (*pbVar7 & 0xdf) != 0; pbVar7 = pbVar7 + 1) {
+          uVar8 = (ulong)((int)uVar8 + 1);
+        }
+        if ((int)uVar8 != 0) {
+          iVar1 = (**(code **)(*plVar2 + 0xa0))(plVar2);
+          if (iVar1 != 0) {
+            (**(code **)(*plVar2 + 0x100))(plVar2,0x20,1);
+          }
+          (**(code **)(*plVar2 + 200))(plVar2,pcVar3 + 0xe,uVar8);
+        }
+        sVar6 = (sVar6 - uVar8) - 0x10;
+      } while (*pbVar7 != 0);
+    }
+    iVar1 = (**(code **)(*plVar2 + 0xa0))(plVar2);
+    if (iVar1 == 0) {
+      if ((DAT_fffffff007c35548 >> 2 & 1) != 0) {
+        _IOLog("%s - boot-args does not contain efi-boot-args\n");
+      }
+    }
+    else {
+      (**(code **)(*plVar2 + 0x100))(plVar2,0,1);
+      uVar4 = (**(code **)(*plVar2 + 0xa0))(plVar2);
+      uVar5 = (**(code **)(*plVar2 + 0xd8))(plVar2);
+      iVar1 = FUN_fffffff006652ac0
+                        (param_1,&local_471,"efi-boot-args",&DAT_fffffff005b0b458,7,uVar4,uVar5);
+      if (iVar1 != 0 || local_471 != '\0') {
+                    /* WARNING: Subroutine does not return */
+        _panic(
+              "\"nvramSetOverrideVariableBridgeOS %s failed: ret=0x%08x setResult=0x%08x\\n\" @%s:%d"
+              );
+      }
+    }
+    (**(code **)(*plVar2 + 0x28))(plVar2);
+  }
+  else if ((DAT_fffffff007c35548 >> 1 & 1) != 0) {
+    _IOLog("MacEFIManager:%s - Unable to get bootargs! result=0x%08x\n");
+  }
+  if (*(long *)PTR____stack_chk_guard_fffffff006f1c530 != local_58) {
+                    /* WARNING: Subroutine does not return */
+    ___stack_chk_fail();
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END fffffff0066530cc ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /kernelcache.release.ibridge2p.dec (HeadlessAnalyzer)  

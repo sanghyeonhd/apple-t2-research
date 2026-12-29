@@ -1,0 +1,381 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1732 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4247 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-mam/MAM (HeadlessProject)  
+INFO  REPORT: Processing project file: /MobileActivationMacOS (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileFuncs.java '7ff81ce8a098' '7ff81ce8a27a' '7ff81ce8a2d5' '7ff81ce8c701' '7ff81ce8c5b8' '7ff81ce8cda0' '7ff81ce8d62e' '7ff81ce8d5fc'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/DecompileFuncs.java (HeadlessAnalyzer)  
+INFO  DecompileFuncs.java> ===== FUNC -[MobileActivationMacOS_getUCRTActivationLockState:] @ 7ff81ce8a098 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void __MobileActivationMacOS_getUCRTActivationLockState__
+               (undefined8 param_1,undefined8 param_2,undefined8 *param_3)
+
+{
+  code *pcVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  long lVar5;
+  undefined8 local_98;
+  undefined8 *local_90;
+  undefined8 local_88;
+  code *local_80;
+  code *local_78;
+  undefined8 local_70;
+  undefined8 local_68;
+  undefined8 *local_60;
+  undefined8 local_58;
+  code *local_50;
+  code *local_48;
+  undefined8 local_40;
+  undefined8 *local_38;
+  
+  local_60 = &local_68;
+  local_68 = 0;
+  local_58 = 0x3032000000;
+  local_50 = ___Block_byref_object_copy_;
+  local_48 = ___Block_byref_object_dispose_;
+  local_40 = 0;
+  local_90 = &local_98;
+  local_98 = 0;
+  local_88 = 0x3032000000;
+  local_80 = ___Block_byref_object_copy_;
+  local_78 = ___Block_byref_object_dispose_;
+  local_70 = 0;
+  local_38 = param_3;
+  uVar3 = (*_DAT_7ff84005e4f0)(param_1,PTR_DAT_7ff8429bf3a0);
+  uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+  uVar4 = (*_DAT_7ff84005e4f0)(uVar3,PTR_DAT_7ff8429bf3b8);
+  uVar4 = _objc_retainAutoreleasedReturnValue(uVar4);
+  (*_DAT_7ff84005e560)(uVar3);
+  (*_DAT_7ff84005e4f0)(uVar4,PTR_DAT_7ff8429bf3d0);
+  puVar2 = local_38;
+  lVar5 = local_60[5];
+  if ((local_38 != (undefined8 *)0x0) && (lVar5 == 0)) {
+    uVar3 = _objc_retainAutorelease(local_90[5]);
+    *puVar2 = uVar3;
+    lVar5 = local_60[5];
+  }
+  uVar3 = (*_DAT_7ff84005e578)(lVar5);
+  pcVar1 = _DAT_7ff84005e560;
+  (*_DAT_7ff84005e560)(uVar4);
+  __Block_object_dispose(&local_98,8);
+  (*pcVar1)(local_70);
+  __Block_object_dispose(&local_68,8);
+  (*pcVar1)(local_40);
+  _objc_autoreleaseReturnValue(uVar3);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8a098 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC ___52-[MobileActivationMacOS_getUCRTActivationLockState:]_block_invoke @ 7ff81ce8a27a ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void ___52__MobileActivationMacOS_getUCRTActivationLockState___block_invoke
+               (long param_1,undefined8 param_2)
+
+{
+  long lVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  
+  uVar2 = _createMobileActivationError
+                    ("-[MobileActivationMacOS getUCRTActivationLockState:]_block_invoke",0x4d,
+                     _MobileActivationErrorDomain,0xffffffffffffffff,param_2,
+                     &cfstringStruct_7ff8429bd6a8);
+  uVar3 = _objc_retainAutoreleasedReturnValue(uVar2);
+  lVar1 = *(long *)(*(long *)(param_1 + 0x20) + 8);
+  uVar2 = *(undefined8 *)(lVar1 + 0x28);
+  *(undefined8 *)(lVar1 + 0x28) = uVar3;
+                    /* WARNING: Could not recover jumptable at 0x7ff81ce8a2cf. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*_DAT_7ff84005e560)(uVar2);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8a27a ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC ___52-[MobileActivationMacOS_getUCRTActivationLockState:]_block_invoke_2 @ 7ff81ce8a2d5 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void ___52__MobileActivationMacOS_getUCRTActivationLockState___block_invoke_2
+               (long param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  code *UNRECOVERED_JUMPTABLE;
+  undefined8 uVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  long lVar5;
+  undefined8 uVar6;
+  
+  UNRECOVERED_JUMPTABLE = _DAT_7ff84005e578;
+  uVar1 = (*_DAT_7ff84005e578)(param_2);
+  uVar2 = (*UNRECOVERED_JUMPTABLE)(param_3);
+  uVar6 = _kMAActivationLockState;
+  uVar3 = (*_DAT_7ff84005e4f0)(uVar1,PTR_DAT_7ff8429bf208,_kMAActivationLockState);
+  uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+  uVar4 = _isNSString(uVar3);
+  lVar5 = _objc_retainAutoreleasedReturnValue(uVar4);
+  UNRECOVERED_JUMPTABLE = _DAT_7ff84005e560;
+  (*_DAT_7ff84005e560)(lVar5);
+  (*UNRECOVERED_JUMPTABLE)(uVar3);
+  UNRECOVERED_JUMPTABLE = _DAT_7ff84005e4f0;
+  if (lVar5 != 0) {
+    uVar6 = (*_DAT_7ff84005e4f0)(uVar1,PTR_DAT_7ff8429bf208,uVar6);
+    uVar3 = _objc_retainAutoreleasedReturnValue(uVar6);
+    uVar4 = (*UNRECOVERED_JUMPTABLE)(uVar3,PTR_DAT_7ff8429bf3c0);
+    lVar5 = *(long *)(*(long *)(param_1 + 0x20) + 8);
+    uVar6 = *(undefined8 *)(lVar5 + 0x28);
+    *(undefined8 *)(lVar5 + 0x28) = uVar4;
+    UNRECOVERED_JUMPTABLE = _DAT_7ff84005e560;
+    (*_DAT_7ff84005e560)(uVar6);
+    (*UNRECOVERED_JUMPTABLE)(uVar3);
+  }
+  lVar5 = *(long *)(*(long *)(param_1 + 0x28) + 8);
+  uVar6 = *(undefined8 *)(lVar5 + 0x28);
+  *(undefined8 *)(lVar5 + 0x28) = uVar2;
+  UNRECOVERED_JUMPTABLE = _DAT_7ff84005e560;
+  (*_DAT_7ff84005e560)(uVar6);
+                    /* WARNING: Could not recover jumptable at 0x7ff81ce8a3e3. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)(uVar1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8a2d5 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC _getUCRTActivationLockStateMacOS @ 7ff81ce8c701 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void _getUCRTActivationLockStateMacOS(undefined8 *param_1)
+
+{
+  code *pcVar1;
+  long lVar2;
+  undefined8 uVar3;
+  long lVar4;
+  undefined8 uVar5;
+  undefined8 local_30;
+  
+  lVar2 = _objc_opt_new(&_OBJC_CLASS___MobileActivationMacOS);
+  if (lVar2 == 0) {
+    uVar3 = _createMobileActivationError
+                      ("getUCRTActivationLockStateMacOS",0x1d7,_MobileActivationErrorDomain,
+                       0xffffffffffffffff,0,&cfstringStruct_7ff8429bd6e8);
+    uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+  }
+  else {
+    local_30 = 0;
+    uVar3 = (*_DAT_7ff84005e4f0)(lVar2,PTR_DAT_7ff8429bf448,&local_30);
+    lVar4 = _objc_retainAutoreleasedReturnValue(uVar3);
+    uVar3 = (*_DAT_7ff84005e578)(local_30);
+    if (lVar4 != 0) {
+      uVar5 = (*_DAT_7ff84005e578)(lVar4);
+      goto LAB_7ff81ce8c808;
+    }
+    uVar5 = _createMobileActivationError
+                      ("getUCRTActivationLockStateMacOS",0x1dd,_MobileActivationErrorDomain,
+                       0xffffffffffffffff,uVar3,&cfstringStruct_7ff8429bd828);
+    uVar5 = _objc_retainAutoreleasedReturnValue(uVar5);
+    (*_DAT_7ff84005e560)(uVar3);
+    uVar3 = uVar5;
+  }
+  if (param_1 != (undefined8 *)0x0) {
+    uVar3 = _objc_retainAutorelease(uVar3);
+    *param_1 = uVar3;
+  }
+  uVar5 = 0;
+LAB_7ff81ce8c808:
+  pcVar1 = _DAT_7ff84005e560;
+  (*_DAT_7ff84005e560)(lVar2);
+  (*pcVar1)(uVar5);
+  (*pcVar1)(uVar3);
+  _objc_autoreleaseReturnValue(uVar5);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8c701 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC _getActivationStateMacOS @ 7ff81ce8c5b8 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void _getActivationStateMacOS(undefined8 param_1,undefined8 *param_2)
+
+{
+  code *pcVar1;
+  undefined8 in_RAX;
+  undefined8 uVar2;
+  long lVar3;
+  undefined8 uVar4;
+  long lVar5;
+  undefined8 uVar6;
+  undefined8 local_38;
+  
+  local_38 = in_RAX;
+  uVar2 = (*_DAT_7ff84005e578)();
+  lVar3 = _objc_opt_new(&_OBJC_CLASS___MobileActivationMacOS);
+  if (lVar3 == 0) {
+    uVar4 = _createMobileActivationError
+                      ("getActivationStateMacOS",0x1b8,_MobileActivationErrorDomain,
+                       0xffffffffffffffff,0,&cfstringStruct_7ff8429bd6e8);
+    uVar4 = _objc_retainAutoreleasedReturnValue(uVar4);
+  }
+  else {
+    local_38 = 0;
+    uVar4 = (*_DAT_7ff84005e4f0)(lVar3,PTR_DAT_7ff8429bf440,uVar2,&local_38);
+    lVar5 = _objc_retainAutoreleasedReturnValue(uVar4);
+    uVar4 = (*_DAT_7ff84005e578)(local_38);
+    if (lVar5 != 0) {
+      uVar6 = (*_DAT_7ff84005e578)(lVar5);
+      goto LAB_7ff81ce8c6cc;
+    }
+    uVar6 = _createMobileActivationError
+                      ("getActivationStateMacOS",0x1be,_MobileActivationErrorDomain,
+                       0xffffffffffffffff,uVar4,&cfstringStruct_7ff8429bd808);
+    uVar6 = _objc_retainAutoreleasedReturnValue(uVar6);
+    (*_DAT_7ff84005e560)(uVar4);
+    uVar4 = uVar6;
+  }
+  if (param_2 != (undefined8 *)0x0) {
+    uVar4 = _objc_retainAutorelease(uVar4);
+    *param_2 = uVar4;
+  }
+  uVar6 = 0;
+LAB_7ff81ce8c6cc:
+  pcVar1 = _DAT_7ff84005e560;
+  (*_DAT_7ff84005e560)(lVar3);
+  (*pcVar1)(uVar6);
+  (*pcVar1)(uVar4);
+  (*pcVar1)(uVar2);
+  _objc_autoreleaseReturnValue(uVar6);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8c5b8 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC _isSupportedActivationLockClient @ 7ff81ce8cda0 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+ulong _isSupportedActivationLockClient(undefined1 param_1,undefined8 *param_2)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined8 uVar3;
+  long lVar4;
+  ulong uVar5;
+  
+  if (_isSupportedActivationLockClient_onceToken != -1) {
+    _isSupportedActivationLockClient_cold_1();
+  }
+  uVar3 = _copy_process_name(param_1);
+  lVar4 = _objc_retainAutoreleasedReturnValue(uVar3);
+  if (lVar4 == 0) {
+    uVar3 = _createMobileActivationError
+                      ("isSupportedActivationLockClient",0x175,_MobileActivationErrorDomain,
+                       0xffffffffffffffff,0,&cfstringStruct_7ff8429be748);
+    uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+  }
+  else {
+    cVar2 = (*_DAT_7ff84005e4f0)
+                      (_isSupportedActivationLockClient_supportedList,PTR_DAT_7ff8429bf290,lVar4);
+    if (cVar2 != '\0') {
+      uVar5 = CONCAT71((int7)((ulong)param_2 >> 8),1);
+      uVar3 = 0;
+      goto LAB_7ff81ce8cea3;
+    }
+    uVar3 = _createMobileActivationError
+                      ("isSupportedActivationLockClient",0x17a,_MobileActivationErrorDomain,
+                       0xffffffffffffffe7,0,&cfstringStruct_7ff8429be768,lVar4);
+    uVar3 = _objc_retainAutoreleasedReturnValue(uVar3);
+    cVar2 = _os_log_type_enabled(_DAT_7ff84006b628,0x11);
+    if (cVar2 != '\0') {
+      _isSupportedActivationLockClient_cold_2(uVar3);
+    }
+  }
+  if (param_2 != (undefined8 *)0x0) {
+    uVar3 = _objc_retainAutorelease(uVar3);
+    *param_2 = uVar3;
+  }
+  uVar5 = 0;
+LAB_7ff81ce8cea3:
+  pcVar1 = _DAT_7ff84005e560;
+  (*_DAT_7ff84005e560)(uVar3);
+  (*pcVar1)(lVar4);
+  return uVar5 & 0xffffffff;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8cda0 ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC _MAEGetUCRTActivationLockStateMacOSWithError @ 7ff81ce8d62e ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void _MAEGetUCRTActivationLockStateMacOSWithError(void)
+
+{
+  _getUCRTActivationLockStateMacOS();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8d62e ===== (GhidraScript)  
+INFO  DecompileFuncs.java> ===== FUNC _MAEGetActivationStateMacOSWithError @ 7ff81ce8d5fc ===== (GhidraScript)  
+INFO  DecompileFuncs.java> 
+void _MAEGetActivationStateMacOSWithError(undefined8 param_1)
+
+{
+  _getActivationStateMacOS(0,param_1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileFuncs.java> ===== END 7ff81ce8d5fc ===== (GhidraScript)  
+INFO  DecompileFuncs.java> DONE DecompileFuncs (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /MobileActivationMacOS (HeadlessAnalyzer)  

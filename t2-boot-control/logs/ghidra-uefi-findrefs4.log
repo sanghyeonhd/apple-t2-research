@@ -1,0 +1,71 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1765 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3569 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (HeadlessAnalyzer)  
+INFO  Opening project: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-uefi/UEFI (HeadlessProject)  
+INFO  REPORT: Processing project file: /BDS_BootPicker.pe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: FindFuncCallers.java '207e2' '1ee08'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/t2-boot-control/ghidra-scripts/FindFuncCallers.java (HeadlessAnalyzer)  
+INFO  FindFuncCallers.java> === CALLERS OF 207e2 (nofunc) (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 0001732e  FUN_000172f4@000172f4 (GhidraScript)  
+INFO  FindFuncCallers.java>    READ from 00017338  FUN_000172f4@000172f4 (GhidraScript)  
+INFO  FindFuncCallers.java>    READ from 00017353  FUN_000172f4@000172f4 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00003d3f  FUN_00003c32@00003c32 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00003d5e  FUN_00003c32@00003c32 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00003db3  FUN_00003c32@00003c32 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00007fde  FUN_00006e53@00006e53 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 0000b1b4  FUN_0000b04a@0000b04a (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 0000e915  FUN_0000e841@0000e841 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00003722  FUN_000036bb@000036bb (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00003978  FUN_000036bb@000036bb (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 0000bdd6  FUN_0000b1f6@0000b1f6 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00003262  (nofunc) (GhidraScript)  
+INFO  FindFuncCallers.java>    total 13 (GhidraScript)  
+INFO  FindFuncCallers.java> === CALLERS OF 1ee08 (nofunc) (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 0000e94d  FUN_0000e841@0000e841 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 0000e984  FUN_0000e841@0000e841 (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00003b88  FUN_000036bb@000036bb (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00003bbb  FUN_000036bb@000036bb (GhidraScript)  
+INFO  FindFuncCallers.java>    DATA from 00001d74  (nofunc) (GhidraScript)  
+INFO  FindFuncCallers.java>    PARAM from 00001d82  (nofunc) (GhidraScript)  
+INFO  FindFuncCallers.java>    PARAM from 00001e09  (nofunc) (GhidraScript)  
+INFO  FindFuncCallers.java>    total 7 (GhidraScript)  
+INFO  FindFuncCallers.java> DONE FindFuncCallers (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /BDS_BootPicker.pe (HeadlessAnalyzer)  
