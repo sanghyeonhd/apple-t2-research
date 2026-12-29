@@ -1,0 +1,15 @@
+{
+  "file_id": "F02",
+  "format_string_category_counts": {
+    "hostname_or_address": 12,
+    "port": 3,
+    "file_or_directory_path": 9,
+    "username": 0,
+    "host_fingerprint": 1
+  },
+  "limits": [
+    "Counts include shared library strings",
+    "Formatting strings are not proof that logging is enabled",
+    "No log contents or credentials read"
+  ]
+}

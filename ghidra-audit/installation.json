@@ -1,0 +1,16 @@
+{
+  "version": "12.2",
+  "release": "Ghidra_12.2_build",
+  "download_source": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build",
+  "asset": "ghidra_12.2_PUBLIC_20261016.zip",
+  "bytes": 569712708,
+  "sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67",
+  "digest_matches_GitHub_release": true,
+  "installed_to": "/Users/deniallee/Applications/ghidra_12.2_PUBLIC",
+  "java": "existing OpenJDK 25+36",
+  "installed_at": "2026-12-19T00:53:08+09:00",
+  "native_build": "buildNatives successful, official bundled source",
+  "native_decompiler_sha256": "6ae6de738d540c9a324cf12cc8886599306bbe41a4c8d0309e6cb828dc3ab79a",
+  "native_build_log": "ghidra-audit/logs/ghidra-native-build-retry.log",
+  "download_timeout_adjusted": true
+}

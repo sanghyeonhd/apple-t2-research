@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "id": "F02",
+      "domain_literal_candidates": {
+        "www.openssl.org": 1,
+        "xcode.app": 5
+      },
+      "ip_literal_candidates": {
+        "0.0.0.0": {
+          "occurrences": 1,
+          "kind": "unspecified"
+        }
+      }
+    },
+    {
+      "id": "MAIN",
+      "domain_literal_candidates": {
+        "curl.haxx.se": 1,
+        "checkm8.info": 7,
+        "www.apple.com": 1
+      },
+      "ip_literal_candidates": {
+        "1.2.0.4": {
+          "occurrences": 1,
+          "kind": "public-looking"
+        },
+        "127.0.0.1": {
+          "occurrences": 1,
+          "kind": "loopback"
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Plain ASCII only",
+    "No strings decoded or executed",
+    "No request paths, query strings or authentication fields retained",
+    "Domain and numeric dotted strings are not confirmed destinations; IP candidates can be versions"
+  ]
+}

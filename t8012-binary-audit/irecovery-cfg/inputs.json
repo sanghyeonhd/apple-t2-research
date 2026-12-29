@@ -1,0 +1,23 @@
+[
+  {
+    "id": "D15",
+    "source_copy": "/Users/deniallee/Desktop/reverse/t8012-binary-audit/inputs/D15",
+    "analysis_copy": "/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/inputs/D15",
+    "sha256": "61b135f5ae430bb5d93bbe94f92a403b1f80a1b1edb3b812d0e8de926c888461",
+    "bytes": 83068
+  },
+  {
+    "id": "F03",
+    "source_copy": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F03",
+    "analysis_copy": "/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/inputs/F03",
+    "sha256": "20c16551ce126079fbb8f8a014817aa8447fa8dd5245968a1a6457394175943d",
+    "bytes": 72656
+  },
+  {
+    "id": "U05",
+    "source_copy": "/Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05",
+    "analysis_copy": "/Users/deniallee/Desktop/reverse/t8012-binary-audit/irecovery-cfg/inputs/U05",
+    "sha256": "ab779c3286001e284a32586b05ed549db620b5d34e6bac46553b5a5acdaa6b3c",
+    "bytes": 74016
+  }
+]

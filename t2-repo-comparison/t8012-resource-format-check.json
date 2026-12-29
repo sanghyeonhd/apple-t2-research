@@ -1,0 +1,16 @@
+[
+  {
+    "path": "resources/ipwndfu8012/BuildManifest.plist",
+    "bytes": 1837203,
+    "sha256": "40b7088483abb26ed1a05917ed7e23d573628c34840a7262f2109c7b38c39961",
+    "file_identification": "XML 1.0 document text, ASCII text",
+    "executed_or_mounted": false
+  },
+  {
+    "path": "resources/018-75901-013.dmg",
+    "bytes": 84324379,
+    "sha256": "2c2d3ed3ff8432355426881f52a925f9bcb270d4f6b85e5ac9e5a671f46fd632",
+    "file_identification": "data",
+    "executed_or_mounted": false
+  }
+]

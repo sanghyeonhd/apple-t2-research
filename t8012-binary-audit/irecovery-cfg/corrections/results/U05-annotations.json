@@ -1,0 +1,360 @@
+{
+  "program": "U05",
+  "import_thunks": [
+    {
+      "import": "CFDictionarySetValue",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFNumberCreate",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFNumberGetValue",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFRelease",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFRetain",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFRunLoopAddSource",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFRunLoopGetCurrent",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFRunLoopRun",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFRunLoopStop",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFStringCreateWithFormat",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFStringFind",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFStringGetCString",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFUUIDGetConstantUUIDWithBytes",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "CFUUIDGetUUIDBytes",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IOCreatePlugInInterfaceForService",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IODestroyPlugInInterface",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IOIteratorNext",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IONotificationPortCreate",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IONotificationPortGetRunLoopSource",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IOObjectRelease",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IORegistryEntryCreateCFProperty",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IOServiceAddMatchingNotification",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IOServiceGetMatchingServices",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "IOServiceMatching",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "chkstk_darwin",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "bzero",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "cxa_atexit",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "stack_chk_fail",
+      "stub_bytes": 6,
+      "non_returning": true
+    },
+    {
+      "import": "strcpy_chk",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "tolower",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "calloc",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "fclose",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "fileno",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "fopen",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "fprintf",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "fread",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "free",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "fstat$INODE64",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "fwrite",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "getenv",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "malloc",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "memcpy",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_create",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_detach",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_join",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_kill",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutex_destroy",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutex_init",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutex_lock",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_mutex_unlock",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "pthread_once",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "realloc",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "sleep",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "snprintf",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "sscanf",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strchr",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strcmp",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strdup",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strlen",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strncmp",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strrchr",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strstr",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strtok",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "strtol",
+      "stub_bytes": 6,
+      "non_returning": false
+    },
+    {
+      "import": "usleep",
+      "stub_bytes": 6,
+      "non_returning": false
+    }
+  ],
+  "data_width_evidence": [
+    {
+      "address": "0000c240",
+      "observed_access_bytes": [
+        8
+      ],
+      "supporting_instruction_references": 1,
+      "old_type": "undefined",
+      "applied_type": "undefined8"
+    },
+    {
+      "address": "0000c248",
+      "observed_access_bytes": [
+        8
+      ],
+      "supporting_instruction_references": 2,
+      "old_type": "undefined",
+      "applied_type": "undefined8"
+    },
+    {
+      "address": "0000d1a0",
+      "observed_access_bytes": [
+        4
+      ],
+      "supporting_instruction_references": 1,
+      "old_type": "undefined",
+      "applied_type": "undefined4"
+    }
+  ],
+  "signature_source": "Local Apple SDK objc-auto.h declares void objc_registerThreadWithCollector(void)"
+}

@@ -1,0 +1,113 @@
+{
+  "summary": {
+    "target_functions_structurally_fingerprinted": 139,
+    "diagnostic_reference_functions_per_library": {
+      "F03": 8,
+      "U05": 8
+    },
+    "same_named_reference_pairs_with_equal_cfg_fingerprint": 6,
+    "same_named_reference_pairs_with_different_cfg_fingerprint": 2,
+    "target_candidates_semantically_checked": 18,
+    "decompiler_returned_results": {
+      "D15": 18,
+      "F03": 8,
+      "U05": 8
+    },
+    "warning_flag_counts": {
+      "D15": 7,
+      "F03": 4,
+      "U05": 4
+    },
+    "target_candidates_with_bad_instruction_or_unrecovered_switch_flag": [
+      138
+    ],
+    "error_return_string_counts": {
+      "D15": 15,
+      "F03": 14,
+      "U05": 14
+    },
+    "reference_error_string_intersection": 14,
+    "target_error_string_intersections": {
+      "F03": 0,
+      "U05": 0
+    },
+    "new_library_reuse_confirmations": 0,
+    "all_original_inputs_unchanged": true
+  },
+  "build_metadata": [
+    {
+      "id": "D15",
+      "build_metadata": [
+        {
+          "command": "LC_VERSION_MIN_MACOSX",
+          "minimum_os": "10.9.0",
+          "sdk": "10.9.0"
+        }
+      ],
+      "bounded_version_literal_candidates": []
+    },
+    {
+      "id": "F03",
+      "build_metadata": [
+        {
+          "command": "LC_BUILD_VERSION",
+          "platform_id": 1,
+          "minimum_os": "10.15.0",
+          "sdk": "10.15.4",
+          "tool_records": [
+            {
+              "tool_id": 3,
+              "version": "556.6.0"
+            }
+          ]
+        }
+      ],
+      "bounded_version_literal_candidates": [
+        "libirecovery-1"
+      ]
+    },
+    {
+      "id": "U05",
+      "build_metadata": [
+        {
+          "command": "LC_BUILD_VERSION",
+          "platform_id": 1,
+          "minimum_os": "10.15.6",
+          "sdk": "10.15.6",
+          "tool_records": [
+            {
+              "tool_id": 3,
+              "version": "609.0.0"
+            }
+          ]
+        }
+      ],
+      "bounded_version_literal_candidates": []
+    }
+  ],
+  "input_integrity": [
+    {
+      "id": "D15",
+      "original_sha256": "61b135f5ae430bb5d93bbe94f92a403b1f80a1b1edb3b812d0e8de926c888461",
+      "all_copies_and_original_match": true
+    },
+    {
+      "id": "F03",
+      "original_sha256": "20c16551ce126079fbb8f8a014817aa8447fa8dd5245968a1a6457394175943d",
+      "all_copies_and_original_match": true
+    },
+    {
+      "id": "U05",
+      "original_sha256": "ab779c3286001e284a32586b05ed549db620b5d34e6bac46553b5a5acdaa6b3c",
+      "all_copies_and_original_match": true
+    }
+  ],
+  "interpretation": "General getter and error-selector shapes occur, but no new attributable libirecovery implementation reuse is established in this bounded comparison.",
+  "limitations": [
+    "Eight diagnostic/lookup reference functions per library, not all libirecovery functions",
+    "Rankings and CFG hashes are not semantic equivalence proofs",
+    "Build metadata does not establish compiler flags or an exact upstream release",
+    "Warnings and incomplete switch recovery limit some candidate results",
+    "Negative findings do not prove the absence of shared ancestry or modified code"
+  ]
+}

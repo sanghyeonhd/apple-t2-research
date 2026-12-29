@@ -1,0 +1,23 @@
+{
+  "program": "MAIN",
+  "predefined_property_literals": {
+    "ProductVersion": 1
+  },
+  "property_direct_function_refs": {
+    "ProductVersion": 1
+  },
+  "standard_objc_selectors": {
+    "URLWithString:": 1,
+    "dataWithContentsOfFile:": 1,
+    "objectForKey:": 1,
+    "stringWithContentsOfFile:encoding:error:": 1,
+    "writeToFile:atomically:": 1
+  },
+  "sensitive_file_marker_categories": {},
+  "limitations": [
+    "Fixed indicator list only",
+    "No values read from host or connected device",
+    "String presence is not evidence of a property read or external transmission",
+    "Objective-C indirection and dynamically constructed strings may be missed"
+  ]
+}

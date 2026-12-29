@@ -1,0 +1,106 @@
+[
+  {
+    "name": "plist_new_dict",
+    "entry": "1000181c8",
+    "end": "1000181ec",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_new_array",
+    "entry": "1000181ed",
+    "end": "100018211",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_new_string",
+    "entry": "100018212",
+    "end": "100018259",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_new_bool",
+    "entry": "10001825a",
+    "end": "10001828a",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_new_uint",
+    "entry": "10001828b",
+    "end": "1000182c5",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_new_uid",
+    "entry": "1000182c6",
+    "end": "100018300",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_new_real",
+    "entry": "100018301",
+    "end": "100018344",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_new_data",
+    "entry": "100018345",
+    "end": "10001839e",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_new_date",
+    "entry": "10001839f",
+    "end": "1000183f0",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_free",
+    "entry": "1000183f1",
+    "end": "100018401",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "plist_copy",
+    "entry": "100018478",
+    "end": "100018481",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "SHA1_Transform",
+    "entry": "100114356",
+    "end": "100114364",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  },
+  {
+    "name": "SHA256_Transform",
+    "entry": "100116faf",
+    "end": "100116fbf",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": []
+  }
+]

@@ -1,0 +1,277 @@
+{
+  "program": "U09",
+  "format": "Mac OS X Mach-O",
+  "language": "x86:LE:64:default",
+  "functions": 145,
+  "thunks": 82,
+  "matched_standard_apis": {
+    "sockets": [
+      "accept",
+      "bind",
+      "connect",
+      "getaddrinfo",
+      "listen",
+      "recv",
+      "send",
+      "socket"
+    ],
+    "file": [
+      "fopen",
+      "getenv",
+      "unlink"
+    ]
+  },
+  "eligible_callers_per_api": {
+    "SecItemCopyMatching": 0,
+    "SecItemAdd": 0,
+    "SecItemUpdate": 0,
+    "SecItemDelete": 0,
+    "SecKeychainFindGenericPassword": 0,
+    "SecKeychainFindInternetPassword": 0,
+    "SecKeychainItemCopyContent": 0,
+    "CGWindowListCreateImage": 0,
+    "CGDisplayCreateImage": 0,
+    "CGEventTapCreate": 0,
+    "AXUIElementCreateApplication": 0,
+    "AXIsProcessTrustedWithOptions": 0,
+    "CGPreflightScreenCaptureAccess": 0,
+    "CGRequestScreenCaptureAccess": 0,
+    "IORegistryEntryCreateCFProperty": 0,
+    "IORegistryEntrySearchCFProperty": 0,
+    "SCDynamicStoreCopyComputerName": 0,
+    "gethostname": 0,
+    "NSHomeDirectory": 0,
+    "SSL_set_verify": 0,
+    "SSL_CTX_set_verify": 0,
+    "SSL_get_verify_result": 0,
+    "SSL_set1_host": 0,
+    "SSL_CTX_set_default_verify_paths": 0,
+    "X509_verify_cert": 0,
+    "SecTrustEvaluate": 0,
+    "SecTrustEvaluateWithError": 0,
+    "CFHTTPMessageCreateRequest": 0,
+    "CFReadStreamCreateForHTTPRequest": 0,
+    "CFHostCreateWithName": 0,
+    "curl_easy_init": 0,
+    "curl_easy_setopt": 0,
+    "curl_easy_perform": 0,
+    "curl_easy_cleanup": 0,
+    "curl_slist_append": 0,
+    "curl_multi_perform": 0,
+    "socket": 5,
+    "connect": 3,
+    "send": 1,
+    "sendto": 0,
+    "recv": 3,
+    "recvfrom": 0,
+    "getaddrinfo": 2,
+    "gethostbyname": 0,
+    "bind": 2,
+    "listen": 2,
+    "accept": 1,
+    "open": 0,
+    "fopen": 1,
+    "read": 0,
+    "write": 0,
+    "unlink": 1,
+    "chmod": 0,
+    "stat": 0,
+    "getenv": 1,
+    "system": 0,
+    "popen": 0,
+    "posix_spawn": 0,
+    "execve": 0
+  },
+  "decompiler_opened": true,
+  "decompiled_success": 12,
+  "reviewed_function_count": 12,
+  "reviewed_functions": [
+    {
+      "id": "ba08ed9a",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "connect",
+        "socket"
+      ],
+      "decompiled_api_calls": {
+        "socket": 1,
+        "connect": 1
+      },
+      "selected_constant_arguments": [
+        {
+          "api": "socket",
+          "argument_number": 1,
+          "literal": 1
+        }
+      ]
+    },
+    {
+      "id": "ba09af3b",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "connect",
+        "getaddrinfo",
+        "socket"
+      ],
+      "decompiled_api_calls": {
+        "socket": 1,
+        "connect": 1,
+        "getaddrinfo": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba08e99b",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "bind",
+        "listen",
+        "socket",
+        "unlink"
+      ],
+      "decompiled_api_calls": {
+        "socket": 1,
+        "bind": 1,
+        "listen": 1,
+        "unlink": 1
+      },
+      "selected_constant_arguments": [
+        {
+          "api": "socket",
+          "argument_number": 1,
+          "literal": 1
+        }
+      ]
+    },
+    {
+      "id": "ba08fecc",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "bind",
+        "getaddrinfo",
+        "listen",
+        "socket"
+      ],
+      "decompiled_api_calls": {
+        "socket": 1,
+        "getaddrinfo": 1,
+        "bind": 2,
+        "listen": 2
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba09066d",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "connect",
+        "socket"
+      ],
+      "decompiled_api_calls": {
+        "socket": 2,
+        "connect": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba0970fd",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "send"
+      ],
+      "decompiled_api_calls": {
+        "send": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba096cdf",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "recv"
+      ],
+      "decompiled_api_calls": {
+        "recv": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba0969f7",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "recv"
+      ],
+      "decompiled_api_calls": {
+        "recv": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba0972ce",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "recv"
+      ],
+      "decompiled_api_calls": {
+        "recv": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba09691e",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "accept"
+      ],
+      "decompiled_api_calls": {
+        "accept": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba09335a",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "fopen"
+      ],
+      "decompiled_api_calls": {
+        "fopen": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba0897bf",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "getenv"
+      ],
+      "decompiled_api_calls": {
+        "getenv": 1
+      },
+      "selected_constant_arguments": []
+    }
+  ],
+  "defined_strings": 435,
+  "standard_objc_selectors": {},
+  "url_host_literals": [],
+  "limitations": [
+    "Target code not executed",
+    "No full C export",
+    "Authentication and device-security routines excluded by name filter",
+    "Indirect calls and runtime construction may be missed",
+    "Presence of source and sink does not establish actual data transfer",
+    "Library code may be unused"
+  ]
+}

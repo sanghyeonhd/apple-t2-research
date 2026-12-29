@@ -1,0 +1,154 @@
+[
+  {
+    "id": "D01",
+    "source": "resources/StagedFiles/kernel.patched",
+    "bytes": 29300552,
+    "sha256": "9b8a4568749fb3273b3f7897314b4373b98fc1589b22afbf8541046fae69779a",
+    "file": "Mach-O 64-bit executable arm64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D02",
+    "source": "resources/StagedFiles/kernel.raw",
+    "bytes": 29300552,
+    "sha256": "952f52d204d3d43158e443f3938fdbce4fbbb56283eb035cd8f209aaf28be140",
+    "file": "Mach-O 64-bit executable arm64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D03",
+    "source": "resources/bin/Kernel64Patcher",
+    "bytes": 70240,
+    "sha256": "d6b44eabf963589aa2d2c3a5a73293f14d957a0454712bebf3d7d21b6db0fa13",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D04",
+    "source": "resources/bin/dtree_patcher",
+    "bytes": 17532,
+    "sha256": "3adfb49d290292e692093f733bbd069b6529cd9ac5636f35415ea75b620adcfe",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D05",
+    "source": "resources/bin/eclipsa7000",
+    "bytes": 14904,
+    "sha256": "3a29e6ab6e4c245e866fa051c736f50e01439a80ee895e637ce2cda72e95d580",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D06",
+    "source": "resources/bin/eclipsa7001",
+    "bytes": 14904,
+    "sha256": "e6d21271cd4aa33599c0e7b1692a6e786651d2b3931fd24e6075ebec0e3b6d85",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D07",
+    "source": "resources/bin/eclipsa8000",
+    "bytes": 14904,
+    "sha256": "68ee49bc912c0c597240aaec697fc89f2e84642949e4dbbbb177ed90653223c5",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D08",
+    "source": "resources/bin/eclipsa8003",
+    "bytes": 14904,
+    "sha256": "6321f1898354dcd2ba89e8400e228efc907fe746639d8993f24e235f89c5f031",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D09",
+    "source": "resources/bin/iBoot64Patcher",
+    "bytes": 163208,
+    "sha256": "a45eb523f4762e7772b9b5b3fb3eb660afd804c2114408f14c26f720c38f73ea",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D10",
+    "source": "resources/bin/iPwnder32",
+    "bytes": 1103712,
+    "sha256": "25aeaf74c5aca6cdef1e5a76ddd2cfb029971293b40fef2ef9ef76b4a768cbf5",
+    "file": "Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64:Mach-O 64-bit executable arm64]\n/Users/deniallee/Desktop/reverse/t8012-binary-audit/inputs/D10 (for architecture x86_64):\tMach-O 64-bit executable x86_64\n/Users/deniallee/Desktop/reverse/t8012-binary-audit/inputs/D10 (for architecture arm64):\tMach-O 64-bit executable arm64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D11",
+    "source": "resources/bin/ibootim",
+    "bytes": 35092,
+    "sha256": "0d76d2e0d9d512cc46553891aac037b1f522dcd227488494c92d8b8ed1eeca0c",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D12",
+    "source": "resources/bin/img4",
+    "bytes": 114544,
+    "sha256": "8a2c1ed7714545cc67a2cabdc2519f03eef7ff6853f93a180a5721fcd392a318",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D13",
+    "source": "resources/bin/img4tool",
+    "bytes": 2254880,
+    "sha256": "f9ba67a67dc51079b811c936ebc8c8704464129eca6d51aa33cef1d36d9befb1",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D14",
+    "source": "resources/bin/irecovery",
+    "bytes": 24656,
+    "sha256": "19380ffacc4f082836d58cfab3f67e186f7d00cfbde08a1e189e567269f483ae",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D15",
+    "source": "resources/bin/irecovery2",
+    "bytes": 83068,
+    "sha256": "61b135f5ae430bb5d93bbe94f92a403b1f80a1b1edb3b812d0e8de926c888461",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D16",
+    "source": "resources/bin/kairos",
+    "bytes": 111160,
+    "sha256": "fc8bc7ead859d24296b715bca0e24b3cbed480e97a71e60b13168e774b51bbf5",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D17",
+    "source": "resources/bin/kairos.old",
+    "bytes": 51640,
+    "sha256": "0f5154b378783aa8b7c5cf49eee87e0c8f5ebb26d8c17ebd0d282f4a0150f073",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D18",
+    "source": "resources/bin/pzb",
+    "bytes": 1429124,
+    "sha256": "6cf1ce0fb9b7c86ae9f8674ede3576c22ea50cc6bcbb4743febb9d0f4a66fd57",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  },
+  {
+    "id": "D19",
+    "source": "resources/bin/tsschecker",
+    "bytes": 236576,
+    "sha256": "e23014e07315d597b195d6f8cee7008de61f1871e4f390bf1403b66d20a1b49b",
+    "file": "Mach-O 64-bit executable x86_64",
+    "installed_identical_ids": []
+  }
+]

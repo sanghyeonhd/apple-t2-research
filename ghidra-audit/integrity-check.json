@@ -1,0 +1,86 @@
+{
+  "measured_at": "2026-12-19T01:11:27.482352+09:00",
+  "regular_file_count": 36,
+  "all_36_file_hashes_match_previous_evidence": true,
+  "mach_o_checks": [
+    {
+      "id": "F01",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "F02",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "F03",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "MAIN",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U01",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U02",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U03",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U04",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U05",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U06",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U07",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U08",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U09",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    },
+    {
+      "id": "U10",
+      "snapshot_hash_matches": true,
+      "installed_hash_matches": true
+    }
+  ],
+  "report_local_links_resolve": true,
+  "version": "6.0",
+  "build": "1",
+  "final_result_files": 14,
+  "selected_functions_decompiled": 138,
+  "automatic_analysis_partial": [
+    "MAIN",
+    "F02"
+  ]
+}

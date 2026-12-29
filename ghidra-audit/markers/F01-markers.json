@@ -1,0 +1,25 @@
+{
+  "program": "F01",
+  "predefined_property_literals": {
+    "DeviceName": 1,
+    "ProductType": 1,
+    "ProductVersion": 1,
+    "SerialNumber": 1
+  },
+  "property_direct_function_refs": {
+    "DeviceName": 0,
+    "ProductType": 0,
+    "ProductVersion": 0,
+    "SerialNumber": 0
+  },
+  "standard_objc_selectors": {
+    "objectForKey:": 26
+  },
+  "sensitive_file_marker_categories": {},
+  "limitations": [
+    "Fixed indicator list only",
+    "No values read from host or connected device",
+    "String presence is not evidence of a property read or external transmission",
+    "Objective-C indirection and dynamically constructed strings may be missed"
+  ]
+}

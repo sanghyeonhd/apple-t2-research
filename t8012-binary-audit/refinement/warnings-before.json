@@ -1,0 +1,161 @@
+[
+  {
+    "name": "plist_new_dict",
+    "entry": "1000181c8",
+    "end": "1000181ec",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */"
+    ]
+  },
+  {
+    "name": "plist_new_array",
+    "entry": "1000181ed",
+    "end": "100018211",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */"
+    ]
+  },
+  {
+    "name": "plist_new_string",
+    "entry": "100018212",
+    "end": "100018259",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */"
+    ]
+  },
+  {
+    "name": "plist_new_bool",
+    "entry": "10001825a",
+    "end": "10001828a",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */"
+    ]
+  },
+  {
+    "name": "plist_new_uint",
+    "entry": "10001828b",
+    "end": "1000182c5",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */"
+    ]
+  },
+  {
+    "name": "plist_new_uid",
+    "entry": "1000182c6",
+    "end": "100018300",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */"
+    ]
+  },
+  {
+    "name": "plist_new_real",
+    "entry": "100018301",
+    "end": "100018344",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */"
+    ]
+  },
+  {
+    "name": "plist_new_data",
+    "entry": "100018345",
+    "end": "10001839e",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */"
+    ]
+  },
+  {
+    "name": "plist_new_date",
+    "entry": "10001839f",
+    "end": "1000198ad",
+    "range_count": 2,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100019877) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100019886) */",
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ]
+  },
+  {
+    "name": "plist_free",
+    "entry": "1000183f1",
+    "end": "100018477",
+    "range_count": 1,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Possible PIC construction at 0x000100018457: Changing call to branch */",
+      "/* WARNING: Removing unreachable block (ram,0x00010001845c) */"
+    ]
+  },
+  {
+    "name": "plist_copy",
+    "entry": "100018478",
+    "end": "100018625",
+    "range_count": 2,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Control flow encountered bad instruction data */",
+      "/* WARNING: Possible PIC construction at 0x00010001858a: Changing call to branch */",
+      "/* WARNING: Removing unreachable block (ram,0x00010001858f) */",
+      "/* WARNING: Removing unreachable block (ram,0x0001000185c0) */",
+      "/* WARNING: Removing unreachable block (ram,0x0001000185c6) */",
+      "/* WARNING: Removing unreachable block (ram,0x0001000185d2) */",
+      "/* WARNING: Removing unreachable block (ram,0x0001000185a4) */",
+      "/* WARNING: Removing unreachable block (ram,0x0001000185aa) */",
+      "/* WARNING: Removing unreachable block (ram,0x0001000185b6) */",
+      "/* WARNING: Removing unreachable block (ram,0x0001000185e9) */",
+      "/* WARNING: Bad instruction - Truncating control flow here */"
+    ]
+  },
+  {
+    "name": "SHA1_Transform",
+    "entry": "100114356",
+    "end": "100114364",
+    "range_count": 8,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100113527) */",
+      "/* WARNING: Removing unreachable block (ram,0x0001001135f5) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100113459) */",
+      "/* WARNING: Removing unreachable block (ram,0x00010011338c) */",
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ]
+  },
+  {
+    "name": "SHA256_Transform",
+    "entry": "100116faf",
+    "end": "100116fbd",
+    "range_count": 9,
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100116388) */",
+      "/* WARNING: Removing unreachable block (ram,0x00010011658e) */",
+      "/* WARNING: Removing unreachable block (ram,0x00010011617a) */",
+      "/* WARNING: Removing unreachable block (ram,0x000100115f75) */",
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ]
+  }
+]

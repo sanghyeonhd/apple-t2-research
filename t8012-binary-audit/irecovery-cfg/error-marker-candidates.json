@@ -1,0 +1,30 @@
+{
+  "F03": [
+    "Broken pipe",
+    "Invalid input",
+    "Operation unsupported by driver",
+    "Out of memory",
+    "Timeout talking to device",
+    "Unable to connect to device",
+    "Unable to find device",
+    "Unable to get device status",
+    "Unable to set device configuration",
+    "Unable to set device interface",
+    "Unable to upload data to device",
+    "Unknown error"
+  ],
+  "U05": [
+    "Broken pipe",
+    "Invalid input",
+    "Operation unsupported by driver",
+    "Out of memory",
+    "Timeout talking to device",
+    "Unable to connect to device",
+    "Unable to find device",
+    "Unable to get device status",
+    "Unable to set device configuration",
+    "Unable to set device interface",
+    "Unable to upload data to device",
+    "Unknown error"
+  ]
+}

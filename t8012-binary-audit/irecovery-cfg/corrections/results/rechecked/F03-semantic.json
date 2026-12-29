@@ -1,0 +1,226 @@
+[
+  {
+    "function_index": 9,
+    "reference_name": "irecv_set_debug_level",
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "COPY": 2,
+      "RETURN": 1
+    },
+    "return_shapes": [],
+    "modeled_global_copy_outputs": 2,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 1
+  },
+  {
+    "function_index": 28,
+    "reference_name": "irecv_get_mode",
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CAST": 2,
+      "CBRANCH": 2,
+      "COPY": 2,
+      "INT_ADD": 2,
+      "INT_NOTEQUAL": 2,
+      "LOAD": 2,
+      "MULTIEQUAL": 1,
+      "RETURN": 1,
+      "STORE": 1
+    },
+    "return_shapes": [
+      "MULTIEQUAL[constant, constant, zero]"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 4
+  },
+  {
+    "function_index": 29,
+    "reference_name": "irecv_get_device_info",
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CAST": 1,
+      "CBRANCH": 2,
+      "COPY": 3,
+      "INT_ADD": 2,
+      "INT_EQUAL": 2,
+      "LOAD": 1,
+      "MULTIEQUAL": 1,
+      "RETURN": 2
+    },
+    "return_shapes": [
+      "MULTIEQUAL[INT_ADD[input, constant], zero]",
+      "zero"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 5
+  },
+  {
+    "function_index": 36,
+    "reference_name": "irecv_strerror",
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "BRANCHIND": 1,
+      "CBRANCH": 1,
+      "COPY": 14,
+      "INT_EQUAL": 1,
+      "MULTIEQUAL": 1,
+      "RETURN": 13
+    },
+    "return_shapes": [
+      "MULTIEQUAL[constant, constant]",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 16
+  },
+  {
+    "function_index": 40,
+    "reference_name": "irecv_devices_get_all",
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "PTRSUB": 1,
+      "RETURN": 1
+    },
+    "return_shapes": [
+      "PTRSUB[zero, constant]"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 1
+  },
+  {
+    "function_index": 41,
+    "reference_name": "irecv_devices_get_device_by_client",
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "BRANCH": 1,
+      "CAST": 5,
+      "CBRANCH": 5,
+      "COPY": 5,
+      "INDIRECT": 2,
+      "INT_ADD": 3,
+      "INT_EQUAL": 3,
+      "INT_NOTEQUAL": 2,
+      "LOAD": 5,
+      "MULTIEQUAL": 2,
+      "PTRADD": 3,
+      "PTRSUB": 1,
+      "RETURN": 2,
+      "STORE": 2
+    },
+    "return_shapes": [
+      "MULTIEQUAL[constant, constant, constant]",
+      "zero"
+    ],
+    "modeled_global_copy_outputs": 2,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 9
+  },
+  {
+    "function_index": 42,
+    "reference_name": "irecv_devices_get_device_by_product_type",
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "BRANCH": 1,
+      "CALL": 2,
+      "CBRANCH": 3,
+      "COPY": 6,
+      "INDIRECT": 4,
+      "INT_EQUAL": 1,
+      "INT_NOTEQUAL": 2,
+      "LOAD": 1,
+      "MULTIEQUAL": 5,
+      "PTRADD": 2,
+      "PTRSUB": 1,
+      "RETURN": 2,
+      "STORE": 2
+    },
+    "return_shapes": [
+      "MULTIEQUAL[constant, zero]",
+      "constant"
+    ],
+    "modeled_global_copy_outputs": 2,
+    "recognized_standard_calls": [
+      "strcmp"
+    ],
+    "high_cfg_blocks": 8
+  },
+  {
+    "function_index": 43,
+    "reference_name": "irecv_devices_get_device_by_hardware_model",
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": true,
+    "warning_comments": [
+      "/* WARNING: Subroutine does not return */"
+    ],
+    "high_pcode_histogram": {
+      "CALL": 5,
+      "CAST": 2,
+      "CBRANCH": 7,
+      "COPY": 7,
+      "INDIRECT": 21,
+      "INT_EQUAL": 1,
+      "INT_NOTEQUAL": 6,
+      "INT_SEXT": 1,
+      "LOAD": 4,
+      "MULTIEQUAL": 20,
+      "PTRADD": 4,
+      "PTRSUB": 5,
+      "RETURN": 2,
+      "STORE": 3
+    },
+    "return_shapes": [
+      "MULTIEQUAL[constant, constant, zero]"
+    ],
+    "modeled_global_copy_outputs": 4,
+    "recognized_standard_calls": [
+      "stack_chk_fail",
+      "strcmp"
+    ],
+    "high_cfg_blocks": 12
+  }
+]

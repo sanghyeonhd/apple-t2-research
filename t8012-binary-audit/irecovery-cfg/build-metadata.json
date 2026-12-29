@@ -1,0 +1,51 @@
+[
+  {
+    "id": "D15",
+    "build_metadata": [
+      {
+        "command": "LC_VERSION_MIN_MACOSX",
+        "minimum_os": "10.9.0",
+        "sdk": "10.9.0"
+      }
+    ],
+    "bounded_version_literal_candidates": []
+  },
+  {
+    "id": "F03",
+    "build_metadata": [
+      {
+        "command": "LC_BUILD_VERSION",
+        "platform_id": 1,
+        "minimum_os": "10.15.0",
+        "sdk": "10.15.4",
+        "tool_records": [
+          {
+            "tool_id": 3,
+            "version": "556.6.0"
+          }
+        ]
+      }
+    ],
+    "bounded_version_literal_candidates": [
+      "libirecovery-1"
+    ]
+  },
+  {
+    "id": "U05",
+    "build_metadata": [
+      {
+        "command": "LC_BUILD_VERSION",
+        "platform_id": 1,
+        "minimum_os": "10.15.6",
+        "sdk": "10.15.6",
+        "tool_records": [
+          {
+            "tool_id": 3,
+            "version": "609.0.0"
+          }
+        ]
+      }
+    ],
+    "bounded_version_literal_candidates": []
+  }
+]

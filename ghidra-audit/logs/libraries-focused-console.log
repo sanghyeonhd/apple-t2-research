@@ -1,0 +1,505 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/libraries-focused.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1933 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3669 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedLibraries (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02?MD5=06dda4abebad965f6aa67305c8ba6b10...
+------------------------------------------------
+
+Linking the External Programs of 'F02' to imported libraries...
+  [/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa] -> not found in project
+  [/usr/lib/libz.1.dylib] -> not found in project
+  [/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation] -> not found in project
+  [/usr/lib/libobjc.A.dylib] -> not found in project
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+  [/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation] -> not found in project
+  [/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+WARN  Decompiling 0002ab40, pcode error at 0002c4a1: Unable to resolve constructor at 0002c4a1 (DecompileCallback)  
+WARN  Decompiling 00055a40, pcode error at 00055ed8: Unable to resolve constructor at 00055ed8 (DecompileCallback)  
+WARN  Decompiling 00124300: Unable to read bytes at ram:005274ff (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/deniallee-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 0002ab40, pcode error at 0002c4a1: Unable to resolve constructor at 0002c4a1 (DecompileCallback)  
+WARN  Decompiling 00055a40, pcode error at 00055ed8: Unable to resolve constructor at 00055ed8 (DecompileCallback)  
+INFO  -----------------------------------------------------
+    Apply Data Archives                        2.654 secs
+    CFStrings                                  0.051 secs
+    Call Convention ID                        23.623 secs
+    Call-Fixup Installer                       0.139 secs
+    Create Function                            1.639 secs
+    Data Reference                             1.333 secs
+    Disassemble                                2.434 secs
+    Disassemble Entry Points                  13.231 secs
+    Disassemble Entry Points - One Time        0.932 secs
+    Embedded Media                             0.099 secs
+    External Entry References                  0.043 secs
+    Function ID                                0.181 secs
+    Function Start Pre Search                  0.084 secs
+    Function Start Search                      0.341 secs
+    Mach-O Function Starts                     1.413 secs
+    Non-Returning Functions - Discovered       1.225 secs
+    Non-Returning Functions - Known            0.053 secs
+    Objective-C Message Analyzer              92.502 secs
+    Objective-C Type Metadata Analyzer         3.927 secs
+    Reference                                  0.924 secs
+    Shared Return Calls                        1.147 secs
+    Source Language Support                    0.017 secs
+    Subroutine References                      0.502 secs
+    Subroutine References - One Time           0.044 secs
+    x86 Constant Reference Analyzer           14.953 secs
+-----------------------------------------------------
+     Total Time   163 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+ERROR REPORT: Analysis timed out at 150 seconds. Processing not completed for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  PrivacyInventory.java> PRIVACY_RESULT F02 functions=4755 reviewed=23 decompiled=23 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/F02 (HeadlessAnalyzer)  
+INFO  /F02: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /F02 (FocusedLibraries:/F02) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03?MD5=51380ca29bee1a942c9e9569b3dd93ef...
+------------------------------------------------
+
+Linking the External Programs of 'U03' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              1.308 secs
+    Apply Data Archives                        1.330 secs
+    Call Convention ID                        16.772 secs
+    Call-Fixup Installer                       0.117 secs
+    Create Address Tables                      1.380 secs
+    Create Function                            1.440 secs
+    Data Reference                             1.281 secs
+    Demangler GNU                              0.673 secs
+    Disassemble                                4.421 secs
+    Disassemble Entry Points                  20.085 secs
+    Disassemble Entry Points - One Time        1.034 secs
+    Embedded Media                             0.042 secs
+    External Entry References                  0.067 secs
+    Function ID                                0.002 secs
+    Function Start Pre Search                  0.050 secs
+    Function Start Search                      0.378 secs
+    Function Start Search After Code           0.239 secs
+    Function Start Search After Data           0.428 secs
+    Mach-O Function Starts                     1.102 secs
+    Non-Returning Functions - Discovered       1.167 secs
+    Non-Returning Functions - Known            0.039 secs
+    Reference                                  0.773 secs
+    Shared Return Calls                        1.162 secs
+    Source Language Support                    0.002 secs
+    Stack                                     13.322 secs
+    Subroutine References                      0.575 secs
+    Variadic Function Signature Override       4.501 secs
+    x86 Constant Reference Analyzer           10.172 secs
+-----------------------------------------------------
+     Total Time   83 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  PrivacyInventory.java> PRIVACY_RESULT U03 functions=6517 reviewed=25 decompiled=25 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U03 (HeadlessAnalyzer)  
+INFO  /U03: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /U03 (FocusedLibraries:/U03) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05?MD5=c261895e237ed94e18ea30958bb23bd3...
+------------------------------------------------
+
+Linking the External Programs of 'U05' to imported libraries...
+  [/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit] -> not found in project
+  [/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation] -> not found in project
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.063 secs
+    Apply Data Archives                        0.344 secs
+    CFStrings                                  0.009 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.000 secs
+    Create Address Tables                      0.010 secs
+    Create Address Tables - One Time           0.007 secs
+    Create Function                            0.007 secs
+    Data Reference                             0.010 secs
+    Demangler GNU                              0.012 secs
+    Disassemble                                0.015 secs
+    Disassemble Entry Points                   0.147 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.004 secs
+    Function Start Search                      0.042 secs
+    Function Start Search After Code           0.002 secs
+    Function Start Search After Data           0.002 secs
+    Mach-O Function Starts                     0.002 secs
+    Non-Returning Functions - Discovered       0.004 secs
+    Non-Returning Functions - Known            0.004 secs
+    Reference                                  0.006 secs
+    Shared Return Calls                        0.006 secs
+    Source Language Support                    0.000 secs
+    Stack                                      0.078 secs
+    Subroutine References                      0.007 secs
+    Variadic Function Signature Override       1.811 secs
+    x86 Constant Reference Analyzer            0.133 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  PrivacyInventory.java> PRIVACY_RESULT U05 functions=130 reviewed=4 decompiled=4 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U05 (HeadlessAnalyzer)  
+INFO  /U05: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /U05 (FocusedLibraries:/U05) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06?MD5=190cd2a0b219038e30a505ed4b58d8c0...
+------------------------------------------------
+
+Linking the External Programs of 'U06' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.007 secs
+    Apply Data Archives                        0.279 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.011 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.019 secs
+    Data Reference                             0.011 secs
+    Demangler GNU                              0.011 secs
+    Disassemble                                0.034 secs
+    Disassemble Entry Points                   0.244 secs
+    Disassemble Entry Points - One Time        0.005 secs
+    Embedded Media                             0.001 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.002 secs
+    Function Start Search                      0.037 secs
+    Function Start Search After Code           0.004 secs
+    Function Start Search After Data           0.003 secs
+    Mach-O Function Starts                     0.017 secs
+    Non-Returning Functions - Discovered       0.005 secs
+    Non-Returning Functions - Known            0.004 secs
+    Reference                                  0.010 secs
+    Shared Return Calls                        0.015 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.118 secs
+    Subroutine References                      0.010 secs
+    Variadic Function Signature Override       1.527 secs
+    x86 Constant Reference Analyzer            0.138 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  PrivacyInventory.java> PRIVACY_RESULT U06 functions=183 reviewed=0 decompiled=0 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U06 (HeadlessAnalyzer)  
+INFO  /U06: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /U06 (FocusedLibraries:/U06) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07?MD5=76140ff32e69f7bf8edbe94395b73149...
+------------------------------------------------
+
+Linking the External Programs of 'U07' to imported libraries...
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.007 secs
+    Apply Data Archives                        0.257 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.010 secs
+    Create Address Tables - One Time           0.001 secs
+    Create Function                            0.033 secs
+    Data Reference                             0.013 secs
+    Demangler GNU                              0.016 secs
+    Disassemble                                0.033 secs
+    Disassemble Entry Points                   0.209 secs
+    Disassemble Entry Points - One Time        0.005 secs
+    Embedded Media                             0.001 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.002 secs
+    Function Start Search                      0.036 secs
+    Function Start Search After Code           0.004 secs
+    Function Start Search After Data           0.003 secs
+    Mach-O Function Starts                     0.005 secs
+    Non-Returning Functions - Discovered       0.013 secs
+    Non-Returning Functions - Known            0.003 secs
+    Reference                                  0.007 secs
+    Shared Return Calls                        0.018 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.112 secs
+    Subroutine References                      0.005 secs
+    Variadic Function Signature Override       0.519 secs
+    x86 Constant Reference Analyzer            0.125 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  PrivacyInventory.java> PRIVACY_RESULT U07 functions=216 reviewed=0 decompiled=0 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U07 (HeadlessAnalyzer)  
+INFO  /U07: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /U07 (FocusedLibraries:/U07) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08?MD5=de0de5882e4dd6b93dba1e4bc53edaf8...
+------------------------------------------------
+
+Linking the External Programs of 'U08' to imported libraries...
+  [/usr/local/Cellar/openssl@1.1/1.1.1d/lib/libcrypto.1.1.dylib] -> not found in project
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.101 secs
+    Apply Data Archives                        0.426 secs
+    Call Convention ID                         0.012 secs
+    Call-Fixup Installer                       0.011 secs
+    Create Address Tables                      0.121 secs
+    Create Address Tables - One Time           0.026 secs
+    Create Function                            0.065 secs
+    Data Reference                             0.177 secs
+    Demangler GNU                              0.173 secs
+    Disassemble                                0.082 secs
+    Disassemble Entry Points                   2.971 secs
+    Disassemble Entry Points - One Time        0.028 secs
+    Embedded Media                             0.006 secs
+    External Entry References                  0.010 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.006 secs
+    Function Start Search                      0.058 secs
+    Function Start Search After Code           0.024 secs
+    Function Start Search After Data           0.025 secs
+    Mach-O Function Starts                     0.036 secs
+    Non-Returning Functions - Discovered       0.077 secs
+    Non-Returning Functions - Known            0.009 secs
+    Reference                                  0.201 secs
+    Shared Return Calls                        0.158 secs
+    Source Language Support                    0.001 secs
+    Stack                                      1.337 secs
+    Subroutine References                      0.047 secs
+    Subroutine References - One Time           0.000 secs
+    Variadic Function Signature Override       1.889 secs
+    x86 Constant Reference Analyzer            1.453 secs
+-----------------------------------------------------
+     Total Time   9 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  PrivacyInventory.java> PRIVACY_RESULT U08 functions=1635 reviewed=3 decompiled=3 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U08 (HeadlessAnalyzer)  
+INFO  /U08: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /U08 (FocusedLibraries:/U08) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09?MD5=593a96e870036f6fd875357c2ffa5e51...
+------------------------------------------------
+
+Linking the External Programs of 'U09' to imported libraries...
+  [/usr/local/lib/libplist-2.0.3.dylib] -> not found in project
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.007 secs
+    Apply Data Archives                        0.551 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.019 secs
+    Create Address Tables - One Time           0.003 secs
+    Create Function                            0.013 secs
+    Data Reference                             0.012 secs
+    Demangler GNU                              0.015 secs
+    Disassemble                                0.023 secs
+    Disassemble Entry Points                   0.128 secs
+    Disassemble Entry Points - One Time        0.002 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.002 secs
+    Function Start Search                      0.097 secs
+    Function Start Search After Code           0.003 secs
+    Function Start Search After Data           0.002 secs
+    Mach-O Function Starts                     0.002 secs
+    Non-Returning Functions - Discovered       0.009 secs
+    Non-Returning Functions - Known            0.004 secs
+    Reference                                  0.007 secs
+    Shared Return Calls                        0.010 secs
+    Source Language Support                    0.000 secs
+    Stack                                      0.109 secs
+    Subroutine References                      0.007 secs
+    Variadic Function Signature Override       1.997 secs
+    x86 Constant Reference Analyzer            0.189 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  PrivacyInventory.java> PRIVACY_RESULT U09 functions=145 reviewed=12 decompiled=12 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/U09 (HeadlessAnalyzer)  
+INFO  /U09: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /U09 (FocusedLibraries:/U09) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

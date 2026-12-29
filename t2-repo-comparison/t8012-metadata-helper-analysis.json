@@ -1,0 +1,278 @@
+{
+  "files": [
+    {
+      "file": "t8012-DTS/iospythontools/manifest.py",
+      "methods": [
+        {
+          "method": "__init__",
+          "line": 11,
+          "parameters": [
+            "device",
+            "version"
+          ],
+          "call_names": [
+            "<expression>.__init__",
+            "super"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "downloadBuildManifest",
+          "line": 16,
+          "parameters": [],
+          "call_names": [
+            "APIParser",
+            "RemoteZip",
+            "file.close",
+            "json.load",
+            "open",
+            "os.rename",
+            "shit.iOSToBuildid",
+            "shit.linksForDevice",
+            "zip.close",
+            "zip.extract"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "manifestParser",
+          "line": 44,
+          "parameters": [],
+          "call_names": [
+            "<expression>.replace",
+            "<expression>.splitlines",
+            "APIParser",
+            "f.close",
+            "f.read",
+            "oof.iOSToBuildid",
+            "open",
+            "os.path.exists",
+            "self.downloadBuildManifest"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "getCodename",
+          "line": 57,
+          "parameters": [],
+          "call_names": [
+            "APIParser",
+            "api.iOSToBuildid",
+            "data.index",
+            "os.remove",
+            "re.sub",
+            "self.manifestParser"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "getBasebandVersion",
+          "line": 68,
+          "parameters": [],
+          "call_names": [
+            "data.index",
+            "print",
+            "self.manifestParser"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        }
+      ]
+    },
+    {
+      "file": "t8012-DTS/iospythontools/ipswapi.py",
+      "methods": [
+        {
+          "method": "__init__",
+          "line": 22,
+          "parameters": [
+            "device",
+            "version",
+            "beta"
+          ],
+          "call_names": [
+            "<expression>.__init__",
+            "super"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "linksForDevice",
+          "line": 27,
+          "parameters": [
+            "filetype"
+          ],
+          "call_names": [
+            "downloadJSONData"
+          ],
+          "url_host_literals": [
+            {
+              "scheme": "https",
+              "host": "api.ipsw.me"
+            }
+          ],
+          "exception_handlers": 0
+        },
+        {
+          "method": "iOSToBuildid",
+          "line": 31,
+          "parameters": [],
+          "call_names": [
+            "file.close",
+            "json.load",
+            "open",
+            "self.linksForDevice"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "downloadIPSW",
+          "line": 46,
+          "parameters": [],
+          "call_names": [
+            "file.close",
+            "json.load",
+            "open",
+            "print",
+            "self.iOSToBuildid",
+            "self.linksForDevice",
+            "splitToFileName",
+            "urlretrieve"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "signed",
+          "line": 69,
+          "parameters": [],
+          "call_names": [
+            "f.close",
+            "file.close",
+            "json.load",
+            "open",
+            "self.linksForDevice",
+            "signedVersions.append"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "downloadFileFromArchive",
+          "line": 125,
+          "parameters": [
+            "path",
+            "output"
+          ],
+          "call_names": [
+            "RemoteZip",
+            "file.close",
+            "json.load",
+            "open",
+            "print",
+            "self.iOSToBuildid",
+            "self.linksForDevice",
+            "shutil.move",
+            "splitToFileName",
+            "zip.close",
+            "zip.extract"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "printURLForArchive",
+          "line": 149,
+          "parameters": [],
+          "call_names": [
+            "file.close",
+            "json.load",
+            "open",
+            "self.iOSToBuildid",
+            "self.linksForDevice"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        }
+      ]
+    },
+    {
+      "file": "t8012-DTS/iospythontools/utils.py",
+      "methods": [
+        {
+          "method": "progress",
+          "line": 23,
+          "parameters": [
+            "count",
+            "block_size",
+            "total_size"
+          ],
+          "call_names": [
+            "floor",
+            "int",
+            "sys.stdout.flush",
+            "sys.stdout.write",
+            "time.time"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "downloadJSONData",
+          "line": 36,
+          "parameters": [
+            "url",
+            "filename"
+          ],
+          "call_names": [
+            "<expression>.read",
+            "file.close",
+            "json.dump",
+            "json.loads",
+            "open",
+            "urlopen"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "splitToFileName",
+          "line": 44,
+          "parameters": [
+            "path"
+          ],
+          "call_names": [
+            "split.path.split",
+            "urlsplit"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        },
+        {
+          "method": "clean",
+          "line": 59,
+          "parameters": [],
+          "call_names": [
+            "file.endswith",
+            "os.getcwd",
+            "os.listdir",
+            "os.remove"
+          ],
+          "url_host_literals": [],
+          "exception_handlers": 0
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Selected metadata/file-handling methods only",
+    "No target code imported or executed",
+    "No keys, authentication flows, patching logic, or firmware selection instructions reconstructed"
+  ]
+}

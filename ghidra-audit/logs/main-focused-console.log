@@ -1,0 +1,396 @@
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment (build 25+36-3489)
+OpenJDK 64-Bit Server VM (build 25+36-3489, mixed mode)
+INFO  Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/main-focused.log (LoggingInitialization)  
+INFO  Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1937 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 37 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3669 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedMain (HeadlessAnalyzer)  
+INFO  Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedMain (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/FocusedMain (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN (HeadlessAnalyzer)  
+INFO  Using Loader: Mac OS X Mach-O (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:gcc (ProgramLoader)  
+INFO  Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN?MD5=7025bef42c12729ee2a92c1a18213168...
+------------------------------------------------
+
+Linking the External Programs of 'MAIN' to imported libraries...
+  [/usr/lib/libz.1.dylib] -> not found in project
+  [/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP] -> not found in project
+  [@executable_path/../Frameworks/NMSSH.framework/Versions/A/NMSSH] -> not found in project
+  [@executable_path/../Frameworks/libirecovery-1.0.3.dylib] -> not found in project
+  [@rpath/MobileDeviceFramework.framework/Versions/A/MobileDeviceFramework] -> not found in project
+  [/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation] -> not found in project
+  [/usr/lib/libobjc.A.dylib] -> not found in project
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+  [/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit] -> not found in project
+  [/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation] -> not found in project
+  [/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigurePrivacyAnalysis.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/ConfigurePrivacyAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false (GhidraScript)  
+INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN (HeadlessAnalyzer)  
+2026-12-19 01:06:19
+Full thread dump OpenJDK 64-Bit Server VM (25+36-3489 mixed mode):
+
+Threads class SMR info:
+_java_thread_list=0x00007fccf8fe1570, length=22, elements={
+0x00007fccf1808200, 0x00007fccf300e000, 0x00007fccf300b400, 0x00007fccf100f000,
+0x00007fccf300bc00, 0x00007fccf300c400, 0x00007fccf302e200, 0x00007fccf302ec00,
+0x00007fccf183cc00, 0x00007fccf300cc00, 0x00007fccf0819800, 0x00007fccefc24e00,
+0x00007fccf1080600, 0x00007fccf1010600, 0x00007fccefc4e000, 0x00007fccf23d5000,
+0x00007fccf1940200, 0x00007fccf1950200, 0x00007fccf0057400, 0x00007fccfb58da00,
+0x00007fccf1f77200, 0x00007fcceef60600
+}
+
+"main" #3 [4867] prio=5 os_prio=31 cpu=60578.73ms elapsed=118.39s tid=0x00007fccf1808200 nid=4867 waiting on condition  [0x000070000a2f5000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@25/Native Method)
+	- parking to wait for  <0x0000000793d00020> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.park(java.base@25/LockSupport.java:369)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(java.base@25/AbstractQueuedSynchronizer.java:520)
+	at java.util.concurrent.ForkJoinPool.unmanagedBlock(java.base@25/ForkJoinPool.java:4364)
+	at java.util.concurrent.ForkJoinPool.managedBlock(java.base@25/ForkJoinPool.java:4310)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(java.base@25/AbstractQueuedSynchronizer.java:1752)
+	at generic.concurrent.ProgressTracker.waitForNext(ProgressTracker.java:147)
+	at generic.concurrent.ConcurrentQ.waitUntilDone(ConcurrentQ.java:431)
+	at ghidra.app.services.AbstractAnalyzer.runParallelAddressAnalysis(AbstractAnalyzer.java:213)
+	at ghidra.app.plugin.core.analysis.ConstantPropagationAnalyzer.added(ConstantPropagationAnalyzer.java:192)
+	at ghidra.app.plugin.core.analysis.AnalysisScheduler.runAnalyzer(AnalysisScheduler.java:186)
+	at ghidra.app.plugin.core.analysis.AnalysisTask.applyTo(AnalysisTask.java:37)
+	at ghidra.app.plugin.core.analysis.AnalysisTask.applyTo(AnalysisTask.java:24)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager$AnalysisTaskWrapper.run(AutoAnalysisManager.java:661)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:761)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:640)
+	at ghidra.app.plugin.core.analysis.AutoAnalysisManager.startAnalysis(AutoAnalysisManager.java:605)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1073)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+
+"Reference Handler" #11 [29699] daemon prio=10 os_prio=31 cpu=1011.49ms elapsed=118.35s tid=0x00007fccf300e000 nid=29699 waiting on condition  [0x000070000ac14000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@25/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@25/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@25/Reference.java:208)
+
+"Finalizer" #12 [25091] daemon prio=8 os_prio=31 cpu=0.17ms elapsed=118.35s tid=0x00007fccf300b400 nid=25091 in Object.wait()  [0x000070000ad17000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <0x00000007805034e0> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.lang.Object.wait(java.base@25/Object.java:351)
+	at java.lang.ref.ReferenceQueue.remove0(java.base@25/ReferenceQueue.java:137)
+	at java.lang.ref.ReferenceQueue.remove(java.base@25/ReferenceQueue.java:215)
+	- locked <0x00000007805034e0> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.Finalizer$FinalizerThread.run(java.base@25/Finalizer.java:165)
+
+"Signal Dispatcher" #13 [25347] daemon prio=9 os_prio=31 cpu=0.26ms elapsed=118.35s tid=0x00007fccf100f000 nid=25347 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Service Thread" #14 [29187] daemon prio=9 os_prio=31 cpu=12.32ms elapsed=118.35s tid=0x00007fccf300bc00 nid=29187 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Monitor Deflation Thread" #15 [28675] daemon prio=9 os_prio=31 cpu=9.45ms elapsed=118.35s tid=0x00007fccf300c400 nid=28675 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"C2 CompilerThread0" #16 [28419] daemon prio=9 os_prio=31 cpu=87229.55ms elapsed=118.35s tid=0x00007fccf302e200 nid=28419 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   Compiling: 14623       4       ghidra.program.database.code.CodeManager::checkValidAddressRange (386 bytes)
+
+"C1 CompilerThread0" #17 [26371] daemon prio=9 os_prio=31 cpu=5186.95ms elapsed=118.35s tid=0x00007fccf302ec00 nid=26371 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"Common-Cleaner" #18 [26627] daemon prio=8 os_prio=31 cpu=0.53ms elapsed=118.33s tid=0x00007fccf183cc00 nid=26627 in Object.wait()  [0x000070000b329000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <no object reference available>
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.lang.ref.ReferenceQueue.remove0(java.base@25/ReferenceQueue.java:123)
+	at java.lang.ref.ReferenceQueue.remove(java.base@25/ReferenceQueue.java:201)
+	- locked <0x0000000780503ae0> (a java.lang.ref.ReferenceQueue$Lock)
+	at jdk.internal.ref.CleanerImpl.run(java.base@25/CleanerImpl.java:146)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+	at jdk.internal.misc.InnocuousThread.run(java.base@25/InnocuousThread.java:148)
+
+"Notification Thread" #19 [26883] daemon prio=9 os_prio=31 cpu=0.07ms elapsed=118.29s tid=0x00007fccf300cc00 nid=26883 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"AppKit Thread" #21 [259] daemon prio=5 os_prio=31 cpu=6.84ms elapsed=118.26s tid=0x00007fccf0819800 nid=259 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Log4j2-TF-1-Scheduled-1" #24 [33795] daemon prio=5 os_prio=31 cpu=1.43ms elapsed=117.61s tid=0x00007fccefc24e00 nid=33795 waiting on condition  [0x000070000b632000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@25/Native Method)
+	- parking to wait for  <0x0000000780503ec0> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@25/LockSupport.java:271)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(java.base@25/AbstractQueuedSynchronizer.java:1803)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@25/ScheduledThreadPoolExecutor.java:1166)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@25/ScheduledThreadPoolExecutor.java:883)
+	at java.util.concurrent.ThreadPoolExecutor.getTask(java.base@25/ThreadPoolExecutor.java:1016)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1076)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"GTimer" #25 [40455] daemon prio=5 os_prio=31 cpu=1.01ms elapsed=114.77s tid=0x00007fccf1080600 nid=40455 in Object.wait()  [0x000070000b735000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <no object reference available>
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.util.TimerThread.mainLoop(java.base@25/Timer.java:569)
+	- locked <0x0000000780e6a6a8> (a java.util.TaskQueue)
+	at java.util.TimerThread.run(java.base@25/Timer.java:522)
+
+"FelixDispatchQueue" #27 [35591] prio=5 os_prio=31 cpu=0.84ms elapsed=114.44s tid=0x00007fccf1010600 nid=35591 in Object.wait()  [0x000070000b838000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <0x0000000784a9ee88> (a java.util.ArrayList)
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.lang.Object.wait(java.base@25/Object.java:351)
+	at org.apache.felix.framework.EventDispatcher.run(EventDispatcher.java:1122)
+	- locked <0x0000000784a9ee88> (a java.util.ArrayList)
+	at org.apache.felix.framework.EventDispatcher.access$000(EventDispatcher.java:54)
+	at org.apache.felix.framework.EventDispatcher$1.run(EventDispatcher.java:102)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"FelixFrameworkWiring" #33 [38915] daemon prio=5 os_prio=31 cpu=0.25ms elapsed=114.32s tid=0x00007fccefc4e000 nid=38915 in Object.wait()  [0x000070000be4a000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <0x0000000781709200> (a java.util.ArrayList)
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.lang.Object.wait(java.base@25/Object.java:351)
+	at org.apache.felix.framework.FrameworkWiringImpl.run(FrameworkWiringImpl.java:169)
+	- locked <0x0000000781709200> (a java.util.ArrayList)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"FelixStartLevel" #34 [38403] daemon prio=5 os_prio=31 cpu=0.40ms elapsed=114.32s tid=0x00007fccf23d5000 nid=38403 in Object.wait()  [0x000070000bf4d000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <0x0000000781709398> (a java.util.ArrayList)
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.lang.Object.wait(java.base@25/Object.java:351)
+	at org.apache.felix.framework.FrameworkStartLevelImpl.run(FrameworkStartLevelImpl.java:274)
+	- locked <0x0000000781709398> (a java.util.ArrayList)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"GhidraSwinglessTimer" #36 [37891] daemon prio=5 os_prio=31 cpu=750.65ms elapsed=114.12s tid=0x00007fccf1940200 nid=37891 in Object.wait()  [0x000070000c153000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <no object reference available>
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.util.TimerThread.mainLoop(java.base@25/Timer.java:569)
+	- locked <0x000000078177cf10> (a java.util.TaskQueue)
+	at java.util.TimerThread.run(java.base@25/Timer.java:522)
+
+"File System Listener" #37 [43523] daemon prio=5 os_prio=31 cpu=2.61ms elapsed=114.12s tid=0x00007fccf1950200 nid=43523 waiting on condition  [0x000070000c256000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@25/Native Method)
+	- parking to wait for  <0x0000000781693e98> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.park(java.base@25/LockSupport.java:369)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(java.base@25/AbstractQueuedSynchronizer.java:520)
+	at java.util.concurrent.ForkJoinPool.unmanagedBlock(java.base@25/ForkJoinPool.java:4364)
+	at java.util.concurrent.ForkJoinPool.managedBlock(java.base@25/ForkJoinPool.java:4310)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(java.base@25/AbstractQueuedSynchronizer.java:1752)
+	at java.util.concurrent.LinkedBlockingQueue.take(java.base@25/LinkedBlockingQueue.java:435)
+	at ghidra.framework.store.FileSystemEventManager$FileSystemEventProcessingThread.run(FileSystemEventManager.java:227)
+
+"Timer-0" #50 [62467] prio=5 os_prio=31 cpu=0.13ms elapsed=100.94s tid=0x00007fccf0057400 nid=62467 in Object.wait()  [0x000070000cd77000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <0x0000000785c73718> (a java.util.TaskQueue)
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.util.TimerThread.mainLoop(java.base@25/Timer.java:569)
+	- locked <0x0000000785c73718> (a java.util.TaskQueue)
+	at java.util.TimerThread.run(java.base@25/Timer.java:522)
+
+"Analysis-pool-3-thread-4" #54 [61959] daemon prio=5 os_prio=31 cpu=1586.58ms elapsed=3.01s tid=0x00007fccfb58da00 nid=61959 runnable  [0x000070000b93a000]
+   java.lang.Thread.State: RUNNABLE
+	at ghidra.program.database.map.AddressMapDB.decodeAddress(AddressMapDB.java:512)
+	- eliminated <0x0000000782d72468> (a ghidra.program.database.map.AddressMapDB)
+	at ghidra.program.database.map.AddressMapDB.decodeAddress(AddressMapDB.java:496)
+	- locked <0x0000000782d72468> (a ghidra.program.database.map.AddressMapDB)
+	at ghidra.program.database.references.RefListV0.decode(RefListV0.java:577)
+	at ghidra.program.database.references.RefListV0$RefIterator.next(RefListV0.java:674)
+	at ghidra.program.database.references.ReferenceDBManager.removeNonMemRefs(ReferenceDBManager.java:480)
+	at ghidra.program.database.references.ReferenceDBManager.addMemoryReference(ReferenceDBManager.java:432)
+	at ghidra.program.database.code.CodeUnitDB.addOperandReference(CodeUnitDB.java:118)
+	at ghidra.program.database.code.InstructionDB.addOperandReference(InstructionDB.java:39)
+	at ghidra.program.util.SymbolicPropogator.makeReference(SymbolicPropogator.java:2779)
+	at ghidra.program.util.SymbolicPropogator.makeReference(SymbolicPropogator.java:2614)
+	at ghidra.program.util.SymbolicPropogator.applyPcode(SymbolicPropogator.java:910)
+	at ghidra.program.util.SymbolicPropogator.flowConstants(SymbolicPropogator.java:634)
+	at ghidra.program.util.SymbolicPropogator.flowConstants(SymbolicPropogator.java:483)
+	at ghidra.program.util.SymbolicPropogator.flowConstants(SymbolicPropogator.java:216)
+	at ghidra.app.plugin.core.analysis.X86Analyzer.flowConstants(X86Analyzer.java:96)
+	at ghidra.app.plugin.core.analysis.ConstantPropagationAnalyzer.analyzeLocation(ConstantPropagationAnalyzer.java:490)
+	at ghidra.app.services.AbstractAnalyzer$1.process(AbstractAnalyzer.java:181)
+	at ghidra.app.services.AbstractAnalyzer$1.process(AbstractAnalyzer.java:170)
+	at generic.concurrent.ConcurrentQ$CallbackCallable.call(ConcurrentQ.java:706)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at generic.concurrent.FutureTaskMonitor.run(FutureTaskMonitor.java:75)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"Analysis-pool-3-thread-5" #55 [61703] daemon prio=5 os_prio=31 cpu=1666.93ms elapsed=3.01s tid=0x00007fccf1f77200 nid=61703 waiting on condition  [0x000070000ba3e000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@25/Native Method)
+	- parking to wait for  <0x00000007870eee68> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@25/LockSupport.java:271)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(java.base@25/AbstractQueuedSynchronizer.java:1803)
+	at java.util.concurrent.LinkedBlockingQueue.poll(java.base@25/LinkedBlockingQueue.java:460)
+	at java.util.concurrent.ThreadPoolExecutor.getTask(java.base@25/ThreadPoolExecutor.java:1015)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1076)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"Analysis-pool-3-thread-6" #56 [61447] daemon prio=5 os_prio=31 cpu=1643.08ms elapsed=2.00s tid=0x00007fcceef60600 nid=61447 runnable  [0x000070000bb40000]
+   java.lang.Thread.State: RUNNABLE
+	at ghidra.app.plugin.processors.sleigh.PcodeEmit.generateLocation(PcodeEmit.java:438)
+	at ghidra.app.plugin.processors.sleigh.PcodeEmit.dump(PcodeEmit.java:570)
+	at ghidra.app.plugin.processors.sleigh.PcodeEmit.build(PcodeEmit.java:730)
+	at ghidra.app.plugin.processors.sleigh.SleighInstructionPrototype.getPcode(SleighInstructionPrototype.java:1022)
+	at ghidra.program.database.code.InstructionDB.getPcode(InstructionDB.java:619)
+	at ghidra.program.util.SymbolicPropogator.getInstructionPcode(SymbolicPropogator.java:765)
+	at ghidra.program.util.SymbolicPropogator.cacheInstruction(SymbolicPropogator.java:804)
+	at ghidra.program.util.SymbolicPropogator.getInstructionAt(SymbolicPropogator.java:781)
+	at ghidra.program.util.SymbolicPropogator.flowConstants(SymbolicPropogator.java:602)
+	at ghidra.program.util.SymbolicPropogator.flowConstants(SymbolicPropogator.java:483)
+	at ghidra.program.util.SymbolicPropogator.flowConstants(SymbolicPropogator.java:216)
+	at ghidra.app.plugin.core.analysis.X86Analyzer.flowConstants(X86Analyzer.java:96)
+	at ghidra.app.plugin.core.analysis.ConstantPropagationAnalyzer.analyzeLocation(ConstantPropagationAnalyzer.java:490)
+	at ghidra.app.services.AbstractAnalyzer$1.process(AbstractAnalyzer.java:181)
+	at ghidra.app.services.AbstractAnalyzer$1.process(AbstractAnalyzer.java:170)
+	at generic.concurrent.ConcurrentQ$CallbackCallable.call(ConcurrentQ.java:706)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at generic.concurrent.FutureTaskMonitor.run(FutureTaskMonitor.java:75)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"GC Thread#1" os_prio=31 cpu=4286.45ms elapsed=118.09s tid=0x00007fccf308fa00 nid=33539 runnable  
+
+"VM Thread" os_prio=31 cpu=103.83ms elapsed=118.39s tid=0x00007fccef821e00 nid=18179 runnable  
+
+"VM Periodic Task Thread" os_prio=31 cpu=11.70ms elapsed=118.40s tid=0x00007fccef73b500 nid=20739 waiting on condition  
+
+"G1 Service" os_prio=31 cpu=12.80ms elapsed=118.40s tid=0x00007fccf1819c00 nid=21251 runnable  
+
+"G1 Refine#0" os_prio=31 cpu=112.47ms elapsed=118.40s tid=0x00007fccf1819600 nid=16643 runnable  
+
+"G1 Conc#0" os_prio=31 cpu=224.77ms elapsed=118.40s tid=0x00007fccf180d000 nid=14083 runnable  
+
+"G1 Main Marker" os_prio=31 cpu=0.75ms elapsed=118.40s tid=0x00007fccf0834600 nid=14595 runnable  
+
+"GC Thread#0" os_prio=31 cpu=4281.68ms elapsed=118.40s tid=0x00007fccf2024400 nid=14851 runnable  
+
+JNI global refs: 17, weak refs: 1
+
+Heap
+ garbage-first heap   total reserved 2097152K, committed 794624K, used 281609K [0x0000000780000000, 0x0000000800000000)
+  region size 1024K, 130 young (133120K), 24 survivors (24576K)
+ Metaspace       used 60849K, committed 61248K, reserved 1114112K
+  class space    used 7993K, committed 8192K, reserved 1048576K
+
+INFO  Packed database cache: /var/tmp/deniallee-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: mac_osx (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    Apply Data Archives                        2.473 secs
+    CFStrings                                  0.005 secs
+    Call Convention ID                        17.348 secs
+    Call-Fixup Installer                       0.272 secs
+    Create Address Tables                      4.211 secs
+    Create Address Tables - One Time           2.546 secs
+    Create Function                            5.859 secs
+    Data Reference                            10.252 secs
+    Demangler GNU                              1.777 secs
+    Disassemble                                4.367 secs
+    Disassemble Entry Points                  21.734 secs
+    Disassemble Entry Points - One Time        0.431 secs
+    Embedded Media                             0.176 secs
+    External Entry References                  0.077 secs
+    Function ID                                0.184 secs
+    Function Start Pre Search                  0.130 secs
+    Function Start Search                      0.701 secs
+    Function Start Search After Code           0.505 secs
+    Function Start Search After Data           0.515 secs
+    Mach-O Function Starts                     0.905 secs
+    Non-Returning Functions - Discovered       5.056 secs
+    Non-Returning Functions - Known            0.096 secs
+    Objective-C Type Metadata Analyzer         0.671 secs
+    Reference                                  8.353 secs
+    Scalar Operand References                 16.277 secs
+    Shared Return Calls                        4.349 secs
+    Source Language Support                    0.011 secs
+    Subroutine References                      5.613 secs
+    Subroutine References - One Time           0.154 secs
+    x86 Constant Reference Analyzer          124.731 secs
+-----------------------------------------------------
+     Total Time   239 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+ERROR REPORT: Analysis timed out at 240 seconds. Processing not completed for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java (HeadlessAnalyzer)  
+INFO  PrivacyInventory.java> PRIVACY_RESULT MAIN functions=13998 reviewed=36 decompiled=36 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN (HeadlessAnalyzer)  
+INFO  /MAIN: file created (deniallee) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /MAIN (FocusedMain:/MAIN) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

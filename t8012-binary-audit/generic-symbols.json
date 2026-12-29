@@ -1,0 +1,592 @@
+[
+  {
+    "id": "D01",
+    "linked_libraries": [],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D02",
+    "linked_libraries": [],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D03",
+    "linked_libraries": [
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D04",
+    "linked_libraries": [
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D05",
+    "linked_libraries": [
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D06",
+    "linked_libraries": [
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D07",
+    "linked_libraries": [
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D08",
+    "linked_libraries": [
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D09",
+    "linked_libraries": [
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D10",
+    "linked_libraries": [
+      "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+      "/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D11",
+    "linked_libraries": [
+      "/usr/local/lib/libpng16.16.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "png_get_bit_depth",
+      "png_get_color_type",
+      "png_get_image_height",
+      "png_get_image_width",
+      "png_sig_cmp"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "D12",
+    "linked_libraries": [
+      "/usr/lib/libcrypto.35.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "D13",
+    "linked_libraries": [
+      "/usr/lib/libcompression.dylib",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [
+      "MD5_Final",
+      "MD5_Init",
+      "MD5_Transform",
+      "MD5_Update",
+      "SHA1_Final",
+      "SHA1_Init",
+      "SHA1_Transform",
+      "SHA1_Update",
+      "SHA256_Final",
+      "SHA256_Init",
+      "SHA256_Transform",
+      "SHA256_Update",
+      "plist_copy",
+      "plist_free",
+      "plist_get_bool_val",
+      "plist_get_data_ptr",
+      "plist_get_data_val",
+      "plist_get_date_val",
+      "plist_get_key_val",
+      "plist_get_node_type",
+      "plist_get_parent",
+      "plist_get_real_val",
+      "plist_get_string_ptr",
+      "plist_get_string_val",
+      "plist_get_uid_val",
+      "plist_get_uint_val",
+      "plist_new_array",
+      "plist_new_bool",
+      "plist_new_data",
+      "plist_new_date",
+      "plist_new_dict",
+      "plist_new_real",
+      "plist_new_string",
+      "plist_new_uid",
+      "plist_new_uint"
+    ],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "D14",
+    "linked_libraries": [
+      "/usr/lib/libedit.3.dylib",
+      "/usr/local/lib/libirecovery.3.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "irecv_get_device_info",
+      "irecv_get_mode",
+      "irecv_set_debug_level",
+      "irecv_strerror"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "D15",
+    "linked_libraries": [
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/usr/lib/libedit.3.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "D16",
+    "linked_libraries": [
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D17",
+    "linked_libraries": [
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "D18",
+    "linked_libraries": [
+      "/usr/lib/libcurl.4.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/usr/lib/libresolv.9.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "curl_easy_cleanup",
+      "curl_easy_init",
+      "curl_slist_free_all"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "D19",
+    "linked_libraries": [
+      "/usr/lib/libcurl.4.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit"
+    ],
+    "selected_for_generic_library_scan": false
+  },
+  {
+    "id": "F01",
+    "linked_libraries": [
+      "@rpath/MobileDeviceFramework.framework/Versions/A/MobileDeviceFramework",
+      "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa",
+      "@executable_path/../Frameworks/libirecovery-1.0.3.dylib",
+      "/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "irecv_get_device_info",
+      "irecv_get_mode",
+      "irecv_strerror"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "F02",
+    "linked_libraries": [
+      "@executable_path/../Frameworks/NMSSH.framework/Versions/A/NMSSH",
+      "/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa",
+      "/usr/lib/libz.1.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [
+      "MD5_Final",
+      "MD5_Init",
+      "MD5_Transform",
+      "MD5_Update",
+      "MD5_version",
+      "SHA1_Final",
+      "SHA1_Init",
+      "SHA1_Transform",
+      "SHA1_Update",
+      "SHA1_version",
+      "SHA256_Final",
+      "SHA256_Init",
+      "SHA256_Transform",
+      "SHA256_Update",
+      "SHA256_version"
+    ],
+    "allowed_imported_symbols": [
+      "deflate",
+      "deflateEnd",
+      "deflateInit_",
+      "inflate",
+      "inflateEnd",
+      "inflateInit_"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "F03",
+    "linked_libraries": [
+      "@executable_path/../Frameworks/libirecovery-1.0.3.dylib",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [
+      "irecv_devices_get_all",
+      "irecv_get_device_info",
+      "irecv_get_mode",
+      "irecv_set_debug_level",
+      "irecv_strerror"
+    ],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "MAIN",
+    "linked_libraries": [
+      "/usr/lib/libz.1.dylib",
+      "/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP",
+      "@executable_path/../Frameworks/NMSSH.framework/Versions/A/NMSSH",
+      "@executable_path/../Frameworks/libirecovery-1.0.3.dylib",
+      "@rpath/MobileDeviceFramework.framework/Versions/A/MobileDeviceFramework",
+      "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [
+      "MD5_Final",
+      "MD5_Init",
+      "MD5_Transform",
+      "MD5_Update",
+      "SHA1_Final",
+      "SHA1_Init",
+      "SHA1_Transform",
+      "SHA1_Update",
+      "SHA256_Final",
+      "SHA256_Init",
+      "SHA256_Transform",
+      "SHA256_Update"
+    ],
+    "allowed_imported_symbols": [
+      "inflate",
+      "inflateEnd",
+      "inflateInit2_",
+      "inflateInit_",
+      "zlibVersion"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U01",
+    "linked_libraries": [
+      "/usr/local/lib/libimobiledevice-1.0.6.dylib",
+      "/usr/local/opt/openssl@1.1/lib/libssl.1.1.dylib",
+      "/usr/local/opt/openssl@1.1/lib/libcrypto.1.1.dylib",
+      "/usr/local/lib/libusbmuxd-2.0.6.dylib",
+      "/usr/local/lib/libplist-2.0.3.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "plist_free",
+      "plist_new_array",
+      "plist_new_string"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U02",
+    "linked_libraries": [
+      "/usr/local/Cellar/usbmuxd/HEAD-c2db27c_1/lib/libusbmuxd.4.dylib",
+      "/usr/local/opt/libplist/lib/libplist.3.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U03",
+    "linked_libraries": [
+      "/usr/local/opt/openssl@1.1/lib/libcrypto.1.1.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [
+      "MD5_Final",
+      "MD5_Init",
+      "MD5_Transform",
+      "MD5_Update",
+      "SHA1_Final",
+      "SHA1_Init",
+      "SHA1_Transform",
+      "SHA1_Update",
+      "SHA256_Final",
+      "SHA256_Init",
+      "SHA256_Transform",
+      "SHA256_Update"
+    ],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U04",
+    "linked_libraries": [
+      "/usr/local/lib/libimobiledevice-1.0.6.dylib",
+      "/usr/local/opt/openssl@1.1/lib/libssl.1.1.dylib",
+      "/usr/local/opt/openssl@1.1/lib/libcrypto.1.1.dylib",
+      "/usr/local/lib/libusbmuxd-2.0.6.dylib",
+      "/usr/local/lib/libplist-2.0.3.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "plist_copy",
+      "plist_free",
+      "plist_get_bool_val",
+      "plist_get_data_val",
+      "plist_get_date_val",
+      "plist_get_key_val",
+      "plist_get_node_type",
+      "plist_get_real_val",
+      "plist_get_string_val",
+      "plist_get_uint_val",
+      "plist_new_array",
+      "plist_new_bool",
+      "plist_new_data",
+      "plist_new_dict",
+      "plist_new_real",
+      "plist_new_string",
+      "plist_new_uint"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U05",
+    "linked_libraries": [
+      "/usr/local/lib/libirecovery-1.0.3.dylib",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [
+      "irecv_devices_get_all",
+      "irecv_get_device_info",
+      "irecv_get_mode",
+      "irecv_set_debug_level",
+      "irecv_strerror"
+    ],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U06",
+    "linked_libraries": [
+      "/usr/local/lib/libplist-2.0.3.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [
+      "plist_copy",
+      "plist_free",
+      "plist_get_bool_val",
+      "plist_get_data_ptr",
+      "plist_get_data_val",
+      "plist_get_date_val",
+      "plist_get_key_val",
+      "plist_get_node_type",
+      "plist_get_parent",
+      "plist_get_real_val",
+      "plist_get_string_ptr",
+      "plist_get_string_val",
+      "plist_get_uid_val",
+      "plist_get_uint_val",
+      "plist_new_array",
+      "plist_new_bool",
+      "plist_new_data",
+      "plist_new_date",
+      "plist_new_dict",
+      "plist_new_real",
+      "plist_new_string",
+      "plist_new_uid",
+      "plist_new_uint"
+    ],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U07",
+    "linked_libraries": [
+      "/usr/local/opt/libplist/lib/libplist.3.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [
+      "plist_copy",
+      "plist_free",
+      "plist_get_bool_val",
+      "plist_get_data_ptr",
+      "plist_get_data_val",
+      "plist_get_date_val",
+      "plist_get_key_val",
+      "plist_get_node_type",
+      "plist_get_parent",
+      "plist_get_real_val",
+      "plist_get_string_ptr",
+      "plist_get_string_val",
+      "plist_get_uid_val",
+      "plist_get_uint_val",
+      "plist_new_array",
+      "plist_new_bool",
+      "plist_new_data",
+      "plist_new_date",
+      "plist_new_dict",
+      "plist_new_real",
+      "plist_new_string",
+      "plist_new_uid",
+      "plist_new_uint"
+    ],
+    "allowed_imported_symbols": [],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U08",
+    "linked_libraries": [
+      "/usr/local/opt/openssl@1.1/lib/libssl.1.1.dylib",
+      "/usr/local/Cellar/openssl@1.1/1.1.1d/lib/libcrypto.1.1.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "MD5_Init",
+      "MD5_Transform",
+      "SHA1_Init",
+      "SHA1_Transform",
+      "SHA256_Init",
+      "SHA256_Transform"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U09",
+    "linked_libraries": [
+      "/usr/local/lib/libusbmuxd-2.0.6.dylib",
+      "/usr/local/lib/libplist-2.0.3.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "plist_copy",
+      "plist_free",
+      "plist_get_data_val",
+      "plist_get_node_type",
+      "plist_get_string_val",
+      "plist_get_uint_val",
+      "plist_new_data",
+      "plist_new_dict",
+      "plist_new_string",
+      "plist_new_uint"
+    ],
+    "nm_exit_code": 0
+  },
+  {
+    "id": "U10",
+    "linked_libraries": [
+      "/usr/local/opt/usbmuxd/lib/libusbmuxd.4.dylib",
+      "/usr/local/opt/libplist/lib/libplist.3.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_for_generic_library_scan": true,
+    "allowed_defined_symbols": [],
+    "allowed_imported_symbols": [
+      "plist_copy",
+      "plist_free",
+      "plist_get_data_val",
+      "plist_get_node_type",
+      "plist_get_string_val",
+      "plist_get_uint_val",
+      "plist_new_data",
+      "plist_new_dict",
+      "plist_new_string",
+      "plist_new_uint"
+    ],
+    "nm_exit_code": 0
+  }
+]

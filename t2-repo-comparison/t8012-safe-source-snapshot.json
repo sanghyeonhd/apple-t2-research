@@ -1,0 +1,98 @@
+[
+  {
+    "path": "iBridge2,5.json",
+    "sha256": "0d8ddb31bf3647045d8d78777696390ea4ca5b121ce5870609b5e3992cb10698",
+    "bytes": 14423
+  },
+  {
+    "path": "resources/device_map.txt",
+    "sha256": "30cdabbb754d1ce54ee97cdcce34836f1f6f5852adef50ee8ca9259bb02811bf",
+    "bytes": 1018
+  },
+  {
+    "path": "iospythontools/manifest.py",
+    "sha256": "c1d96b7f4256eade5ad7ce800dfff8c048d9b266a5947d27746703e611f18f8c",
+    "bytes": 2397,
+    "imports": [
+      "json",
+      "os",
+      "re",
+      "remotezip",
+      "resources.iospythontools.ipswapi"
+    ],
+    "top_level_definitions": [
+      {
+        "name": "Manifest",
+        "line": 10,
+        "kind": "ClassDef"
+      }
+    ]
+  },
+  {
+    "path": "iospythontools/ipswapi.py",
+    "sha256": "e08491d96a5f5a1b22baed3060050d4ddca57e581472612df3fa1727b8baf2cd",
+    "bytes": 5831,
+    "imports": [
+      "json",
+      "os",
+      "shutil",
+      "urllib.request",
+      "remotezip",
+      "resources.iospythontools.utils"
+    ],
+    "top_level_definitions": [
+      {
+        "name": "APIParser",
+        "line": 21,
+        "kind": "ClassDef"
+      }
+    ]
+  },
+  {
+    "path": "iospythontools/utils.py",
+    "sha256": "513e74ebab17af4433dc23eccf48b79475f3b59dd592b960b3b3bb97eabec78c",
+    "bytes": 1648,
+    "imports": [
+      "json",
+      "os",
+      "sys",
+      "time",
+      "math",
+      "urllib.parse",
+      "urllib.request",
+      "remotezip"
+    ],
+    "top_level_definitions": [
+      {
+        "name": "progress",
+        "line": 23,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "downloadJSONData",
+        "line": 36,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "splitToFileName",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "splitKbag",
+        "line": 50,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "clean",
+        "line": 59,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "iospythontools/requirements.txt",
+    "sha256": "cf206e91299b89ad2c895e45bb24af73a08552537a476fe16a0bca7ab8f6b893",
+    "bytes": 371
+  }
+]

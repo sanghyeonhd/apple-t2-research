@@ -1,0 +1,477 @@
+[
+  {
+    "function_index": 24,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 3,
+      "CAST": 2,
+      "CBRANCH": 2,
+      "COPY": 2,
+      "INT_ADD": 6,
+      "INT_EQUAL": 1,
+      "INT_LESSEQUAL": 1,
+      "INT_MULT": 1,
+      "LOAD": 4,
+      "MULTIEQUAL": 1,
+      "PTRADD": 3,
+      "RETURN": 2,
+      "STORE": 4
+    },
+    "return_shapes": [
+      "MULTIEQUAL[input, call_result]",
+      "zero"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 5
+  },
+  {
+    "function_index": 29,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 2,
+      "CAST": 3,
+      "CBRANCH": 3,
+      "COPY": 5,
+      "INT_ADD": 6,
+      "INT_EQUAL": 1,
+      "INT_NOTEQUAL": 2,
+      "LOAD": 3,
+      "MULTIEQUAL": 2,
+      "RETURN": 1
+    },
+    "return_shapes": [
+      "MULTIEQUAL[zero, INT_ADD[MULTIEQUAL[value, value], constant], zero]"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 6
+  },
+  {
+    "function_index": 46,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 2,
+      "CALLIND": 1,
+      "CAST": 2,
+      "CBRANCH": 3,
+      "COPY": 5,
+      "INDIRECT": 4,
+      "INT_ADD": 2,
+      "INT_AND": 2,
+      "INT_EQUAL": 2,
+      "INT_LEFT": 1,
+      "INT_OR": 1,
+      "INT_SEXT": 1,
+      "INT_SLESS": 1,
+      "LOAD": 2,
+      "MULTIEQUAL": 4,
+      "RETURN": 1,
+      "STORE": 1,
+      "SUBPIECE": 1
+    },
+    "return_shapes": [
+      "MULTIEQUAL[constant, MULTIEQUAL[zero, call_result, zero]]"
+    ],
+    "modeled_global_copy_outputs": 1,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 6
+  },
+  {
+    "function_index": 51,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALLIND": 1,
+      "CBRANCH": 1,
+      "COPY": 3,
+      "INDIRECT": 1,
+      "INT_EQUAL": 1,
+      "RETURN": 2
+    },
+    "return_shapes": [
+      "call_result",
+      "constant"
+    ],
+    "modeled_global_copy_outputs": 2,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 3
+  },
+  {
+    "function_index": 52,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALLIND": 1,
+      "CBRANCH": 1,
+      "COPY": 3,
+      "INDIRECT": 1,
+      "INT_EQUAL": 1,
+      "RETURN": 2
+    },
+    "return_shapes": [
+      "call_result",
+      "constant"
+    ],
+    "modeled_global_copy_outputs": 2,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 3
+  },
+  {
+    "function_index": 53,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALLIND": 1,
+      "CBRANCH": 1,
+      "COPY": 3,
+      "INDIRECT": 1,
+      "INT_EQUAL": 1,
+      "RETURN": 2
+    },
+    "return_shapes": [
+      "call_result",
+      "constant"
+    ],
+    "modeled_global_copy_outputs": 2,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 3
+  },
+  {
+    "function_index": 59,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "BRANCHIND": 1,
+      "CBRANCH": 2,
+      "COPY": 17,
+      "INT_EQUAL": 1,
+      "INT_SLESS": 1,
+      "RETURN": 15
+    },
+    "return_shapes": [
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant",
+      "constant"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 18
+  },
+  {
+    "function_index": 60,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "PTRSUB": 1,
+      "RETURN": 1
+    },
+    "return_shapes": [
+      "PTRSUB[zero, constant]"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 1
+  },
+  {
+    "function_index": 70,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 4,
+      "CAST": 7,
+      "CBRANCH": 8,
+      "COPY": 3,
+      "INT_ADD": 14,
+      "INT_MULT": 5,
+      "INT_NOTEQUAL": 5,
+      "INT_SLESS": 3,
+      "INT_ZEXT": 1,
+      "LOAD": 10,
+      "MULTIEQUAL": 9,
+      "PTRADD": 2,
+      "RETURN": 1,
+      "STORE": 1,
+      "SUBPIECE": 3
+    },
+    "return_shapes": [],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [
+      "free"
+    ],
+    "high_cfg_blocks": 14
+  },
+  {
+    "function_index": 79,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 8,
+      "CALLIND": 1,
+      "CAST": 17,
+      "CBRANCH": 7,
+      "COPY": 2,
+      "INT_ADD": 23,
+      "INT_AND": 3,
+      "INT_EQUAL": 2,
+      "INT_NOTEQUAL": 6,
+      "INT_ZEXT": 1,
+      "LOAD": 14,
+      "MULTIEQUAL": 2,
+      "RETURN": 1,
+      "STORE": 4
+    },
+    "return_shapes": [
+      "zero"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [
+      "free"
+    ],
+    "high_cfg_blocks": 13
+  },
+  {
+    "function_index": 81,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 3,
+      "CAST": 2,
+      "CBRANCH": 3,
+      "COPY": 5,
+      "INDIRECT": 4,
+      "INT_ADD": 4,
+      "INT_EQUAL": 3,
+      "LOAD": 1,
+      "MULTIEQUAL": 3,
+      "RETURN": 1,
+      "STORE": 1
+    },
+    "return_shapes": [
+      "MULTIEQUAL[constant, constant, zero]"
+    ],
+    "modeled_global_copy_outputs": 1,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 6
+  },
+  {
+    "function_index": 82,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 1,
+      "CAST": 1,
+      "CBRANCH": 1,
+      "COPY": 2,
+      "INDIRECT": 2,
+      "INT_ADD": 2,
+      "INT_EQUAL": 1,
+      "MULTIEQUAL": 1,
+      "RETURN": 1,
+      "STORE": 1
+    },
+    "return_shapes": [],
+    "modeled_global_copy_outputs": 1,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 3
+  },
+  {
+    "function_index": 94,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 1,
+      "COPY": 2,
+      "INDIRECT": 2,
+      "PTRSUB": 1,
+      "RETURN": 1
+    },
+    "return_shapes": [],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 1
+  },
+  {
+    "function_index": 123,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "COPY": 1,
+      "RETURN": 1
+    },
+    "return_shapes": [
+      "constant"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 1
+  },
+  {
+    "function_index": 124,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "COPY": 1,
+      "RETURN": 1
+    },
+    "return_shapes": [
+      "constant"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 1
+  },
+  {
+    "function_index": 128,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "CALL": 1,
+      "CAST": 3,
+      "CBRANCH": 2,
+      "INT_ADD": 3,
+      "INT_EQUAL": 1,
+      "INT_MULT": 2,
+      "INT_NOTEQUAL": 1,
+      "INT_SEXT": 1,
+      "LOAD": 3,
+      "PTRADD": 4,
+      "RETURN": 1,
+      "STORE": 2
+    },
+    "return_shapes": [],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [
+      "free"
+    ],
+    "high_cfg_blocks": 4
+  },
+  {
+    "function_index": 130,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": false,
+    "warning_comments": [],
+    "high_pcode_histogram": {
+      "BRANCH": 1,
+      "CALL": 1,
+      "CAST": 2,
+      "CBRANCH": 2,
+      "COPY": 3,
+      "INDIRECT": 1,
+      "INT_AND": 1,
+      "INT_EQUAL": 1,
+      "INT_NOTEQUAL": 1,
+      "INT_SEXT": 1,
+      "LOAD": 1,
+      "MULTIEQUAL": 1,
+      "PTRADD": 1,
+      "PTRSUB": 3,
+      "RETURN": 2,
+      "STORE": 2,
+      "SUBPIECE": 1
+    },
+    "return_shapes": [
+      "constant",
+      "zero"
+    ],
+    "modeled_global_copy_outputs": 0,
+    "recognized_standard_calls": [],
+    "high_cfg_blocks": 6
+  },
+  {
+    "function_index": 138,
+    "completed": true,
+    "body_within_metadata_boundary": true,
+    "bad_instruction_or_unrecovered_switch": false,
+    "warning_present": true,
+    "warning_comments": [
+      "/* WARNING: Subroutine does not return */"
+    ],
+    "high_pcode_histogram": {
+      "CALL": 5,
+      "CAST": 2,
+      "CBRANCH": 5,
+      "COPY": 4,
+      "INDIRECT": 10,
+      "INT_EQUAL": 3,
+      "INT_NOTEQUAL": 2,
+      "LOAD": 2,
+      "MULTIEQUAL": 9,
+      "PTRSUB": 3,
+      "RETURN": 2
+    },
+    "return_shapes": [
+      "MULTIEQUAL[call_result, MULTIEQUAL[call_result, call_result], MULTIEQUAL[call_result, call_result]]"
+    ],
+    "modeled_global_copy_outputs": 2,
+    "recognized_standard_calls": [
+      "stack_chk_fail"
+    ],
+    "high_cfg_blocks": 9
+  }
+]

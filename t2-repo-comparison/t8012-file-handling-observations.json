@@ -1,0 +1,30 @@
+{
+  "json_download_helper": {
+    "file": "iospythontools/utils.py",
+    "line": 36,
+    "calls": [
+      {
+        "api": "open",
+        "keyword_argument_names": [],
+        "literal_mode_arguments": [
+          "w"
+        ]
+      },
+      {
+        "api": "urlopen",
+        "keyword_argument_names": [],
+        "literal_mode_arguments": []
+      }
+    ],
+    "local_exception_handler_count": 0
+  },
+  "cleanup_function": {
+    "file": "iospythontools/utils.py",
+    "line": 59,
+    "string_literals": [
+      "json"
+    ],
+    "loops_over_current_directory": true,
+    "calls_os_remove": true
+  }
+}

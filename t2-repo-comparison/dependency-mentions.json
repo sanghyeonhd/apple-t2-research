@@ -1,0 +1,456 @@
+[
+  {
+    "repository": "HACKTIVATOR",
+    "documentation_or_manifest_mentions": {
+      "iproxy": [
+        {
+          "file": "README.md",
+          "line": 55
+        },
+        {
+          "file": "README.md",
+          "line": 75
+        },
+        {
+          "file": "README.md",
+          "line": 123
+        },
+        {
+          "file": "README.md",
+          "line": 128
+        },
+        {
+          "file": "README.md",
+          "line": 133
+        },
+        {
+          "file": "README.md",
+          "line": 134
+        },
+        {
+          "file": "README.md",
+          "line": 154
+        }
+      ],
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 61
+        }
+      ]
+    }
+  },
+  {
+    "repository": "a12-bypass",
+    "documentation_or_manifest_mentions": {
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 3
+        },
+        {
+          "file": "README.md",
+          "line": 12
+        },
+        {
+          "file": "README.md",
+          "line": 21
+        },
+        {
+          "file": "README.md",
+          "line": 23
+        },
+        {
+          "file": "README.md",
+          "line": 24
+        },
+        {
+          "file": "README.md",
+          "line": 27
+        },
+        {
+          "file": "README.md",
+          "line": 181
+        },
+        {
+          "file": "README.md",
+          "line": 214
+        },
+        {
+          "file": "README.md",
+          "line": 215
+        },
+        {
+          "file": "README.md",
+          "line": 225
+        }
+      ],
+      "libplist": [
+        {
+          "file": "README.md",
+          "line": 21
+        },
+        {
+          "file": "README.md",
+          "line": 26
+        }
+      ],
+      "libusbmuxd": [
+        {
+          "file": "README.md",
+          "line": 25
+        }
+      ]
+    }
+  },
+  {
+    "repository": "apple-knowledge",
+    "documentation_or_manifest_mentions": {
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 223
+        },
+        {
+          "file": "README.md",
+          "line": 357
+        },
+        {
+          "file": "README.md",
+          "line": 358
+        },
+        {
+          "file": "README.md",
+          "line": 359
+        },
+        {
+          "file": "README.md",
+          "line": 362
+        },
+        {
+          "file": "README.md",
+          "line": 365
+        },
+        {
+          "file": "README.md",
+          "line": 368
+        },
+        {
+          "file": "README.md",
+          "line": 488
+        }
+      ],
+      "libplist": [
+        {
+          "file": "README.md",
+          "line": 223
+        }
+      ],
+      "libirecovery": [
+        {
+          "file": "README.md",
+          "line": 362
+        }
+      ]
+    }
+  },
+  {
+    "repository": "apple-t2-xpc",
+    "documentation_or_manifest_mentions": {
+      "Twisted": [
+        {
+          "file": "requirements.txt",
+          "line": 1
+        }
+      ],
+      "scapy": [
+        {
+          "file": "requirements.txt",
+          "line": 3
+        }
+      ]
+    }
+  },
+  {
+    "repository": "ios-triage-ahoog42",
+    "documentation_or_manifest_mentions": {
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 5
+        },
+        {
+          "file": "README.md",
+          "line": 10
+        },
+        {
+          "file": "README.md",
+          "line": 13
+        },
+        {
+          "file": "README.md",
+          "line": 21
+        }
+      ]
+    }
+  },
+  {
+    "repository": "ios_triage-WilliamQf-AI",
+    "documentation_or_manifest_mentions": {
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 9
+        }
+      ],
+      "iproxy": [
+        {
+          "file": "README.md",
+          "line": 23
+        }
+      ]
+    }
+  },
+  {
+    "repository": "t8012-DTS",
+    "documentation_or_manifest_mentions": {
+      "pyusb": [
+        {
+          "file": "requirements.txt",
+          "line": 14
+        }
+      ],
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 82
+        }
+      ],
+      "libirecovery": [
+        {
+          "file": "README.md",
+          "line": 82
+        }
+      ]
+    }
+  },
+  {
+    "repository": "tr4mpass",
+    "documentation_or_manifest_mentions": {
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 144
+        },
+        {
+          "file": "README.md",
+          "line": 154
+        },
+        {
+          "file": "README.md",
+          "line": 169
+        },
+        {
+          "file": "README.md",
+          "line": 227
+        },
+        {
+          "file": "README.md",
+          "line": 238
+        },
+        {
+          "file": "README.md",
+          "line": 277
+        },
+        {
+          "file": "README.md",
+          "line": 278
+        }
+      ],
+      "libplist": [
+        {
+          "file": "README.md",
+          "line": 144
+        },
+        {
+          "file": "README.md",
+          "line": 154
+        },
+        {
+          "file": "README.md",
+          "line": 170
+        },
+        {
+          "file": "README.md",
+          "line": 227
+        }
+      ],
+      "libirecovery": [
+        {
+          "file": "README.md",
+          "line": 144
+        },
+        {
+          "file": "README.md",
+          "line": 157
+        },
+        {
+          "file": "README.md",
+          "line": 158
+        },
+        {
+          "file": "README.md",
+          "line": 169
+        }
+      ],
+      "OpenSSL": [
+        {
+          "file": "README.md",
+          "line": 144
+        },
+        {
+          "file": "README.md",
+          "line": 159
+        },
+        {
+          "file": "README.md",
+          "line": 170
+        },
+        {
+          "file": "README.md",
+          "line": 227
+        }
+      ],
+      "libssh2": [
+        {
+          "file": "README.md",
+          "line": 155
+        }
+      ]
+    }
+  },
+  {
+    "repository": "tr4mpass-advanced",
+    "documentation_or_manifest_mentions": {
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 98
+        }
+      ],
+      "libplist": [
+        {
+          "file": "README.md",
+          "line": 99
+        }
+      ],
+      "libirecovery": [
+        {
+          "file": "README.md",
+          "line": 99
+        }
+      ],
+      "libssh2": [
+        {
+          "file": "README.md",
+          "line": 100
+        }
+      ]
+    }
+  },
+  {
+    "repository": "tr4mpass-basic",
+    "documentation_or_manifest_mentions": {
+      "libimobiledevice": [
+        {
+          "file": "README.md",
+          "line": 144
+        },
+        {
+          "file": "README.md",
+          "line": 154
+        },
+        {
+          "file": "README.md",
+          "line": 169
+        },
+        {
+          "file": "README.md",
+          "line": 227
+        },
+        {
+          "file": "README.md",
+          "line": 238
+        },
+        {
+          "file": "README.md",
+          "line": 277
+        },
+        {
+          "file": "README.md",
+          "line": 278
+        }
+      ],
+      "libplist": [
+        {
+          "file": "README.md",
+          "line": 144
+        },
+        {
+          "file": "README.md",
+          "line": 154
+        },
+        {
+          "file": "README.md",
+          "line": 170
+        },
+        {
+          "file": "README.md",
+          "line": 227
+        }
+      ],
+      "libirecovery": [
+        {
+          "file": "README.md",
+          "line": 144
+        },
+        {
+          "file": "README.md",
+          "line": 157
+        },
+        {
+          "file": "README.md",
+          "line": 158
+        },
+        {
+          "file": "README.md",
+          "line": 169
+        }
+      ],
+      "OpenSSL": [
+        {
+          "file": "README.md",
+          "line": 144
+        },
+        {
+          "file": "README.md",
+          "line": 159
+        },
+        {
+          "file": "README.md",
+          "line": 170
+        },
+        {
+          "file": "README.md",
+          "line": 227
+        }
+      ],
+      "libssh2": [
+        {
+          "file": "README.md",
+          "line": 155
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "F02",
+    "classifications": [
+      {
+        "literal": "www.openssl.org",
+        "string_occurrences": 1,
+        "context_categories": {
+          "url_literal": 1
+        }
+      },
+      {
+        "literal": "xcode.app",
+        "string_occurrences": 5,
+        "context_categories": {
+          "build_path": 5
+        }
+      },
+      {
+        "literal": "0.0.0.0",
+        "string_occurrences": 1,
+        "context_categories": {
+          "unspecified_address_literal": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "MAIN",
+    "classifications": [
+      {
+        "literal": "checkm8.info",
+        "string_occurrences": 7,
+        "context_categories": {
+          "product_name_or_non_url_literal": 7
+        }
+      },
+      {
+        "literal": "curl.haxx.se",
+        "string_occurrences": 1,
+        "context_categories": {
+          "url_literal": 1
+        }
+      },
+      {
+        "literal": "www.apple.com",
+        "string_occurrences": 1,
+        "context_categories": {
+          "plist_schema": 1
+        }
+      },
+      {
+        "literal": "1.2.0.4",
+        "string_occurrences": 1,
+        "context_categories": {
+          "unclassified_literal": 1
+        }
+      },
+      {
+        "literal": "127.0.0.1",
+        "string_occurrences": 1,
+        "context_categories": {
+          "loopback_literal": 1
+        }
+      }
+    ]
+  }
+]

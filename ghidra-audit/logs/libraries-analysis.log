@@ -1,0 +1,509 @@
+2026-12-19 00:58:13 INFO  (LoggingInitialization) Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-19 00:58:13 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/libraries-analysis.log  
+2026-12-19 00:58:13 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-19 00:58:13 INFO  (Preferences) Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences  
+2026-12-19 00:58:13 INFO  (ClassSearcher) Searching for classes...  
+2026-12-19 00:58:15 INFO  (ClassSearcher) Class search complete (2298 ms)  
+2026-12-19 00:58:15 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-19 00:58:15 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-19 00:58:16 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-19 00:58:16 INFO  (DefaultTrustManagerFactory) Loaded 37 trusted CA certificates from the OS trust store.  
+2026-12-19 00:58:16 INFO  (DefaultTrustManagerFactory) Loaded 113 trusted CA certificates from the Java default trust store.  
+2026-12-19 00:58:16 INFO  (AnalyzeHeadless) Headless startup complete (5113 ms)  
+2026-12-19 00:58:16 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-12-19 00:58:17 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts  
+2026-12-19 00:58:17 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-19 00:58:17 INFO  (HeadlessAnalyzer) Opening existing project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/Libraries  
+2026-12-19 00:58:17 INFO  (HeadlessProject) Opening project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/Libraries  
+2026-12-19 00:58:20 DEBUG (SleighLanguage) Took 1089ms (304ms inside lock) to initialize language /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.slaspec -> /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.sla  
+2026-12-19 00:58:21 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /F01  
+2026-12-19 00:58:22 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /F01  
+2026-12-19 00:58:28 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-12-19 00:59:47 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:64:default  
+2026-12-19 00:59:47 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/deniallee-ghidra/packed-db-cache  
+2026-12-19 00:59:47 DEBUG (PackedDatabaseCache) Caching packed database: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 00:59:48 DEBUG (PackedDatabase) Unpacking database /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt -> /var/tmp/deniallee-ghidra/packed-db-cache/pdbC02C1DD9/db.1.gbf  
+2026-12-19 00:59:48 DEBUG (PackedDatabaseCache) Cache update completed: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 00:59:48 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: mac_osx  
+2026-12-19 01:00:00 INFO  (FormatStringAnalyzer) No functions detected that make variadic function calls with format strings containing format specifiers  
+2026-12-19 01:00:00 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              3.762 secs
+    Apply Data Archives                        0.551 secs
+    CFStrings                                  0.566 secs
+    Call Convention ID                         1.298 secs
+    Call-Fixup Installer                       0.081 secs
+    Create Address Tables                      3.080 secs
+    Create Address Tables - One Time           0.049 secs
+    Create Function                            1.436 secs
+    Data Reference                             1.145 secs
+    Decompiler Switch Analysis                49.824 secs
+    Decompiler Switch Analysis - One Time      2.778 secs
+    Demangler GNU                              0.913 secs
+    Disassemble                                0.015 secs
+    Disassemble Entry Points                   1.301 secs
+    Disassemble Entry Points - One Time        0.082 secs
+    Embedded Media                             0.527 secs
+    External Entry References                  0.000 secs
+    External Symbol Resolver                   0.003 secs
+    Function ID                                0.196 secs
+    Function Start Pre Search                  0.040 secs
+    Function Start Search                      0.210 secs
+    Function Start Search After Code           0.040 secs
+    Function Start Search After Data           0.055 secs
+    Mach-O Function Starts                     0.210 secs
+    Non-Returning Functions - Discovered       0.836 secs
+    Non-Returning Functions - Known            0.090 secs
+    Objective-C Message Analyzer               4.503 secs
+    Objective-C Type Metadata Analyzer         2.266 secs
+    Reference                                  0.690 secs
+    Shared Return Calls                        0.852 secs
+    Source Language Support                    0.031 secs
+    Stack                                      1.095 secs
+    Subroutine References                      0.591 secs
+    Subroutine References - One Time           0.006 secs
+    Variadic Function Signature Override       0.602 secs
+    x86 Constant Reference Analyzer           18.176 secs
+-----------------------------------------------------
+     Total Time   97 secs
+-----------------------------------------------------
+  
+2026-12-19 01:00:00 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /F01  
+2026-12-19 01:00:00 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:00:02 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:00:03 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT F01 functions=4065 reviewed=1 decompiled=1  
+2026-12-19 01:00:03 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /F01  
+2026-12-19 01:00:03 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /F01  
+2026-12-19 01:00:03 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /F01  
+2026-12-19 01:00:03 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /F03  
+2026-12-19 01:00:04 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /F03  
+2026-12-19 01:00:04 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-12-19 01:00:05 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:64:default  
+2026-12-19 01:00:05 DEBUG (PackedDatabaseCache) Using cached packed database: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 01:00:06 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: mac_osx  
+2026-12-19 01:00:08 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.029 secs
+    Apply Data Archives                        0.400 secs
+    CFStrings                                  0.016 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.001 secs
+    Create Address Tables                      0.015 secs
+    Create Address Tables - One Time           0.008 secs
+    Create Function                            0.016 secs
+    Data Reference                             0.025 secs
+    Decompiler Switch Analysis                 0.018 secs
+    Decompiler Switch Analysis - One Time      0.833 secs
+    Demangler GNU                              0.018 secs
+    Disassemble                                0.025 secs
+    Disassemble Entry Points                   0.317 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.004 secs
+    External Entry References                  0.000 secs
+    External Symbol Resolver                   0.001 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.003 secs
+    Function Start Search                      0.077 secs
+    Function Start Search After Code           0.002 secs
+    Function Start Search After Data           0.004 secs
+    Mach-O Function Starts                     0.006 secs
+    Non-Returning Functions - Discovered       0.012 secs
+    Non-Returning Functions - Known            0.006 secs
+    Reference                                  0.015 secs
+    Shared Return Calls                        0.018 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.135 secs
+    Subroutine References                      0.009 secs
+    Variadic Function Signature Override       2.027 secs
+    x86 Constant Reference Analyzer            0.222 secs
+-----------------------------------------------------
+     Total Time   4 secs
+-----------------------------------------------------
+  
+2026-12-19 01:00:08 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /F03  
+2026-12-19 01:00:08 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:00:08 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:00:08 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT F03 functions=133 reviewed=4 decompiled=4  
+2026-12-19 01:00:08 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /F03  
+2026-12-19 01:00:08 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /F03  
+2026-12-19 01:00:08 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /F03  
+2026-12-19 01:00:09 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /F02  
+2026-12-19 01:00:09 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /F02  
+2026-12-19 01:00:29 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-12-19 01:00:34 WARN  (DecompileCallback) Decompiling 00124300: Unable to read bytes at ram:005274ff  
+2026-12-19 01:01:10 WARN  (DecompileCallback) Decompiling 0002ab40, pcode error at 0002c4a1: Unable to resolve constructor at 0002c4a1  
+2026-12-19 01:01:20 WARN  (DecompileCallback) Decompiling 00055a40, pcode error at 00055ed8: Unable to resolve constructor at 00055ed8  
+2026-12-19 01:01:49 ERROR (InternalResultListener) Unexpected exception getting Decompiler result java.util.concurrent.ExecutionException: ghidra.util.exception.CancelledException: Operation cancelled
+	at java.base/java.util.concurrent.FutureTask.report(FutureTask.java:124)
+	at java.base/java.util.concurrent.FutureTask.get(FutureTask.java:193)
+	at generic.concurrent.QResult.<init>(QResult.java:40)
+	at generic.concurrent.FutureTaskMonitor.run(FutureTaskMonitor.java:77)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: ghidra.util.exception.CancelledException: Operation cancelled
+	at ghidra.app.util.headless.HeadlessTimedTaskMonitor.checkCancelled(HeadlessTimedTaskMonitor.java:98)
+	at ghidra.app.plugin.core.analysis.ObjcMessageAnalyzer.findMessages(ObjcMessageAnalyzer.java:312)
+	at ghidra.app.plugin.core.analysis.ObjcMessageAnalyzer.fixMsgSendCalls(ObjcMessageAnalyzer.java:372)
+	at ghidra.app.plugin.core.analysis.ObjcMessageAnalyzer$1.process(ObjcMessageAnalyzer.java:149)
+	at ghidra.app.plugin.core.analysis.ObjcMessageAnalyzer$1.process(ObjcMessageAnalyzer.java:146)
+	at ghidra.app.decompiler.parallel.DecompilerCallback.process(DecompilerCallback.java:80)
+	at ghidra.app.decompiler.parallel.DecompilerCallback.process(DecompilerCallback.java:41)
+	at generic.concurrent.ConcurrentQ$CallbackCallable.call(ConcurrentQ.java:706)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at generic.concurrent.FutureTaskMonitor.run(FutureTaskMonitor.java:75)
+	... 3 more
+ 
+2026-12-19 01:01:49 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    CFStrings                                  0.042 secs
+    Call-Fixup Installer                       0.072 secs
+    Create Function                            1.477 secs
+    Data Reference                             1.210 secs
+    Decompiler Switch Analysis                 4.869 secs
+    Decompiler Switch Analysis - One Time      7.523 secs
+    Disassemble                                2.135 secs
+    Disassemble Entry Points                  13.665 secs
+    Disassemble Entry Points - One Time        0.145 secs
+    Embedded Media                             0.036 secs
+    External Entry References                  0.052 secs
+    Function Start Pre Search                  0.021 secs
+    Function Start Search                      0.378 secs
+    Non-Returning Functions - Discovered       0.939 secs
+    Non-Returning Functions - Known            0.035 secs
+    Objective-C Message Analyzer              49.240 secs
+    Objective-C Type Metadata Analyzer         3.387 secs
+    Reference                                  0.858 secs
+    Shared Return Calls                        0.864 secs
+    Source Language Support                    0.008 secs
+    Subroutine References                      0.444 secs
+    Subroutine References - One Time           0.031 secs
+    x86 Constant Reference Analyzer           12.557 secs
+-----------------------------------------------------
+     Total Time   99 secs
+-----------------------------------------------------
+  
+2026-12-19 01:01:49 ERROR (HeadlessAnalyzer) REPORT: Analysis timed out at 100 seconds. Processing not completed for file: /F02  
+2026-12-19 01:01:49 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:01:49 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:01:54 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT F02 functions=4718 reviewed=23 decompiled=23  
+2026-12-19 01:01:54 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /F02  
+2026-12-19 01:01:54 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /F02  
+2026-12-19 01:01:55 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /F02  
+2026-12-19 01:01:55 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /U10  
+2026-12-19 01:01:55 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /U10  
+2026-12-19 01:01:55 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-12-19 01:01:56 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:64:default  
+2026-12-19 01:01:56 DEBUG (PackedDatabaseCache) Using cached packed database: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 01:01:56 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: mac_osx  
+2026-12-19 01:01:59 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.050 secs
+    Apply Data Archives                        0.708 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.001 secs
+    Create Address Tables                      0.014 secs
+    Create Function                            0.023 secs
+    Data Reference                             0.018 secs
+    Decompiler Switch Analysis                 0.012 secs
+    Decompiler Switch Analysis - One Time      0.000 secs
+    Demangler GNU                              0.024 secs
+    Disassemble                                0.025 secs
+    Disassemble Entry Points                   0.200 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.002 secs
+    External Entry References                  0.000 secs
+    External Symbol Resolver                   0.000 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.003 secs
+    Function Start Search                      0.136 secs
+    Function Start Search After Code           0.001 secs
+    Function Start Search After Data           0.003 secs
+    Mach-O Function Starts                     0.003 secs
+    Non-Returning Functions - Discovered       0.006 secs
+    Non-Returning Functions - Known            0.006 secs
+    Reference                                  0.010 secs
+    Shared Return Calls                        0.015 secs
+    Source Language Support                    0.000 secs
+    Stack                                      0.126 secs
+    Subroutine References                      0.009 secs
+    Variadic Function Signature Override       2.265 secs
+    x86 Constant Reference Analyzer            0.190 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+  
+2026-12-19 01:01:59 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /U10  
+2026-12-19 01:01:59 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:01:59 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:02:00 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT U10 functions=135 reviewed=9 decompiled=9  
+2026-12-19 01:02:00 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /U10  
+2026-12-19 01:02:00 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /U10  
+2026-12-19 01:02:00 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /U10  
+2026-12-19 01:02:00 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /U02  
+2026-12-19 01:02:00 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /U02  
+2026-12-19 01:02:00 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-12-19 01:02:00 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:64:default  
+2026-12-19 01:02:00 DEBUG (PackedDatabaseCache) Using cached packed database: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 01:02:01 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: mac_osx  
+2026-12-19 01:02:03 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.006 secs
+    Apply Data Archives                        0.595 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.000 secs
+    Create Address Tables                      0.007 secs
+    Create Function                            0.008 secs
+    Data Reference                             0.007 secs
+    Decompiler Switch Analysis                 0.006 secs
+    Decompiler Switch Analysis - One Time      0.000 secs
+    Demangler GNU                              0.009 secs
+    Disassemble                                0.030 secs
+    Disassemble Entry Points                   0.036 secs
+    Disassemble Entry Points - One Time        0.000 secs
+    Embedded Media                             0.001 secs
+    External Entry References                  0.000 secs
+    External Symbol Resolver                   0.000 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.004 secs
+    Function Start Search                      0.050 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.001 secs
+    Mach-O Function Starts                     0.003 secs
+    Non-Returning Functions - Discovered       0.002 secs
+    Non-Returning Functions - Known            0.004 secs
+    Reference                                  0.004 secs
+    Scalar Operand References                  0.013 secs
+    Shared Return Calls                        0.005 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.043 secs
+    Subroutine References                      0.003 secs
+    Variadic Function Signature Override       2.031 secs
+    x86 Constant Reference Analyzer            0.046 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+  
+2026-12-19 01:02:03 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /U02  
+2026-12-19 01:02:03 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:02:03 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:02:04 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT U02 functions=55 reviewed=7 decompiled=7  
+2026-12-19 01:02:04 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /U02  
+2026-12-19 01:02:04 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /U02  
+2026-12-19 01:02:04 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /U02  
+2026-12-19 01:02:04 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /U01  
+2026-12-19 01:02:04 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /U01  
+2026-12-19 01:02:05 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:64:default  
+2026-12-19 01:02:05 DEBUG (PackedDatabaseCache) Using cached packed database: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 01:02:05 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: mac_osx  
+2026-12-19 01:02:07 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.006 secs
+    Apply Data Archives                        0.509 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.001 secs
+    Create Address Tables                      0.006 secs
+    Create Function                            0.003 secs
+    Data Reference                             0.003 secs
+    Decompiler Switch Analysis                 0.676 secs
+    Demangler GNU                              0.009 secs
+    Disassemble Entry Points                   0.044 secs
+    Embedded Media                             0.003 secs
+    External Entry References                  0.000 secs
+    External Symbol Resolver                   0.000 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.056 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.000 secs
+    Mach-O Function Starts                     0.002 secs
+    Non-Returning Functions - Discovered       0.002 secs
+    Non-Returning Functions - Known            0.004 secs
+    Reference                                  0.002 secs
+    Scalar Operand References                  0.005 secs
+    Shared Return Calls                        0.006 secs
+    Source Language Support                    0.000 secs
+    Stack                                      0.028 secs
+    Subroutine References                      0.003 secs
+    Variadic Function Signature Override       1.219 secs
+    x86 Constant Reference Analyzer            0.025 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+  
+2026-12-19 01:02:07 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /U01  
+2026-12-19 01:02:07 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:02:07 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:02:07 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT U01 functions=33 reviewed=0 decompiled=0  
+2026-12-19 01:02:07 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /U01  
+2026-12-19 01:02:07 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /U01  
+2026-12-19 01:02:07 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /U01  
+2026-12-19 01:02:07 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /U04  
+2026-12-19 01:02:07 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /U04  
+2026-12-19 01:02:09 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-12-19 01:02:13 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:64:default  
+2026-12-19 01:02:13 DEBUG (PackedDatabaseCache) Using cached packed database: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 01:02:13 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: mac_osx  
+2026-12-19 01:02:17 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.045 secs
+    Apply Data Archives                        0.590 secs
+    Call Convention ID                         0.005 secs
+    Call-Fixup Installer                       0.010 secs
+    Create Address Tables                      0.078 secs
+    Create Address Tables - One Time           0.007 secs
+    Create Function                            0.063 secs
+    Data Reference                             0.065 secs
+    Decompiler Switch Analysis                 0.846 secs
+    Decompiler Switch Analysis - One Time      1.555 secs
+    Demangler GNU                              0.090 secs
+    Disassemble                                0.071 secs
+    Disassemble Entry Points                   1.306 secs
+    Disassemble Entry Points - One Time        0.014 secs
+    Embedded Media                             0.008 secs
+    External Entry References                  0.006 secs
+    External Symbol Resolver                   0.000 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.072 secs
+    Function Start Search After Code           0.016 secs
+    Function Start Search After Data           0.016 secs
+    Mach-O Function Starts                     0.028 secs
+    Non-Returning Functions - Discovered       0.168 secs
+    Non-Returning Functions - Known            0.006 secs
+    Reference                                  0.058 secs
+    Shared Return Calls                        0.309 secs
+    Source Language Support                    0.001 secs
+    Stack                                      0.949 secs
+    Subroutine References                      0.059 secs
+    Variadic Function Signature Override       2.648 secs
+    x86 Constant Reference Analyzer            0.777 secs
+-----------------------------------------------------
+     Total Time   9 secs
+-----------------------------------------------------
+  
+2026-12-19 01:02:17 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /U04  
+2026-12-19 01:02:17 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:02:17 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:02:18 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT U04 functions=570 reviewed=14 decompiled=14  
+2026-12-19 01:02:18 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /U04  
+2026-12-19 01:02:18 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /U04  
+2026-12-19 01:02:19 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /U04  
+2026-12-19 01:02:19 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /U03  
+2026-12-19 01:02:19 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /U03  
+2026-12-19 01:02:40 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-12-19 01:03:10 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:64:default  
+2026-12-19 01:03:10 DEBUG (PackedDatabaseCache) Using cached packed database: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 01:03:11 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: mac_osx  
+2026-12-19 01:03:55 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.768 secs
+    Apply Data Archives                        1.391 secs
+    Call Convention ID                        17.711 secs
+    Call-Fixup Installer                       0.118 secs
+    Create Address Tables                      1.339 secs
+    Create Function                            1.360 secs
+    Data Reference                             1.194 secs
+    Decompiler Switch Analysis                 6.182 secs
+    Decompiler Switch Analysis - One Time      6.690 secs
+    Demangler GNU                              0.836 secs
+    Disassemble                                2.531 secs
+    Disassemble Entry Points                  18.204 secs
+    Disassemble Entry Points - One Time        1.065 secs
+    Embedded Media                             0.046 secs
+    External Entry References                  0.083 secs
+    External Symbol Resolver                   0.000 secs
+    Function ID                                0.001 secs
+    Function Start Pre Search                  0.049 secs
+    Function Start Search                      0.324 secs
+    Function Start Search After Code           0.249 secs
+    Function Start Search After Data           0.325 secs
+    Mach-O Function Starts                     0.958 secs
+    Non-Returning Functions - Discovered       0.987 secs
+    Non-Returning Functions - Known            0.051 secs
+    Reference                                  0.729 secs
+    Shared Return Calls                        1.040 secs
+    Source Language Support                    0.009 secs
+    Stack                                     15.403 secs
+    Subroutine References                      0.597 secs
+    Variadic Function Signature Override       6.547 secs
+    x86 Constant Reference Analyzer            9.703 secs
+-----------------------------------------------------
+     Total Time   96 secs
+-----------------------------------------------------
+  
+2026-12-19 01:03:55 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /U03  
+2026-12-19 01:03:55 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:03:55 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:03:58 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT U03 functions=6517 reviewed=25 decompiled=25  
+2026-12-19 01:03:58 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /U03  
+2026-12-19 01:03:58 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /U03  
+2026-12-19 01:03:59 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /U03  
+2026-12-19 01:03:59 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /U06  
+2026-12-19 01:03:59 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /U06  
+2026-12-19 01:04:00 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-12-19 01:04:02 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:64:default  
+2026-12-19 01:04:02 DEBUG (PackedDatabaseCache) Using cached packed database: /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/data/typeinfo/mac_10.9/mac_osx.gdt  
+2026-12-19 01:04:03 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: mac_osx  
+2026-12-19 01:04:05 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.013 secs
+    Apply Data Archives                        0.568 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.020 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.036 secs
+    Data Reference                             0.021 secs
+    Decompiler Switch Analysis                 0.430 secs
+    Decompiler Switch Analysis - One Time      1.632 secs
+    Demangler GNU                              0.025 secs
+    Disassemble                                0.064 secs
+    Disassemble Entry Points                   0.391 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.003 secs
+    External Entry References                  0.000 secs
+    External Symbol Resolver                   0.000 secs
+    Function ID                                0.000 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.060 secs
+    Function Start Search After Code           0.007 secs
+    Function Start Search After Data           0.004 secs
+    Mach-O Function Starts                     0.004 secs
+    Non-Returning Functions - Discovered       0.011 secs
+    Non-Returning Functions - Known            0.009 secs
+    Reference                                  0.015 secs
+    Shared Return Calls                        0.036 secs
+    Source Language Support                    0.000 secs
+    Stack                                      0.322 secs
+    Subroutine References                      0.014 secs
+    Variadic Function Signature Override       1.748 secs
+    x86 Constant Reference Analyzer            0.333 secs
+-----------------------------------------------------
+     Total Time   5 secs
+-----------------------------------------------------
+  
+2026-12-19 01:04:05 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /U06  
+2026-12-19 01:04:05 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 01:04:05 INFO  (HeadlessAnalyzer) SCRIPT: /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java  
+2026-12-19 01:04:05 INFO  (GhidraScript) PrivacyInventory.java> PRIVACY_RESULT U06 functions=183 reviewed=0 decompiled=0  
+2026-12-19 01:04:05 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /U06  
+2026-12-19 01:04:05 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /U06  
+2026-12-19 01:04:05 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /U06  
+2026-12-19 01:04:05 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /U05  
+2026-12-19 01:04:06 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /U05  
+2026-12-19 01:04:06 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  

@@ -1,0 +1,1370 @@
+{
+  "D15": [
+    {
+      "address": 4295024482,
+      "bytes": 6,
+      "symbol": "_objc_registerThreadWithCollector",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024488,
+      "bytes": 6,
+      "symbol": "_CFDictionaryCreateMutable",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024494,
+      "bytes": 6,
+      "symbol": "_CFDictionarySetValue",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024500,
+      "bytes": 6,
+      "symbol": "_CFGetTypeID",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024506,
+      "bytes": 6,
+      "symbol": "_CFNumberCreate",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024512,
+      "bytes": 6,
+      "symbol": "_CFNumberGetTypeID",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024518,
+      "bytes": 6,
+      "symbol": "_CFNumberGetValue",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024524,
+      "bytes": 6,
+      "symbol": "_CFRelease",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024530,
+      "bytes": 6,
+      "symbol": "_CFRetain",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024536,
+      "bytes": 6,
+      "symbol": "_CFRunLoopAddSource",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024542,
+      "bytes": 6,
+      "symbol": "_CFRunLoopGetCurrent",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024548,
+      "bytes": 6,
+      "symbol": "_CFRunLoopRemoveSource",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024554,
+      "bytes": 6,
+      "symbol": "_CFRunLoopRun",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024560,
+      "bytes": 6,
+      "symbol": "_CFRunLoopStop",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024566,
+      "bytes": 6,
+      "symbol": "_CFUUIDGetConstantUUIDWithBytes",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024572,
+      "bytes": 6,
+      "symbol": "_CFUUIDGetUUIDBytes",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024578,
+      "bytes": 6,
+      "symbol": "_IOCreatePlugInInterfaceForService",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024584,
+      "bytes": 6,
+      "symbol": "_IODestroyPlugInInterface",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024590,
+      "bytes": 6,
+      "symbol": "_IOIteratorIsValid",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024596,
+      "bytes": 6,
+      "symbol": "_IOIteratorNext",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024602,
+      "bytes": 6,
+      "symbol": "_IONotificationPortCreate",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024608,
+      "bytes": 6,
+      "symbol": "_IONotificationPortDestroy",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024614,
+      "bytes": 6,
+      "symbol": "_IONotificationPortGetRunLoopSource",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024620,
+      "bytes": 6,
+      "symbol": "_IOObjectRelease",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024626,
+      "bytes": 6,
+      "symbol": "_IORegistryEntryCreateCFProperty",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024632,
+      "bytes": 6,
+      "symbol": "_IOServiceAddMatchingNotification",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024638,
+      "bytes": 6,
+      "symbol": "_IOServiceGetMatchingServices",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024644,
+      "bytes": 6,
+      "symbol": "_IOServiceMatching",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024650,
+      "bytes": 6,
+      "symbol": "_add_history",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024656,
+      "bytes": 6,
+      "symbol": "_readline",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024662,
+      "bytes": 6,
+      "symbol": "_OSAtomicAdd32Barrier",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024668,
+      "bytes": 6,
+      "symbol": "___bzero",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024674,
+      "bytes": 6,
+      "symbol": "___error",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024680,
+      "bytes": 6,
+      "symbol": "___snprintf_chk",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024686,
+      "bytes": 6,
+      "symbol": "___stack_chk_fail",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024692,
+      "bytes": 6,
+      "symbol": "___strcat_chk",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024698,
+      "bytes": 6,
+      "symbol": "_atoi",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024704,
+      "bytes": 6,
+      "symbol": "_calloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024710,
+      "bytes": 6,
+      "symbol": "_clock_get_time",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024716,
+      "bytes": 6,
+      "symbol": "_close",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024722,
+      "bytes": 6,
+      "symbol": "_exit",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024728,
+      "bytes": 6,
+      "symbol": "_fclose",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024734,
+      "bytes": 6,
+      "symbol": "_fcntl",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024740,
+      "bytes": 6,
+      "symbol": "_fgets",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024746,
+      "bytes": 6,
+      "symbol": "_fopen",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024752,
+      "bytes": 6,
+      "symbol": "_fprintf",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024758,
+      "bytes": 6,
+      "symbol": "_fputc",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024764,
+      "bytes": 6,
+      "symbol": "_fread",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024770,
+      "bytes": 6,
+      "symbol": "_free",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024776,
+      "bytes": 6,
+      "symbol": "_fseek",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024782,
+      "bytes": 6,
+      "symbol": "_ftell",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024788,
+      "bytes": 6,
+      "symbol": "_fwrite",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024794,
+      "bytes": 6,
+      "symbol": "_getenv",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024800,
+      "bytes": 6,
+      "symbol": "_gettimeofday",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024806,
+      "bytes": 6,
+      "symbol": "_host_get_clock_service",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024812,
+      "bytes": 6,
+      "symbol": "_mach_host_self",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024818,
+      "bytes": 6,
+      "symbol": "_mach_port_deallocate",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024824,
+      "bytes": 6,
+      "symbol": "_malloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024830,
+      "bytes": 6,
+      "symbol": "_memcmp",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024836,
+      "bytes": 6,
+      "symbol": "_memcpy",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024842,
+      "bytes": 6,
+      "symbol": "_memmove",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024848,
+      "bytes": 6,
+      "symbol": "_memset",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024854,
+      "bytes": 6,
+      "symbol": "_pipe",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024860,
+      "bytes": 6,
+      "symbol": "_poll",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024866,
+      "bytes": 6,
+      "symbol": "_printf",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024872,
+      "bytes": 6,
+      "symbol": "_pthread_cond_broadcast",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024878,
+      "bytes": 6,
+      "symbol": "_pthread_cond_destroy",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024884,
+      "bytes": 6,
+      "symbol": "_pthread_cond_init",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024890,
+      "bytes": 6,
+      "symbol": "_pthread_cond_signal",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024896,
+      "bytes": 6,
+      "symbol": "_pthread_cond_timedwait",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024902,
+      "bytes": 6,
+      "symbol": "_pthread_cond_wait",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024908,
+      "bytes": 6,
+      "symbol": "_pthread_create",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024914,
+      "bytes": 6,
+      "symbol": "_pthread_exit",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024920,
+      "bytes": 6,
+      "symbol": "_pthread_join",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024926,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_destroy",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024932,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_init",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024938,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_lock",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024944,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_trylock",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024950,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_unlock",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024956,
+      "bytes": 6,
+      "symbol": "_pthread_mutexattr_destroy",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024962,
+      "bytes": 6,
+      "symbol": "_pthread_mutexattr_init",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024968,
+      "bytes": 6,
+      "symbol": "_pthread_mutexattr_settype",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024974,
+      "bytes": 6,
+      "symbol": "_pthread_setname_np",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024980,
+      "bytes": 6,
+      "symbol": "_putchar",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024986,
+      "bytes": 6,
+      "symbol": "_puts",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024992,
+      "bytes": 6,
+      "symbol": "_read",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295024998,
+      "bytes": 6,
+      "symbol": "_realloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025004,
+      "bytes": 6,
+      "symbol": "_signal",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025010,
+      "bytes": 6,
+      "symbol": "_sleep",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025016,
+      "bytes": 6,
+      "symbol": "_sscanf",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025022,
+      "bytes": 6,
+      "symbol": "_strcmp",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025028,
+      "bytes": 6,
+      "symbol": "_strdup",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025034,
+      "bytes": 6,
+      "symbol": "_strlen",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025040,
+      "bytes": 6,
+      "symbol": "_strtok",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025046,
+      "bytes": 6,
+      "symbol": "_usleep",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025052,
+      "bytes": 6,
+      "symbol": "_vfprintf",
+      "section": "__stubs"
+    },
+    {
+      "address": 4295025058,
+      "bytes": 6,
+      "symbol": "_write",
+      "section": "__stubs"
+    }
+  ],
+  "F03": [
+    {
+      "address": 24220,
+      "bytes": 6,
+      "symbol": "_CFDictionarySetValue",
+      "section": "__stubs"
+    },
+    {
+      "address": 24226,
+      "bytes": 6,
+      "symbol": "_CFNumberCreate",
+      "section": "__stubs"
+    },
+    {
+      "address": 24232,
+      "bytes": 6,
+      "symbol": "_CFNumberGetValue",
+      "section": "__stubs"
+    },
+    {
+      "address": 24238,
+      "bytes": 6,
+      "symbol": "_CFRelease",
+      "section": "__stubs"
+    },
+    {
+      "address": 24244,
+      "bytes": 6,
+      "symbol": "_CFRetain",
+      "section": "__stubs"
+    },
+    {
+      "address": 24250,
+      "bytes": 6,
+      "symbol": "_CFRunLoopAddSource",
+      "section": "__stubs"
+    },
+    {
+      "address": 24256,
+      "bytes": 6,
+      "symbol": "_CFRunLoopGetCurrent",
+      "section": "__stubs"
+    },
+    {
+      "address": 24262,
+      "bytes": 6,
+      "symbol": "_CFRunLoopRun",
+      "section": "__stubs"
+    },
+    {
+      "address": 24268,
+      "bytes": 6,
+      "symbol": "_CFRunLoopStop",
+      "section": "__stubs"
+    },
+    {
+      "address": 24274,
+      "bytes": 6,
+      "symbol": "_CFStringCreateWithFormat",
+      "section": "__stubs"
+    },
+    {
+      "address": 24280,
+      "bytes": 6,
+      "symbol": "_CFStringFind",
+      "section": "__stubs"
+    },
+    {
+      "address": 24286,
+      "bytes": 6,
+      "symbol": "_CFStringGetCString",
+      "section": "__stubs"
+    },
+    {
+      "address": 24292,
+      "bytes": 6,
+      "symbol": "_CFUUIDGetConstantUUIDWithBytes",
+      "section": "__stubs"
+    },
+    {
+      "address": 24298,
+      "bytes": 6,
+      "symbol": "_CFUUIDGetUUIDBytes",
+      "section": "__stubs"
+    },
+    {
+      "address": 24304,
+      "bytes": 6,
+      "symbol": "_IOCreatePlugInInterfaceForService",
+      "section": "__stubs"
+    },
+    {
+      "address": 24310,
+      "bytes": 6,
+      "symbol": "_IODestroyPlugInInterface",
+      "section": "__stubs"
+    },
+    {
+      "address": 24316,
+      "bytes": 6,
+      "symbol": "_IOIteratorNext",
+      "section": "__stubs"
+    },
+    {
+      "address": 24322,
+      "bytes": 6,
+      "symbol": "_IONotificationPortCreate",
+      "section": "__stubs"
+    },
+    {
+      "address": 24328,
+      "bytes": 6,
+      "symbol": "_IONotificationPortGetRunLoopSource",
+      "section": "__stubs"
+    },
+    {
+      "address": 24334,
+      "bytes": 6,
+      "symbol": "_IOObjectRelease",
+      "section": "__stubs"
+    },
+    {
+      "address": 24340,
+      "bytes": 6,
+      "symbol": "_IORegistryEntryCreateCFProperty",
+      "section": "__stubs"
+    },
+    {
+      "address": 24346,
+      "bytes": 6,
+      "symbol": "_IOServiceAddMatchingNotification",
+      "section": "__stubs"
+    },
+    {
+      "address": 24352,
+      "bytes": 6,
+      "symbol": "_IOServiceGetMatchingServices",
+      "section": "__stubs"
+    },
+    {
+      "address": 24358,
+      "bytes": 6,
+      "symbol": "_IOServiceMatching",
+      "section": "__stubs"
+    },
+    {
+      "address": 24364,
+      "bytes": 6,
+      "symbol": "____chkstk_darwin",
+      "section": "__stubs"
+    },
+    {
+      "address": 24370,
+      "bytes": 6,
+      "symbol": "___bzero",
+      "section": "__stubs"
+    },
+    {
+      "address": 24376,
+      "bytes": 6,
+      "symbol": "___cxa_atexit",
+      "section": "__stubs"
+    },
+    {
+      "address": 24382,
+      "bytes": 6,
+      "symbol": "___snprintf_chk",
+      "section": "__stubs"
+    },
+    {
+      "address": 24388,
+      "bytes": 6,
+      "symbol": "___stack_chk_fail",
+      "section": "__stubs"
+    },
+    {
+      "address": 24394,
+      "bytes": 6,
+      "symbol": "___strcpy_chk",
+      "section": "__stubs"
+    },
+    {
+      "address": 24400,
+      "bytes": 6,
+      "symbol": "___tolower",
+      "section": "__stubs"
+    },
+    {
+      "address": 24406,
+      "bytes": 6,
+      "symbol": "_calloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 24412,
+      "bytes": 6,
+      "symbol": "_fclose",
+      "section": "__stubs"
+    },
+    {
+      "address": 24418,
+      "bytes": 6,
+      "symbol": "_fileno",
+      "section": "__stubs"
+    },
+    {
+      "address": 24424,
+      "bytes": 6,
+      "symbol": "_fopen",
+      "section": "__stubs"
+    },
+    {
+      "address": 24430,
+      "bytes": 6,
+      "symbol": "_fprintf",
+      "section": "__stubs"
+    },
+    {
+      "address": 24436,
+      "bytes": 6,
+      "symbol": "_fread",
+      "section": "__stubs"
+    },
+    {
+      "address": 24442,
+      "bytes": 6,
+      "symbol": "_free",
+      "section": "__stubs"
+    },
+    {
+      "address": 24448,
+      "bytes": 6,
+      "symbol": "_fstat$INODE64",
+      "section": "__stubs"
+    },
+    {
+      "address": 24454,
+      "bytes": 6,
+      "symbol": "_fwrite",
+      "section": "__stubs"
+    },
+    {
+      "address": 24460,
+      "bytes": 6,
+      "symbol": "_getenv",
+      "section": "__stubs"
+    },
+    {
+      "address": 24466,
+      "bytes": 6,
+      "symbol": "_malloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 24472,
+      "bytes": 6,
+      "symbol": "_memcpy",
+      "section": "__stubs"
+    },
+    {
+      "address": 24478,
+      "bytes": 6,
+      "symbol": "_pthread_create",
+      "section": "__stubs"
+    },
+    {
+      "address": 24484,
+      "bytes": 6,
+      "symbol": "_pthread_detach",
+      "section": "__stubs"
+    },
+    {
+      "address": 24490,
+      "bytes": 6,
+      "symbol": "_pthread_join",
+      "section": "__stubs"
+    },
+    {
+      "address": 24496,
+      "bytes": 6,
+      "symbol": "_pthread_kill",
+      "section": "__stubs"
+    },
+    {
+      "address": 24502,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_destroy",
+      "section": "__stubs"
+    },
+    {
+      "address": 24508,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_init",
+      "section": "__stubs"
+    },
+    {
+      "address": 24514,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_lock",
+      "section": "__stubs"
+    },
+    {
+      "address": 24520,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_unlock",
+      "section": "__stubs"
+    },
+    {
+      "address": 24526,
+      "bytes": 6,
+      "symbol": "_pthread_once",
+      "section": "__stubs"
+    },
+    {
+      "address": 24532,
+      "bytes": 6,
+      "symbol": "_realloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 24538,
+      "bytes": 6,
+      "symbol": "_sleep",
+      "section": "__stubs"
+    },
+    {
+      "address": 24544,
+      "bytes": 6,
+      "symbol": "_sscanf",
+      "section": "__stubs"
+    },
+    {
+      "address": 24550,
+      "bytes": 6,
+      "symbol": "_strchr",
+      "section": "__stubs"
+    },
+    {
+      "address": 24556,
+      "bytes": 6,
+      "symbol": "_strcmp",
+      "section": "__stubs"
+    },
+    {
+      "address": 24562,
+      "bytes": 6,
+      "symbol": "_strdup",
+      "section": "__stubs"
+    },
+    {
+      "address": 24568,
+      "bytes": 6,
+      "symbol": "_strlen",
+      "section": "__stubs"
+    },
+    {
+      "address": 24574,
+      "bytes": 6,
+      "symbol": "_strncmp",
+      "section": "__stubs"
+    },
+    {
+      "address": 24580,
+      "bytes": 6,
+      "symbol": "_strrchr",
+      "section": "__stubs"
+    },
+    {
+      "address": 24586,
+      "bytes": 6,
+      "symbol": "_strstr",
+      "section": "__stubs"
+    },
+    {
+      "address": 24592,
+      "bytes": 6,
+      "symbol": "_strtok",
+      "section": "__stubs"
+    },
+    {
+      "address": 24598,
+      "bytes": 6,
+      "symbol": "_strtol",
+      "section": "__stubs"
+    },
+    {
+      "address": 24604,
+      "bytes": 6,
+      "symbol": "_usleep",
+      "section": "__stubs"
+    }
+  ],
+  "U05": [
+    {
+      "address": 24218,
+      "bytes": 6,
+      "symbol": "_CFDictionarySetValue",
+      "section": "__stubs"
+    },
+    {
+      "address": 24224,
+      "bytes": 6,
+      "symbol": "_CFNumberCreate",
+      "section": "__stubs"
+    },
+    {
+      "address": 24230,
+      "bytes": 6,
+      "symbol": "_CFNumberGetValue",
+      "section": "__stubs"
+    },
+    {
+      "address": 24236,
+      "bytes": 6,
+      "symbol": "_CFRelease",
+      "section": "__stubs"
+    },
+    {
+      "address": 24242,
+      "bytes": 6,
+      "symbol": "_CFRetain",
+      "section": "__stubs"
+    },
+    {
+      "address": 24248,
+      "bytes": 6,
+      "symbol": "_CFRunLoopAddSource",
+      "section": "__stubs"
+    },
+    {
+      "address": 24254,
+      "bytes": 6,
+      "symbol": "_CFRunLoopGetCurrent",
+      "section": "__stubs"
+    },
+    {
+      "address": 24260,
+      "bytes": 6,
+      "symbol": "_CFRunLoopRun",
+      "section": "__stubs"
+    },
+    {
+      "address": 24266,
+      "bytes": 6,
+      "symbol": "_CFRunLoopStop",
+      "section": "__stubs"
+    },
+    {
+      "address": 24272,
+      "bytes": 6,
+      "symbol": "_CFStringCreateWithFormat",
+      "section": "__stubs"
+    },
+    {
+      "address": 24278,
+      "bytes": 6,
+      "symbol": "_CFStringFind",
+      "section": "__stubs"
+    },
+    {
+      "address": 24284,
+      "bytes": 6,
+      "symbol": "_CFStringGetCString",
+      "section": "__stubs"
+    },
+    {
+      "address": 24290,
+      "bytes": 6,
+      "symbol": "_CFUUIDGetConstantUUIDWithBytes",
+      "section": "__stubs"
+    },
+    {
+      "address": 24296,
+      "bytes": 6,
+      "symbol": "_CFUUIDGetUUIDBytes",
+      "section": "__stubs"
+    },
+    {
+      "address": 24302,
+      "bytes": 6,
+      "symbol": "_IOCreatePlugInInterfaceForService",
+      "section": "__stubs"
+    },
+    {
+      "address": 24308,
+      "bytes": 6,
+      "symbol": "_IODestroyPlugInInterface",
+      "section": "__stubs"
+    },
+    {
+      "address": 24314,
+      "bytes": 6,
+      "symbol": "_IOIteratorNext",
+      "section": "__stubs"
+    },
+    {
+      "address": 24320,
+      "bytes": 6,
+      "symbol": "_IONotificationPortCreate",
+      "section": "__stubs"
+    },
+    {
+      "address": 24326,
+      "bytes": 6,
+      "symbol": "_IONotificationPortGetRunLoopSource",
+      "section": "__stubs"
+    },
+    {
+      "address": 24332,
+      "bytes": 6,
+      "symbol": "_IOObjectRelease",
+      "section": "__stubs"
+    },
+    {
+      "address": 24338,
+      "bytes": 6,
+      "symbol": "_IORegistryEntryCreateCFProperty",
+      "section": "__stubs"
+    },
+    {
+      "address": 24344,
+      "bytes": 6,
+      "symbol": "_IOServiceAddMatchingNotification",
+      "section": "__stubs"
+    },
+    {
+      "address": 24350,
+      "bytes": 6,
+      "symbol": "_IOServiceGetMatchingServices",
+      "section": "__stubs"
+    },
+    {
+      "address": 24356,
+      "bytes": 6,
+      "symbol": "_IOServiceMatching",
+      "section": "__stubs"
+    },
+    {
+      "address": 24362,
+      "bytes": 6,
+      "symbol": "____chkstk_darwin",
+      "section": "__stubs"
+    },
+    {
+      "address": 24368,
+      "bytes": 6,
+      "symbol": "___bzero",
+      "section": "__stubs"
+    },
+    {
+      "address": 24374,
+      "bytes": 6,
+      "symbol": "___cxa_atexit",
+      "section": "__stubs"
+    },
+    {
+      "address": 24380,
+      "bytes": 6,
+      "symbol": "___stack_chk_fail",
+      "section": "__stubs"
+    },
+    {
+      "address": 24386,
+      "bytes": 6,
+      "symbol": "___strcpy_chk",
+      "section": "__stubs"
+    },
+    {
+      "address": 24392,
+      "bytes": 6,
+      "symbol": "___tolower",
+      "section": "__stubs"
+    },
+    {
+      "address": 24398,
+      "bytes": 6,
+      "symbol": "_calloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 24404,
+      "bytes": 6,
+      "symbol": "_fclose",
+      "section": "__stubs"
+    },
+    {
+      "address": 24410,
+      "bytes": 6,
+      "symbol": "_fileno",
+      "section": "__stubs"
+    },
+    {
+      "address": 24416,
+      "bytes": 6,
+      "symbol": "_fopen",
+      "section": "__stubs"
+    },
+    {
+      "address": 24422,
+      "bytes": 6,
+      "symbol": "_fprintf",
+      "section": "__stubs"
+    },
+    {
+      "address": 24428,
+      "bytes": 6,
+      "symbol": "_fread",
+      "section": "__stubs"
+    },
+    {
+      "address": 24434,
+      "bytes": 6,
+      "symbol": "_free",
+      "section": "__stubs"
+    },
+    {
+      "address": 24440,
+      "bytes": 6,
+      "symbol": "_fstat$INODE64",
+      "section": "__stubs"
+    },
+    {
+      "address": 24446,
+      "bytes": 6,
+      "symbol": "_fwrite",
+      "section": "__stubs"
+    },
+    {
+      "address": 24452,
+      "bytes": 6,
+      "symbol": "_getenv",
+      "section": "__stubs"
+    },
+    {
+      "address": 24458,
+      "bytes": 6,
+      "symbol": "_malloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 24464,
+      "bytes": 6,
+      "symbol": "_memcpy",
+      "section": "__stubs"
+    },
+    {
+      "address": 24470,
+      "bytes": 6,
+      "symbol": "_pthread_create",
+      "section": "__stubs"
+    },
+    {
+      "address": 24476,
+      "bytes": 6,
+      "symbol": "_pthread_detach",
+      "section": "__stubs"
+    },
+    {
+      "address": 24482,
+      "bytes": 6,
+      "symbol": "_pthread_join",
+      "section": "__stubs"
+    },
+    {
+      "address": 24488,
+      "bytes": 6,
+      "symbol": "_pthread_kill",
+      "section": "__stubs"
+    },
+    {
+      "address": 24494,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_destroy",
+      "section": "__stubs"
+    },
+    {
+      "address": 24500,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_init",
+      "section": "__stubs"
+    },
+    {
+      "address": 24506,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_lock",
+      "section": "__stubs"
+    },
+    {
+      "address": 24512,
+      "bytes": 6,
+      "symbol": "_pthread_mutex_unlock",
+      "section": "__stubs"
+    },
+    {
+      "address": 24518,
+      "bytes": 6,
+      "symbol": "_pthread_once",
+      "section": "__stubs"
+    },
+    {
+      "address": 24524,
+      "bytes": 6,
+      "symbol": "_realloc",
+      "section": "__stubs"
+    },
+    {
+      "address": 24530,
+      "bytes": 6,
+      "symbol": "_sleep",
+      "section": "__stubs"
+    },
+    {
+      "address": 24536,
+      "bytes": 6,
+      "symbol": "_snprintf",
+      "section": "__stubs"
+    },
+    {
+      "address": 24542,
+      "bytes": 6,
+      "symbol": "_sscanf",
+      "section": "__stubs"
+    },
+    {
+      "address": 24548,
+      "bytes": 6,
+      "symbol": "_strchr",
+      "section": "__stubs"
+    },
+    {
+      "address": 24554,
+      "bytes": 6,
+      "symbol": "_strcmp",
+      "section": "__stubs"
+    },
+    {
+      "address": 24560,
+      "bytes": 6,
+      "symbol": "_strdup",
+      "section": "__stubs"
+    },
+    {
+      "address": 24566,
+      "bytes": 6,
+      "symbol": "_strlen",
+      "section": "__stubs"
+    },
+    {
+      "address": 24572,
+      "bytes": 6,
+      "symbol": "_strncmp",
+      "section": "__stubs"
+    },
+    {
+      "address": 24578,
+      "bytes": 6,
+      "symbol": "_strrchr",
+      "section": "__stubs"
+    },
+    {
+      "address": 24584,
+      "bytes": 6,
+      "symbol": "_strstr",
+      "section": "__stubs"
+    },
+    {
+      "address": 24590,
+      "bytes": 6,
+      "symbol": "_strtok",
+      "section": "__stubs"
+    },
+    {
+      "address": 24596,
+      "bytes": 6,
+      "symbol": "_strtol",
+      "section": "__stubs"
+    },
+    {
+      "address": 24602,
+      "bytes": 6,
+      "symbol": "_usleep",
+      "section": "__stubs"
+    }
+  ]
+}

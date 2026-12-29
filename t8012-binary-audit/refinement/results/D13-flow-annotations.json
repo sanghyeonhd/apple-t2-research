@@ -1,0 +1,250 @@
+[
+  {
+    "function": "plist_new_node",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_plist_data",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_free_data",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_post_insert",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "node_destroy",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "node_debug",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "node_debug",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "node_list_destroy",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "node_cmp",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "node_to_xml.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "node_to_xml.cold.2",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_to_bin.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_copy_node.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_copy_node.cold.2",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_copy_node.cold.3",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_copy_node.cold.4",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_array_set_item.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_get_key_val.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_dict_get_item.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_dict_set_item.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_get_string_val.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_get_bool_val.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_get_uint_val.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_get_uid_val.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_get_real_val.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_get_date_val.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "plist_set_element_val.cold.1",
+    "annotation": "linear_assertion_error_helper_no_return"
+  },
+  {
+    "function": "MD5_Transform",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "SHA1_Transform",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "SHA256_Transform",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_append_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_get_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_get_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_get_item_index",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_get_size",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_insert_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_item_remove",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_remove_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_array_set_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_copy",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_dict_get_item_key",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_dict_insert_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_dict_item_get_key",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_dict_remove_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_dict_set_item",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_free",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_from_memory",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_from_memory",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_array",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_bool",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_data",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_date",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_dict",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_real",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_string",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_uid",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_new_uint",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_set_data_val",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_set_key_val",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_set_string_val",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_to_bin_free",
+    "annotation": "direct_tail_jump_as_call_return"
+  },
+  {
+    "function": "plist_to_xml_free",
+    "annotation": "direct_tail_jump_as_call_return"
+  }
+]

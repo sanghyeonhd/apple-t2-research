@@ -1,0 +1,17 @@
+{
+  "program": "U09",
+  "predefined_property_literals": {
+    "SerialNumber": 1
+  },
+  "property_direct_function_refs": {
+    "SerialNumber": 1
+  },
+  "standard_objc_selectors": {},
+  "sensitive_file_marker_categories": {},
+  "limitations": [
+    "Fixed indicator list only",
+    "No values read from host or connected device",
+    "String presence is not evidence of a property read or external transmission",
+    "Objective-C indirection and dynamically constructed strings may be missed"
+  ]
+}

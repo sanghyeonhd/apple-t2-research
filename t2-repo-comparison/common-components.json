@@ -1,0 +1,54 @@
+{
+  "scope": "Exact filename whitelist for general communication and crypto dependencies; not an exploit-code comparison",
+  "installed_files_compared": 12,
+  "candidate_count": 6,
+  "candidates": [
+    {
+      "repository": "HACKTIVATOR",
+      "file": "device/Darwin/iproxy",
+      "bytes": 108688,
+      "sha256": "3762471d4b90f92c31d81b7b7172278537ae7ef228bca7904e2d38e4a6680187",
+      "installed_identical_file_ids": []
+    },
+    {
+      "repository": "HACKTIVATOR",
+      "file": "device/Linux/iproxy",
+      "bytes": 214704,
+      "sha256": "3406a3330ded9163782dc7c4d1cfb3e5f389c850ec97f852e1289372bcd57f01",
+      "installed_identical_file_ids": []
+    },
+    {
+      "repository": "HACKTIVATOR",
+      "file": "palera1n/binaries/Darwin/iproxy",
+      "bytes": 108688,
+      "sha256": "3762471d4b90f92c31d81b7b7172278537ae7ef228bca7904e2d38e4a6680187",
+      "installed_identical_file_ids": []
+    },
+    {
+      "repository": "HACKTIVATOR",
+      "file": "palera1n/binaries/Linux/iproxy",
+      "bytes": 214704,
+      "sha256": "3406a3330ded9163782dc7c4d1cfb3e5f389c850ec97f852e1289372bcd57f01",
+      "installed_identical_file_ids": []
+    },
+    {
+      "repository": "HACKTIVATOR",
+      "file": "palera1n/ramdisk/Darwin/iproxy",
+      "bytes": 108688,
+      "sha256": "3762471d4b90f92c31d81b7b7172278537ae7ef228bca7904e2d38e4a6680187",
+      "installed_identical_file_ids": []
+    },
+    {
+      "repository": "HACKTIVATOR",
+      "file": "palera1n/ramdisk/Linux/iproxy",
+      "bytes": 214704,
+      "sha256": "3406a3330ded9163782dc7c4d1cfb3e5f389c850ec97f852e1289372bcd57f01",
+      "installed_identical_file_ids": []
+    }
+  ],
+  "limitations": [
+    "Matching name alone does not prove code identity",
+    "No source compilation or semantic equivalence comparison",
+    "No authentication, activation, or firmware-modification components compared"
+  ]
+}

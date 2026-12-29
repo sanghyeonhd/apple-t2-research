@@ -1,0 +1,184 @@
+{
+  "summary": {
+    "rechecked_contexts": {
+      "D15": 18,
+      "F03": 8,
+      "U05": 8
+    },
+    "completed_contexts": 34,
+    "contexts_within_recorded_boundaries": 34,
+    "before_warning_counts": {
+      "contexts_with_warnings": 15,
+      "global_overlap_comments": 14,
+      "unrecovered_jumptable_comments": 1,
+      "indirect_jump_as_call_comments": 1,
+      "nonreturn_notices": 0
+    },
+    "after_warning_counts": {
+      "contexts_with_warnings": 3,
+      "global_overlap_comments": 0,
+      "unrecovered_jumptable_comments": 0,
+      "indirect_jump_as_call_comments": 0,
+      "nonreturn_notices": 3
+    },
+    "bad_instruction_or_unrecovered_switch_count": 0,
+    "linked_import_thunks": {
+      "D15": 97,
+      "F03": 65,
+      "U05": 65
+    },
+    "direct_access_width_annotations": 7,
+    "indexed_access_width_annotations": 4,
+    "computed_wrapper_tail_annotations": 3,
+    "all_originals_and_copies_unchanged": true
+  },
+  "coarse_feature_matches": [
+    {
+      "target_function_index": 60,
+      "reference_file": "F03",
+      "reference_name": "irecv_devices_get_all",
+      "interpretation": "Coarse feature equality only; compare return-object content and library-family evidence before attribution"
+    },
+    {
+      "target_function_index": 60,
+      "reference_file": "U05",
+      "reference_name": "irecv_devices_get_all",
+      "interpretation": "Coarse feature equality only; compare return-object content and library-family evidence before attribution"
+    }
+  ],
+  "reference_pair_calibration": [
+    {
+      "reference_name": "irecv_set_debug_level",
+      "same_coarse_features": true
+    },
+    {
+      "reference_name": "irecv_get_mode",
+      "same_coarse_features": true
+    },
+    {
+      "reference_name": "irecv_get_device_info",
+      "same_coarse_features": true
+    },
+    {
+      "reference_name": "irecv_strerror",
+      "same_coarse_features": true
+    },
+    {
+      "reference_name": "irecv_devices_get_all",
+      "same_coarse_features": true
+    },
+    {
+      "reference_name": "irecv_devices_get_device_by_client",
+      "same_coarse_features": false
+    },
+    {
+      "reference_name": "irecv_devices_get_device_by_product_type",
+      "same_coarse_features": false
+    },
+    {
+      "reference_name": "irecv_devices_get_device_by_hardware_model",
+      "same_coarse_features": true
+    }
+  ],
+  "remaining_warning_contexts": [
+    {
+      "file": "D15",
+      "function_index": 138,
+      "comments": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "recognized_standard_calls": [
+        "stack_chk_fail"
+      ]
+    },
+    {
+      "file": "F03",
+      "function_index": 43,
+      "comments": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "recognized_standard_calls": [
+        "stack_chk_fail",
+        "strcmp"
+      ]
+    },
+    {
+      "file": "U05",
+      "function_index": 41,
+      "comments": [
+        "/* WARNING: Subroutine does not return */"
+      ],
+      "recognized_standard_calls": [
+        "stack_chk_fail",
+        "strcmp"
+      ]
+    }
+  ],
+  "library_family_evidence": {
+    "candidate_59_libusb_error_name_return_matches": [
+      "LIBUSB_ERROR_ACCESS",
+      "LIBUSB_ERROR_BUSY",
+      "LIBUSB_ERROR_INTERRUPTED",
+      "LIBUSB_ERROR_INVALID_PARAM",
+      "LIBUSB_ERROR_IO",
+      "LIBUSB_ERROR_NOT_FOUND",
+      "LIBUSB_ERROR_NOT_SUPPORTED",
+      "LIBUSB_ERROR_NO_DEVICE",
+      "LIBUSB_ERROR_NO_MEM",
+      "LIBUSB_ERROR_OTHER",
+      "LIBUSB_ERROR_OVERFLOW",
+      "LIBUSB_ERROR_PIPE",
+      "LIBUSB_ERROR_TIMEOUT",
+      "LIBUSB_SUCCESS"
+    ],
+    "candidate_59_fallback_matches": [
+      "**UNKNOWN**"
+    ],
+    "candidate_59_total_return_strings": 15,
+    "candidate_60_version_structure": {
+      "major": 1,
+      "minor": 0,
+      "micro": 9,
+      "nano": 0,
+      "rc": "",
+      "describe": "",
+      "source": "Static data referenced by candidate 60; documented libusb_version layout; not runtime execution"
+    },
+    "official_references": [
+      "https://libusb.sourceforge.io/api-1.0/group__libusb__misc.html",
+      "https://libusb.sourceforge.io/api-1.0/structlibusb__version.html"
+    ],
+    "limits": [
+      "Library-family attribution, not exact source or an upstream commit proof",
+      "A stored version field can be modified and does not prove an unmodified release"
+    ]
+  },
+  "input_integrity": [
+    {
+      "id": "D15",
+      "original_path": "/Users/deniallee/Desktop/reverse/checkm8-real/t8012-DTS/resources/bin/irecovery2",
+      "sha256": "61b135f5ae430bb5d93bbe94f92a403b1f80a1b1edb3b812d0e8de926c888461",
+      "original_and_copies_match_recorded_sha256": true
+    },
+    {
+      "id": "F03",
+      "original_path": "/Applications/Checkm8.info [iCloud Bypass MacOS T2].app/Contents/Frameworks/libirecovery-1.0.3.dylib",
+      "sha256": "20c16551ce126079fbb8f8a014817aa8447fa8dd5245968a1a6457394175943d",
+      "original_and_copies_match_recorded_sha256": true
+    },
+    {
+      "id": "U05",
+      "original_path": "/Applications/Checkm8.info [iCloud Bypass MacOS T2].app/Contents/Resources/libs/libirecovery-1.0.3.dylib",
+      "sha256": "ab779c3286001e284a32586b05ed549db620b5d34e6bac46553b5a5acdaa6b3c",
+      "original_and_copies_match_recorded_sha256": true
+    }
+  ],
+  "analyst_conclusion": "No additional attributable libirecovery reuse confirmed in these 18 target candidates against 8 diagnostic/query APIs per reference file; candidates 59 and 60 have strong libusb-family evidence.",
+  "limits": [
+    "No whole-program semantic equivalence proof",
+    "Coarse feature equality does not establish identical code or source provenance",
+    "Absence of a confirmed match is not proof of independent ancestry",
+    "Embedded version 1.0.9 does not establish an unmodified official release",
+    "Nonreturn notices are expected annotations, not hidden or suppressed failures"
+  ]
+}

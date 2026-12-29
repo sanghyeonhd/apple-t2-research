@@ -1,0 +1,191 @@
+[
+  {
+    "function_index": 9,
+    "entry": "00002110",
+    "metadata_end_exclusive": "2120",
+    "function_end": "0000211f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "PUSH",
+      "MOV",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "_libirecovery_debug",
+        "address": "0000d1a0",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__bss",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 39,
+    "entry": "00004970",
+    "metadata_end_exclusive": "49d0",
+    "function_end": "000049cf",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "JNZ",
+      "MOV",
+      "XOR",
+      "POP",
+      "RET",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "DAT_0000c248",
+        "address": "0000c248",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__data",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      },
+      {
+        "name": "_irecv_devices",
+        "address": "0000c240",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__data",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 40,
+    "entry": "000049d0",
+    "metadata_end_exclusive": "4a40",
+    "function_end": "00004a3f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "XOR",
+      "MOV",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [
+      "strcmp"
+    ],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "_irecv_devices",
+        "address": "0000c240",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__data",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 41,
+    "entry": "00004a40",
+    "metadata_end_exclusive": "4b20",
+    "function_end": "00004b1f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET",
+      "CALL",
+      "NOP",
+      "NOP"
+    ],
+    "recognized_standard_calls": [
+      "stack_chk_fail",
+      "strcmp"
+    ],
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x00004bc6) */",
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "PTR____stack_chk_guard_00008000",
+        "address": "00008000",
+        "inferred_type": "undefined *",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__got",
+        "defined_type": "pointer",
+        "defined_bytes": 8
+      },
+      {
+        "name": "DAT_0000c248",
+        "address": "0000c248",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__data",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      },
+      {
+        "name": "PTR____stderrp_00008008",
+        "address": "00008008",
+        "inferred_type": "undefined *",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__got",
+        "defined_type": "pointer",
+        "defined_bytes": 8
+      },
+      {
+        "name": "_irecv_devices",
+        "address": "0000c240",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__data",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      },
+      {
+        "name": "_libirecovery_debug",
+        "address": "0000d1a0",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__bss",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  }
+]

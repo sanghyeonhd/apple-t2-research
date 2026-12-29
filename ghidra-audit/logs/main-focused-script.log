@@ -1,0 +1,4 @@
+2026-12-19 01:04:38 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false  
+2026-12-19 01:04:38 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false  
+2026-12-19 01:04:38 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false  
+2026-12-19 01:08:55 INFO  PrivacyInventory.java> PRIVACY_RESULT MAIN functions=13998 reviewed=36 decompiled=36  

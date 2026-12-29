@@ -1,0 +1,112 @@
+2026-12-19 00:53:50 INFO  (LoggingInitialization) Using log config file: jar:file:/Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-19 00:53:50 INFO  (LoggingInitialization) Using log file: /Users/deniallee/Desktop/reverse/ghidra-audit/logs/import-main.log  
+2026-12-19 00:53:50 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-19 00:53:50 INFO  (Preferences) Loading user preferences: /Users/deniallee/Library/ghidra/ghidra_12.2_PUBLIC/preferences  
+2026-12-19 00:53:50 INFO  (ClassSearcher) Searching for classes...  
+2026-12-19 00:53:52 INFO  (ClassSearcher) Class search complete (1919 ms)  
+2026-12-19 00:53:52 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-19 00:53:53 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-19 00:53:53 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-19 00:53:53 INFO  (DefaultTrustManagerFactory) Loaded 37 trusted CA certificates from the OS trust store.  
+2026-12-19 00:53:53 INFO  (DefaultTrustManagerFactory) Loaded 113 trusted CA certificates from the Java default trust store.  
+2026-12-19 00:53:54 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: /var/tmp/deniallee-ghidra/fscache2  
+2026-12-19 00:53:54 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-12-19 00:53:54 INFO  (AnalyzeHeadless) Headless startup complete (4512 ms)  
+2026-12-19 00:53:54 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /Users/deniallee/Desktop/reverse/ghidra-audit/scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts  
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/MainPrivacy  
+2026-12-19 00:53:54 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
+2026-12-19 00:53:54 DEBUG (DefaultProjectManager) 	no recent project directories found  
+2026-12-19 00:53:54 INFO  (DefaultProject) Creating project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/MainPrivacy  
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer)      project: /Users/deniallee/Desktop/reverse/ghidra-audit/projects/MainPrivacy  
+2026-12-19 00:53:54 INFO  (HeadlessAnalyzer) IMPORTING: file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN  
+2026-12-19 00:53:59 WARN  (SleighCompile) 390 NOP constructors found  
+2026-12-19 00:53:59 WARN  (SleighCompile) Use -n switch to list each individually  
+2026-12-19 00:53:59 WARN  (SleighCompile) ia.sinc:1029: Table 'pcRelSimm32_32' exports size 0  
+2026-12-19 00:53:59 WARN  (SleighCompile) ia.sinc:1028: Table 'pcRelSimm32' exports size 0  
+2026-12-19 00:53:59 WARN  (SleighCompile) 745 unnecessary extensions/truncations were converted to copies  
+2026-12-19 00:53:59 WARN  (SleighCompile) Use -u switch to list each individually  
+2026-12-19 00:53:59 WARN  (SleighCompile) 18 operations wrote to temporaries that were not read  
+2026-12-19 00:53:59 WARN  (SleighCompile) Use -t switch to list each individually  
+2026-12-19 00:54:00 WARN  (SleighCompile) ia.sinc:933: Unreferenced table: 'imm32_64'  
+2026-12-19 00:54:03 DEBUG (SleighLanguage) Took 7979ms (7643ms inside lock) to initialize language /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.slaspec -> /Users/deniallee/Applications/ghidra_12.2_PUBLIC/Ghidra/Processors/x86/data/languages/x86-64.sla  
+2026-12-19 00:54:03 INFO  (ProgramLoader) Using Loader: Mac OS X Mach-O  
+2026-12-19 00:54:03 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:64:default:gcc  
+2026-12-19 00:54:03 INFO  (ProgramLoader) Using Library Search Path: [., /System/Library/dyld/dyld_shared_cache_arm64e, /System/Library/dyld/dyld_shared_cache_x86_64, /System/Library/dyld/dyld_shared_cache_x86_64h, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64, /System/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_x86_64h, /Users/deniallee/Library/Java/Extensions, /Library/Java/Extensions, /Network/Library/Java/Extensions, /System/Library/Java/Extensions, /usr/lib/java]  
+2026-12-19 00:54:15 INFO  (ProgramLoader) Additional info:
+Loading file:///Users/deniallee/Desktop/reverse/ghidra-audit/inputs/MAIN?MD5=7025bef42c12729ee2a92c1a18213168...
+------------------------------------------------
+
+Linking the External Programs of 'MAIN' to imported libraries...
+  [/usr/lib/libz.1.dylib] -> not found in project
+  [/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP] -> not found in project
+  [@executable_path/../Frameworks/NMSSH.framework/Versions/A/NMSSH] -> not found in project
+  [@executable_path/../Frameworks/libirecovery-1.0.3.dylib] -> not found in project
+  [@rpath/MobileDeviceFramework.framework/Versions/A/MobileDeviceFramework] -> not found in project
+  [/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation] -> not found in project
+  [/usr/lib/libobjc.A.dylib] -> not found in project
+  [/usr/lib/libSystem.B.dylib] -> not found in project
+  [/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit] -> not found in project
+  [/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation] -> not found in project
+  [/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit] -> not found in project
+------------------------------------------------
+
+  
+2026-12-19 00:54:15 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-19 00:54:15 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrivacyInventory.java '/Users/deniallee/Desktop/reverse/ghidra-audit/results'   
+2026-12-19 00:54:16 ERROR (HeadlessAnalyzer) PrivacyInventory.java:122: error: ')' or ',' expected
+   "setAllowsInvalidSSLCertificate:","shouldTrustHost:"]));
+                                                       ^
+skipping /Users/deniallee/Desktop/reverse/ghidra-audit/scripts/PrivacyInventory.java
+  
+2026-12-19 00:54:16 ERROR (HeadlessAnalyzer) REPORT SCRIPT ERROR: PrivacyInventory.java : The class could not be found. It must be the public class of the .java file: PrivacyInventory not found by 94abc7b2 [1] ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: PrivacyInventory not found by 94abc7b2 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: PrivacyInventory not found by 94abc7b2 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 10 more
+ 
+2026-12-19 00:54:17 INFO  (LocalFileSystem) /MAIN: file created (deniallee)  
+2026-12-19 00:54:17 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MAIN (MainPrivacy:/MAIN)  
+2026-12-19 00:54:17 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

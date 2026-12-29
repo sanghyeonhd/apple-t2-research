@@ -1,0 +1,36 @@
+[
+  {
+    "id": "D13",
+    "version_literals": [],
+    "limitation": "Embedded literal, not verified upstream release or live loaded dependency"
+  },
+  {
+    "id": "F02",
+    "version_literals": [
+      "OpenSSL 1.0.2f  28 Jan 2016"
+    ],
+    "limitation": "Embedded literal, not verified upstream release or live loaded dependency"
+  },
+  {
+    "id": "MAIN",
+    "version_literals": [],
+    "limitation": "Embedded literal, not verified upstream release or live loaded dependency"
+  },
+  {
+    "id": "U03",
+    "version_literals": [
+      "OpenSSL 1.1.1d  10 Sep 2019"
+    ],
+    "limitation": "Embedded literal, not verified upstream release or live loaded dependency"
+  },
+  {
+    "id": "U06",
+    "version_literals": [],
+    "limitation": "Embedded literal, not verified upstream release or live loaded dependency"
+  },
+  {
+    "id": "U07",
+    "version_literals": [],
+    "limitation": "Embedded literal, not verified upstream release or live loaded dependency"
+  }
+]

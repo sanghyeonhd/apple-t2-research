@@ -1,0 +1,141 @@
+{
+  "program": "F03",
+  "format": "Mac OS X Mach-O",
+  "language": "x86:LE:64:default",
+  "functions": 133,
+  "thunks": 65,
+  "matched_standard_apis": {
+    "private_data": [
+      "IORegistryEntryCreateCFProperty"
+    ],
+    "file": [
+      "fopen",
+      "getenv"
+    ]
+  },
+  "eligible_callers_per_api": {
+    "SecItemCopyMatching": 0,
+    "SecItemAdd": 0,
+    "SecItemUpdate": 0,
+    "SecItemDelete": 0,
+    "SecKeychainFindGenericPassword": 0,
+    "SecKeychainFindInternetPassword": 0,
+    "SecKeychainItemCopyContent": 0,
+    "CGWindowListCreateImage": 0,
+    "CGDisplayCreateImage": 0,
+    "CGEventTapCreate": 0,
+    "AXUIElementCreateApplication": 0,
+    "AXIsProcessTrustedWithOptions": 0,
+    "CGPreflightScreenCaptureAccess": 0,
+    "CGRequestScreenCaptureAccess": 0,
+    "IORegistryEntryCreateCFProperty": 2,
+    "IORegistryEntrySearchCFProperty": 0,
+    "SCDynamicStoreCopyComputerName": 0,
+    "gethostname": 0,
+    "NSHomeDirectory": 0,
+    "SSL_set_verify": 0,
+    "SSL_CTX_set_verify": 0,
+    "SSL_get_verify_result": 0,
+    "SSL_set1_host": 0,
+    "SSL_CTX_set_default_verify_paths": 0,
+    "X509_verify_cert": 0,
+    "SecTrustEvaluate": 0,
+    "SecTrustEvaluateWithError": 0,
+    "CFHTTPMessageCreateRequest": 0,
+    "CFReadStreamCreateForHTTPRequest": 0,
+    "CFHostCreateWithName": 0,
+    "curl_easy_init": 0,
+    "curl_easy_setopt": 0,
+    "curl_easy_perform": 0,
+    "curl_easy_cleanup": 0,
+    "curl_slist_append": 0,
+    "curl_multi_perform": 0,
+    "socket": 0,
+    "connect": 0,
+    "send": 0,
+    "sendto": 0,
+    "recv": 0,
+    "recvfrom": 0,
+    "getaddrinfo": 0,
+    "gethostbyname": 0,
+    "bind": 0,
+    "listen": 0,
+    "accept": 0,
+    "open": 0,
+    "fopen": 1,
+    "read": 0,
+    "write": 0,
+    "unlink": 0,
+    "chmod": 0,
+    "stat": 0,
+    "getenv": 1,
+    "system": 0,
+    "popen": 0,
+    "posix_spawn": 0,
+    "execve": 0
+  },
+  "decompiler_opened": true,
+  "decompiled_success": 4,
+  "reviewed_function_count": 4,
+  "reviewed_functions": [
+    {
+      "id": "ba09717a",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "IORegistryEntryCreateCFProperty"
+      ],
+      "decompiled_api_calls": {
+        "IORegistryEntryCreateCFProperty": 2
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba0a1c5f",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "IORegistryEntryCreateCFProperty"
+      ],
+      "decompiled_api_calls": {
+        "IORegistryEntryCreateCFProperty": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba0896ed",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "fopen"
+      ],
+      "decompiled_api_calls": {
+        "fopen": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "ba081413",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "getenv"
+      ],
+      "decompiled_api_calls": {
+        "getenv": 1
+      },
+      "selected_constant_arguments": []
+    }
+  ],
+  "defined_strings": 732,
+  "standard_objc_selectors": {},
+  "url_host_literals": [],
+  "limitations": [
+    "Target code not executed",
+    "No full C export",
+    "Authentication and device-security routines excluded by name filter",
+    "Indirect calls and runtime construction may be missed",
+    "Presence of source and sink does not establish actual data transfer",
+    "Library code may be unused"
+  ]
+}

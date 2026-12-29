@@ -1,0 +1,117 @@
+[
+  {
+    "function_index": 34,
+    "reference_name": "irecv_strerror",
+    "constant_return_objects": [
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 30,
+        "string_sha256": "4186dda7c2a7208cce70edd7b66236949d1156ffe71035bb9066e42cee8f961f"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 21,
+        "string_sha256": "48de588d9f43b2cffaa0d9640cd784e79d7f457a5cdcbc76bf6ae0806a6883e9"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 13,
+        "string_sha256": "f1ceb3600e68d55ea2e4ceaeb5173931f8026d583b3c64119e39c4ca006e82e6"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 27,
+        "string_sha256": "3afb076dfe22cf689933395a319d42fac25c0f26735e4d4b795793c600bd9fbc"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 13,
+        "string_sha256": "c9bbbe8347222271664bede21651835a285b4ee792c929c6bc71557f3a29ca5b"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 14,
+        "string_sha256": "3521021a2e875fbc52ae82e2a3fea5024d507bbc919f504ca8521292c3fe14d3"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 31,
+        "string_sha256": "1ac134d172d09e9a568f581d51aecec5dd45c23282a1865ab3c090afee5c0dfe"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 27,
+        "string_sha256": "61e538480b96a409dcdcb2324d09778838c09f150316ae0f34d839af2237d11b"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 30,
+        "string_sha256": "480c412ff8f152286260905db4ac11ab86317a6c82a6144fda96540c058b75dc"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 34,
+        "string_sha256": "adfdb57053364cb8d0ccced45be42fb84a1e803db8e0f0854ec72a34eb20e431"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 11,
+        "string_sha256": "f0bacc52cb54739ff87b7493e26784abb05d4362d64bd61399f14cf2a6cd4c7b"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 25,
+        "string_sha256": "6456391550cefc8f5cde18b3e7bbe93c2be2fe07410dc5cc1099ff17880f11b4"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 31,
+        "string_sha256": "4236d05881ca115dbeb3567464624ca9d97903ffb3c3cb6ab347d86c0e2c943e"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 13,
+        "string_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8"
+      }
+    ]
+  },
+  {
+    "function_index": 38,
+    "reference_name": "irecv_devices_get_all",
+    "constant_return_objects": [
+      {
+        "memory_block": "__data",
+        "writable": true,
+        "kind": "non_string_or_empty_data"
+      }
+    ]
+  }
+]

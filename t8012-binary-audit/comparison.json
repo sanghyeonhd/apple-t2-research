@@ -1,0 +1,1511 @@
+{
+  "summary": {
+    "repository_files_inventoried": 19,
+    "whole_file_matches_to_installed_macho_files": 0,
+    "ghidra_program_count": 7,
+    "selected_functions": 122,
+    "decompiler_returned_c": 122,
+    "repository_selected_functions": 35,
+    "same_named_pairs": 82,
+    "exact_instruction_pairs": 6,
+    "unique_exact_functions": [
+      "plist_get_data_ptr",
+      "plist_get_data_val",
+      "plist_get_node_type",
+      "plist_get_parent",
+      "plist_get_string_ptr"
+    ],
+    "all_exact_pairs_independently_verified": true,
+    "normalized_body_equal_pairs": 5,
+    "repository_decompiler_warning_functions": [
+      "SHA1_Transform",
+      "SHA256_Transform",
+      "plist_copy",
+      "plist_free",
+      "plist_new_array",
+      "plist_new_bool",
+      "plist_new_data",
+      "plist_new_date",
+      "plist_new_dict",
+      "plist_new_real",
+      "plist_new_string",
+      "plist_new_uid",
+      "plist_new_uint"
+    ]
+  },
+  "pairs": [
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "MD5_Final",
+      "instruction_counts": [
+        92,
+        60
+      ],
+      "instruction_byte_lengths": [
+        295,
+        232
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "MD5_Init",
+      "instruction_counts": [
+        13,
+        21
+      ],
+      "instruction_byte_lengths": [
+        44,
+        132
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "MD5_Transform",
+      "instruction_counts": [
+        640,
+        5
+      ],
+      "instruction_byte_lengths": [
+        2298,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "MD5_Update",
+      "instruction_counts": [
+        87,
+        86
+      ],
+      "instruction_byte_lengths": [
+        296,
+        340
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "SHA1_Final",
+      "instruction_counts": [
+        107,
+        69
+      ],
+      "instruction_byte_lengths": [
+        335,
+        253
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "SHA1_Init",
+      "instruction_counts": [
+        14,
+        22
+      ],
+      "instruction_byte_lengths": [
+        51,
+        140
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "SHA1_Transform",
+      "instruction_counts": [
+        2516,
+        5
+      ],
+      "instruction_byte_lengths": [
+        8425,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "SHA1_Update",
+      "instruction_counts": [
+        87,
+        86
+      ],
+      "instruction_byte_lengths": [
+        296,
+        340
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "SHA256_Final",
+      "instruction_counts": [
+        117,
+        123
+      ],
+      "instruction_byte_lengths": [
+        362,
+        435
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "SHA256_Init",
+      "instruction_counts": [
+        16,
+        28
+      ],
+      "instruction_byte_lengths": [
+        62,
+        184
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "SHA256_Transform",
+      "instruction_counts": [
+        2601,
+        5
+      ],
+      "instruction_byte_lengths": [
+        9115,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "F02",
+      "function": "SHA256_Update",
+      "instruction_counts": [
+        87,
+        86
+      ],
+      "instruction_byte_lengths": [
+        296,
+        340
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "MD5_Final",
+      "instruction_counts": [
+        92,
+        60
+      ],
+      "instruction_byte_lengths": [
+        295,
+        232
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "MD5_Init",
+      "instruction_counts": [
+        13,
+        19
+      ],
+      "instruction_byte_lengths": [
+        44,
+        115
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "MD5_Transform",
+      "instruction_counts": [
+        640,
+        5
+      ],
+      "instruction_byte_lengths": [
+        2298,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "MD5_Update",
+      "instruction_counts": [
+        87,
+        86
+      ],
+      "instruction_byte_lengths": [
+        296,
+        340
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "SHA1_Final",
+      "instruction_counts": [
+        107,
+        69
+      ],
+      "instruction_byte_lengths": [
+        335,
+        253
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "SHA1_Init",
+      "instruction_counts": [
+        14,
+        20
+      ],
+      "instruction_byte_lengths": [
+        51,
+        123
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "SHA1_Transform",
+      "instruction_counts": [
+        2516,
+        5
+      ],
+      "instruction_byte_lengths": [
+        8425,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "SHA1_Update",
+      "instruction_counts": [
+        87,
+        86
+      ],
+      "instruction_byte_lengths": [
+        296,
+        340
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "SHA256_Final",
+      "instruction_counts": [
+        117,
+        124
+      ],
+      "instruction_byte_lengths": [
+        362,
+        437
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "SHA256_Init",
+      "instruction_counts": [
+        16,
+        24
+      ],
+      "instruction_byte_lengths": [
+        62,
+        150
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "SHA256_Transform",
+      "instruction_counts": [
+        2601,
+        5
+      ],
+      "instruction_byte_lengths": [
+        9115,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "MAIN",
+      "function": "SHA256_Update",
+      "instruction_counts": [
+        87,
+        86
+      ],
+      "instruction_byte_lengths": [
+        296,
+        340
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "MD5_Final",
+      "instruction_counts": [
+        92,
+        92
+      ],
+      "instruction_byte_lengths": [
+        295,
+        283
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "MD5_Init",
+      "instruction_counts": [
+        13,
+        20
+      ],
+      "instruction_byte_lengths": [
+        44,
+        73
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "MD5_Transform",
+      "instruction_counts": [
+        640,
+        5
+      ],
+      "instruction_byte_lengths": [
+        2298,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "MD5_Update",
+      "instruction_counts": [
+        87,
+        91
+      ],
+      "instruction_byte_lengths": [
+        296,
+        324
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "SHA1_Final",
+      "instruction_counts": [
+        107,
+        107
+      ],
+      "instruction_byte_lengths": [
+        335,
+        320
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "SHA1_Init",
+      "instruction_counts": [
+        14,
+        21
+      ],
+      "instruction_byte_lengths": [
+        51,
+        77
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "SHA1_Transform",
+      "instruction_counts": [
+        2516,
+        5
+      ],
+      "instruction_byte_lengths": [
+        8425,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "SHA1_Update",
+      "instruction_counts": [
+        87,
+        91
+      ],
+      "instruction_byte_lengths": [
+        296,
+        324
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "SHA256_Final",
+      "instruction_counts": [
+        117,
+        117
+      ],
+      "instruction_byte_lengths": [
+        362,
+        362
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "SHA256_Init",
+      "instruction_counts": [
+        16,
+        25
+      ],
+      "instruction_byte_lengths": [
+        62,
+        96
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "SHA256_Transform",
+      "instruction_counts": [
+        2601,
+        5
+      ],
+      "instruction_byte_lengths": [
+        9115,
+        15
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U03",
+      "function": "SHA256_Update",
+      "instruction_counts": [
+        87,
+        91
+      ],
+      "instruction_byte_lengths": [
+        296,
+        324
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_copy",
+      "instruction_counts": [
+        98,
+        9
+      ],
+      "instruction_byte_lengths": [
+        324,
+        19
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING",
+        "halt_baddata",
+        "Bad instruction"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_free",
+      "instruction_counts": [
+        48,
+        8
+      ],
+      "instruction_byte_lengths": [
+        135,
+        17
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_bool_val",
+      "instruction_counts": [
+        30,
+        23
+      ],
+      "instruction_byte_lengths": [
+        98,
+        76
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_data_ptr",
+      "instruction_counts": [
+        19,
+        20
+      ],
+      "instruction_byte_lengths": [
+        47,
+        47
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_data_val",
+      "instruction_counts": [
+        25,
+        33
+      ],
+      "instruction_byte_lengths": [
+        73,
+        86
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_date_val",
+      "instruction_counts": [
+        77,
+        32
+      ],
+      "instruction_byte_lengths": [
+        238,
+        120
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_key_val",
+      "instruction_counts": [
+        35,
+        33
+      ],
+      "instruction_byte_lengths": [
+        115,
+        104
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_node_type",
+      "instruction_counts": [
+        11,
+        11
+      ],
+      "instruction_byte_lengths": [
+        28,
+        28
+      ],
+      "exact_instruction_bytes": true,
+      "normalized_decompiled_body_equal": true,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [],
+      "independent_file_bytes_verified": true,
+      "matched_instruction_bytes_sha256": "f60f45f982b6f73888c6b6df91b505110be6333e13dccc5ec2fc5ea37fd48df8"
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_parent",
+      "instruction_counts": [
+        9,
+        9
+      ],
+      "instruction_byte_lengths": [
+        19,
+        18
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_real_val",
+      "instruction_counts": [
+        30,
+        23
+      ],
+      "instruction_byte_lengths": [
+        99,
+        78
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_string_ptr",
+      "instruction_counts": [
+        18,
+        19
+      ],
+      "instruction_byte_lengths": [
+        45,
+        45
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_string_val",
+      "instruction_counts": [
+        35,
+        33
+      ],
+      "instruction_byte_lengths": [
+        115,
+        104
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_uid_val",
+      "instruction_counts": [
+        30,
+        23
+      ],
+      "instruction_byte_lengths": [
+        99,
+        78
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_get_uint_val",
+      "instruction_counts": [
+        33,
+        25
+      ],
+      "instruction_byte_lengths": [
+        108,
+        84
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_array",
+      "instruction_counts": [
+        10,
+        10
+      ],
+      "instruction_byte_lengths": [
+        37,
+        37
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_bool",
+      "instruction_counts": [
+        16,
+        16
+      ],
+      "instruction_byte_lengths": [
+        49,
+        49
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_data",
+      "instruction_counts": [
+        29,
+        29
+      ],
+      "instruction_byte_lengths": [
+        90,
+        90
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_date",
+      "instruction_counts": [
+        63,
+        22
+      ],
+      "instruction_byte_lengths": [
+        196,
+        81
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_dict",
+      "instruction_counts": [
+        10,
+        10
+      ],
+      "instruction_byte_lengths": [
+        37,
+        37
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_real",
+      "instruction_counts": [
+        17,
+        16
+      ],
+      "instruction_byte_lengths": [
+        68,
+        67
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_string",
+      "instruction_counts": [
+        22,
+        22
+      ],
+      "instruction_byte_lengths": [
+        72,
+        72
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_uid",
+      "instruction_counts": [
+        18,
+        17
+      ],
+      "instruction_byte_lengths": [
+        59,
+        58
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U06",
+      "function": "plist_new_uint",
+      "instruction_counts": [
+        18,
+        17
+      ],
+      "instruction_byte_lengths": [
+        59,
+        58
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_copy",
+      "instruction_counts": [
+        98,
+        4
+      ],
+      "instruction_byte_lengths": [
+        324,
+        10
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING",
+        "halt_baddata",
+        "Bad instruction"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_free",
+      "instruction_counts": [
+        48,
+        8
+      ],
+      "instruction_byte_lengths": [
+        135,
+        17
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_bool_val",
+      "instruction_counts": [
+        30,
+        30
+      ],
+      "instruction_byte_lengths": [
+        98,
+        98
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_data_ptr",
+      "instruction_counts": [
+        19,
+        19
+      ],
+      "instruction_byte_lengths": [
+        47,
+        47
+      ],
+      "exact_instruction_bytes": true,
+      "normalized_decompiled_body_equal": true,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [],
+      "independent_file_bytes_verified": true,
+      "matched_instruction_bytes_sha256": "dfe815eda7364d2f284ab3d64a36c8d23b2e20073156f864ff4cb962e8575030"
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_data_val",
+      "instruction_counts": [
+        25,
+        25
+      ],
+      "instruction_byte_lengths": [
+        73,
+        73
+      ],
+      "exact_instruction_bytes": true,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [],
+      "independent_file_bytes_verified": true,
+      "matched_instruction_bytes_sha256": "4af7577c295939045878b45f93da57051d8b678280dc37ef5a06051b849e587a"
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_date_val",
+      "instruction_counts": [
+        77,
+        50
+      ],
+      "instruction_byte_lengths": [
+        238,
+        166
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_key_val",
+      "instruction_counts": [
+        35,
+        35
+      ],
+      "instruction_byte_lengths": [
+        115,
+        115
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_node_type",
+      "instruction_counts": [
+        11,
+        11
+      ],
+      "instruction_byte_lengths": [
+        28,
+        28
+      ],
+      "exact_instruction_bytes": true,
+      "normalized_decompiled_body_equal": true,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [],
+      "independent_file_bytes_verified": true,
+      "matched_instruction_bytes_sha256": "f60f45f982b6f73888c6b6df91b505110be6333e13dccc5ec2fc5ea37fd48df8"
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_parent",
+      "instruction_counts": [
+        9,
+        9
+      ],
+      "instruction_byte_lengths": [
+        19,
+        19
+      ],
+      "exact_instruction_bytes": true,
+      "normalized_decompiled_body_equal": true,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [],
+      "independent_file_bytes_verified": true,
+      "matched_instruction_bytes_sha256": "b4216fd87f0d54f77fc69fcf54e75a494aa4efab4dbb1438f0deeccb8416f54a"
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_real_val",
+      "instruction_counts": [
+        30,
+        30
+      ],
+      "instruction_byte_lengths": [
+        99,
+        99
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_string_ptr",
+      "instruction_counts": [
+        18,
+        18
+      ],
+      "instruction_byte_lengths": [
+        45,
+        45
+      ],
+      "exact_instruction_bytes": true,
+      "normalized_decompiled_body_equal": true,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [],
+      "independent_file_bytes_verified": true,
+      "matched_instruction_bytes_sha256": "a0ba70527fd8f92fcd85a06ea41e2c4c109cc45065509e3992dd851ee4630e76"
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_string_val",
+      "instruction_counts": [
+        35,
+        35
+      ],
+      "instruction_byte_lengths": [
+        115,
+        115
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_uid_val",
+      "instruction_counts": [
+        30,
+        30
+      ],
+      "instruction_byte_lengths": [
+        99,
+        99
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_get_uint_val",
+      "instruction_counts": [
+        33,
+        33
+      ],
+      "instruction_byte_lengths": [
+        108,
+        108
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": []
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_array",
+      "instruction_counts": [
+        10,
+        10
+      ],
+      "instruction_byte_lengths": [
+        37,
+        37
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_bool",
+      "instruction_counts": [
+        16,
+        16
+      ],
+      "instruction_byte_lengths": [
+        49,
+        49
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_data",
+      "instruction_counts": [
+        29,
+        29
+      ],
+      "instruction_byte_lengths": [
+        90,
+        90
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_date",
+      "instruction_counts": [
+        63,
+        23
+      ],
+      "instruction_byte_lengths": [
+        196,
+        82
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": false,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_dict",
+      "instruction_counts": [
+        10,
+        10
+      ],
+      "instruction_byte_lengths": [
+        37,
+        37
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_real",
+      "instruction_counts": [
+        17,
+        17
+      ],
+      "instruction_byte_lengths": [
+        68,
+        68
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_string",
+      "instruction_counts": [
+        22,
+        22
+      ],
+      "instruction_byte_lengths": [
+        72,
+        72
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_uid",
+      "instruction_counts": [
+        18,
+        18
+      ],
+      "instruction_byte_lengths": [
+        59,
+        59
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    },
+    {
+      "repository_id": "D13",
+      "installed_id": "U07",
+      "function": "plist_new_uint",
+      "instruction_counts": [
+        18,
+        18
+      ],
+      "instruction_byte_lengths": [
+        59,
+        59
+      ],
+      "exact_instruction_bytes": false,
+      "normalized_decompiled_body_equal": false,
+      "mnemonic_sequence_equal": true,
+      "repository_decompiler_warnings": [
+        "WARNING"
+      ]
+    }
+  ],
+  "limitations": [
+    "Limited to explicitly selected general-purpose library routines; not a full decompilation of 19 files",
+    "Exact bytes refer to selected function instructions; referenced data and called functions are not proven identical",
+    "Short routines provide limited provenance evidence; no direct-copy direction, upstream release, or product-wide reuse is inferred",
+    "Normalized C and mnemonic equality are corroborative, not semantic equivalence proofs",
+    "Decompiler returning C does not mean warning-free or correct reconstruction"
+  ]
+}

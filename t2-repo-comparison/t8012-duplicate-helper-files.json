@@ -1,0 +1,34 @@
+[
+  {
+    "file": "__init__.py",
+    "top_exists": true,
+    "nested_exists": true,
+    "identical_bytes": true,
+    "top_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "nested_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "manifest.py",
+    "top_exists": true,
+    "nested_exists": true,
+    "identical_bytes": true,
+    "top_sha256": "c1d96b7f4256eade5ad7ce800dfff8c048d9b266a5947d27746703e611f18f8c",
+    "nested_sha256": "c1d96b7f4256eade5ad7ce800dfff8c048d9b266a5947d27746703e611f18f8c"
+  },
+  {
+    "file": "ipswapi.py",
+    "top_exists": true,
+    "nested_exists": true,
+    "identical_bytes": true,
+    "top_sha256": "e08491d96a5f5a1b22baed3060050d4ddca57e581472612df3fa1727b8baf2cd",
+    "nested_sha256": "e08491d96a5f5a1b22baed3060050d4ddca57e581472612df3fa1727b8baf2cd"
+  },
+  {
+    "file": "utils.py",
+    "top_exists": true,
+    "nested_exists": true,
+    "identical_bytes": true,
+    "top_sha256": "513e74ebab17af4433dc23eccf48b79475f3b59dd592b960b3b3bb97eabec78c",
+    "nested_sha256": "513e74ebab17af4433dc23eccf48b79475f3b59dd592b960b3b3bb97eabec78c"
+  }
+]

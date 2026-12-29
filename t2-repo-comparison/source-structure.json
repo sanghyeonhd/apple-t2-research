@@ -1,0 +1,619 @@
+[
+  {
+    "folder": "apple-knowledge",
+    "top_level_file_counts": {
+      ".github": 14,
+      "(root)": 21,
+      ".idea": 21,
+      ".vscode": 1,
+      "_data": 594,
+      "_docs": 156,
+      "_includes": 5,
+      "_packages": 57,
+      "_plugins": 2,
+      "_schemas": 2,
+      "bin": 1,
+      "lib": 14,
+      "sig": 9,
+      "spec": 6,
+      "symbols": 266,
+      "tasks": 28,
+      "tmp": 1,
+      "wip": 8
+    },
+    "extensions": {
+      ".yml": 19,
+      "(none)": 30,
+      ".iml": 6,
+      ".xml": 16,
+      ".rb": 41,
+      ".json": 7,
+      ".html": 6,
+      ".md": 160,
+      ".lock": 5,
+      ".yaml": 245,
+      ".asn": 11,
+      ".der": 215,
+      ".pem": 111,
+      ".crt": 1,
+      ".cer": 9,
+      ".c": 2,
+      ".png": 3,
+      ".jpg": 1,
+      ".js": 3,
+      ".ts": 5,
+      ".py": 4,
+      ".typed": 1,
+      ".toml": 1,
+      ".gemspec": 1,
+      ".rbs": 10,
+      ".proto": 1,
+      ".txt": 262,
+      ".rake": 28,
+      ".plist": 2
+    },
+    "key_structure_paths": [
+      "_data/bridgeos.yaml",
+      "_data/img4.yaml",
+      "_data/launchd/services_bridgeOS_6.1.yaml",
+      "_docs/T2.md",
+      "_docs/formats/bridgeos.md",
+      "_docs/formats/img4.md",
+      "_docs/rickmark/Commentary_on_bridgeOS_T2_Research.md",
+      "_docs/rickmark/Existing_T2_Coverage.md",
+      "_docs/rickmark/Industry_bridgeOS_checkra1n_Questions.md",
+      "_docs/rickmark/Jailbreaking_the_T2_with_checkra1n.md",
+      "_docs/rickmark/NOTES_Crouching_T2_Hidden_Danger.md",
+      "_docs/rickmark/T2_Wiki_Policy.md",
+      "_docs/rickmark/Using_the_T2_for_Detection_and_Forensics.md",
+      "_docs/rickmark/bridgeOS_FAQ.md",
+      "_docs/rickmark/checkra_in_-_bridgeOS.md",
+      "_docs/t2_reporting.md"
+    ],
+    "source_imports": {},
+    "copied_source_files": []
+  },
+  {
+    "folder": "apple-t2-xpc",
+    "top_level_file_counts": {
+      "(root)": 8,
+      "h2": 12
+    },
+    "extensions": {
+      "(none)": 2,
+      ".md": 1,
+      ".py": 16,
+      ".txt": 1
+    },
+    "key_structure_paths": [
+      "h2/__init__.py",
+      "h2/config.py",
+      "h2/connection.py",
+      "h2/errors.py",
+      "h2/events.py",
+      "h2/exceptions.py",
+      "h2/frame_buffer.py",
+      "h2/settings.py",
+      "h2/stream.py",
+      "h2/utilities.py",
+      "h2/windows.py",
+      "mbim.py",
+      "sniffer.py",
+      "sysdiagnose_client.py",
+      "xpc_types.py",
+      "xpc_wrapper.py"
+    ],
+    "source_imports": {
+      "h2/__init__.py": [],
+      "h2/config.py": [],
+      "h2/connection.py": [
+        "base64",
+        "config",
+        "enum",
+        "errors",
+        "events",
+        "exceptions",
+        "frame_buffer",
+        "hpack.exceptions",
+        "hpack.hpack",
+        "hyperframe.exceptions",
+        "hyperframe.frame",
+        "settings",
+        "stream",
+        "utilities",
+        "windows"
+      ],
+      "h2/errors.py": [
+        "enum"
+      ],
+      "h2/events.py": [
+        "binascii",
+        "settings"
+      ],
+      "h2/exceptions.py": [
+        "h2.errors"
+      ],
+      "h2/frame_buffer.py": [
+        "exceptions",
+        "hyperframe.exceptions",
+        "hyperframe.frame"
+      ],
+      "h2/settings.py": [
+        "collections",
+        "enum",
+        "h2.errors",
+        "h2.exceptions",
+        "hyperframe.frame"
+      ],
+      "h2/stream.py": [
+        "enum",
+        "errors",
+        "events",
+        "exceptions",
+        "hpack",
+        "hyperframe.frame",
+        "utilities",
+        "windows"
+      ],
+      "h2/utilities.py": [
+        "collections",
+        "exceptions",
+        "hpack",
+        "re",
+        "string",
+        "sys"
+      ],
+      "h2/windows.py": [
+        "__future__",
+        "exceptions"
+      ],
+      "mbim.py": [
+        "scapy.all",
+        "scapy.packet"
+      ],
+      "sniffer.py": [
+        "argparse",
+        "mbim",
+        "scapy.all",
+        "scapy.contrib.http2",
+        "struct",
+        "xpc_types",
+        "xpc_wrapper"
+      ],
+      "sysdiagnose_client.py": [
+        "h2.connection",
+        "h2.events",
+        "hexdump",
+        "struct",
+        "subprocess",
+        "sys",
+        "twisted.internet",
+        "twisted.internet.endpoints",
+        "twisted.internet.protocol",
+        "xpc_types",
+        "xpc_wrapper"
+      ],
+      "xpc_types.py": [
+        "binascii",
+        "hexdump",
+        "struct"
+      ],
+      "xpc_wrapper.py": [
+        "struct"
+      ]
+    },
+    "copied_source_files": [
+      {
+        "path": "h2/__init__.py",
+        "sha256": "20f4f93841e7015d58e14b68844d0f82fe02703d6f945534260e137a49f6e840"
+      },
+      {
+        "path": "h2/config.py",
+        "sha256": "c94b78aaa0ea7bbc2da6c5949ac49c0e1582a090bba55e4322b2239076cfa18d"
+      },
+      {
+        "path": "h2/connection.py",
+        "sha256": "78291aa9e11fd664bcb2dc0ba945e38d7b0abf76164df6c2b60ee5551563bed6"
+      },
+      {
+        "path": "h2/errors.py",
+        "sha256": "cd57390cee88040bf512427175bfa6a5176ac5405f6f95b483076a04ba6acbcd"
+      },
+      {
+        "path": "h2/events.py",
+        "sha256": "ff3b6d6b01aa3d598455e64dd52de4191110f954add713f4ed279b5312ea005e"
+      },
+      {
+        "path": "h2/exceptions.py",
+        "sha256": "add79060cc90e3ab3a82446491bd36617b0a667735545b8faa93caafc43ef1af"
+      },
+      {
+        "path": "h2/frame_buffer.py",
+        "sha256": "341790f788e85cb13d5e41a97c615e07f54838136affd7c8372f746141b4a83e"
+      },
+      {
+        "path": "h2/settings.py",
+        "sha256": "73048f27def3ecbf92d9c1918c0ae3afcacec5805c17076160bd0015992a6802"
+      },
+      {
+        "path": "h2/stream.py",
+        "sha256": "3316b85b33d3ba561e4401da6ef980d73b08c231dbb848c98847f857d1655c5a"
+      },
+      {
+        "path": "h2/utilities.py",
+        "sha256": "0e01e12d867e41668c284a1c73196b62a0b14a2bff84d8618684d858a7d0620c"
+      },
+      {
+        "path": "h2/windows.py",
+        "sha256": "5d1baed58d96953aba4ee129ba17ef97947a4c81b2b2853db349a91558232140"
+      },
+      {
+        "path": "mbim.py",
+        "sha256": "dabf425d1a2e346e48d68a844c865772c63d0cc4977aaa71d77825708b137ded"
+      },
+      {
+        "path": "sniffer.py",
+        "sha256": "97074f2ff6e3a3e3ed9bbc88d9ca99e6a3322c14244e83d5a629cd91664e3807"
+      },
+      {
+        "path": "sysdiagnose_client.py",
+        "sha256": "1ff1d43f8ca290482924c7acc46504d5eb7f65b196047445596d7f19aa3b6554"
+      },
+      {
+        "path": "xpc_types.py",
+        "sha256": "045f098cb99a1f276765a9a43359b5a8c36582c573118c54737dadcdc81e6d4b"
+      },
+      {
+        "path": "xpc_wrapper.py",
+        "sha256": "fc607ff50614a7a5dd6ffa18fcdbe975ee1501f76b8912c6821973f0b5994da5"
+      }
+    ]
+  },
+  {
+    "folder": "bibimbap",
+    "top_level_file_counts": {
+      "(root)": 9
+    },
+    "extensions": {
+      ".plist": 7,
+      "(none)": 1,
+      ".md": 1
+    },
+    "key_structure_paths": [
+      "22P2093.plist",
+      "22P3051.plist",
+      "22P3060.plist",
+      "22P4248.plist",
+      "22P5072.plist",
+      "22P6083.plist",
+      "23P5342a.plist"
+    ],
+    "source_imports": {},
+    "copied_source_files": []
+  },
+  {
+    "folder": "go-aapl-integrity",
+    "top_level_file_counts": {
+      "(root)": 5,
+      "bin": 1,
+      "cmd": 5,
+      "pkg": 6,
+      "testdata": 10
+    },
+    "extensions": {
+      "(none)": 4,
+      ".md": 1,
+      ".go": 11,
+      ".mod": 1,
+      ".sum": 1,
+      ".trustcache": 1,
+      ".im4p": 1,
+      ".im4m": 1,
+      ".key": 3,
+      ".pem": 3
+    },
+    "key_structure_paths": [
+      "cmd/clkeys/clkeys.go",
+      "cmd/clverify/clverify.go",
+      "cmd/fdrmktrust/fdrmktrust.go",
+      "cmd/img4extract/img4extract.go",
+      "cmd/tcls/tcls.go",
+      "pkg/chunklist/chunklist.go",
+      "pkg/core/typedhash.go",
+      "pkg/ealf/ealf.go",
+      "pkg/fdr/trustobject.go",
+      "pkg/img4/img4.go",
+      "pkg/trustcache/trustcache.go"
+    ],
+    "source_imports": {
+      "cmd/clkeys/clkeys.go": [
+        "bytes",
+        "crypto/rsa",
+        "crypto/x509",
+        "debug/macho",
+        "encoding/binary",
+        "encoding/pem",
+        "fmt",
+        "log",
+        "math/big",
+        "os"
+      ],
+      "cmd/clverify/clverify.go": [
+        "bytes",
+        "crypto",
+        "crypto/rsa",
+        "crypto/sha256",
+        "crypto/x509",
+        "encoding/binary",
+        "encoding/pem",
+        "fmt",
+        "github.com/google/uuid",
+        "io",
+        "os",
+        "path/filepath",
+        "strings"
+      ],
+      "cmd/fdrmktrust/fdrmktrust.go": [],
+      "cmd/img4extract/img4extract.go": [
+        "fmt"
+      ],
+      "cmd/tcls/tcls.go": [
+        "fmt"
+      ],
+      "pkg/chunklist/chunklist.go": [
+        "bytes",
+        "crypto/sha256",
+        "encoding/binary",
+        "fmt",
+        "github.com/google/uuid",
+        "io",
+        "os",
+        "path/filepath",
+        "strings"
+      ],
+      "pkg/core/typedhash.go": [
+        "bytes",
+        "fmt"
+      ],
+      "pkg/ealf/ealf.go": [],
+      "pkg/fdr/trustobject.go": [
+        "crypto/x509"
+      ],
+      "pkg/img4/img4.go": [
+        "crypto/x509",
+        "encoding/asn1",
+        "fmt"
+      ],
+      "pkg/trustcache/trustcache.go": [
+        "encoding/binary",
+        "fmt",
+        "github.com/google/uuid",
+        "go-aapl-integrity/pkg/core"
+      ]
+    },
+    "copied_source_files": [
+      {
+        "path": "cmd/clkeys/clkeys.go",
+        "sha256": "6428517544ccbee1d69a139734030a7c56b80da3366602e61f0e347e1bc2c418"
+      },
+      {
+        "path": "cmd/clverify/clverify.go",
+        "sha256": "ed053c22730b5c6f0c611f886bb0d8b1d1cc0345dad4072933e956825cfd51bd"
+      },
+      {
+        "path": "cmd/fdrmktrust/fdrmktrust.go",
+        "sha256": "45e459e35db2718873708d87a34e0e7978a2457472f2412b4c5c6fa7a1c22a25"
+      },
+      {
+        "path": "cmd/img4extract/img4extract.go",
+        "sha256": "96b28f2eb61c0b1042e113d3878c5ec268c2d4fa4990798316c5178556c81a79"
+      },
+      {
+        "path": "cmd/tcls/tcls.go",
+        "sha256": "eb97c538635f2042eb8dc1569d88cad326e15bd03579f5dcd318ec6460ed94c7"
+      },
+      {
+        "path": "pkg/chunklist/chunklist.go",
+        "sha256": "ee8b8eb603c6192cdbaf26f56a1d77ace63739557d021db1f62e8248c7978789"
+      },
+      {
+        "path": "pkg/core/typedhash.go",
+        "sha256": "a3f1749be5e713baf2adf3e94910b45d4edd6d85b3330eb8e28447b2185aa244"
+      },
+      {
+        "path": "pkg/ealf/ealf.go",
+        "sha256": "ba4d867dc06a4e5981be1c8d6556508fe822c053a1cd4342b1de5d77af4e333b"
+      },
+      {
+        "path": "pkg/fdr/trustobject.go",
+        "sha256": "3abe979f51479dae3c83ed98c1c6bdebf17239be2935174f7af9911ed3add5dc"
+      },
+      {
+        "path": "pkg/img4/img4.go",
+        "sha256": "74dc44fe51c1323a652ac35926efd2f362242cfe8d771d2654383ef581d8ee5f"
+      },
+      {
+        "path": "pkg/trustcache/trustcache.go",
+        "sha256": "dce267e26f3c210bba0377606358e690e3abbcba918401930ead681ad80a49fe"
+      }
+    ]
+  },
+  {
+    "folder": "smcutil",
+    "top_level_file_counts": {
+      ".github": 1,
+      "(root)": 9,
+      "bin": 2,
+      "exe": 1,
+      "lib": 6,
+      "spec": 10
+    },
+    "extensions": {
+      ".yml": 2,
+      "(none)": 8,
+      ".md": 2,
+      ".txt": 1,
+      ".rb": 11,
+      ".gemspec": 1,
+      ".smc": 4
+    },
+    "key_structure_paths": [
+      "lib/smcutil.rb",
+      "lib/smcutil/file_extractor.rb",
+      "lib/smcutil/file_reader.rb",
+      "lib/smcutil/file_validator.rb",
+      "lib/smcutil/region.rb",
+      "lib/smcutil/version.rb",
+      "smcutil.gemspec"
+    ],
+    "source_imports": {
+      "lib/smcutil.rb": [
+        "smcutil/version"
+      ],
+      "lib/smcutil/file_extractor.rb": [],
+      "lib/smcutil/file_reader.rb": [],
+      "lib/smcutil/file_validator.rb": [
+        "openssl"
+      ],
+      "lib/smcutil/region.rb": [],
+      "lib/smcutil/version.rb": []
+    },
+    "copied_source_files": [
+      {
+        "path": "lib/smcutil.rb",
+        "sha256": "1d388c3f828c0e932f569634d42fd97df8d41533a901e31e31f009f6fb62589c"
+      },
+      {
+        "path": "lib/smcutil/file_extractor.rb",
+        "sha256": "ffb42648763790a094703cb93a15facb67195c28c774cc22c90ee5dd960a6664"
+      },
+      {
+        "path": "lib/smcutil/file_reader.rb",
+        "sha256": "914d060aed1032162796791e6fe78973ce347ce6327daa79edeeab18d7324d1b"
+      },
+      {
+        "path": "lib/smcutil/file_validator.rb",
+        "sha256": "a277d8a9396dd5b6c7a81bef0e78982b9e570819bc9be8a0cfc5683286bd1210"
+      },
+      {
+        "path": "lib/smcutil/region.rb",
+        "sha256": "102046a01eaafde22b2bbf43e02288cded88fc3dcec03c63802345d2fef7bf0d"
+      },
+      {
+        "path": "lib/smcutil/version.rb",
+        "sha256": "90c5650ad3ed340b2a584c9455bdaea1c1ca2e778d795b4aa3225560182f9b4b"
+      }
+    ]
+  },
+  {
+    "folder": "t8012-DTS",
+    "top_level_file_counts": {
+      "(root)": 5,
+      "iospythontools": 7,
+      "resources": 203
+    },
+    "extensions": {
+      "(none)": 36,
+      ".md": 3,
+      ".json": 2,
+      ".py": 70,
+      ".pyc": 10,
+      ".txt": 5,
+      ".dmg": 1,
+      ".im4p": 10,
+      ".img4": 9,
+      ".ibootim": 1,
+      ".patched": 3,
+      ".pwn": 2,
+      ".raw": 3,
+      ".bpatch": 1,
+      ".old": 1,
+      ".png": 2,
+      ".bin": 24,
+      ".gz": 14,
+      ".rst": 2,
+      ".plist": 2,
+      ".s": 13,
+      ".shsh": 1
+    },
+    "key_structure_paths": [
+      "iBridge2,5.json",
+      "iospythontools/__init__.py",
+      "iospythontools/iphonewiki.py",
+      "iospythontools/ipswapi.py",
+      "iospythontools/manifest.py",
+      "iospythontools/requirements.txt",
+      "iospythontools/utils.py",
+      "odts.py",
+      "requirements.txt",
+      "resources/device_map.txt",
+      "resources/img4.py",
+      "resources/ipsw.py",
+      "resources/pwn.py"
+    ],
+    "source_imports": {},
+    "copied_source_files": []
+  },
+  {
+    "folder": "usbpatchd",
+    "top_level_file_counts": {
+      "(root)": 4,
+      "root": 465
+    },
+    "extensions": {
+      "(none)": 415,
+      ".md": 1,
+      ".sh": 2,
+      ".plist": 4,
+      ".dylib": 5,
+      ".arm64": 1,
+      ".sys": 1,
+      ".sys-old": 1,
+      ".sysk": 1,
+      ".eterm": 2,
+      ".gnome": 2,
+      ".konsole": 2,
+      ".linux": 2,
+      ".mrxvt": 2,
+      ".rxvt": 2,
+      ".xterm-new": 2,
+      ".konsole-256color": 1,
+      ".linux-m1": 1,
+      ".linux-m1b": 1,
+      ".linux-m2": 1,
+      ".minitel1": 1,
+      ".minitel1-nb": 1,
+      ".minitel12-80": 1,
+      ".minitel1b": 1,
+      ".minitel1b-80": 1,
+      ".minitel1b-nb": 1,
+      ".minitel2-80": 1,
+      ".mlterm": 1,
+      ".mlterm-256color": 1,
+      ".putty": 1,
+      ".putty-256color": 1,
+      ".putty-m1": 1,
+      ".putty-m1b": 1,
+      ".putty-m2": 1,
+      ".teraterm": 1,
+      ".vte": 1,
+      ".vte-256color": 1,
+      ".xterm-256color": 1,
+      ".xterm-r6": 1,
+      ".xterm-xfree86": 1
+    },
+    "key_structure_paths": [
+      "root/Library/LaunchDaemons/com.apple.usbpatchd.plist",
+      "root/Library/LaunchDaemons/dropbear-bridgeos-ncm.plist",
+      "root/Library/LaunchDaemons/dropbear-tv.plist",
+      "root/Library/LaunchDaemons/dropbear.plist",
+      "root/usr/lib/libform.5.dylib",
+      "root/usr/lib/liblzma.5.dylib",
+      "root/usr/lib/libmenu.5.dylib",
+      "root/usr/lib/libncurses.5.dylib",
+      "root/usr/lib/libpanel.5.dylib"
+    ],
+    "source_imports": {},
+    "copied_source_files": []
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "function_index": 51,
+    "metadata_bytes": 48,
+    "computed_tail_annotations": 1,
+    "evidence": [
+      "frame setup PUSH RBP / MOV RBP,RSP; frame restored POP RBP immediately before register JMP"
+    ],
+    "target_body_followed": false
+  },
+  {
+    "function_index": 52,
+    "metadata_bytes": 48,
+    "computed_tail_annotations": 1,
+    "evidence": [
+      "frame setup PUSH RBP / MOV RBP,RSP; frame restored POP RBP immediately before register JMP"
+    ],
+    "target_body_followed": false
+  },
+  {
+    "function_index": 53,
+    "metadata_bytes": 48,
+    "computed_tail_annotations": 1,
+    "evidence": [
+      "frame setup PUSH RBP / MOV RBP,RSP; frame restored POP RBP immediately before register JMP"
+    ],
+    "target_body_followed": false
+  }
+]

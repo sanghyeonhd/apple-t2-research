@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "F02",
+      "literals": {
+        "OpenSSL": [
+          "OpenSSL 1.0.2f  28 Jan 2016"
+        ],
+        "libssh2": [
+          "libssh2_1.6.0"
+        ]
+      }
+    },
+    {
+      "id": "U03",
+      "literals": {
+        "OpenSSL": [
+          "OpenSSL 1.1.1d  10 Sep 2019"
+        ]
+      }
+    },
+    {
+      "id": "U08",
+      "literals": {
+        "OpenSSL": [
+          "OpenSSL 1.1.1d  10 Sep 2019"
+        ]
+      }
+    }
+  ],
+  "limitation": "Embedded literal only, not a verified loaded version or vulnerability conclusion"
+}

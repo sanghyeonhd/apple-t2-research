@@ -1,0 +1,28 @@
+2026-12-19 01:04:35 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false  
+2026-12-19 01:04:35 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false  
+2026-12-19 01:04:35 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false  
+2026-12-19 01:07:24 INFO  PrivacyInventory.java> PRIVACY_RESULT F02 functions=4755 reviewed=23 decompiled=23  
+2026-12-19 01:07:29 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false  
+2026-12-19 01:07:29 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false  
+2026-12-19 01:07:29 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false  
+2026-12-19 01:08:55 INFO  PrivacyInventory.java> PRIVACY_RESULT U03 functions=6517 reviewed=25 decompiled=25  
+2026-12-19 01:08:56 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false  
+2026-12-19 01:08:56 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false  
+2026-12-19 01:08:56 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false  
+2026-12-19 01:08:59 INFO  PrivacyInventory.java> PRIVACY_RESULT U05 functions=130 reviewed=4 decompiled=4  
+2026-12-19 01:08:59 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false  
+2026-12-19 01:08:59 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false  
+2026-12-19 01:08:59 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false  
+2026-12-19 01:09:02 INFO  PrivacyInventory.java> PRIVACY_RESULT U06 functions=183 reviewed=0 decompiled=0  
+2026-12-19 01:09:03 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false  
+2026-12-19 01:09:03 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false  
+2026-12-19 01:09:03 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false  
+2026-12-19 01:09:04 INFO  PrivacyInventory.java> PRIVACY_RESULT U07 functions=216 reviewed=0 decompiled=0  
+2026-12-19 01:09:05 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false  
+2026-12-19 01:09:05 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false  
+2026-12-19 01:09:05 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false  
+2026-12-19 01:09:15 INFO  PrivacyInventory.java> PRIVACY_RESULT U08 functions=1635 reviewed=3 decompiled=3  
+2026-12-19 01:09:16 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Aggressive Instruction Finder=false  
+2026-12-19 01:09:16 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Parameter ID=false  
+2026-12-19 01:09:16 INFO  ConfigurePrivacyAnalysis.java> AUDIT_ANALYSIS_OPTION Decompiler Switch Analysis=false  
+2026-12-19 01:09:20 INFO  PrivacyInventory.java> PRIVACY_RESULT U09 functions=145 reviewed=12 decompiled=12  

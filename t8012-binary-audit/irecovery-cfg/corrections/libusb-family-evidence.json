@@ -1,0 +1,39 @@
+{
+  "candidate_59_libusb_error_name_return_matches": [
+    "LIBUSB_ERROR_ACCESS",
+    "LIBUSB_ERROR_BUSY",
+    "LIBUSB_ERROR_INTERRUPTED",
+    "LIBUSB_ERROR_INVALID_PARAM",
+    "LIBUSB_ERROR_IO",
+    "LIBUSB_ERROR_NOT_FOUND",
+    "LIBUSB_ERROR_NOT_SUPPORTED",
+    "LIBUSB_ERROR_NO_DEVICE",
+    "LIBUSB_ERROR_NO_MEM",
+    "LIBUSB_ERROR_OTHER",
+    "LIBUSB_ERROR_OVERFLOW",
+    "LIBUSB_ERROR_PIPE",
+    "LIBUSB_ERROR_TIMEOUT",
+    "LIBUSB_SUCCESS"
+  ],
+  "candidate_59_fallback_matches": [
+    "**UNKNOWN**"
+  ],
+  "candidate_59_total_return_strings": 15,
+  "candidate_60_version_structure": {
+    "major": 1,
+    "minor": 0,
+    "micro": 9,
+    "nano": 0,
+    "rc": "",
+    "describe": "",
+    "source": "Static data referenced by candidate 60; documented libusb_version layout; not runtime execution"
+  },
+  "official_references": [
+    "https://libusb.sourceforge.io/api-1.0/group__libusb__misc.html",
+    "https://libusb.sourceforge.io/api-1.0/structlibusb__version.html"
+  ],
+  "limits": [
+    "Library-family attribution, not exact source or an upstream commit proof",
+    "A stored version field can be modified and does not prove an unmodified release"
+  ]
+}

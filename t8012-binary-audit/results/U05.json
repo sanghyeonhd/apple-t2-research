@@ -1,0 +1,116 @@
+{
+  "program": "U05",
+  "language": "x86:LE:64:default",
+  "functions": [
+    {
+      "name": "irecv_devices_get_all",
+      "function_created": true,
+      "eligible": true,
+      "instruction_count": 5,
+      "instruction_bytes": 13,
+      "instruction_bytes_sha256": "480ea974eef773ad1234ad18e5af4c4459f955aa9a14ac2482dbb48d3a5bb1de",
+      "mnemonic_sequence_sha256": "97f98bc7d02955061a705f3a8c281d1c0ad0bd00182a9346479adb8c98a1d8f4",
+      "decompiled": true,
+      "decompiled_c_sha256": "c9e9aaef6c3fd323ad003acbe1de91fd422ca85a7a3fac195192b382124fa69e",
+      "normalized_body_sha256": "385549205a04d67f283f62a9e488bdfcd40bf27f74ce7e31609e5c755d448d80",
+      "normalized_body_characters": 23,
+      "pcode_operation_counts": {
+        "PTRSUB": 1,
+        "RETURN": 1
+      }
+    },
+    {
+      "name": "irecv_get_device_info",
+      "function_created": true,
+      "eligible": true,
+      "instruction_count": 13,
+      "instruction_bytes": 35,
+      "instruction_bytes_sha256": "8680d89ba6205bdf9d975475ee893608f18e4a53096818b80e1dbc0b76f337e7",
+      "mnemonic_sequence_sha256": "1f59a6ec8aceacc0448a87918645196e4a0d5424584038067468ce8a1262ca39",
+      "decompiled": true,
+      "decompiled_c_sha256": "7dec276bda5f52dc9d25ef31257469338453d801ef5995c7f024469ca71063f9",
+      "normalized_body_sha256": "f38a2486b78522ccc91af8bb8fa173b45761fcb86f5076d7edba797d7d9e0dd5",
+      "normalized_body_characters": 93,
+      "pcode_operation_counts": {
+        "CAST": 1,
+        "CBRANCH": 2,
+        "COPY": 3,
+        "INT_ADD": 2,
+        "INT_EQUAL": 2,
+        "LOAD": 1,
+        "MULTIEQUAL": 1,
+        "RETURN": 2
+      }
+    },
+    {
+      "name": "irecv_get_mode",
+      "function_created": true,
+      "eligible": true,
+      "instruction_count": 12,
+      "instruction_bytes": 33,
+      "instruction_bytes_sha256": "4342e4bf9fc914ab1326249682588c80530181243980742a89d799792b36f5f7",
+      "mnemonic_sequence_sha256": "105625d0dbc9c787453a93e040053f563197ac073c3e6f07151df0b9dfdd2d22",
+      "decompiled": true,
+      "decompiled_c_sha256": "561b464894623bafe990c57476ca1179226e17cd89c8c6349c9d309fc83c92cb",
+      "normalized_body_sha256": "decc51a807eb58998e6312fc286636e1e188bdff9f201f5919370ec1217d57ce",
+      "normalized_body_characters": 124,
+      "pcode_operation_counts": {
+        "CAST": 2,
+        "CBRANCH": 2,
+        "COPY": 2,
+        "INT_ADD": 2,
+        "INT_NOTEQUAL": 2,
+        "LOAD": 2,
+        "MULTIEQUAL": 1,
+        "RETURN": 1,
+        "STORE": 1
+      }
+    },
+    {
+      "name": "irecv_set_debug_level",
+      "function_created": true,
+      "eligible": true,
+      "instruction_count": 5,
+      "instruction_bytes": 12,
+      "instruction_bytes_sha256": "e058cb3b28595e677d2568eca6b26538bc39b4198ccd2bca5a6bd70180b8149c",
+      "mnemonic_sequence_sha256": "9f4024995521d12d2b378dacb2073bf0dac1523095d1ed7acdfb2d00df125655",
+      "decompiled": true,
+      "decompiled_c_sha256": "1be094519234d94aeae73b65e9f6d5cb4bbce5470c90a01cb315f73fd3cc8b23",
+      "normalized_body_sha256": "927d2fc626e3309fb88ae8a8dbf00b3e686a39c2910b0d4ac995e02d20f9db67",
+      "normalized_body_characters": 33,
+      "pcode_operation_counts": {
+        "COPY": 2,
+        "RETURN": 1
+      }
+    },
+    {
+      "name": "irecv_strerror",
+      "function_created": true,
+      "eligible": true,
+      "instruction_count": 17,
+      "instruction_bytes": 60,
+      "instruction_bytes_sha256": "cc19560a3fa9dbbeca14c2a73982c3e9da206a26f3aa96fae15753b37a6c184c",
+      "mnemonic_sequence_sha256": "16fc9f1be714377277b3bd1ed783aa64d71d4998645b414dac3b387f4092bb60",
+      "decompiled": true,
+      "decompiled_c_sha256": "a448e93caaefe97d79364b478bccdd1eea9a7ff6b2e2195036dc0b9096cbbd49",
+      "normalized_body_sha256": "e284bdd0551dcdd4562131cac36bb1f7b1222b2035e78653d715a922f9605fdb",
+      "normalized_body_characters": 591,
+      "pcode_operation_counts": {
+        "BRANCHIND": 1,
+        "CBRANCH": 1,
+        "COPY": 14,
+        "INT_EQUAL": 1,
+        "MULTIEQUAL": 1,
+        "RETURN": 13
+      }
+    }
+  ],
+  "scope": "Explicit standard hash/plist/diagnostic utility functions only. No full C export, no device-control or authentication flow reconstruction.",
+  "limitations": [
+    "Name matches do not establish code identity",
+    "Normalized C and opcode fingerprints are corroborative only, not semantic equivalence proofs",
+    "Tiny functions and common compiler output have weak provenance value",
+    "Missing labels or analysis differences can hide shared code",
+    "Exact instruction bytes are limited to Ghidra function boundaries"
+  ]
+}

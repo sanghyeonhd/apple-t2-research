@@ -1,0 +1,175 @@
+{
+  "repository_inputs": [
+    {
+      "id": "D01",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D02",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D03",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D04",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D05",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D06",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D07",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D08",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D09",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D10",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D11",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D12",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D13",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D14",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D15",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D16",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D17",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D18",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    },
+    {
+      "id": "D19",
+      "original_matches_recorded": true,
+      "copy_matches_recorded": true
+    }
+  ],
+  "installed_inputs": [
+    {
+      "id": "F01",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "F02",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "F03",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "MAIN",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U01",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U02",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U03",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U04",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U05",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U06",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U07",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U08",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U09",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U10",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    }
+  ],
+  "fingerprint_script_sha256": "2b453b5d6cd55a1a684b7f439e361f8e22f66adf3f5813616e2745f97707ec4b",
+  "comparison_script_sha256": "33d967dcda857f6d4ac42593411c73985da2df65a19b257ee685407643ab1afb",
+  "all_inputs_unchanged": true,
+  "note": "Fingerprint script added decompiler warning metadata for final D13 pass; hash normalization and instruction collection algorithms unchanged for other programs."
+}

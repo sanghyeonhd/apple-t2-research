@@ -1,0 +1,119 @@
+{
+  "measured_at": "2026-12-19T00:51:24+09:00",
+  "regular_files_verified": 36,
+  "executed_target": false,
+  "files": [
+    {
+      "id": "F01",
+      "sha256": "69c7ea8d74c422e2e51df584e56728e537db2b0df1551a132668b2cbc4eb88be",
+      "bytes": 18406544,
+      "bundle_path": "Contents/Frameworks/MobileDeviceFramework.framework/Versions/A/MobileDeviceFramework",
+      "analysis_copy": "ghidra-audit/inputs/F01",
+      "role_prior": "framework or bundled library"
+    },
+    {
+      "id": "F02",
+      "sha256": "8bacc26416dcd78b14d9f2256e2d8d5aa98630150dc89d1852c942ce024cbae6",
+      "bytes": 2338912,
+      "bundle_path": "Contents/Frameworks/NMSSH.framework/Versions/A/NMSSH",
+      "analysis_copy": "ghidra-audit/inputs/F02",
+      "role_prior": "framework or bundled library"
+    },
+    {
+      "id": "F03",
+      "sha256": "20c16551ce126079fbb8f8a014817aa8447fa8dd5245968a1a6457394175943d",
+      "bytes": 72656,
+      "bundle_path": "Contents/Frameworks/libirecovery-1.0.3.dylib",
+      "analysis_copy": "ghidra-audit/inputs/F03",
+      "role_prior": "framework or bundled library"
+    },
+    {
+      "id": "MAIN",
+      "sha256": "48c5c2eefd6277d44dd8af2c397b2fc98ffefacd46c15166c5b6a85b45177f86",
+      "bytes": 8584144,
+      "bundle_path": "Contents/MacOS/Checkm8.info [iCloud Bypass MacOS T2]",
+      "analysis_copy": "ghidra-audit/inputs/MAIN",
+      "role_prior": "main application"
+    },
+    {
+      "id": "U01",
+      "sha256": "86957b95542928371771fa8130884667f247deb08e6f7c6578bacb1c9085782f",
+      "bytes": 18916,
+      "bundle_path": "Contents/Resources/libs/idevicediagnostics",
+      "analysis_copy": "ghidra-audit/inputs/U01",
+      "role_prior": "기기 진단 보조 도구"
+    },
+    {
+      "id": "U02",
+      "sha256": "22b9aac4cf06fb4c1a2d21b376bb1da6bea34ffdaec968079c158ad2f40083a9",
+      "bytes": 19356,
+      "bundle_path": "Contents/Resources/libs/iproxy",
+      "analysis_copy": "ghidra-audit/inputs/U02",
+      "role_prior": "소켓 통신 중계 도구"
+    },
+    {
+      "id": "U03",
+      "sha256": "5a620e15402337e92edd254ca13f584e280f0a6ed1b0c987fc29508d8cbf4d80",
+      "bytes": 2416296,
+      "bundle_path": "Contents/Resources/libs/libcrypto.1.1.dylib",
+      "analysis_copy": "ghidra-audit/inputs/U03",
+      "role_prior": "암호화·인증서 처리 라이브러리"
+    },
+    {
+      "id": "U04",
+      "sha256": "f2f44a670c6b0eb3bbcc4db8bf20cefccf6c29a9a9aec87913ec44090ca246aa",
+      "bytes": 150292,
+      "bundle_path": "Contents/Resources/libs/libimobiledevice-1.0.6.dylib",
+      "analysis_copy": "ghidra-audit/inputs/U04",
+      "role_prior": "기기 정보·서비스 통신 라이브러리"
+    },
+    {
+      "id": "U05",
+      "sha256": "ab779c3286001e284a32586b05ed549db620b5d34e6bac46553b5a5acdaa6b3c",
+      "bytes": 74016,
+      "bundle_path": "Contents/Resources/libs/libirecovery-1.0.3.dylib",
+      "analysis_copy": "ghidra-audit/inputs/U05",
+      "role_prior": "복구 상태의 기기와 통신하는 라이브러리"
+    },
+    {
+      "id": "U06",
+      "sha256": "6664f177097f88cfb5a4953dcdf43d89156e0cc8c6594937de4a07ff3a4d1aa4",
+      "bytes": 62452,
+      "bundle_path": "Contents/Resources/libs/libplist-2.0.3.dylib",
+      "analysis_copy": "ghidra-audit/inputs/U06",
+      "role_prior": "Apple 속성 목록 처리 라이브러리 A"
+    },
+    {
+      "id": "U07",
+      "sha256": "a4a36fdfff23436024bdc8a4f5907ee78084c7a4538fa08e080b8a9cb3281ffc",
+      "bytes": 55144,
+      "bundle_path": "Contents/Resources/libs/libplist.3.dylib",
+      "analysis_copy": "ghidra-audit/inputs/U07",
+      "role_prior": "Apple 속성 목록 처리 라이브러리 B"
+    },
+    {
+      "id": "U08",
+      "sha256": "7a24db70c42aa315449e7270d37b61a470dcdcfce2457d636d16dc30de09d227",
+      "bytes": 490060,
+      "bundle_path": "Contents/Resources/libs/libssl.1.1.dylib",
+      "analysis_copy": "ghidra-audit/inputs/U08",
+      "role_prior": "TLS 보안 통신 라이브러리"
+    },
+    {
+      "id": "U09",
+      "sha256": "48fc001dd365ef4cca2829ab77ab064a744a08271bd262bc8e2e72f2339ebcc0",
+      "bytes": 44984,
+      "bundle_path": "Contents/Resources/libs/libusbmuxd-2.0.6.dylib",
+      "analysis_copy": "ghidra-audit/inputs/U09",
+      "role_prior": "장치 연결 다중화 클라이언트 A"
+    },
+    {
+      "id": "U10",
+      "sha256": "3f0b6456117ffd78623990b214d872f639d7b956c9bae3657734980d7f8a974a",
+      "bytes": 40104,
+      "bundle_path": "Contents/Resources/libs/libusbmuxd.4.dylib",
+      "analysis_copy": "ghidra-audit/inputs/U10",
+      "role_prior": "장치 연결 다중화 클라이언트 B"
+    }
+  ]
+}

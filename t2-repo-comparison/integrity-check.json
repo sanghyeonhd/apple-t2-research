@@ -1,0 +1,645 @@
+{
+  "measured_at": "2026-12-18T16:39:55.817624+00:00",
+  "scope": "Snapshot/original byte comparison, unchanged recorded Git HEADs, installed app and analysis input hashes, report links. This is not a full Git working-tree integrity check. No target code executed.",
+  "snapshots": [
+    {
+      "path": "Bypass-Mac-MDM/README.md",
+      "sha256": "d695c42b30785ec36aed74d8bd03c00a5c1e10923ed396ec2ae4a6ccd5b2b8e2",
+      "source_matches": true
+    },
+    {
+      "path": "HACKTIVATOR/LICENSE",
+      "sha256": "91160d6cb6934e291b70b7e3dfee91481e0e86b97c27f12ea788a42332db8748",
+      "source_matches": true
+    },
+    {
+      "path": "HACKTIVATOR/README.md",
+      "sha256": "3308bf1c7c0709e360bfb65488eb3fd6289c43948a3a7d8b0e007a5889868dc0",
+      "source_matches": true
+    },
+    {
+      "path": "a12-bypass/README.md",
+      "sha256": "372ea104f71fbf968e829a907c99981af96f057088016a15b62e7b78b0aa1883",
+      "source_matches": true
+    },
+    {
+      "path": "apple-knowledge/Gemfile",
+      "sha256": "9e054367d82b2f5ec362426ea1b05e180d3b1bf2bbc8be8699b797d4db9c234e",
+      "source_matches": true
+    },
+    {
+      "path": "apple-knowledge/LICENSE",
+      "sha256": "e32e90ac96481a73c91216fab0a45c098ccaf6daa7360ff9b6aec217c0753b57",
+      "source_matches": true
+    },
+    {
+      "path": "apple-knowledge/README.md",
+      "sha256": "c0e78c350b49f47f864ff60d44e1db74dc696ef989e0e6a4469f8e416559dc66",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/LICENSE",
+      "sha256": "66f6fc805f781c8e630e2a266b9306dd163147c0bf45a97eccbb92134455db40",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/README.md",
+      "sha256": "3dfb8756f939566dcc7acf8a71afda6666993bc7505c82dfa690fcdebc1cbe50",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/__init__.py",
+      "sha256": "20f4f93841e7015d58e14b68844d0f82fe02703d6f945534260e137a49f6e840",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/config.py",
+      "sha256": "c94b78aaa0ea7bbc2da6c5949ac49c0e1582a090bba55e4322b2239076cfa18d",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/connection.py",
+      "sha256": "78291aa9e11fd664bcb2dc0ba945e38d7b0abf76164df6c2b60ee5551563bed6",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/errors.py",
+      "sha256": "cd57390cee88040bf512427175bfa6a5176ac5405f6f95b483076a04ba6acbcd",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/events.py",
+      "sha256": "ff3b6d6b01aa3d598455e64dd52de4191110f954add713f4ed279b5312ea005e",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/exceptions.py",
+      "sha256": "add79060cc90e3ab3a82446491bd36617b0a667735545b8faa93caafc43ef1af",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/frame_buffer.py",
+      "sha256": "341790f788e85cb13d5e41a97c615e07f54838136affd7c8372f746141b4a83e",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/settings.py",
+      "sha256": "73048f27def3ecbf92d9c1918c0ae3afcacec5805c17076160bd0015992a6802",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/stream.py",
+      "sha256": "3316b85b33d3ba561e4401da6ef980d73b08c231dbb848c98847f857d1655c5a",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/utilities.py",
+      "sha256": "0e01e12d867e41668c284a1c73196b62a0b14a2bff84d8618684d858a7d0620c",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/h2/windows.py",
+      "sha256": "5d1baed58d96953aba4ee129ba17ef97947a4c81b2b2853db349a91558232140",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/mbim.py",
+      "sha256": "dabf425d1a2e346e48d68a844c865772c63d0cc4977aaa71d77825708b137ded",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/requirements.txt",
+      "sha256": "6c300a624460a6e004d6f483c595f40c867f907f876ecd10c9b348669995f378",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/sniffer.py",
+      "sha256": "97074f2ff6e3a3e3ed9bbc88d9ca99e6a3322c14244e83d5a629cd91664e3807",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/sysdiagnose_client.py",
+      "sha256": "1ff1d43f8ca290482924c7acc46504d5eb7f65b196047445596d7f19aa3b6554",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/xpc_types.py",
+      "sha256": "045f098cb99a1f276765a9a43359b5a8c36582c573118c54737dadcdc81e6d4b",
+      "source_matches": true
+    },
+    {
+      "path": "apple-t2-xpc/xpc_wrapper.py",
+      "sha256": "fc607ff50614a7a5dd6ffa18fcdbe975ee1501f76b8912c6821973f0b5994da5",
+      "source_matches": true
+    },
+    {
+      "path": "bibimbap/LICENSE",
+      "sha256": "66a2ebd38c8f3356c07300c476047c6552116e001cc163da63264c5f618cd3fc",
+      "source_matches": true
+    },
+    {
+      "path": "bibimbap/README.md",
+      "sha256": "b74b6bb2dc70768dac1b1b16584b20570125ea6e63550886643682eb8898b96a",
+      "source_matches": true
+    },
+    {
+      "path": "bypass-mdm/LICENSE",
+      "sha256": "bf15b93567d1869f73fccb3a348536e1a3d3a0e83eefa931a49b3851b262a7d3",
+      "source_matches": true
+    },
+    {
+      "path": "bypass-mdm/README.md",
+      "sha256": "c1cee3d7595006576f9b4c516296f7ed62fe9c2dc68d8c4507a4846a9b7a4cac",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/LICENSE",
+      "sha256": "557d1820c50bf3d75a50bfe5f4f2faa5d3adb8e3f0f811fbd75ae9567ecdd1a4",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/README.md",
+      "sha256": "1e608e9d430d639a69cb13ab2e419b2a342efcfe0b1847cafdf9cc9d53a73432",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/cmd/clkeys/clkeys.go",
+      "sha256": "6428517544ccbee1d69a139734030a7c56b80da3366602e61f0e347e1bc2c418",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/cmd/clverify/clverify.go",
+      "sha256": "ed053c22730b5c6f0c611f886bb0d8b1d1cc0345dad4072933e956825cfd51bd",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/cmd/fdrmktrust/fdrmktrust.go",
+      "sha256": "45e459e35db2718873708d87a34e0e7978a2457472f2412b4c5c6fa7a1c22a25",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/cmd/img4extract/img4extract.go",
+      "sha256": "96b28f2eb61c0b1042e113d3878c5ec268c2d4fa4990798316c5178556c81a79",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/cmd/tcls/tcls.go",
+      "sha256": "eb97c538635f2042eb8dc1569d88cad326e15bd03579f5dcd318ec6460ed94c7",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/go.mod",
+      "sha256": "161d15b59778d75b26cfdfe7307343294c2469ed68db07004c52bc0d7d1074e6",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/pkg/chunklist/chunklist.go",
+      "sha256": "ee8b8eb603c6192cdbaf26f56a1d77ace63739557d021db1f62e8248c7978789",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/pkg/core/typedhash.go",
+      "sha256": "a3f1749be5e713baf2adf3e94910b45d4edd6d85b3330eb8e28447b2185aa244",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/pkg/ealf/ealf.go",
+      "sha256": "ba4d867dc06a4e5981be1c8d6556508fe822c053a1cd4342b1de5d77af4e333b",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/pkg/fdr/trustobject.go",
+      "sha256": "3abe979f51479dae3c83ed98c1c6bdebf17239be2935174f7af9911ed3add5dc",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/pkg/img4/img4.go",
+      "sha256": "74dc44fe51c1323a652ac35926efd2f362242cfe8d771d2654383ef581d8ee5f",
+      "source_matches": true
+    },
+    {
+      "path": "go-aapl-integrity/pkg/trustcache/trustcache.go",
+      "sha256": "dce267e26f3c210bba0377606358e690e3abbcba918401930ead681ad80a49fe",
+      "source_matches": true
+    },
+    {
+      "path": "ios-triage-ahoog42/LICENSE",
+      "sha256": "42166494c24966d0785dfef68eff66774e2e6ab69c0799aeb634ad402e9d0c49",
+      "source_matches": true
+    },
+    {
+      "path": "ios-triage-ahoog42/README.md",
+      "sha256": "be9ea25e97e604f03fc24e182efe4a51a4f4e004c962669aef6bb509f7172ba0",
+      "source_matches": true
+    },
+    {
+      "path": "ios-triage-ahoog42/package.json",
+      "sha256": "1057e60a04d167c651a2afdbdb758df49949c5b68e826b8a6ed3da4ccb87cecf",
+      "source_matches": true
+    },
+    {
+      "path": "ios_triage-WilliamQf-AI/README.md",
+      "sha256": "7eb6e9e8541e8320abaec51879194f3ebec964329af8368837ae34a9b7f40db5",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/Gemfile",
+      "sha256": "f29fd4530bed2ea035c6f46c0f71ee37595ab9a3ed9d7a1740cd9dc8dfbad57d",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/LICENSE.txt",
+      "sha256": "f4f0e4ff7a1ed21104db40ef12cfd8d180c2dcbc95f9be3c16178b454b288364",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/README.md",
+      "sha256": "85bece630068bd2d6519539ff3105eca6bb4483d674c3cd54baf5305685be091",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/lib/smcutil/file_extractor.rb",
+      "sha256": "ffb42648763790a094703cb93a15facb67195c28c774cc22c90ee5dd960a6664",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/lib/smcutil/file_reader.rb",
+      "sha256": "914d060aed1032162796791e6fe78973ce347ce6327daa79edeeab18d7324d1b",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/lib/smcutil/file_validator.rb",
+      "sha256": "a277d8a9396dd5b6c7a81bef0e78982b9e570819bc9be8a0cfc5683286bd1210",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/lib/smcutil/region.rb",
+      "sha256": "102046a01eaafde22b2bbf43e02288cded88fc3dcec03c63802345d2fef7bf0d",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/lib/smcutil/version.rb",
+      "sha256": "90c5650ad3ed340b2a584c9455bdaea1c1ca2e778d795b4aa3225560182f9b4b",
+      "source_matches": true
+    },
+    {
+      "path": "smcutil/lib/smcutil.rb",
+      "sha256": "1d388c3f828c0e932f569634d42fd97df8d41533a901e31e31f009f6fb62589c",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/README.md",
+      "sha256": "b4c36f6683cf9cee8c59fecf3431647b650286018daa4f4bac15c4c95b423bbd",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/iBridge2,5.json",
+      "sha256": "0d8ddb31bf3647045d8d78777696390ea4ca5b121ce5870609b5e3992cb10698",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/iospythontools/ipswapi.py",
+      "sha256": "e08491d96a5f5a1b22baed3060050d4ddca57e581472612df3fa1727b8baf2cd",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/iospythontools/manifest.py",
+      "sha256": "c1d96b7f4256eade5ad7ce800dfff8c048d9b266a5947d27746703e611f18f8c",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/iospythontools/requirements.txt",
+      "sha256": "cf206e91299b89ad2c895e45bb24af73a08552537a476fe16a0bca7ab8f6b893",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/iospythontools/utils.py",
+      "sha256": "513e74ebab17af4433dc23eccf48b79475f3b59dd592b960b3b3bb97eabec78c",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/requirements.txt",
+      "sha256": "0578aae3785d90f4a75afb9d6cc22044de1d8eb6ff77d896764d799fea6f9688",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/resources/018-75901-013.dmg",
+      "sha256": "2c2d3ed3ff8432355426881f52a925f9bcb270d4f6b85e5ac9e5a671f46fd632",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/resources/device_map.txt",
+      "sha256": "30cdabbb754d1ce54ee97cdcce34836f1f6f5852adef50ee8ca9259bb02811bf",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/resources/iospythontools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/resources/iospythontools/ipswapi.py",
+      "sha256": "e08491d96a5f5a1b22baed3060050d4ddca57e581472612df3fa1727b8baf2cd",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/resources/iospythontools/manifest.py",
+      "sha256": "c1d96b7f4256eade5ad7ce800dfff8c048d9b266a5947d27746703e611f18f8c",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/resources/iospythontools/utils.py",
+      "sha256": "513e74ebab17af4433dc23eccf48b79475f3b59dd592b960b3b3bb97eabec78c",
+      "source_matches": true
+    },
+    {
+      "path": "t8012-DTS/resources/ipwndfu8012/BuildManifest.plist",
+      "sha256": "40b7088483abb26ed1a05917ed7e23d573628c34840a7262f2109c7b38c39961",
+      "source_matches": true
+    },
+    {
+      "path": "tr4mpass/README.md",
+      "sha256": "68339c0ab9140ed8961ba368ef910afbe521366ea2e0a4be559cdbe7069c3607",
+      "source_matches": true
+    },
+    {
+      "path": "tr4mpass-advanced/README.md",
+      "sha256": "ac35c367169a70aa174a393d3d650e84e8d98cfc594e4ce210744fb4a7e2d76c",
+      "source_matches": true
+    },
+    {
+      "path": "tr4mpass-basic/README.md",
+      "sha256": "68339c0ab9140ed8961ba368ef910afbe521366ea2e0a4be559cdbe7069c3607",
+      "source_matches": true
+    },
+    {
+      "path": "usbpatchd/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "source_matches": true
+    },
+    {
+      "path": "usbpatchd/README.md",
+      "sha256": "be07153c6bec6bb0e973265aba44e296aa2d669ea52f83eb7376336efefc1981",
+      "source_matches": true
+    }
+  ],
+  "git_heads": [
+    {
+      "repository": "Bypass-Mac-MDM",
+      "head": "9b8e6efbab9cee2511e6738ed6ce7b5343b588fe",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "HACKTIVATOR",
+      "head": "ae340b889c498a71e119c4ad10cbedd93d8ef3af",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "a12-bypass",
+      "head": "832d01b2ec500ac95f70b8d7820b7146b9e2613c",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "apple-knowledge",
+      "head": "d4ae0dd9cc167c485ba8c7a6a255763dd00f6e7c",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "apple-t2-xpc",
+      "head": "344c494141131df4ce166f96dda941c14a4799e0",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "bibimbap",
+      "head": "1b33d58bee20173833c1dbb1efa78be4ab2bc654",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "bypass-mdm",
+      "head": "fc91fec59eabf4fdda67599cde7caeb375ca47d0",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "go-aapl-integrity",
+      "head": "6eb8300755c0b3cf2e7234db7603948678aafb72",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "ios-triage-ahoog42",
+      "head": "9cb2fe40877effe3040324efcc67edc7e43d1378",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "ios_triage-WilliamQf-AI",
+      "head": "3464dc9dfd36cbb2921a7306e9d7fe31bc8e0f4b",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "smcutil",
+      "head": "83429516dba6f0caf278032117bac701e88febe7",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "t8012-DTS",
+      "head": "7ba2380613e39929ef5e5a97ca5bb1bf0a66935d",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "tr4mpass",
+      "head": "c11210d73f7a07376731f8d1592d939140fde21f",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "tr4mpass-advanced",
+      "head": "a81cecfca3136c4a2a3041f4cd87645f6e283d70",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "tr4mpass-basic",
+      "head": "c11210d73f7a07376731f8d1592d939140fde21f",
+      "matches_recorded_head": true
+    },
+    {
+      "repository": "usbpatchd",
+      "head": "8245e33f4d7ce4782c64810c6f47d8f8e5323dbb",
+      "matches_recorded_head": true
+    }
+  ],
+  "installed_app_regular_file_count": 36,
+  "installed_app_file_hash_multiset_matches_prior": true,
+  "installed_binary_inputs": [
+    {
+      "id": "F01",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "F02",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "F03",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "MAIN",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U01",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U02",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U03",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U04",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U05",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U06",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U07",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U08",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U09",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    },
+    {
+      "id": "U10",
+      "installed_matches_recorded": true,
+      "analysis_copy_matches_recorded": true
+    }
+  ],
+  "report_links": [
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/readme-target-terms.json",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/repository-manifest.json",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/source-structure.json",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/CHECKM8_6_GHIDRA_PRIVACY.md",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/NMSSH_PRIVACY_FOLLOWUP.md",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/ghidra-audit/summary.json",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/binary-architecture-summary.json",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/common-components.json",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/dependency-mentions.json",
+      "exists": true
+    },
+    {
+      "report": "CHECKM8_REAL_T2_COMPARISON.md",
+      "target": "/Users/deniallee/Desktop/reverse/T8012_DTS_MATERIALS_REVIEW.md",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/repository-manifest.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-device-metadata.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-resource-metadata.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-resource-format-check.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/binary-architecture-summary.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-metadata-helper-analysis.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-safe-source-snapshot.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-duplicate-helper-files.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/t2-repo-comparison/t8012-file-handling-observations.json",
+      "exists": true
+    },
+    {
+      "report": "T8012_DTS_MATERIALS_REVIEW.md",
+      "target": "/Users/deniallee/Desktop/reverse/CHECKM8_REAL_T2_COMPARISON.md",
+      "exists": true
+    }
+  ],
+  "all_checks_passed": true
+}

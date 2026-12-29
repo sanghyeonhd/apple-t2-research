@@ -1,0 +1,12 @@
+{
+  "id": "F02",
+  "predefined_marker_counts": {
+    ".ssh/known_hosts": 1,
+    ".ssh/config": 0,
+    ".ssh/id_rsa": 0,
+    ".ssh/id_dsa": 0,
+    ".ssh/id_ecdsa": 0,
+    ".ssh/id_ed25519": 0
+  },
+  "limitation": "Compiled string presence only; no host SSH files opened"
+}

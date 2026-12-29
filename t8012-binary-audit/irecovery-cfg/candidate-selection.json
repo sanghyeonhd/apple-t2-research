@@ -1,0 +1,23 @@
+{
+  "D15_function_indices": [
+    24,
+    29,
+    46,
+    51,
+    52,
+    53,
+    59,
+    60,
+    70,
+    79,
+    81,
+    82,
+    94,
+    123,
+    124,
+    128,
+    130,
+    138
+  ],
+  "selection": "Top structural candidates for eight diagnostic and lookup routines; application entry point excluded; only aggregate semantic features exported."
+}

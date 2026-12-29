@@ -1,0 +1,9 @@
+[
+  {
+    "function": "plist_new_date",
+    "evidence": "DIVSD read-only eight-byte memory operand",
+    "value": 1000000.0,
+    "old_data_type": "undefined",
+    "new_data_type": "double"
+  }
+]

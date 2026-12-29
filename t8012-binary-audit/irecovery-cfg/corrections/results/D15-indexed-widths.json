@@ -1,0 +1,34 @@
+[
+  {
+    "address": "100011410",
+    "observed_indexed_access_bytes": [
+      8
+    ],
+    "supporting_accesses": 1,
+    "applied_type": "undefined8"
+  },
+  {
+    "address": "100011420",
+    "observed_indexed_access_bytes": [
+      8
+    ],
+    "supporting_accesses": 1,
+    "applied_type": "undefined8"
+  },
+  {
+    "address": "1000113e8",
+    "observed_indexed_access_bytes": [
+      8
+    ],
+    "supporting_accesses": 1,
+    "applied_type": "undefined8"
+  },
+  {
+    "address": "100011418",
+    "observed_indexed_access_bytes": [
+      8
+    ],
+    "supporting_accesses": 1,
+    "applied_type": "undefined8"
+  }
+]

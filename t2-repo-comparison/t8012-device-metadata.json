@@ -1,0 +1,39 @@
+{
+  "name": "iBridge2,5",
+  "identifier": "iBridge2,5",
+  "platform": "t8012",
+  "firmware_record_count": 17,
+  "firmware_entry_field_names": [
+    "buildid",
+    "filesize",
+    "identifier",
+    "md5sum",
+    "releasedate",
+    "sha1sum",
+    "sha256sum",
+    "signed",
+    "uploaddate",
+    "url",
+    "version"
+  ],
+  "cached_signed_true_count": 1,
+  "cached_signed_false_count": 16,
+  "earliest_embedded_date": "2020-01-24T23:24:17Z",
+  "latest_embedded_date": "2021-12-16T23:01:03Z",
+  "url_hosts": [
+    {
+      "scheme": "https",
+      "host": "updates.cdn-apple.com",
+      "count": 4
+    },
+    {
+      "scheme": "http",
+      "host": "updates-http.cdn-apple.com",
+      "count": 13
+    }
+  ],
+  "limits": [
+    "Cached file, not current signing status",
+    "No firmware requested or downloaded"
+  ]
+}

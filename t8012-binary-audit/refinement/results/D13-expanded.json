@@ -1,0 +1,87 @@
+[
+  {
+    "name": "plist_from_xml",
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Removing unreachable block (ram,0x000100014e7f) */",
+      "/* WARNING: Subroutine does not return */"
+    ],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "ed80a456d6333398e8fdf22ad5215bd34ecf0f153dc4417d3d6932090315b389"
+  },
+  {
+    "name": "plist_from_bin",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "530cd077dfcc9f5682b3f56df5bd8b704004b1fcb281949ba48c53943e00af83"
+  },
+  {
+    "name": "plist_data_hash",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "96ea1b50a70446b864b070e3b4850a176f4d7e4f033c61b5c67a70861e9bc74b"
+  },
+  {
+    "name": "plist_new_date",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "c1a22ba948ffc1c079b2ed1e4264126bc3e118417d3c3993147e50a742c9ee25"
+  },
+  {
+    "name": "plist_free_node",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "0d8d594219284bb9ce6dea6d34b2f411ebaadd75e1783761228e4fe825e4c1ee"
+  },
+  {
+    "name": "plist_copy_node",
+    "completed": true,
+    "warning_comments": [
+      "/* WARNING: Subroutine does not return */",
+      "/* WARNING: Subroutine does not return */",
+      "/* WARNING: Subroutine does not return */",
+      "/* WARNING: Subroutine does not return */"
+    ],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "622fd0f4c86c28906a5fb5f57fc32cda2f06176dfd0c6d0803b6f6144d41b0ef"
+  },
+  {
+    "name": "plist_array_post_insert",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "8094a8d14deb37c94fe4f2d6fbf2e8d5f2d281dd3e48886d1da88aab0d2d994e"
+  },
+  {
+    "name": "plist_access_pathv",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "995399a86c821c6df0de1b64a53aabd3a747865a7b66a1eb44e8d8b6d55b58ae"
+  },
+  {
+    "name": "node_create",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "ef497ad881569957bf2c007d08c7c6d9c0185fe2d376ea9a5f3f6f1bc8ee5790"
+  },
+  {
+    "name": "node_list_insert",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "dab49ea669793c0cf279b49eb2e6e28779314e060937591d5e94febe89b1030d"
+  },
+  {
+    "name": "node_list_remove",
+    "completed": true,
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "normalized_body_sha256": "311e9c2b23fbea12a403f61ae25830944c712d237965bb98c256e2259b164f16"
+  }
+]

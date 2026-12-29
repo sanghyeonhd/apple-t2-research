@@ -1,0 +1,42 @@
+[
+  {
+    "path": "resources/ipwndfu8012/BuildManifest.plist",
+    "sha256": "40b7088483abb26ed1a05917ed7e23d573628c34840a7262f2109c7b38c39961",
+    "bytes": 1837203,
+    "type": "dict",
+    "top_level_keys": [
+      "BuildIdentities",
+      "ManifestVersion",
+      "ProductBuildVersion",
+      "ProductVersion",
+      "SupportedProductTypes"
+    ],
+    "supported_product_types": [
+      "iBridge2,14",
+      "iBridge2,15",
+      "iBridge2,16",
+      "iBridge2,22",
+      "iBridge2,10",
+      "iBridge2,12",
+      "iBridge2,19",
+      "iBridge2,21",
+      "iBridge2,8",
+      "iBridge2,7",
+      "iBridge2,6",
+      "iBridge2,20",
+      "iBridge2,4",
+      "iBridge2,5",
+      "iBridge2,3",
+      "iBridge2,1"
+    ],
+    "product_version_present": true,
+    "product_build_version_present": true,
+    "build_identity_count": 32
+  },
+  {
+    "path": "resources/<disk image>",
+    "bytes": 84324379,
+    "udif_trailer_magic": "\u0000\u0000\u0000\u0000",
+    "mounted": false
+  }
+]

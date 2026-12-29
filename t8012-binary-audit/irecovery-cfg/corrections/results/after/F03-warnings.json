@@ -1,0 +1,164 @@
+[
+  {
+    "function_index": 9,
+    "entry": "00002e1e",
+    "metadata_end_exclusive": "2e2a",
+    "function_end": "00002e29",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "PUSH",
+      "MOV",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "_libirecovery_debug",
+        "address": "0000a1a0",
+        "inferred_type": "undefined4",
+        "inferred_bytes": 4,
+        "storage_bytes": 4,
+        "block": "__bss",
+        "defined_type": "undefined4",
+        "defined_bytes": 4
+      }
+    ]
+  },
+  {
+    "function_index": 41,
+    "entry": "00004c69",
+    "metadata_end_exclusive": "4cbc",
+    "function_end": "00004cbb",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "JNZ",
+      "JMP",
+      "MOV",
+      "JMP",
+      "MOV",
+      "XOR",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "DAT_00009248",
+        "address": "00009248",
+        "inferred_type": "long",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__data",
+        "defined_type": "undefined8",
+        "defined_bytes": 8
+      },
+      {
+        "name": "_irecv_devices",
+        "address": "00009240",
+        "inferred_type": "undefined8",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__data",
+        "defined_type": "undefined8",
+        "defined_bytes": 8
+      }
+    ]
+  },
+  {
+    "function_index": 42,
+    "entry": "00004cbc",
+    "metadata_end_exclusive": "4d1f",
+    "function_end": "00004d1e",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "XOR",
+      "MOV",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [
+      "strcmp"
+    ],
+    "warning_comments": [],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "_irecv_devices",
+        "address": "00009240",
+        "inferred_type": "undefined8",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__data",
+        "defined_type": "undefined8",
+        "defined_bytes": 8
+      }
+    ]
+  },
+  {
+    "function_index": 43,
+    "entry": "00004d1f",
+    "metadata_end_exclusive": "4de6",
+    "function_end": "00004de5",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET",
+      "CALL"
+    ],
+    "recognized_standard_calls": [
+      "stack_chk_fail",
+      "strcmp"
+    ],
+    "warning_comments": [
+      "/* WARNING: Subroutine does not return */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "PTR____stack_chk_guard_00008000",
+        "address": "00008000",
+        "inferred_type": "undefined *",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__got",
+        "defined_type": "pointer",
+        "defined_bytes": 8
+      },
+      {
+        "name": "DAT_00009248",
+        "address": "00009248",
+        "inferred_type": "long",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__data",
+        "defined_type": "undefined8",
+        "defined_bytes": 8
+      },
+      {
+        "name": "_irecv_devices",
+        "address": "00009240",
+        "inferred_type": "undefined8",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__data",
+        "defined_type": "undefined8",
+        "defined_bytes": 8
+      }
+    ]
+  }
+]

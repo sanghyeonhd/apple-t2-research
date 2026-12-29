@@ -1,0 +1,130 @@
+[
+  {
+    "function_index": 59,
+    "constant_return_objects": [
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 14,
+        "string_sha256": "4d67fbe10136ecb7d84368b4eb2c45980fcf0b7f9af63a3b54e3170eb02be146"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 15,
+        "string_sha256": "f5102f1d04364442c45dae09921d4c08c216d3d85a1081fd5f4fc00c89b8d54c"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 26,
+        "string_sha256": "e5b5539f30a78385721cd7ea98f1fe867c599f7c2796a3b319b9095d33d02c36"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 19,
+        "string_sha256": "9249d7bb77c8be15ebda382fce7de51155986465563ac532127850eee94dc806"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 22,
+        "string_sha256": "664407c276e76593122f86f4f55473ff23341f9a9628146ed008df4f162d2383"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 22,
+        "string_sha256": "6940e667768089c37658d1dde2a626e49db8fabdcb8170e263e09a2bf20c703a"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 17,
+        "string_sha256": "2786dca9f21dbff9903151b04cbbf290dd84d2fed6178073ba698045d5fd7ced"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 20,
+        "string_sha256": "ce57e65f0a706827bb31b3c387577d8e39fc8fdb4974478c0a662aef7cd18d8f"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 21,
+        "string_sha256": "0d19d46c9d1f221400a8d67692bf08793741f26e4530af9cab5bb3fa66504218"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 17,
+        "string_sha256": "5bb960133161720952869a12f36bc4457e1e9a9e9bfe24d18ed93372fd7e9da1"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 24,
+        "string_sha256": "ab9e2e2518e381ec3c4aec4f7128246b9f2d10bb469ec7917bf0ce0745d43b7f"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 19,
+        "string_sha256": "d8cee9705320894dd39adec8bb86822ba85947dd82295b07998d80f0a934a7a4"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 26,
+        "string_sha256": "d64b5c23ce22d325bb0db431630092d7c218405c1c1470d5701e90e460bc0a84"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 18,
+        "string_sha256": "815a86a513ac6976e0dda28d0e3f91ae8364812d7f461922da4305225ef33f12"
+      },
+      {
+        "memory_block": "__cstring",
+        "writable": false,
+        "kind": "ascii_string",
+        "characters": 11,
+        "string_sha256": "7c6f7b5f5ce48495c1d0dd69ef62257147c96217f4dba78a8b314a729c0a7a2e"
+      }
+    ]
+  },
+  {
+    "function_index": 60,
+    "constant_return_objects": [
+      {
+        "memory_block": "__const",
+        "writable": false,
+        "kind": "non_string_or_empty_data"
+      }
+    ]
+  },
+  {
+    "function_index": 123,
+    "constant_return_objects": []
+  },
+  {
+    "function_index": 124,
+    "constant_return_objects": []
+  }
+]

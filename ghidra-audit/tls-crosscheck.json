@@ -1,0 +1,14 @@
+{
+  "tool": "otool -tvV",
+  "file_id": "U04",
+  "calls": [
+    {
+      "api": "SSL_set_verify",
+      "argument_2_zero_register_instruction_found": true,
+      "matching_instructions": [
+        "xorl\t%esi, %esi"
+      ]
+    }
+  ],
+  "scope": "Only standard TLS mode argument, no authentication flow"
+}

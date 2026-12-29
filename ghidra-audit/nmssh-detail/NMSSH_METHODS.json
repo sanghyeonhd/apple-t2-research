@@ -1,0 +1,181 @@
+{
+  "program": "F02",
+  "decompiler_opened": true,
+  "reviewed_methods": [
+    {
+      "public_method": "NMSSHSession::initWithHost:port:andUsername:",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [
+        "setHost:",
+        "setPort:",
+        "setUsername:"
+      ],
+      "c_character_count": 1556
+    },
+    {
+      "public_method": "NMSSHSession::initWithHost:andUsername:",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [
+        "URLForHost:",
+        "host",
+        "port"
+      ],
+      "c_character_count": 1886
+    },
+    {
+      "public_method": "NMSSHSession::URLForHost:",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [
+        "URLWithString:"
+      ],
+      "c_character_count": 1586
+    },
+    {
+      "public_method": "NMSSHSession::hostIPAddresses",
+      "completed": true,
+      "standard_api_calls": {
+        "CFHostCreateWithName": 1,
+        "CFHostGetAddressing": 1,
+        "CFHostStartInfoResolution": 1
+      },
+      "referenced_standard_selectors": [],
+      "c_character_count": 4941
+    },
+    {
+      "public_method": "NMSSHSession::connectWithTimeout:",
+      "completed": true,
+      "standard_api_calls": {
+        "libssh2_session_handshake": 1
+      },
+      "referenced_standard_selectors": [
+        "UTF8String",
+        "delegate",
+        "length",
+        "port",
+        "respondsToSelector:",
+        "session:shouldConnectToHostWithFingerprint:"
+      ],
+      "c_character_count": 18113
+    },
+    {
+      "public_method": "NMSSHSession::userKnownHostsFileName",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [],
+      "c_character_count": 266
+    },
+    {
+      "public_method": "NMSSHSession::systemKnownHostsFileName",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [],
+      "c_character_count": 219
+    },
+    {
+      "public_method": "NMSSHSession::knownHostStatusInFiles:",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [
+        "knownHostStatusWithFile:",
+        "userKnownHostsFileName"
+      ],
+      "c_character_count": 3027
+    },
+    {
+      "public_method": "NMSSHSession::knownHostStatusWithFile:",
+      "completed": true,
+      "standard_api_calls": {
+        "libssh2_knownhost_checkp": 1,
+        "libssh2_knownhost_readfile": 1,
+        "libssh2_session_hostkey": 1
+      },
+      "referenced_standard_selectors": [
+        "UTF8String",
+        "host",
+        "port"
+      ],
+      "c_character_count": 7234
+    },
+    {
+      "public_method": "NMSFTP::contentsAtPath:toStream:progress:",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [],
+      "c_character_count": 822
+    },
+    {
+      "public_method": "NMSFTP::readContentsAtPath:toStream:progress:",
+      "completed": true,
+      "standard_api_calls": {
+        "libssh2_sftp_read": 1
+      },
+      "referenced_standard_selectors": [
+        "write:maxLength:"
+      ],
+      "c_character_count": 7560
+    },
+    {
+      "public_method": "NMSFTP::writeFileAtPath:toFileAtPath:progress:",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [
+        "inputStreamWithFileAtPath:"
+      ],
+      "c_character_count": 1109
+    },
+    {
+      "public_method": "NMSFTP::writeStream:toSFTPHandle:progress:",
+      "completed": true,
+      "standard_api_calls": {
+        "libssh2_sftp_write": 1
+      },
+      "referenced_standard_selectors": [
+        "read:maxLength:"
+      ],
+      "c_character_count": 4969
+    },
+    {
+      "public_method": "NMSSHLogger::logger",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [],
+      "c_character_count": 448
+    },
+    {
+      "public_method": "___21+[NMSSHLogger_logger]_block_invoke",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [
+        "setEnabled:",
+        "setLogBlock:",
+        "setLogLevel:"
+      ],
+      "c_character_count": 817
+    },
+    {
+      "public_method": "___21+[NMSSHLogger_logger]_block_invoke_2",
+      "completed": true,
+      "standard_api_calls": {
+        "NSLog": 1
+      },
+      "referenced_standard_selectors": [],
+      "c_character_count": 380
+    },
+    {
+      "public_method": "NMSSHLogger::log:level:flag:",
+      "completed": true,
+      "standard_api_calls": {},
+      "referenced_standard_selectors": [
+        "isEnabled",
+        "logBlock",
+        "logLevel",
+        "loggerQueue"
+      ],
+      "c_character_count": 1183
+    }
+  ],
+  "scope": "Public NMSSH connection, peer-trust and file-I/O API inspection only; no full C export or authentication/activation flow reconstruction"
+}

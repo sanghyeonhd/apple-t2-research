@@ -1,0 +1,263 @@
+[
+  {
+    "function_index": 46,
+    "entry": "100004c80",
+    "metadata_end_exclusive": "100004cf0",
+    "function_end": "100004cef",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "CALL",
+      "MOV",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "UNK_1000113e8",
+        "address": "1000113e8",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__const",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 51,
+    "entry": "100004e10",
+    "metadata_end_exclusive": "100004e40",
+    "function_end": "100004e3f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "MOV",
+      "TEST",
+      "JZ",
+      "POP",
+      "JMP",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "UNK_100011410",
+        "address": "100011410",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__const",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      },
+      {
+        "name": "PTR__kCFAllocatorDefault_100011018",
+        "address": "100011018",
+        "inferred_type": "undefined *",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__got",
+        "defined_type": "pointer",
+        "defined_bytes": 8
+      }
+    ]
+  },
+  {
+    "function_index": 52,
+    "entry": "100004e40",
+    "metadata_end_exclusive": "100004e70",
+    "function_end": "100004e6f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "MOV",
+      "TEST",
+      "JZ",
+      "POP",
+      "JMP",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "UNK_100011418",
+        "address": "100011418",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__const",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 53,
+    "entry": "100004e70",
+    "metadata_end_exclusive": "100004ea0",
+    "function_end": "100004e9f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "MOV",
+      "TEST",
+      "JZ",
+      "POP",
+      "JMP",
+      "MOV",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "UNK_100011420",
+        "address": "100011420",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__const",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 81,
+    "entry": "100006da0",
+    "metadata_end_exclusive": "100006e10",
+    "function_end": "100006e0f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "XOR",
+      "MOV",
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "DAT_100011808",
+        "address": "100011808",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__common",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 82,
+    "entry": "100006e10",
+    "metadata_end_exclusive": "100006e50",
+    "function_end": "100006e4f",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "CMOVZ",
+      "LEA",
+      "CALL",
+      "MOV",
+      "ADD",
+      "POP",
+      "POP",
+      "RET"
+    ],
+    "recognized_standard_calls": [],
+    "warning_comments": [
+      "/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "DAT_100011808",
+        "address": "100011808",
+        "inferred_type": "undefined",
+        "inferred_bytes": 1,
+        "storage_bytes": 1,
+        "block": "__common",
+        "defined_type": "undefined",
+        "defined_bytes": 0
+      }
+    ]
+  },
+  {
+    "function_index": 138,
+    "entry": "10000ded0",
+    "metadata_end_exclusive": "10000df61",
+    "function_end": "10000df60",
+    "completed": true,
+    "last_instruction_mnemonics": [
+      "ADD",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "POP",
+      "RET",
+      "CALL"
+    ],
+    "recognized_standard_calls": [
+      "stack_chk_fail"
+    ],
+    "warning_comments": [
+      "/* WARNING: Could not recover jumptable at 0x00010000df62. Too many branches */",
+      "/* WARNING: Treating indirect jump as call */"
+    ],
+    "bad_instruction_marker": false,
+    "global_symbols": [
+      {
+        "name": "PTR____stack_chk_guard_100011000",
+        "address": "100011000",
+        "inferred_type": "undefined *",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__got",
+        "defined_type": "pointer",
+        "defined_bytes": 8
+      },
+      {
+        "name": "PTR__objc_registerThreadWithCollector_100011068",
+        "address": "100011068",
+        "inferred_type": "undefined *",
+        "inferred_bytes": 8,
+        "storage_bytes": 8,
+        "block": "__la_symbol_ptr",
+        "defined_type": "pointer",
+        "defined_bytes": 8
+      }
+    ]
+  }
+]

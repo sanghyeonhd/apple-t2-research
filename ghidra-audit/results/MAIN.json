@@ -1,0 +1,619 @@
+{
+  "program": "MAIN",
+  "format": "Mac OS X Mach-O",
+  "language": "x86:LE:64:default",
+  "functions": 13998,
+  "thunks": 241,
+  "matched_standard_apis": {
+    "private_data": [
+      "IORegistryEntryCreateCFProperty",
+      "gethostname"
+    ],
+    "sockets": [
+      "accept",
+      "bind",
+      "connect",
+      "getaddrinfo",
+      "gethostbyname",
+      "listen",
+      "recv",
+      "recvfrom",
+      "send",
+      "sendto",
+      "socket"
+    ],
+    "file": [
+      "chmod",
+      "fopen",
+      "getenv",
+      "open",
+      "read",
+      "unlink",
+      "write"
+    ],
+    "process": [
+      "system"
+    ],
+    "tls": [
+      "SSL_CTX_set_default_verify_paths",
+      "SSL_CTX_set_verify",
+      "SSL_get_verify_result",
+      "SSL_set1_host",
+      "SSL_set_verify",
+      "X509_verify_cert"
+    ],
+    "web": [
+      "curl_easy_cleanup",
+      "curl_easy_init",
+      "curl_easy_perform",
+      "curl_easy_setopt",
+      "curl_multi_perform",
+      "curl_slist_append"
+    ]
+  },
+  "eligible_callers_per_api": {
+    "SecItemCopyMatching": 0,
+    "SecItemAdd": 0,
+    "SecItemUpdate": 0,
+    "SecItemDelete": 0,
+    "SecKeychainFindGenericPassword": 0,
+    "SecKeychainFindInternetPassword": 0,
+    "SecKeychainItemCopyContent": 0,
+    "CGWindowListCreateImage": 0,
+    "CGDisplayCreateImage": 0,
+    "CGEventTapCreate": 0,
+    "AXUIElementCreateApplication": 0,
+    "AXIsProcessTrustedWithOptions": 0,
+    "CGPreflightScreenCaptureAccess": 0,
+    "CGRequestScreenCaptureAccess": 0,
+    "IORegistryEntryCreateCFProperty": 1,
+    "IORegistryEntrySearchCFProperty": 0,
+    "SCDynamicStoreCopyComputerName": 0,
+    "gethostname": 1,
+    "NSHomeDirectory": 0,
+    "SSL_set_verify": 0,
+    "SSL_CTX_set_verify": 1,
+    "SSL_get_verify_result": 1,
+    "SSL_set1_host": 0,
+    "SSL_CTX_set_default_verify_paths": 0,
+    "X509_verify_cert": 6,
+    "SecTrustEvaluate": 0,
+    "SecTrustEvaluateWithError": 0,
+    "CFHTTPMessageCreateRequest": 0,
+    "CFReadStreamCreateForHTTPRequest": 0,
+    "CFHostCreateWithName": 0,
+    "curl_easy_init": 4,
+    "curl_easy_setopt": 21,
+    "curl_easy_perform": 3,
+    "curl_easy_cleanup": 2,
+    "curl_slist_append": 7,
+    "curl_multi_perform": 2,
+    "socket": 3,
+    "connect": 1,
+    "send": 7,
+    "sendto": 0,
+    "recv": 6,
+    "recvfrom": 1,
+    "getaddrinfo": 4,
+    "gethostbyname": 1,
+    "bind": 4,
+    "listen": 2,
+    "accept": 2,
+    "open": 6,
+    "fopen": 12,
+    "read": 8,
+    "write": 5,
+    "unlink": 1,
+    "chmod": 1,
+    "stat": 0,
+    "getenv": 2,
+    "system": 4,
+    "popen": 0,
+    "posix_spawn": 0,
+    "execve": 0
+  },
+  "decompiler_opened": true,
+  "decompiled_success": 36,
+  "reviewed_function_count": 36,
+  "reviewed_functions": [
+    {
+      "id": "205bac84",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "IORegistryEntryCreateCFProperty"
+      ],
+      "decompiled_api_calls": {
+        "IORegistryEntryCreateCFProperty": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24f5611c",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "gethostname"
+      ],
+      "decompiled_api_calls": {
+        "gethostname": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24e1053c",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_init"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_init": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "2065636b",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_init"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_init": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "2065d97c",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_init"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_init": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "20655828",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_init"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_init": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "23b7a9ad",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_setopt"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_setopt": 29
+      },
+      "selected_constant_arguments": [
+        {
+          "api": "curl_easy_setopt",
+          "option_number": 81,
+          "literal": 2
+        },
+        {
+          "api": "curl_easy_setopt",
+          "option_number": 64,
+          "literal": 1
+        }
+      ]
+    },
+    {
+      "id": "206563a9",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_setopt"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_setopt": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "2065d78c",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_setopt"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_setopt": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "2065dd3d",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_setopt"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_setopt": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "2065db0f",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_setopt"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_setopt": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "2065db4d",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "curl_easy_setopt"
+      ],
+      "decompiled_api_calls": {
+        "curl_easy_setopt": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "23db12c0",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "SSL_CTX_set_verify",
+        "SSL_get_verify_result"
+      ],
+      "decompiled_api_calls": {
+        "SSL_CTX_set_verify": 1,
+        "SSL_get_verify_result": 2
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "22575235",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "X509_verify_cert"
+      ],
+      "decompiled_api_calls": {
+        "X509_verify_cert": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "22576ae9",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "X509_verify_cert"
+      ],
+      "decompiled_api_calls": {
+        "X509_verify_cert": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24b8906a",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "X509_verify_cert"
+      ],
+      "decompiled_api_calls": {
+        "X509_verify_cert": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24cab7a1",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "X509_verify_cert"
+      ],
+      "decompiled_api_calls": {
+        "X509_verify_cert": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "226db555",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "X509_verify_cert"
+      ],
+      "decompiled_api_calls": {
+        "X509_verify_cert": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "2277609c",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "X509_verify_cert"
+      ],
+      "decompiled_api_calls": {
+        "X509_verify_cert": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "233c3cae",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "bind",
+        "getaddrinfo",
+        "listen",
+        "socket"
+      ],
+      "decompiled_api_calls": {
+        "socket": 1,
+        "getaddrinfo": 1,
+        "bind": 1,
+        "listen": 1
+      },
+      "selected_constant_arguments": [
+        {
+          "api": "socket",
+          "argument_number": 1,
+          "literal": 2
+        }
+      ]
+    },
+    {
+      "id": "25047648",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "socket"
+      ],
+      "decompiled_api_calls": {
+        "socket": 1
+      },
+      "selected_constant_arguments": [
+        {
+          "api": "socket",
+          "argument_number": 1,
+          "literal": 30
+        }
+      ]
+    },
+    {
+      "id": "24e28a1c",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "socket"
+      ],
+      "decompiled_api_calls": {
+        "socket": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24e1cd83",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "bind",
+        "connect"
+      ],
+      "decompiled_api_calls": {
+        "connect": 1,
+        "bind": 2
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24e0f2b2",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "send"
+      ],
+      "decompiled_api_calls": {
+        "send": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24f5ce35",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "recv",
+        "send"
+      ],
+      "decompiled_api_calls": {
+        "send": 1,
+        "recv": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "23c07d1f",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "send"
+      ],
+      "decompiled_api_calls": {
+        "send": 2
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "23b90aab",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "send"
+      ],
+      "decompiled_api_calls": {
+        "send": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "23c59282",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "send"
+      ],
+      "decompiled_api_calls": {
+        "send": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "23c58102",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "send"
+      ],
+      "decompiled_api_calls": {
+        "send": 2
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "23d3c608",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "open",
+        "read"
+      ],
+      "decompiled_api_calls": {
+        "open": 1,
+        "read": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24bd874b",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "open",
+        "read"
+      ],
+      "decompiled_api_calls": {
+        "open": 1,
+        "read": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "226f3669",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "open"
+      ],
+      "decompiled_api_calls": {
+        "open": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "23b8c3b8",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "open",
+        "read"
+      ],
+      "decompiled_api_calls": {
+        "open": 1,
+        "read": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24f76ec2",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "open",
+        "read",
+        "write"
+      ],
+      "decompiled_api_calls": {
+        "open": 1,
+        "read": 1,
+        "write": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "24f73181",
+      "library_named": false,
+      "completed": true,
+      "selected_api_references": [
+        "open"
+      ],
+      "decompiled_api_calls": {
+        "open": 1
+      },
+      "selected_constant_arguments": []
+    },
+    {
+      "id": "234f48c3",
+      "library_named": true,
+      "completed": true,
+      "selected_api_references": [
+        "fopen"
+      ],
+      "decompiled_api_calls": {
+        "fopen": 2
+      },
+      "selected_constant_arguments": []
+    }
+  ],
+  "defined_strings": 46102,
+  "standard_objc_selectors": {
+    "dataWithContentsOfFile:": 1,
+    "stringWithContentsOfFile:encoding:error:": 1,
+    "writeToFile:atomically:": 1
+  },
+  "url_host_literals": [
+    {
+      "scheme": "https",
+      "host": "curl.haxx.se",
+      "occurrences": 1,
+      "direct_code_refs": 1
+    }
+  ],
+  "limitations": [
+    "Target code not executed",
+    "No full C export",
+    "Authentication and device-security routines excluded by name filter",
+    "Indirect calls and runtime construction may be missed",
+    "Presence of source and sink does not establish actual data transfer",
+    "Library code may be unused"
+  ]
+}
